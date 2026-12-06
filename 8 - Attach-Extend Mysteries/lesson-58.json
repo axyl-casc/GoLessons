@@ -1,0 +1,207 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-58",
+	"title": "8.2 The double approach",
+	"rank": "5k",
+	"level": null,
+	"description": "Black 2 in response to White’s second approach at 1 is a venerable opening. Black 6 is quite safe, since White 1 is on the third line. In most cases the cutting sequence (right) is a loss for White. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 58,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "c055740e-ccba-58cc-8244-7ac6c80cb92b",
+			"type": "lesson",
+			"title": "Guided lesson: 8.2 The double approach",
+			"file": "/api/lessonbuilder/lesson-58/sgf/c055740e-ccba-58cc-8244-7ac6c80cb92b",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dd]AW[fc]C[Shape Up! Chapter 8: Attach-Extend Mysteries\n\n8.2 The double approach];C[Figure 1];W[cf]LB[cf:1];B[fd]LB[fd:2];W[gd]LB[gd:3];B[fe]LB[fe:4];W[ec]LB[ec:5];B[dc]LB[dc:6];LB[cf:1][dc:6][ec:5][fd:2][fe:4][gd:3];C[Figure 2];W[ed]LB[ed:7];B[de]LB[de:8];W[ee]LB[ee:9];B[df]LB[df:10];W[ef]LB[ef:11];B[dg]LB[dg:12];LB[de:8][df:10][dg:12][ed:7][ee:9][ef:11];C[Black 2 in response to White’s second approach at 1 is a venerable opening. Black 6 is quite safe, since White 1 is on the third line. In most cases the cutting sequence (right) is a loss for White.];AE[de][df][dg][ed][ee][ef]C[Figure 3];W[dg]LB[dg:7];B[ce]LB[ce:8];W[be]LB[be:9];B[df]LB[df:10];W[bf]LB[bf:11];B[bd]LB[bd:12];W[fg]LB[fg:13];B[gf]LB[gf:14];W[ic]LB[ic:15];B[db]LB[db:16];LB[bd:12][be:9][bf:11][ce:8][db:16][df:10][dg:7][fg:13][gf:14][ic:15];AE[db]C[Figure 4];W[bc]LB[bc:1];B[ad]LB[ad:2];W[cc]LB[cc:3];B[cd]LB[cd:4];W[db]LB[db:5];LB[ad:2][bc:1][cc:3][cd:4][db:5];C[(Left) The standard sequence, with a number of plays that could easily be missed; for example Black 10 in answer to Black 9 avoids a possible cut. The meaning of 16 is that it prevents the clamp attack (right).];AE[ad][bc][cc][cd][db]AB[de]AW[ef]C[Figure 5];W[bc]LB[bc:1]TR[de][ef];B[ad]LB[ad:2]TR[de][ef];W[cc]LB[cc:3]TR[de][ef];B[bb]LB[bb:4]TR[de][ef];W[cb]LB[cb:5]TR[de][ef];B[db]LB[db:6]TR[de][ef];W[ab]LB[ab:7]TR[de][ef];B[ba]LB[ba:8]TR[de][ef];LB[ab:7][ad:2][ba:8][bb:4][bc:1][cb:5][cc:3][cd:A][db:6]TR[de][ef];AE[ab][ad][ba][bb][bc][cb][cc][db][de][ef]C[Figure 6];B[eb]LB[eb:1];W[fb]LB[fb:2];LB[eb:1][fb:2];C[(Left) White should not play atari (marked stone), or the clamp fails: Black 4 prevents White A. (Right) Black may play 1 instead to cover the weak point in the corner. White at 2, therefore, allows Black to take sente. It is perhaps hard to call White 2 a mistake, in isolation from the rest of the board.])"
+		},
+		{
+			"id": "8c90e4ba-41f0-5b76-9a0a-0e99f34953c3",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 8.2 The double approach",
+			"file": "/api/lessonbuilder/lesson-58/sgf/8c90e4ba-41f0-5b76-9a0a-0e99f34953c3",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dd]AW[fc]C[Black 2 in response to White’s second approach at 1 is a venerable opening. Black 6 is quite safe, since White 1 is on the third line. In most cases the cutting sequence (right) is a loss for White.\n\nWhite to play. Find the next move.];W[cf]TE[1]LB[cf:1]C[Black 2 in response to White’s second approach at 1 is a venerable opening. Black 6 is quite safe, since White 1 is on the third line. In most cases the cutting sequence (right) is a loss for White.];B[fd]LB[fd:2];W[gd]LB[gd:3];B[fe]LB[fe:4];W[ec]LB[ec:5];B[dc]LB[dc:6])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-8",
+				"cut",
+				"opening"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/pincer"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/keima_cut"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/clamp"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/atari"
+				},
+				{
+					"type": "concept",
+					"id": "terms/approaches"
+				},
+				{
+					"type": "concept",
+					"id": "terms/third-line"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "8.2 The double approach",
+		"rank": "5k",
+		"lessonNumber": 58,
+		"content": "Black 2 in response to White’s second approach at 1 is a venerable opening. Black 6 is quite safe, since White 1 is on the third line. In most cases the cutting sequence (right) is a loss for White. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-58",
+			"lessonNumber": 58,
+			"lessonTitle": "8.2 The double approach",
+			"introSgf": "/api/lessonbuilder/lesson-58/sgf/c055740e-ccba-58cc-8244-7ac6c80cb92b",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-58/sgf/8c90e4ba-41f0-5b76-9a0a-0e99f34953c3"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-58"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-8",
+		"cut",
+		"opening"
+	],
+	"conceptReferences": [
+		{
+			"type": "concept",
+			"id": "terms/pincer"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/keima_cut"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/clamp"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/atari"
+		},
+		{
+			"type": "concept",
+			"id": "terms/approaches"
+		},
+		{
+			"type": "concept",
+			"id": "terms/third-line"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 8,
+		"chapterTitle": "Attach-Extend Mysteries",
+		"section": "8.2",
+		"sectionTitle": "8.2 The double approach",
+		"anchor": "c8s2",
+		"figures": [
+			"c8s2-f1",
+			"c8s2-f2",
+			"c8s2-f3",
+			"c8s2-f4",
+			"c8s2-f5",
+			"c8s2-f6"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "Black 2 in response to White’s second approach at 1 is a venerable opening. Black 6 is quite safe, since White 1 is on the third line. In most cases the cutting sequence (right) is a loss for White.",
+					"figures": [
+						{
+							"id": "c8s2-f1",
+							"caption": "",
+							"moves": 6,
+							"steps": 7,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dd]AW[fc];W[cf]LB[cf:1];B[fd]LB[fd:2];W[gd]LB[gd:3];B[fe]LB[fe:4];W[ec]LB[ec:5];B[dc]LB[dc:6];LB[cf:1][dc:6][ec:5][fd:2][fe:4][gd:3])"
+						},
+						{
+							"id": "c8s2-f2",
+							"caption": "",
+							"moves": 6,
+							"steps": 7,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dc][dd][fd][fe]AW[cf][ec][fc][gd];W[ed]LB[ed:7];B[de]LB[de:8];W[ee]LB[ee:9];B[df]LB[df:10];W[ef]LB[ef:11];B[dg]LB[dg:12];LB[de:8][df:10][dg:12][ed:7][ee:9][ef:11])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) The standard sequence, with a number of plays that could easily be missed; for example Black 10 in answer to Black 9 avoids a possible cut. The meaning of 16 is that it prevents the clamp attack (right).",
+					"figures": [
+						{
+							"id": "c8s2-f3",
+							"caption": "",
+							"moves": 10,
+							"steps": 11,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dc][dd][fd][fe]AW[cf][ec][fc][gd];W[dg]LB[dg:7];B[ce]LB[ce:8];W[be]LB[be:9];B[df]LB[df:10];W[bf]LB[bf:11];B[bd]LB[bd:12];W[fg]LB[fg:13];B[gf]LB[gf:14];W[ic]LB[ic:15];B[db]LB[db:16];LB[bd:12][be:9][bf:11][ce:8][db:16][df:10][dg:7][fg:13][gf:14][ic:15])"
+						},
+						{
+							"id": "c8s2-f4",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[bd][ce][dc][dd][df][fd][fe][gf]AW[be][bf][cf][dg][ec][fc][fg][gd][ic];W[bc]LB[bc:1];B[ad]LB[ad:2];W[cc]LB[cc:3];B[cd]LB[cd:4];W[db]LB[db:5];LB[ad:2][bc:1][cc:3][cd:4][db:5])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) White should not play atari (marked stone), or the clamp fails: Black 4 prevents White A. (Right) Black may play 1 instead to cover the weak point in the corner. White at 2, therefore, allows Black to take sente. It is perhaps hard to call White 2 a mistake, in isolation from the rest of the board.",
+					"figures": [
+						{
+							"id": "c8s2-f5",
+							"caption": "",
+							"moves": 8,
+							"steps": 9,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[bd][ce][dc][dd][de][df][fd][fe][gf]AW[be][bf][cf][dg][ec][ef][fc][fg][gd][ic]TR[de][ef];W[bc]LB[bc:1]TR[de][ef];B[ad]LB[ad:2]TR[de][ef];W[cc]LB[cc:3]TR[de][ef];B[bb]LB[bb:4]TR[de][ef];W[cb]LB[cb:5]TR[de][ef];B[db]LB[db:6]TR[de][ef];W[ab]LB[ab:7]TR[de][ef];B[ba]LB[ba:8]TR[de][ef];LB[ab:7][ad:2][ba:8][bb:4][bc:1][cb:5][cc:3][cd:A][db:6]TR[de][ef])"
+						},
+						{
+							"id": "c8s2-f6",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[bd][ce][dc][dd][df][fd][fe][gf]AW[be][bf][cf][dg][ec][fc][fg][gd][ic];B[eb]LB[eb:1];W[fb]LB[fb:2];LB[eb:1][fb:2])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": []
+}

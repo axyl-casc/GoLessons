@@ -1,0 +1,189 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-69",
+	"title": "10.6 The threat of connecting out",
+	"rank": "1k",
+	"level": null,
+	"description": "The tactical ideas from this chapter apply in many more situations, some of which need to be studied in depth. White 1 here is on a key point for invasion, and White A or B will follow. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 69,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "a9e89a81-771c-59ff-9aa5-5640b1213a31",
+			"type": "lesson",
+			"title": "Guided lesson: 10.6 The threat of connecting out",
+			"file": "/api/lessonbuilder/lesson-69/sgf/a9e89a81-771c-59ff-9aa5-5640b1213a31",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ed][fc][fd][jd]AW[cd][cf][dc][ec][lc][pd]C[Shape Up! Chapter 10: Extensions and Invasion Points\n\n10.6 The threat of connecting out];C[Figure 1];W[hb]LB[fb:A][hb:1][jb:B];C[The tactical ideas from this chapter apply in many more situations, some of which need to be studied in depth. White 1 here is on a key point for invasion, and White A or B will follow.];AE[fd][hb][jd][lc]AB[gd][kc]AW[mc]C[Figure 2];W[hc]LB[hc:1]TR[mc];B[gb]LB[gb:2]TR[mc];LB[gb:2][hc:1]TR[mc];C[In this case the ○ stone makes the invasion at 1 possible. After 2 there are set sequences for White. But the priority is to identify White 1 as a vital point, threatening to connect out to the left.];AE[cd][cf][dc][ec][ed][fc][gb][gd][hc][kc][mc][pd]AB[fr][go][gq][jq]AW[cq][eq][er][lq]C[Figure 3];W[hr]LB[gr:A][hr:1][jr:B];AE[eq][er][fr][go][gq][hr][jq][lq]AB[dm][dp][dq][em][en][eo]AW[bn][cm][cp][dn][do]C[Figure 4];W[fq]LB[fq:1];B[fp]LB[fp:2];W[dr]LB[dr:3];LB[dr:3][fp:2][fq:1];C[Two further common examples of vital points. (Left) White 1 is based on the double threat of A or B to connect out. (Right) Not really in contradiction with the proverb in 7.7 on how to peep, since here White 3 connecting under after Black 2 is big. Black does have other options (Black 2 connects solidly, or at 3 to squeeze once cut, for example).])"
+		},
+		{
+			"id": "2fd96b10-772f-5fce-8322-12a9ca1a6d02",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 10.6 The threat of connecting out",
+			"file": "/api/lessonbuilder/lesson-69/sgf/2fd96b10-772f-5fce-8322-12a9ca1a6d02",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ed][fc][fd][jd]AW[cd][cf][dc][ec][lc][pd]C[The tactical ideas from this chapter apply in many more situations, some of which need to be studied in depth. White 1 here is on a key point for invasion, and White A or B will follow.\n\nWhite to play. Find the next move.];W[hb]TE[1]LB[fb:A][hb:1][jb:B]C[The tactical ideas from this chapter apply in many more situations, some of which need to be studied in depth. White 1 here is on a key point for invasion, and White A or B will follow.])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-10",
+				"cut",
+				"invasion"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/extend"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/33-invasion"
+				},
+				{
+					"type": "concept",
+					"id": "terms/connection"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/invasion"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "10.6 The threat of connecting out",
+		"rank": "1k",
+		"lessonNumber": 69,
+		"content": "The tactical ideas from this chapter apply in many more situations, some of which need to be studied in depth. White 1 here is on a key point for invasion, and White A or B will follow. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-69",
+			"lessonNumber": 69,
+			"lessonTitle": "10.6 The threat of connecting out",
+			"introSgf": "/api/lessonbuilder/lesson-69/sgf/a9e89a81-771c-59ff-9aa5-5640b1213a31",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-69/sgf/2fd96b10-772f-5fce-8322-12a9ca1a6d02"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-69"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-10",
+		"cut",
+		"invasion"
+	],
+	"conceptReferences": [
+		{
+			"type": "concept",
+			"id": "terms/extend"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/33-invasion"
+		},
+		{
+			"type": "concept",
+			"id": "terms/connection"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/invasion"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 10,
+		"chapterTitle": "Extensions and Invasion Points",
+		"section": "10.6",
+		"sectionTitle": "10.6 The threat of connecting out",
+		"anchor": "c10s6",
+		"figures": [
+			"c10s6-f1",
+			"c10s6-f2",
+			"c10s6-f3",
+			"c10s6-f4"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "The tactical ideas from this chapter apply in many more situations, some of which need to be studied in depth. White 1 here is on a key point for invasion, and White A or B will follow.",
+					"figures": [
+						{
+							"id": "c10s6-f1",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ed][fc][fd][jd]AW[cd][cf][dc][ec][lc][pd];W[hb]LB[fb:A][hb:1][jb:B])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "In this case the ○ stone makes the invasion at 1 possible. After 2 there are set sequences for White. But the priority is to identify White 1 as a vital point, threatening to connect out to the left.",
+					"figures": [
+						{
+							"id": "c10s6-f2",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ed][fc][gd][kc]AW[cd][cf][dc][ec][mc][pd]TR[mc];W[hc]LB[hc:1]TR[mc];B[gb]LB[gb:2]TR[mc];LB[gb:2][hc:1]TR[mc])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Two further common examples of vital points. (Left) White 1 is based on the double threat of A or B to connect out. (Right) Not really in contradiction with the proverb in 7.7 on how to peep, since here White 3 connecting under after Black 2 is big. Black does have other options (Black 2 connects solidly, or at 3 to squeeze once cut, for example).",
+					"figures": [
+						{
+							"id": "c10s6-f3",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[fr][go][gq][jq]AW[cq][eq][er][lq];W[hr]LB[gr:A][hr:1][jr:B])"
+						},
+						{
+							"id": "c10s6-f4",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dm][dp][dq][em][en][eo]AW[bn][cm][cp][cq][dn][do];W[fq]LB[fq:1];B[fp]LB[fp:2];W[dr]LB[dr:3];LB[dr:3][fp:2][fq:1])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": [
+		{
+			"fromChapter": 10,
+			"fromSection": "10.6",
+			"fromAnchor": "c10s6",
+			"fromLessonAnchor": "c10s6",
+			"label": "7.7",
+			"href": "ch7.xhtml#c7s7",
+			"toChapter": 7,
+			"toSection": "7.7",
+			"toAnchor": "c7s7",
+			"toLesson": "7 - Eight Faces of Cutting/lesson-55.json",
+			"context": "Two further common examples of vital points. (Left) White 1 is based on the double threat of A or B to connect out. (Right) Not really in contradiction with the proverb in 7.7 on how to peep, since here White 3 connecting under after Black 2 is big. Black does have other options (Black 2 connects solidly, or at 3 to squeeze once cut, for example)."
+		}
+	]
+}

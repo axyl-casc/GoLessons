@@ -1,0 +1,145 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-34",
+	"title": "4.5 Don’t butt towards the centre",
+	"rank": "10k",
+	"level": null,
+	"description": "White 3 is a butting play, hitting a black stone head on. Up to 12, White’s shape is very bad. White has made the same type of mistake twice. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 34,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "7286509f-e81f-5ee3-a998-081459bd10d4",
+			"type": "lesson",
+			"title": "Guided lesson: 4.5 Don’t butt towards the centre",
+			"file": "/api/lessonbuilder/lesson-34/sgf/7286509f-e81f-5ee3-a998-081459bd10d4",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[gc][jc]C[Shape Up! Chapter 4: Starting from Hane\n\n4.5 Don’t butt towards the centre];C[Figure 1];W[hc]LB[hc:1];B[hb]LB[hb:2];W[ic]LB[ic:3];B[ib]LB[ib:4];W[jd]LB[jd:5];LB[hb:2][hc:1][ib:4][ic:3][jd:5];C[Figure 2];B[kd]LB[kd:6];W[kc]LB[kc:7];B[jb]LB[jb:8];W[je]LB[je:9];B[ke]LB[ke:10];W[he]LB[he:11];B[jf]LB[jf:12];LB[he:11][jb:8][je:9][jf:12][kc:7][kd:6][ke:10];C[White 3 is a butting play, hitting a black stone head on. Up to 12, White’s shape is very bad. White has made the same type of mistake twice.];AE[gc][hb][hc][he][ib][ic][jb][jc][jd][je][jf][kc][kd][ke]AB[dn]AW[bn]C[Figure 3];B[bm]LB[bm:1];W[cn]LB[cn:2];B[cm]LB[cm:3];LB[bm:1][cm:3][cn:2];AE[bm][bn][cm][cn][dn]AB[ep]C[Figure 4];W[cp]LB[cp:1];B[co]LB[co:2];W[dp]LB[dp:3];B[do]LB[do:4];W[eq]LB[eq:5];B[fq]LB[fq:6];W[fp]LB[fp:7];B[eo]LB[eo:8];W[er]LB[er:9];B[fr]LB[fr:10];W[cr]LB[cr:11];B[gp]LB[gp:12];LB[co:2][cp:1][cr:11][do:4][dp:3][eo:8][eq:5][er:9][fp:7][fq:6][fr:10][gp:12][gq:A];C[(Left) In general White 2, butting towards the centre, is a pattern of bad shape. (Right) White’s shape here is poor. After Black’s double hane with 6, White must defend, rather than play 9 at A.])"
+		},
+		{
+			"id": "fc0acd3e-4a42-52df-892c-9053ba63840d",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 4.5 Don’t butt towards the centre",
+			"file": "/api/lessonbuilder/lesson-34/sgf/fc0acd3e-4a42-52df-892c-9053ba63840d",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[gc][jc]C[White 3 is a butting play, hitting a black stone head on. Up to 12, White’s shape is very bad. White has made the same type of mistake twice.\n\nWhite to play. Find the next move.];W[hc]TE[1]LB[hc:1]C[White 3 is a butting play, hitting a black stone head on. Up to 12, White’s shape is very bad. White has made the same type of mistake twice.];B[hb]LB[hb:2];W[ic]LB[ic:3];B[ib]LB[ib:4];W[jd]LB[jd:5])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-4",
+				"shape",
+				"hane"
+			],
+			"conceptReferences": [
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/hane_at_headof2"
+				},
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "4.5 Don’t butt towards the centre",
+		"rank": "10k",
+		"lessonNumber": 34,
+		"content": "White 3 is a butting play, hitting a black stone head on. Up to 12, White’s shape is very bad. White has made the same type of mistake twice. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-34",
+			"lessonNumber": 34,
+			"lessonTitle": "4.5 Don’t butt towards the centre",
+			"introSgf": "/api/lessonbuilder/lesson-34/sgf/7286509f-e81f-5ee3-a998-081459bd10d4",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-34/sgf/fc0acd3e-4a42-52df-892c-9053ba63840d"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-34"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-4",
+		"shape",
+		"hane"
+	],
+	"conceptReferences": [
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/hane_at_headof2"
+		},
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 4,
+		"chapterTitle": "Starting from Hane",
+		"section": "4.5",
+		"sectionTitle": "4.5 Don’t butt towards the centre",
+		"anchor": "c4s5",
+		"figures": [
+			"c4s5-f1",
+			"c4s5-f2",
+			"c4s5-f3",
+			"c4s5-f4"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "White 3 is a butting play, hitting a black stone head on. Up to 12, White’s shape is very bad. White has made the same type of mistake twice.",
+					"figures": [
+						{
+							"id": "c4s5-f1",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[gc][jc];W[hc]LB[hc:1];B[hb]LB[hb:2];W[ic]LB[ic:3];B[ib]LB[ib:4];W[jd]LB[jd:5];LB[hb:2][hc:1][ib:4][ic:3][jd:5])"
+						},
+						{
+							"id": "c4s5-f2",
+							"caption": "",
+							"moves": 7,
+							"steps": 8,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gc][hb][ib][jc]AW[hc][ic][jd];B[kd]LB[kd:6];W[kc]LB[kc:7];B[jb]LB[jb:8];W[je]LB[je:9];B[ke]LB[ke:10];W[he]LB[he:11];B[jf]LB[jf:12];LB[he:11][jb:8][je:9][jf:12][kc:7][kd:6][ke:10])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) In general White 2, butting towards the centre, is a pattern of bad shape. (Right) White’s shape here is poor. After Black’s double hane with 6, White must defend, rather than play 9 at A.",
+					"figures": [
+						{
+							"id": "c4s5-f3",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[dn]AW[bn];B[bm]LB[bm:1];W[cn]LB[cn:2];B[cm]LB[cm:3];LB[bm:1][cm:3][cn:2])"
+						},
+						{
+							"id": "c4s5-f4",
+							"caption": "",
+							"moves": 12,
+							"steps": 13,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ep];W[cp]LB[cp:1];B[co]LB[co:2];W[dp]LB[dp:3];B[do]LB[do:4];W[eq]LB[eq:5];B[fq]LB[fq:6];W[fp]LB[fp:7];B[eo]LB[eo:8];W[er]LB[er:9];B[fr]LB[fr:10];W[cr]LB[cr:11];B[gp]LB[gp:12];LB[co:2][cp:1][cr:11][do:4][dp:3][eo:8][eq:5][er:9][fp:7][fq:6][fr:10][gp:12][gq:A])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": []
+}

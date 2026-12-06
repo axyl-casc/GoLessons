@@ -1,0 +1,262 @@
+{
+	"figureStats": {
+		"total": 674,
+		"valid": 636,
+		"invalid": 38
+	},
+	"warnings": [
+		{
+			"chapter": 1,
+			"section": "1.2",
+			"figure": "c1s2-f10",
+			"warning": "figure could not be replayed; emitted as setup steps"
+		},
+		{
+			"chapter": 1,
+			"section": "1.2",
+			"figure": "c1s2-f12",
+			"warning": "figure could not be replayed; emitted as setup steps"
+		},
+		{
+			"chapter": 1,
+			"section": "1.2",
+			"figure": "c1s2-f13",
+			"warning": "figure could not be replayed; emitted as setup steps"
+		},
+		{
+			"chapter": 1,
+			"section": "1.2",
+			"figure": "c1s2-f14",
+			"warning": "figure could not be replayed; emitted as setup steps"
+		},
+		{
+			"chapter": 1,
+			"section": "1.5",
+			"figure": "c1s5-f2",
+			"warning": "figure could not be replayed; emitted as setup steps"
+		},
+		{
+			"chapter": 2,
+			"section": "2.4",
+			"figure": "c2s4-f4",
+			"warning": "figure could not be replayed; emitted as setup steps"
+		},
+		{
+			"chapter": 2,
+			"section": "2.4",
+			"figure": "c2s4-f15",
+			"warning": "figure could not be replayed; emitted as setup steps"
+		},
+		{
+			"chapter": 2,
+			"section": "2.6",
+			"figure": "c2s6-f4",
+			"warning": "figure could not be replayed; emitted as setup steps"
+		},
+		{
+			"chapter": 2,
+			"section": "2.6",
+			"figure": "c2s6-f8",
+			"warning": "figure could not be replayed; emitted as setup steps"
+		},
+		{
+			"chapter": 3,
+			"section": "3.2",
+			"figure": "c3s2-f15",
+			"warning": "figure could not be replayed; emitted as setup steps"
+		},
+		{
+			"chapter": 3,
+			"section": "3.2",
+			"figure": "c3s2-f23",
+			"warning": "figure could not be replayed; emitted as setup steps"
+		},
+		{
+			"chapter": 3,
+			"section": "3.2",
+			"figure": "c3s2-f27",
+			"warning": "figure could not be replayed; emitted as setup steps"
+		},
+		{
+			"chapter": 4,
+			"section": "4.2",
+			"figure": "c4s2-f4",
+			"warning": "figure could not be replayed; emitted as setup steps"
+		},
+		{
+			"chapter": 4,
+			"section": "4.2",
+			"figure": "c4s2-f7",
+			"warning": "figure could not be replayed; emitted as setup steps"
+		},
+		{
+			"chapter": 4,
+			"section": "4.2",
+			"figure": "c4s2-f9",
+			"warning": "figure could not be replayed; emitted as setup steps"
+		},
+		{
+			"chapter": 4,
+			"section": "4.2",
+			"figure": "c4s2-f10",
+			"warning": "figure could not be replayed; emitted as setup steps"
+		},
+		{
+			"chapter": 4,
+			"section": "4.4",
+			"figure": "c4s4-f6",
+			"warning": "figure could not be replayed; emitted as setup steps"
+		},
+		{
+			"chapter": 4,
+			"section": "4.8",
+			"figure": "c4s8-f2",
+			"warning": "figure could not be replayed; emitted as setup steps"
+		},
+		{
+			"chapter": 5,
+			"section": "5.2",
+			"figure": "c5s2-f9",
+			"warning": "figure could not be replayed; emitted as setup steps"
+		},
+		{
+			"chapter": 5,
+			"section": "5.2",
+			"figure": "c5s2-f10",
+			"warning": "figure could not be replayed; emitted as setup steps"
+		},
+		{
+			"chapter": 6,
+			"section": "6.1",
+			"figure": "c6s1-f4",
+			"warning": "figure could not be replayed; emitted as setup steps"
+		},
+		{
+			"chapter": 6,
+			"section": "6.2",
+			"figure": "c6s2-f5",
+			"warning": "figure could not be replayed; emitted as setup steps"
+		},
+		{
+			"chapter": 6,
+			"section": "6.3",
+			"figure": "c6s3-f2",
+			"warning": "figure could not be replayed; emitted as setup steps"
+		},
+		{
+			"chapter": 7,
+			"section": "7.1",
+			"figure": "c7s1-f8",
+			"warning": "figure could not be replayed; emitted as setup steps"
+		},
+		{
+			"chapter": 7,
+			"section": "7.1",
+			"figure": "c7s1-f12",
+			"warning": "figure could not be replayed; emitted as setup steps"
+		},
+		{
+			"chapter": 7,
+			"section": "7.3",
+			"figure": "c7s3-f2",
+			"warning": "figure could not be replayed; emitted as setup steps"
+		},
+		{
+			"chapter": 7,
+			"section": "7.5",
+			"figure": "c7s5-f2",
+			"warning": "figure could not be replayed; emitted as setup steps"
+		},
+		{
+			"chapter": 8,
+			"section": "8.1",
+			"figure": "c8s1-f3",
+			"warning": "figure could not be replayed; emitted as setup steps"
+		},
+		{
+			"chapter": 8,
+			"section": "8.5",
+			"figure": "c8s5-f7",
+			"warning": "figure could not be replayed; emitted as setup steps"
+		},
+		{
+			"chapter": 10,
+			"section": "10.3",
+			"figure": "c10s3-f10",
+			"warning": "figure could not be replayed; emitted as setup steps"
+		},
+		{
+			"chapter": 10,
+			"section": "10.4",
+			"figure": "c10s4-f8",
+			"warning": "figure could not be replayed; emitted as setup steps"
+		},
+		{
+			"chapter": 11,
+			"section": "11.5",
+			"figure": "c11s5-f2",
+			"warning": "figure could not be replayed; emitted as setup steps"
+		},
+		{
+			"chapter": 12,
+			"section": "12.2",
+			"figure": "c12s2-f10",
+			"warning": "figure could not be replayed; emitted as setup steps"
+		},
+		{
+			"chapter": 12,
+			"section": "12.3",
+			"figure": "c12s3-f12",
+			"warning": "figure could not be replayed; emitted as setup steps"
+		},
+		{
+			"chapter": 15,
+			"section": "15.1",
+			"figure": "c15s1-f9",
+			"warning": "figure could not be replayed; emitted as setup steps"
+		},
+		{
+			"chapter": 15,
+			"section": "15.1",
+			"figure": "c15s1-f14",
+			"warning": "figure could not be replayed; emitted as setup steps"
+		},
+		{
+			"chapter": 15,
+			"section": "15.1",
+			"figure": "c15s1-f18",
+			"warning": "figure could not be replayed; emitted as setup steps"
+		},
+		{
+			"chapter": 15,
+			"section": "15.2",
+			"figure": "c15s2-f10",
+			"warning": "figure could not be replayed; emitted as setup steps"
+		},
+		{
+			"problemSet": 2,
+			"problem": 1,
+			"warning": "answer line truncated from 8 to 7 legal moves"
+		},
+		{
+			"problemSet": 2,
+			"problem": 3,
+			"warning": "text says A, diagram says B"
+		},
+		{
+			"problemSet": 2,
+			"problem": 15,
+			"warning": "text says A, diagram says B"
+		},
+		{
+			"problemSet": 2,
+			"problem": 16,
+			"warning": "answer line truncated from 4 to 3 legal moves"
+		},
+		{
+			"problemSet": 2,
+			"problem": 19,
+			"warning": "text says A, diagram says B"
+		}
+	]
+}

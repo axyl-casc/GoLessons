@@ -1,0 +1,207 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-42",
+	"title": "5.4 Restrained shapes",
+	"rank": "10k",
+	"level": null,
+	"description": "This butting play (left) is for special purposes only. It doesn’t aim to get over the gain line. It loses out on influence, because Black 1 ends up so close to White. The diagonal attachment (right) is still something of a loss, and should be used to attack. In each case Black 1 is a local concession. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 42,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "fcd9d437-adb4-54fd-b0e1-c47e103a47fb",
+			"type": "lesson",
+			"title": "Guided lesson: 5.4 Restrained shapes",
+			"file": "/api/lessonbuilder/lesson-42/sgf/fcd9d437-adb4-54fd-b0e1-c47e103a47fb",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[hj]AW[jj]C[Shape Up! Chapter 5: Close Range Play 2\n\n5.4 Restrained shapes];C[Figure 1];B[ij]LB[ij:1];W[ji]LB[ji:2];LB[ij:1][ji:2];AE[ij][jj]C[Figure 2];B[ii]LB[ii:1];W[jj]LB[jj:2];LB[ii:1][jj:2];C[This butting play (left) is for special purposes only. It doesn’t aim to get over the gain line. It loses out on influence, because Black 1 ends up so close to White. The diagonal attachment (right) is still something of a loss, and should be used to attack. In each case Black 1 is a local concession.];AE[hj][ii][ji][jj]AB[gp]AW[iq]C[Figure 3];B[gq]LB[gq:1];AE[gq]C[Figure 4];B[hr]LB[gq:A][hr:1];C[The steel post (left) works well sometimes, when Black can defend territory to the left and also attack to the right. The footsweep (right) is a harder-working play, but has a weakness at A (see 7.5).];AE[gp][hr][iq]AB[gf]AW[if]C[Figure 5];B[hd]LB[hd:1];AE[hd][if]AW[ig]C[Figure 6];B[he]LB[he:1];C[These are constructive plays for influence or central territory. They aim only for a reasonable result, pushing back the opponent. In fact there are real virtues in plays that leave the opponent wondering how to build power.])"
+		},
+		{
+			"id": "6750f517-4e4e-5155-b444-fb910141f22f",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 5.4 Restrained shapes",
+			"file": "/api/lessonbuilder/lesson-42/sgf/6750f517-4e4e-5155-b444-fb910141f22f",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[hj]AW[jj]C[This butting play (left) is for special purposes only. It doesn’t aim to get over the gain line. It loses out on influence, because Black 1 ends up so close to White. The diagonal attachment (right) is still something of a loss, and should be used to attack. In each case Black 1 is a local concession.\n\nBlack to play. Find the next move.];B[ij]TE[1]LB[ij:1]C[This butting play (left) is for special purposes only. It doesn’t aim to get over the gain line. It loses out on influence, because Black 1 ends up so close to White. The diagonal attachment (right) is still something of a loss, and should be used to attack. In each case Black 1 is a local concession.];W[ji]LB[ji:2])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-5",
+				"shape",
+				"territory",
+				"influence"
+			],
+			"conceptReferences": [
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/ko_lock"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/extend_from_attatchment"
+				},
+				{
+					"type": "concept",
+					"id": "terms/territory"
+				},
+				{
+					"type": "concept",
+					"id": "terms/influence"
+				},
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "5.4 Restrained shapes",
+		"rank": "10k",
+		"lessonNumber": 42,
+		"content": "This butting play (left) is for special purposes only. It doesn’t aim to get over the gain line. It loses out on influence, because Black 1 ends up so close to White. The diagonal attachment (right) is still something of a loss, and should be used to attack. In each case Black 1 is a local concession. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-42",
+			"lessonNumber": 42,
+			"lessonTitle": "5.4 Restrained shapes",
+			"introSgf": "/api/lessonbuilder/lesson-42/sgf/fcd9d437-adb4-54fd-b0e1-c47e103a47fb",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-42/sgf/6750f517-4e4e-5155-b444-fb910141f22f"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-42"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-5",
+		"shape",
+		"territory",
+		"influence"
+	],
+	"conceptReferences": [
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/ko_lock"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/extend_from_attatchment"
+		},
+		{
+			"type": "concept",
+			"id": "terms/territory"
+		},
+		{
+			"type": "concept",
+			"id": "terms/influence"
+		},
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 5,
+		"chapterTitle": "Close Range Play 2",
+		"section": "5.4",
+		"sectionTitle": "5.4 Restrained shapes",
+		"anchor": "c5s4",
+		"figures": [
+			"c5s4-f1",
+			"c5s4-f2",
+			"c5s4-f3",
+			"c5s4-f4",
+			"c5s4-f5",
+			"c5s4-f6"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "This butting play (left) is for special purposes only. It doesn’t aim to get over the gain line. It loses out on influence, because Black 1 ends up so close to White. The diagonal attachment (right) is still something of a loss, and should be used to attack. In each case Black 1 is a local concession.",
+					"figures": [
+						{
+							"id": "c5s4-f1",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[hj]AW[jj];B[ij]LB[ij:1];W[ji]LB[ji:2];LB[ij:1][ji:2])"
+						},
+						{
+							"id": "c5s4-f2",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[hj]AW[ji];B[ii]LB[ii:1];W[jj]LB[jj:2];LB[ii:1][jj:2])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "The steel post (left) works well sometimes, when Black can defend territory to the left and also attack to the right. The footsweep (right) is a harder-working play, but has a weakness at A (see 7.5).",
+					"figures": [
+						{
+							"id": "c5s4-f3",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gp]AW[iq];B[gq]LB[gq:1])"
+						},
+						{
+							"id": "c5s4-f4",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gp]AW[iq];B[hr]LB[gq:A][hr:1])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "These are constructive plays for influence or central territory. They aim only for a reasonable result, pushing back the opponent. In fact there are real virtues in plays that leave the opponent wondering how to build power.",
+					"figures": [
+						{
+							"id": "c5s4-f5",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gf]AW[if];B[hd]LB[hd:1])"
+						},
+						{
+							"id": "c5s4-f6",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gf]AW[ig];B[he]LB[he:1])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": [
+		{
+			"fromChapter": 5,
+			"fromSection": "5.4",
+			"fromAnchor": "c5s4",
+			"fromLessonAnchor": "c5s4",
+			"label": "7.5",
+			"href": "ch7.xhtml#c7s5",
+			"toChapter": 7,
+			"toSection": "7.5",
+			"toAnchor": "c7s5",
+			"toLesson": "7 - Eight Faces of Cutting/lesson-53.json",
+			"context": "The steel post (left) works well sometimes, when Black can defend territory to the left and also attack to the right. The footsweep (right) is a harder-working play, but has a weakness at A (see 7.5)."
+		}
+	]
+}

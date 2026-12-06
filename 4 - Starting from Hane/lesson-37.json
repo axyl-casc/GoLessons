@@ -1,0 +1,239 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-37",
+	"title": "4.8 Choosing the clamp",
+	"rank": "5k",
+	"level": null,
+	"description": "Black’s connection at A, an empty triangle, is worse than 2, at the centre of three stones. After 3, the clamp at 4 is good shape, as would be a play at B. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 37,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "731cc7df-b40d-50d2-8ffc-f7f861e6c90c",
+			"type": "lesson",
+			"title": "Guided lesson: 4.8 Choosing the clamp",
+			"file": "/api/lessonbuilder/lesson-37/sgf/731cc7df-b40d-50d2-8ffc-f7f861e6c90c",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[fg][gg][hh][hi][hj][ig]AW[gh][gi][gj][gk][hf][hg][if]C[Shape Up! Chapter 4: Starting from Hane\n\n4.8 Choosing the clamp];C[Figure 1];W[jg]LB[jg:1];B[ji]LB[ji:2];LB[ih:A][jg:1][ji:2];C[Figure 2];AE[ig]AW[ih]LB[ih:3];AB[jh]LB[jh:4];AB[ig]LB[ih:3][jh:4][jk:B];C[Black’s connection at A, an empty triangle, is worse than 2, at the centre of three stones. After 3, the clamp at 4 is good shape, as would be a play at B.];AE[fg][gg][gh][gi][gj][gk][hf][hg][hh][hi][hj][if][ig][ih][jg][jh][ji]AB[pp]C[Figure 3];W[pq]LB[pq:1];B[qq]LB[qq:2];W[oq]LB[oq:3];B[qr]LB[qr:4];W[no]LB[no:5];B[mq]LB[mq:6];W[po]LB[po:7];B[qp]LB[qp:8];W[op]LB[op:9];B[qn]LB[qn:10];W[jq]LB[jq:11];LB[jq:11][mq:6][no:5][op:9][oq:3][pm:A][po:7][pq:1][qn:10][qp:8][qq:2][qr:4];AE[jq][mq][no][op][oq][po][pp][pq][qn][qp][qq][qr]AB[cd][ec]C[Figure 4];W[bd]LB[bd:1];B[bc]LB[bc:2];W[dd]LB[dd:3];B[cc]LB[cc:4];W[df]LB[df:5];LB[bc:2][bd:1][cc:4][ce:A][dc:B][dd:3][df:5];C[(Left) Here White 7, a table clamp as you could call it, is very good shape. White plays 11, anticipating a running fight in which White A will be useful. (Right) White 3 is a good clamp, aiming at both A and B. Black 4 is an answer in good style. White 5 develops lightly.];AE[bc][bd][cc][cd][dd][df][ec]AB[fi]AW[gi]C[Figure 5];B[hi]LB[hi:1];W[gh]LB[gh:2];LB[gh:2][hi:1];AE[gh][gi]AW[hi]C[Figure 6];B[hg]LB[hg:1];W[gh]LB[gh:2];LB[gh:2][hg:1];C[The more violent clamp compares unfavourably with the diagonal jump, when White cuts through. (Left) Black’s stones are weakened by 2. Black must have a good reason to play this way. (Right) The Black stones are on key angle points of White’s eye shape, and don’t lose liberties after 2.])"
+		},
+		{
+			"id": "4aa500e7-a495-58ab-bfd2-5fb40214bc71",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 4.8 Choosing the clamp",
+			"file": "/api/lessonbuilder/lesson-37/sgf/4aa500e7-a495-58ab-bfd2-5fb40214bc71",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[fg][gg][hh][hi][hj][ig]AW[gh][gi][gj][gk][hf][hg][if]C[Black’s connection at A, an empty triangle, is worse than 2, at the centre of three stones. After 3, the clamp at 4 is good shape, as would be a play at B.\n\nWhite to play. Find the next move.];W[jg]TE[1]LB[jg:1]C[Black’s connection at A, an empty triangle, is worse than 2, at the centre of three stones. After 3, the clamp at 4 is good shape, as would be a play at B.];B[ji]LB[ji:2])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-4",
+				"shape",
+				"connection",
+				"cut",
+				"eye",
+				"liberties",
+				"jump"
+			],
+			"conceptReferences": [
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/hane_at_headof2"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/empty_triangle"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/clamp"
+				},
+				{
+					"type": "concept",
+					"id": "terms/eye"
+				},
+				{
+					"type": "concept",
+					"id": "terms/false-eye"
+				},
+				{
+					"type": "concept",
+					"id": "terms/liberties"
+				},
+				{
+					"type": "concept",
+					"id": "terms/connection"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				},
+				{
+					"type": "concept",
+					"id": "terms/flexible"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "4.8 Choosing the clamp",
+		"rank": "5k",
+		"lessonNumber": 37,
+		"content": "Black’s connection at A, an empty triangle, is worse than 2, at the centre of three stones. After 3, the clamp at 4 is good shape, as would be a play at B. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-37",
+			"lessonNumber": 37,
+			"lessonTitle": "4.8 Choosing the clamp",
+			"introSgf": "/api/lessonbuilder/lesson-37/sgf/731cc7df-b40d-50d2-8ffc-f7f861e6c90c",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-37/sgf/4aa500e7-a495-58ab-bfd2-5fb40214bc71"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-37"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-4",
+		"shape",
+		"connection",
+		"cut",
+		"eye",
+		"liberties",
+		"jump"
+	],
+	"conceptReferences": [
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/hane_at_headof2"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/empty_triangle"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/clamp"
+		},
+		{
+			"type": "concept",
+			"id": "terms/eye"
+		},
+		{
+			"type": "concept",
+			"id": "terms/false-eye"
+		},
+		{
+			"type": "concept",
+			"id": "terms/liberties"
+		},
+		{
+			"type": "concept",
+			"id": "terms/connection"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		},
+		{
+			"type": "concept",
+			"id": "terms/flexible"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 4,
+		"chapterTitle": "Starting from Hane",
+		"section": "4.8",
+		"sectionTitle": "4.8 Choosing the clamp",
+		"anchor": "c4s8",
+		"figures": [
+			"c4s8-f1",
+			"c4s8-f2",
+			"c4s8-f3",
+			"c4s8-f4",
+			"c4s8-f5",
+			"c4s8-f6"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "Black’s connection at A, an empty triangle, is worse than 2, at the centre of three stones. After 3, the clamp at 4 is good shape, as would be a play at B.",
+					"figures": [
+						{
+							"id": "c4s8-f1",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[fg][gg][hh][hi][hj][ig]AW[gh][gi][gj][gk][hf][hg][if];W[jg]LB[jg:1];B[ji]LB[ji:2];LB[ih:A][jg:1][ji:2])"
+						},
+						{
+							"id": "c4s8-f2",
+							"caption": "",
+							"moves": 0,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[fg][gg][hh][hi][hj][ig][ji]AW[gh][gi][gj][gk][hf][hg][if][jg];AE[ig]AW[ih]LB[ih:3];AB[jh]LB[jh:4];AB[ig]LB[ih:3][jh:4][jk:B])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) Here White 7, a table clamp as you could call it, is very good shape. White plays 11, anticipating a running fight in which White A will be useful. (Right) White 3 is a good clamp, aiming at both A and B. Black 4 is an answer in good style. White 5 develops lightly.",
+					"figures": [
+						{
+							"id": "c4s8-f3",
+							"caption": "",
+							"moves": 11,
+							"steps": 12,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[pp];W[pq]LB[pq:1];B[qq]LB[qq:2];W[oq]LB[oq:3];B[qr]LB[qr:4];W[no]LB[no:5];B[mq]LB[mq:6];W[po]LB[po:7];B[qp]LB[qp:8];W[op]LB[op:9];B[qn]LB[qn:10];W[jq]LB[jq:11];LB[jq:11][mq:6][no:5][op:9][oq:3][pm:A][po:7][pq:1][qn:10][qp:8][qq:2][qr:4])"
+						},
+						{
+							"id": "c4s8-f4",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cd][ec];W[bd]LB[bd:1];B[bc]LB[bc:2];W[dd]LB[dd:3];B[cc]LB[cc:4];W[df]LB[df:5];LB[bc:2][bd:1][cc:4][ce:A][dc:B][dd:3][df:5])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "The more violent clamp compares unfavourably with the diagonal jump, when White cuts through. (Left) Black’s stones are weakened by 2. Black must have a good reason to play this way. (Right) The Black stones are on key angle points of White’s eye shape, and don’t lose liberties after 2.",
+					"figures": [
+						{
+							"id": "c4s8-f5",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[fi]AW[gi];B[hi]LB[hi:1];W[gh]LB[gh:2];LB[gh:2][hi:1])"
+						},
+						{
+							"id": "c4s8-f6",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[fi]AW[hi];B[hg]LB[hg:1];W[gh]LB[gh:2];LB[gh:2][hg:1])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": []
+}

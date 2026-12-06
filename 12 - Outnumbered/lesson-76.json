@@ -1,0 +1,332 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-76",
+	"title": "12.2 Ignoring a one-point pincer",
+	"rank": "1k",
+	"level": null,
+	"description": "The examples in this section have a common theme: the consequences of ignoring a one-point pincer. (Left) White can live by wedging in at 2. White at 8 is correct; playing at A lives as well, but after Black B the cutting point at C becomes unimportant. (Right) White 4 threatens both A and B. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 76,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "798b917a-65ba-5de7-a5f4-55047f0a447c",
+			"type": "lesson",
+			"title": "Guided lesson: 12.2 Ignoring a one-point pincer",
+			"file": "/api/lessonbuilder/lesson-76/sgf/798b917a-65ba-5de7-a5f4-55047f0a447c",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cd][gc]AW[ec]C[Shape Up! Chapter 12: Outnumbered\n\n12.2 Ignoring a one-point pincer];C[Figure 1];B[ed]LB[ed:1];W[dd]LB[dd:2];B[de]LB[de:3];W[dc]LB[dc:4];B[fd]LB[fd:5];W[cc]LB[cc:6];B[be]LB[be:7];W[bc]LB[bc:8];LB[bc:8][bd:A][be:7][cc:6][ce:B][dc:4][dd:2][de:3][ed:1][ee:C][fd:5];AE[bc][be][cc][dc][dd][de][ed][fd]C[Figure 2];B[dc]LB[dc:1];W[ed]LB[ed:2];B[df]LB[df:3];W[fe]LB[fe:4];LB[ce:A][dc:1][df:3][ed:2][fe:4][hd:B];C[The examples in this section have a common theme: the consequences of ignoring a one-point pincer. (Left) White can live by wedging in at 2. White at 8 is correct; playing at A lives as well, but after Black B the cutting point at C becomes unimportant. (Right) White 4 threatens both A and B.];AE[dc][df][ed][fe][gc]AB[gd]C[Figure 3];B[ed]LB[ed:1];C[Figure 4];W[dc]LB[dc:2];B[dd]LB[dd:3];W[fc]LB[fc:4];B[fd]LB[fd:5];W[cc]LB[cc:6];B[gc]LB[gc:7];LB[cc:6][dc:2][dd:3][fc:4][fd:5][gc:7];C[White should avoid ignoring the high pincer. Black becomes very thick. This sort of exchange early in the game will make fighting hard for White.];AE[cc][dc][dd][ec][fc][fd][gd]AW[ed]C[Figure 5];B[ec]LB[ec:1];W[fd]LB[fd:2];B[fc]LB[fc:3];LB[ce:A][ec:1][fc:3][fd:2];AE[ec][fc][fd]C[Figure 6];B[df]LB[df:1];W[cc]LB[cc:2];B[bc]LB[bc:3];W[dc]LB[dc:4];B[bb]LB[bb:5];W[fe]LB[fe:6];B[id]LB[id:7];LB[bb:5][bc:3][cc:2][dc:4][df:1][fe:6][id:7];C[In the case of a high approach, it is the low pincer that most needs an answer. (Left) Black does well with 1, since White can’t prevent connection. White plays the bulge point 2, then waits for a moment to play at A. (Right) Another way for Black to play, leaving the White stones rather heavy.];AE[bb][bc][cc][dc][df][fe][gc][id]AB[gd]C[2: elsewhere];B[df]LB[df:1];B[fe]LB[fe:3];W[cc]LB[cc:4];B[bc]LB[bc:5];W[bb]LB[bb:6];LB[bb:6][bc:5][cc:4][df:1][fe:3];AE[bb][bc][cc][df][fe]C[Figure 8];B[ec]LB[ec:1];W[fc]LB[fc:2];B[fd]LB[fd:3];W[dc]LB[dc:4];B[dd]LB[dd:5];W[eb]LB[eb:6];B[ee]LB[ee:7];B[ec]LB[dc:4][dd:5][eb:6][ec:1][ee:7][fc:2][fd:3];C[When the pincer stone is on the fourth line, White can ignore another play (left), and then seek life in the corner with 4 and 6. This is an example of sabaki (Chapter 15) (Right) Black 1 here is a bad idea. White’s ponnuki capture with 6 makes resilient shape.];AE[cd][dc][eb][ec][ee][fd][gd]AB[hc]C[Figure 9];B[fd]LB[fd:1];W[ed]LB[ed:2];B[ee]LB[ee:3];W[ec]LB[ec:4];B[gd]LB[gd:5];W[dc]LB[dc:6];B[cd]LB[cd:7];W[cc]LB[cc:8];B[bc]LB[bc:9];W[bb]LB[bb:10];B[bd]LB[bd:11];W[gb]LB[gb:12];B[ab]LB[ab:13];W[ba]LB[ba:14];B[di]LB[di:15];LB[ab:13][ba:14][bb:10][bc:9][bd:11][cc:8][cd:7][dc:6][di:15][ec:4][ed:2][ee:3][fd:1][gb:12][gd:5];AE[ab][ba][bb][bc][bd][cc][cd][dc][di][ec][ed][ee][fd][gb][gd]C[Figure 10];AB[fd]LB[fd:1];AW[cc]LB[cc:2];AB[dc]LB[dc:3];AW[db]LB[db:4];AB[cd]LB[cd:5];AW[bb]LB[bb:6];AB[bc]LB[bc:7];AW[cb]LB[cb:8];AB[gc]LB[gc:9];AW[bd]LB[bd:10];AB[be]LB[be:11];AE[bc]AW[ac]LB[ac:12];AB[cf]LB[cf:13];AB[bc]LB[ac:12][bb:6][bc:7][bd:10][be:11][cb:8][cc:2][cd:5][cf:13][db:4][dc:3][fd:1][gc:9];C[The one point pincer after the 4–4 point is frequent in modern professional go. (Left) The usual continuation is based on 5.3. The 3–3 invasion (right) is another simple way to answer Black 1. Black becomes thick, but in gote; Black 9 could be at 10 also.];AE[ac][bb][bc][bd][be][cb][cc][cd][dc][fd][gc]C[Figure 11];B[cc]LB[cc:1];W[ed]LB[ed:2];B[dc]LB[dc:3];W[ef]LB[ef:4];LB[cc:1][dc:3][ed:2][ef:4];AE[ef]C[Figure 12];W[cb]LB[cb:4];B[bb]LB[bb:5];W[de]LB[de:6];B[eb]LB[eb:7];W[ce]LB[ce:8];B[ee]LB[ee:9];W[df]LB[df:10];B[fe]LB[fe:11];W[dh]LB[dh:12];LB[bb:5][bc:A][cb:4][ce:8][de:6][df:10][dh:12][eb:7][ee:9][fe:11];C[When White has played the slide into the corner and then ignored the pincer, the odd diagonal 2 is the way to make shape after Black 1. Both of these variations are reasonable for White, in the local position. (Right) Black 7 at 8 would be passive, and White would make good shape easily using the threat of A.])"
+		},
+		{
+			"id": "1bab904c-1958-5224-9b6f-571bd2993e92",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 12.2 Ignoring a one-point pincer",
+			"file": "/api/lessonbuilder/lesson-76/sgf/1bab904c-1958-5224-9b6f-571bd2993e92",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cd][gc]AW[ec]C[The examples in this section have a common theme: the consequences of ignoring a one-point pincer. (Left) White can live by wedging in at 2. White at 8 is correct; playing at A lives as well, but after Black B the cutting point at C becomes unimportant. (Right) White 4 threatens both A and B.\n\nBlack to play. Find the next move.];B[ed]TE[1]LB[ed:1]C[The examples in this section have a common theme: the consequences of ignoring a one-point pincer. (Left) White can live by wedging in at 2. White at 8 is correct; playing at A lives as well, but after Black B the cutting point at C becomes unimportant. (Right) White 4 threatens both A and B.];W[dd]LB[dd:2];B[de]LB[de:3];W[dc]LB[dc:4];B[fd]LB[fd:5];W[cc]LB[cc:6];B[be]LB[be:7];W[bc]LB[bc:8])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-12",
+				"shape",
+				"connection",
+				"cut",
+				"pincer",
+				"invasion",
+				"sabaki"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/enclosure"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/ponnuki"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/big_bulge"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/cap"
+				},
+				{
+					"type": "concept",
+					"id": "terms/connection"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/sabaki"
+				},
+				{
+					"type": "concept",
+					"id": "terms/invasion"
+				},
+				{
+					"type": "concept",
+					"id": "terms/pincer"
+				},
+				{
+					"type": "concept",
+					"id": "terms/approaches"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "12.2 Ignoring a one-point pincer",
+		"rank": "1k",
+		"lessonNumber": 76,
+		"content": "The examples in this section have a common theme: the consequences of ignoring a one-point pincer. (Left) White can live by wedging in at 2. White at 8 is correct; playing at A lives as well, but after Black B the cutting point at C becomes unimportant. (Right) White 4 threatens both A and B. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-76",
+			"lessonNumber": 76,
+			"lessonTitle": "12.2 Ignoring a one-point pincer",
+			"introSgf": "/api/lessonbuilder/lesson-76/sgf/798b917a-65ba-5de7-a5f4-55047f0a447c",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-76/sgf/1bab904c-1958-5224-9b6f-571bd2993e92"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-76"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-12",
+		"shape",
+		"connection",
+		"cut",
+		"pincer",
+		"invasion",
+		"sabaki"
+	],
+	"conceptReferences": [
+		{
+			"type": "concept",
+			"id": "terms/enclosure"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/ponnuki"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/big_bulge"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/cap"
+		},
+		{
+			"type": "concept",
+			"id": "terms/connection"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/sabaki"
+		},
+		{
+			"type": "concept",
+			"id": "terms/invasion"
+		},
+		{
+			"type": "concept",
+			"id": "terms/pincer"
+		},
+		{
+			"type": "concept",
+			"id": "terms/approaches"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 12,
+		"chapterTitle": "Outnumbered",
+		"section": "12.2",
+		"sectionTitle": "12.2 Ignoring a one-point pincer",
+		"anchor": "c12s2",
+		"figures": [
+			"c12s2-f1",
+			"c12s2-f2",
+			"c12s2-f3",
+			"c12s2-f4",
+			"c12s2-f5",
+			"c12s2-f6",
+			"c12s2-f7",
+			"c12s2-f8",
+			"c12s2-f9",
+			"c12s2-f10",
+			"c12s2-f11",
+			"c12s2-f12"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "The examples in this section have a common theme: the consequences of ignoring a one-point pincer. (Left) White can live by wedging in at 2. White at 8 is correct; playing at A lives as well, but after Black B the cutting point at C becomes unimportant. (Right) White 4 threatens both A and B.",
+					"figures": [
+						{
+							"id": "c12s2-f1",
+							"caption": "",
+							"moves": 8,
+							"steps": 9,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cd][gc]AW[ec];B[ed]LB[ed:1];W[dd]LB[dd:2];B[de]LB[de:3];W[dc]LB[dc:4];B[fd]LB[fd:5];W[cc]LB[cc:6];B[be]LB[be:7];W[bc]LB[bc:8];LB[bc:8][bd:A][be:7][cc:6][ce:B][dc:4][dd:2][de:3][ed:1][ee:C][fd:5])"
+						},
+						{
+							"id": "c12s2-f2",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cd][gc]AW[ec];B[dc]LB[dc:1];W[ed]LB[ed:2];B[df]LB[df:3];W[fe]LB[fe:4];LB[ce:A][dc:1][df:3][ed:2][fe:4][hd:B])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "White should avoid ignoring the high pincer. Black becomes very thick. This sort of exchange early in the game will make fighting hard for White.",
+					"figures": [
+						{
+							"id": "c12s2-f3",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cd][gd]AW[ec];B[ed]LB[ed:1])"
+						},
+						{
+							"id": "c12s2-f4",
+							"caption": "",
+							"moves": 6,
+							"steps": 7,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cd][ed][gd]AW[ec];W[dc]LB[dc:2];B[dd]LB[dd:3];W[fc]LB[fc:4];B[fd]LB[fd:5];W[cc]LB[cc:6];B[gc]LB[gc:7];LB[cc:6][dc:2][dd:3][fc:4][fd:5][gc:7])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "In the case of a high approach, it is the low pincer that most needs an answer. (Left) Black does well with 1, since White can’t prevent connection. White plays the bulge point 2, then waits for a moment to play at A. (Right) Another way for Black to play, leaving the White stones rather heavy.",
+					"figures": [
+						{
+							"id": "c12s2-f5",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cd][gc]AW[ed];B[ec]LB[ec:1];W[fd]LB[fd:2];B[fc]LB[fc:3];LB[ce:A][ec:1][fc:3][fd:2])"
+						},
+						{
+							"id": "c12s2-f6",
+							"caption": "",
+							"moves": 7,
+							"steps": 8,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cd][gc]AW[ed];B[df]LB[df:1];W[cc]LB[cc:2];B[bc]LB[bc:3];W[dc]LB[dc:4];B[bb]LB[bb:5];W[fe]LB[fe:6];B[id]LB[id:7];LB[bb:5][bc:3][cc:2][dc:4][df:1][fe:6][id:7])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "When the pincer stone is on the fourth line, White can ignore another play (left), and then seek life in the corner with 4 and 6. This is an example of sabaki (Chapter 15) (Right) Black 1 here is a bad idea. White’s ponnuki capture with 6 makes resilient shape.",
+					"figures": [
+						{
+							"id": "c12s2-f7",
+							"caption": "2: elsewhere",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cd][gd]AW[ed]C[2: elsewhere];B[df]LB[df:1];B[fe]LB[fe:3];W[cc]LB[cc:4];B[bc]LB[bc:5];W[bb]LB[bb:6];LB[bb:6][bc:5][cc:4][df:1][fe:3])"
+						},
+						{
+							"id": "c12s2-f8",
+							"caption": "",
+							"moves": 8,
+							"steps": 8,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cd][gd]AW[ed];B[ec]LB[ec:1];W[fc]LB[fc:2];B[fd]LB[fd:3];W[dc]LB[dc:4];B[dd]LB[dd:5];W[eb]LB[eb:6];B[ee]LB[ee:7];B[ec]LB[dc:4][dd:5][eb:6][ec:1][ee:7][fc:2][fd:3])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "The one point pincer after the 4–4 point is frequent in modern professional go. (Left) The usual continuation is based on 5.3. The 3–3 invasion (right) is another simple way to answer Black 1. Black becomes thick, but in gote; Black 9 could be at 10 also.",
+					"figures": [
+						{
+							"id": "c12s2-f9",
+							"caption": "",
+							"moves": 15,
+							"steps": 16,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[dd][hc]AW[fc];B[fd]LB[fd:1];W[ed]LB[ed:2];B[ee]LB[ee:3];W[ec]LB[ec:4];B[gd]LB[gd:5];W[dc]LB[dc:6];B[cd]LB[cd:7];W[cc]LB[cc:8];B[bc]LB[bc:9];W[bb]LB[bb:10];B[bd]LB[bd:11];W[gb]LB[gb:12];B[ab]LB[ab:13];W[ba]LB[ba:14];B[di]LB[di:15];LB[ab:13][ba:14][bb:10][bc:9][bd:11][cc:8][cd:7][dc:6][di:15][ec:4][ed:2][ee:3][fd:1][gb:12][gd:5])"
+						},
+						{
+							"id": "c12s2-f10",
+							"caption": "",
+							"moves": 0,
+							"steps": 14,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[dd][hc]AW[fc];AB[fd]LB[fd:1];AW[cc]LB[cc:2];AB[dc]LB[dc:3];AW[db]LB[db:4];AB[cd]LB[cd:5];AW[bb]LB[bb:6];AB[bc]LB[bc:7];AW[cb]LB[cb:8];AB[gc]LB[gc:9];AW[bd]LB[bd:10];AB[be]LB[be:11];AE[bc]AW[ac]LB[ac:12];AB[cf]LB[cf:13];AB[bc]LB[ac:12][bb:6][bc:7][bd:10][be:11][cb:8][cc:2][cd:5][cf:13][db:4][dc:3][fd:1][gc:9])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "When White has played the slide into the corner and then ignored the pincer, the odd diagonal 2 is the way to make shape after Black 1. Both of these variations are reasonable for White, in the local position. (Right) Black 7 at 8 would be passive, and White would make good shape easily using the threat of A.",
+					"figures": [
+						{
+							"id": "c12s2-f11",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cf][dd][hc]AW[db][fc];B[cc]LB[cc:1];W[ed]LB[ed:2];B[dc]LB[dc:3];W[ef]LB[ef:4];LB[cc:1][dc:3][ed:2][ef:4])"
+						},
+						{
+							"id": "c12s2-f12",
+							"caption": "",
+							"moves": 9,
+							"steps": 10,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cc][cf][dc][dd][hc]AW[db][ed][fc];W[cb]LB[cb:4];B[bb]LB[bb:5];W[de]LB[de:6];B[eb]LB[eb:7];W[ce]LB[ce:8];B[ee]LB[ee:9];W[df]LB[df:10];B[fe]LB[fe:11];W[dh]LB[dh:12];LB[bb:5][bc:A][cb:4][ce:8][de:6][df:10][dh:12][eb:7][ee:9][fe:11])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": [
+		{
+			"fromChapter": 12,
+			"fromSection": "12.2",
+			"fromAnchor": "c12s2",
+			"fromLessonAnchor": "c12s2",
+			"label": "Chapter 15",
+			"href": "ch15.xhtml",
+			"toChapter": 15,
+			"toSection": "",
+			"toAnchor": "",
+			"toLesson": "15 - Sabaki/lesson-88.json",
+			"context": "When the pincer stone is on the fourth line, White can ignore another play (left), and then seek life in the corner with 4 and 6. This is an example of sabaki (Chapter 15) (Right) Black 1 here is a bad idea. White’s ponnuki capture with 6 makes resilient shape."
+		},
+		{
+			"fromChapter": 12,
+			"fromSection": "12.2",
+			"fromAnchor": "c12s2",
+			"fromLessonAnchor": "c12s2",
+			"label": "5.3",
+			"href": "ch5.xhtml#c5s3",
+			"toChapter": 5,
+			"toSection": "5.3",
+			"toAnchor": "c5s3",
+			"toLesson": "5 - Close Range Play 2/lesson-41.json",
+			"context": "The one point pincer after the 4–4 point is frequent in modern professional go. (Left) The usual continuation is based on 5.3. The 3–3 invasion (right) is another simple way to answer Black 1. Black becomes thick, but in gote; Black 9 could be at 10 also."
+		}
+	]
+}

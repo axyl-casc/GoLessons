@@ -1,0 +1,496 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-89",
+	"title": "15.2 A large-scale example",
+	"rank": "1k",
+	"level": null,
+	"description": "The meaning of sabaki It may be easier to recognise sabaki than to define it. It is an aim, not a kind of shape. Its main characteristic is that with a sabaki sequence you can play where your opponent is already strong, and achieve a useful result. The most common technique is the deliberate creation of disposable stones; and the aim is an end result (‘disposal’) in the form of a light shape, live group, or weakening. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 89,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "5017544e-e8c2-531a-8ecd-7cb51516061f",
+			"type": "lesson",
+			"title": "Guided lesson: 15.2 A large-scale example",
+			"file": "/api/lessonbuilder/lesson-89/sgf/5017544e-e8c2-531a-8ecd-7cb51516061f",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cl][do][dp][dq][em][jp][nl][on][pp]AW[bn][cn][cp][cq][dd][pl][qd][qn]LB[jk:B][pi:A]TR[nl][on]C[Shape Up! Chapter 15: Sabaki\n\n15.2 A large-scale example];LB[jk:B][pi:A]TR[nl][on]C[Figure 1];C[This is a position from an amateur game. It is made interesting by Black’s capping plays (the ● stones). With them Black managed a very quick expansion of the framework on the lower side. White needs to find an immediate way to cope with its size. White A, Black B is too good for Black. White must find an invasion or reduction plan.\n\nBlack’s idea might be too loose in professional eyes, but it puts pressure on White to find good moves early in the game.];AE[bn][cl][cn][cp][cq][dd][do][dp][dq][em][jp][nl][on][pl][pp][qd][qn]AB[cc][df][dg][dh][ed][jg][nc][oe][pg]AW[be][ce][cg][ch][pc][qe]C[Figure 2];W[ph]LB[ph:1];B[oh]LB[oh:2];W[qh]LB[qh:3];B[og]LB[og:4];W[qg]LB[qg:5];B[jb]LB[jb:6];LB[jb:6][og:4][oh:2][ph:1][qg:5][qh:3];C[Given the topic of 15.1, it is natural to give some attention to this 4–3 invasion. White should also think about the 3–3 invasion (White 1 at 3). These are both normal measures to take. After White 5, the White right-hand corner has become quite large. The position isn’t so easy to evaluate after Black 6; but will this variation actually occur?];AE[jb][og][oh][ph][qg][qh]C[Figure 3];W[ph]LB[ph:1]TR[pc][qe];B[oh]LB[oh:2]TR[pc][qe];W[qh]LB[qh:3]TR[pc][qe];B[qg]LB[qg:4]TR[pc][qe];W[oi]LB[oi:5]TR[pc][qe];B[nh]LB[nh:6]TR[pc][qe];W[ni]LB[ni:7]TR[pc][qe];B[mh]LB[mh:8]TR[pc][qe];W[rg]LB[rg:9]TR[pc][qe];B[rf]LB[rf:10]TR[pc][qe];W[rh]LB[rh:11]TR[pc][qe];B[qf]LB[qf:12]TR[pc][qe];LB[mh:8][nh:6][ni:7][oh:2][oi:5][ph:1][qf:12][qg:4][qh:3][rf:10][rg:9][rh:11]TR[pc][qe];C[It is Black’s option here to make the invasion look like a 3–3 invasion, by playing 4 this way. Then White’s ○ stones become weak. It should be easy for Black to build up the centre by attacking them.\n\nWe therefore recognise a problem with both of the common invasions: they offer Black a choice of options, one of which is easy to play.];AE[mh][nh][ni][oh][oi][ph][qf][qg][qh][rf][rg][rh]C[Figure 4];C[The reduction plays at the points marked ‘x’ are at the depth suggested by 9.3. However they seem not to have a great effect on Black.];C[Figure 5];W[kd]LB[kd:1];B[kf]LB[kf:2];W[nd]LB[nd:3];B[od]LB[od:4];W[oc]LB[oc:5];B[md]LB[md:6];W[nb]LB[nb:7];B[mc]LB[mc:8];W[mb]LB[mb:9];LB[kd:1][kf:2][mb:9][mc:8][md:6][nb:7][nd:3][oc:5][od:4];C[Following the thought also in 9.3, to bias a reduction play to the weaker side, one might come up with this suggestion. White 1 goes a little deeper, having in mind the play 3 to cut across the knight’s move. This does attack Black’s thinnest shape directly. It must however be said that White’s shape has defects too. Black will immediately push up into the centre.];AE[kd][kf][mb][mc][md][nb][nd][oc][od]C[Figure 6];W[jh]LB[jh:1];B[kh]LB[kh:2];W[ig]LB[ig:3];B[ih]LB[ih:4];W[ji]LB[ji:5];B[ii]LB[ii:6];W[jf]LB[jf:7];B[kg]LB[kg:8];W[hg]LB[hg:9];B[gh]LB[gh:10];W[gg]LB[gg:11];B[fh]LB[fh:12];W[gd]LB[gd:13];B[gb]LB[gb:14];W[ic]LB[ic:15];LB[fh:12][gb:14][gd:13][gg:11][gh:10][hg:9][ic:15][ig:3][ih:4][ii:6][jf:7][jh:1][ji:5][kg:8][kh:2];C[This is the actual sequence from the game. Black is doing well. White 3 at 4 would be a heavy play, and likely to run into trouble as Black plays moves that threaten also the left-hand corner. However White 3 here still leaves problems in handling the group. From the point of view of direction, it is clear that the fight is taking place near Black’strength, rather than close to the thinner Black position to the right. White is fighting in the wrong place.];AE[fh][gb][gd][gg][gh][hg][ic][ig][ih][ii][jf][jh][ji][kg][kh]C[Figure 7];W[jh]LB[jh:1];B[kh]LB[kh:2];W[ki]LB[ki:3];B[ih]LB[ih:4];W[ji]LB[ji:5];B[lh]LB[lh:6];LB[ih:4][jh:1][ji:5][kh:2][ki:3][lh:6][nh:W];C[White chose the contact play 1, but the result wasn’t good. That might have been anticipated on the basis of 15.1: this pattern is likely to work really well for White, only in the presence of a White stone at W. This is a clue.\n\nWe are going to offer a ‘correct’ answer for White in the starting position. So far the plays tried out for White seem either to be ineffectual, or to offer Black excess choice. What is required is a key point play, which therefore has an effect on Black, but one making Black’s subsequent choice of direction of play less important than in the variations shown up to now. In the case of the invasions considered so far, Black has been able to get a good result by blocking on the correct side.\n\nThe choice between invasion and reduction here comes down in favour of invasion. This decision ought to be a matter of whittling away ineffective plays, for example reductions that are too shallow from the point of view of counting (13.7), and promoting consideration of invasions that conform to ideas in 13.2 to 13.6. There is probably a real difficulty, for players below strong amateur status, in playing methodically in such a position.];AE[ih][jh][ji][kh][ki][lh]C[Figure 8];W[nh]LB[nh:1];B[ph]LB[ph:2];W[jh]LB[jh:3];B[kh]LB[kh:4];W[ki]LB[ki:5];LB[jh:3][kh:4][ki:5][nh:1][ph:2];C[Let’s examine this choice of White 1. We consider this idea to be the best conceptual play. One aim is the sequence shown, related to 15.1 (White can slide to the 10–2 point, also). On the other hand, White 1 sets up a play at 2, too. Black will not be able to prevent White making sabaki.];TR[nh]C[Figure 9];B[ih]LB[ih:6]TR[nh];W[ji]LB[ji:7]TR[nh];LB[ih:6][ji:7]TR[nh];C[Black 6 here is no good for Black when the ○ stone is already in position. We can see this as White using the miai idea from 13.3. White 1 is the key point: it relates well to this counter-hane tactic on the side, and also to a cross-cut tactic in the corner. It isn’t so bad to offer Black options that are true miai, rather than a clear choice.];AE[ih][ji]C[Figure 10];AB[ji]LB[ji:6]TR[nh][ph];AW[ih]LB[ih:7]TR[nh][ph];AB[li]LB[li:8]TR[nh][ph];AW[kg]LB[kg:9]TR[nh][ph];AB[lh]LB[lh:10]TR[nh][ph];AW[ii]LB[ii:11]TR[nh][ph];AE[ki]AB[kj]LB[kj:12]TR[nh][ph];AW[ig]LB[ig:13]TR[nh][ph];AB[jf]LB[jf:14]TR[nh][ph];AW[if]LB[if:15]TR[nh][ph];AB[je]LB[je:16]TR[nh][ph];AW[ie]LB[ie:17]TR[nh][ph];AB[jd]LB[jd:18]TR[nh][ph];AW[hc]LB[hc:19]TR[nh][ph];AW[ki]LB[hc:19][ie:17][if:15][ig:13][ih:7][ii:11][jd:18][je:16][jf:14][ji:6][kg:9][kj:12][lh:10][li:8]TR[nh][ph];C[If Black simple-mindedly takes one white stone with 6 and 8, White will be able to push out into the centre like this. The exchange of the marked stones is a minus for White, but Black’s large loss to the left is obvious.];AE[be][cc][ce][cg][ch][df][dg][dh][ed][hc][ie][if][ig][ih][ii][jd][je][jf][jg][jh][ji][kg][kh][ki][kj][lh][li][nc][nh][oe][pc][pg][ph][qe]AB[jp][nl][on][pp]AW[pl][qn]C[Figure 11];W[nq]LB[nq:1];B[oq]LB[oq:2];W[np]LB[np:3];LB[np:3][nq:1][oq:2];C[Figure 12];B[pn]LB[pn:4];W[qo]LB[qo:5];LB[pn:4][po:A][qo:5][qp:B];C[In this case the diagonal attachment 2 isn’t good shape for Black. White 3 and 5 leave Black no very good way to defend against both A and B.];AE[jp][nl][np][nq][on][oq][pl][pn][pp][qn][qo]AB[cc][df][dg][dh][ed][jg][nc][oe][pg]AW[be][ce][cg][ch][pc][qe]C[Figure 13];W[nh]LB[nh:1];B[lh]LB[lh:2];LB[lh:2][nh:1];C[It is therefore natural for Black to approach from the other side, as in this diagram. Now White has a chance to exploit Black’s rather thin position in the centre. However cutting through directly isn’t the way.];C[Figure 14];W[ph]LB[ph:3];B[qh]LB[qh:4];W[qg]LB[qg:5];LB[ph:3][qg:5][qh:4];C[White cross-cuts with 3 and 5. This leaves White’s stones well placed, and Black’s stones in the centre looking too distant from the action. There are quite a number of variations. But perhaps the reader will get the feeling that things are starting to go well for White.\n\nIt wouldn’t be reasonable for White to hope to nullify the entire framework, but taking a large corner would improve White’s position greatly.];C[Figure 15];B[oh]LB[oh:6];W[pi]LB[pi:7];B[og]LB[og:8];W[rg]LB[rg:9];B[oi]LB[oi:10];W[qi]LB[qi:11];LB[og:8][oh:6][oi:10][pi:7][qi:11][rg:9];C[This is Black’s best way to play now. White must play 9 to connect to the outside, and then Black 10 takes territory cleanly. However White’s corner has become substantial: nearly 20 points.];AE[og][oh][oi][pi][qi][rg]C[Figure 16];B[oh]LB[oh:6];W[pi]LB[pi:7];B[qf]LB[qf:8];W[rg]LB[rg:9];B[pf]LB[pf:10];W[rf]LB[rf:11];B[oi]LB[oi:12];W[qi]LB[qi:13];LB[mi:C][ni:B][oh:6][oi:12][oj:A][pf:10][pi:7][qf:8][qi:13][rf:11][rg:9];C[Black 10 here is a significant mistake (it goes against theory in 13.2, and shape from 7.4 ). White has an endgame trick: White A, Black B, White C.\n\nThe meaning of sabaki\n\nIt may be easier to recognise sabaki than to define it. It is an aim, not a kind of shape. Its main characteristic is that with a sabaki sequence you can play where your opponent is already strong, and achieve a useful result. The most common technique is the deliberate creation of disposable stones; and the aim is an end result (‘disposal’) in the form of a light shape, live group, or weakening of some of the opponent’s stones. Naturally this requires skill, too, as well as good intentions.\n\nWhen you learn to capture you are a soldier on the go board. When you learn to count you become a businessman. Knowledge of shape and tesuji makes you an engineer, aware of structural matters in the building of groups. But mastery of sabaki qualifies you as an alchemist, able to transform the fundamental nature of positions.\n\nOverview\n\nGo players, or at least the more thoughtful amongst them, often express a yearning for a better, more comprehensive understanding of the game. In some cases this amounts to a genuine intellectual hunger for explanations. The authors of go books can take the attitude that asking for the moon is all very well but a trifle unrealistic: go is a complex matter, mastery of it tends to exclude all other considerations in life at least for a while, and there is no royal road.\n\nAmateur players, like both authors of this book, can take a more pleasurable attitude towards go-playing skill than is possible for professional players, who indeed depend on it for a living. For example good shape and technique are assumed of both sides in a professional game. Simply making correct shape isn’t typically enough to win, proper plays alone aren’t sufficiently telling. A player such as Otake Hideo who puts a high value on shape has to back it up with deep resources of fighting power. In fact his long career at the top bears witness to the validity of his approach, a comment that must be qualified by pointing to the successes of other players who for example rely more on positional judgement or reading. But for amateurs concentrating on good shape and vital points, letting the opponent make shape mistakes or push the game fruitlessly into patterns with no corresponding advantage, can be a major step forward into the realm of good play.\n\nSo shape as a topic belongs in a realm of major aspects of go, required for progress to higher levels, but not sufficient in itself to become strong. Other such pillars of the game are direction of play, judgement, reading, the evaluation of exchanges, opening theory. Strength fans out as many skills. It may seem to many players that power in all-out fighting is the master of them all. When games boil up into decisive conflicts that may be true, if there is nothing else to choose between the players’ positions.\n\nIn practice a fight may come down to a difference of one liberty, or to a fraction of eye shape, or a final desperate chance to cut. But there is nothing random in this. One doesn’t have to master shape, simply to apprehend its basic principles, to see that these matters are for good management and not to be left to luck.])"
+		},
+		{
+			"id": "9b3a14da-15b9-5e38-b8e4-508528045994",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 15.2 A large-scale example",
+			"file": "/api/lessonbuilder/lesson-89/sgf/9b3a14da-15b9-5e38-b8e4-508528045994",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cc][df][dg][dh][ed][jg][nc][oe][pg]AW[be][ce][cg][ch][pc][qe]C[The meaning of sabaki\n\nIt may be easier to recognise sabaki than to define it. It is an aim, not a kind of shape. Its main characteristic is that with a sabaki sequence you can play where your opponent is already strong, and achieve a useful result. The most common technique is the deliberate creation of disposable stones; and the aim is an end result (‘disposal’) in the form of a light shape, live group, or weakening of some of the opponent’s stones. Naturally this requires skill, too, as well as good intentions.\n\nWhen you learn to capture you are a soldier on the go board. When you learn to count you become a businessman. Knowledge of shape and tesuji makes you an engineer, aware of structural matters in the building of groups. But mastery of sabaki qualifies you as an alchemist, able to transform the fundamental nature of positions.\n\nWhite to play. Find the next move.];W[ph]TE[1]LB[ph:1]C[Given the topic of 15.1, it is natural to give some attention to this 4–3 invasion. White should also think about the 3–3 invasion (White 1 at 3). These are both normal measures to take. After White 5, the White right-hand corner has become quite large. The position isn’t so easy to evaluate after Black 6; but will this variation actually occur?];B[oh]LB[oh:2];W[qh]LB[qh:3];B[og]LB[og:4];W[qg]LB[qg:5];B[jb]LB[jb:6])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-15",
+				"shape",
+				"cut",
+				"eye",
+				"hane",
+				"invasion",
+				"reduction",
+				"sabaki",
+				"endgame",
+				"opening",
+				"territory",
+				"tesuji"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/sabaki"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/crosscut"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/cap"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/knights_move_slide"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/extend_from_attatchment"
+				},
+				{
+					"type": "concept",
+					"id": "terms/eye"
+				},
+				{
+					"type": "concept",
+					"id": "terms/false-eye"
+				},
+				{
+					"type": "concept",
+					"id": "terms/liberties"
+				},
+				{
+					"type": "concept",
+					"id": "terms/connection"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "15.2 A large-scale example",
+		"rank": "1k",
+		"lessonNumber": 89,
+		"content": "The meaning of sabaki It may be easier to recognise sabaki than to define it. It is an aim, not a kind of shape. Its main characteristic is that with a sabaki sequence you can play where your opponent is already strong, and achieve a useful result. The most common technique is the deliberate creation of disposable stones; and the aim is an end result (‘disposal’) in the form of a light shape, live group, or weakening. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-89",
+			"lessonNumber": 89,
+			"lessonTitle": "15.2 A large-scale example",
+			"introSgf": "/api/lessonbuilder/lesson-89/sgf/5017544e-e8c2-531a-8ecd-7cb51516061f",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-89/sgf/9b3a14da-15b9-5e38-b8e4-508528045994"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-89"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-15",
+		"shape",
+		"cut",
+		"eye",
+		"hane",
+		"invasion",
+		"reduction",
+		"sabaki",
+		"endgame",
+		"opening",
+		"territory",
+		"tesuji"
+	],
+	"conceptReferences": [
+		{
+			"type": "concept",
+			"id": "terms/sabaki"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/crosscut"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/cap"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/knights_move_slide"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/extend_from_attatchment"
+		},
+		{
+			"type": "concept",
+			"id": "terms/eye"
+		},
+		{
+			"type": "concept",
+			"id": "terms/false-eye"
+		},
+		{
+			"type": "concept",
+			"id": "terms/liberties"
+		},
+		{
+			"type": "concept",
+			"id": "terms/connection"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 15,
+		"chapterTitle": "Sabaki",
+		"section": "15.2",
+		"sectionTitle": "15.2 A large-scale example",
+		"anchor": "c15s2",
+		"figures": [
+			"c15s2-f1",
+			"c15s2-f2",
+			"c15s2-f3",
+			"c15s2-f4",
+			"c15s2-f5",
+			"c15s2-f6",
+			"c15s2-f7",
+			"c15s2-f8",
+			"c15s2-f9",
+			"c15s2-f10",
+			"c15s2-f11",
+			"c15s2-f12",
+			"c15s2-f13",
+			"c15s2-f14",
+			"c15s2-f15",
+			"c15s2-f16"
+		],
+		"boxes": [
+			"The meaning of sabaki",
+			"Overview"
+		],
+		"guide": {
+			"intro": "The meaning of sabaki\n\nIt may be easier to recognise sabaki than to define it. It is an aim, not a kind of shape. Its main characteristic is that with a sabaki sequence you can play where your opponent is already strong, and achieve a useful result. The most common technique is the deliberate creation of disposable stones; and the aim is an end result (‘disposal’) in the form of a light shape, live group, or weakening of some of the opponent’s stones. Naturally this requires skill, too, as well as good intentions.\n\nWhen you learn to capture you are a soldier on the go board. When you learn to count you become a businessman. Knowledge of shape and tesuji makes you an engineer, aware of structural matters in the building of groups. But mastery of sabaki qualifies you as an alchemist, able to transform the fundamental nature of positions.",
+			"groups": [
+				{
+					"heading": "",
+					"text": "This is a position from an amateur game. It is made interesting by Black’s capping plays (the ● stones). With them Black managed a very quick expansion of the framework on the lower side. White needs to find an immediate way to cope with its size. White A, Black B is too good for Black. White must find an invasion or reduction plan.\n\nBlack’s idea might be too loose in professional eyes, but it puts pressure on White to find good moves early in the game.",
+					"figures": [
+						{
+							"id": "c15s2-f1",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cl][do][dp][dq][em][jp][nl][on][pp]AW[bn][cn][cp][cq][dd][pl][qd][qn]LB[jk:B][pi:A]TR[nl][on])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Given the topic of 15.1, it is natural to give some attention to this 4–3 invasion. White should also think about the 3–3 invasion (White 1 at 3). These are both normal measures to take. After White 5, the White right-hand corner has become quite large. The position isn’t so easy to evaluate after Black 6; but will this variation actually occur?",
+					"figures": [
+						{
+							"id": "c15s2-f2",
+							"caption": "",
+							"moves": 6,
+							"steps": 7,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cc][df][dg][dh][ed][jg][nc][oe][pg]AW[be][ce][cg][ch][pc][qe];W[ph]LB[ph:1];B[oh]LB[oh:2];W[qh]LB[qh:3];B[og]LB[og:4];W[qg]LB[qg:5];B[jb]LB[jb:6];LB[jb:6][og:4][oh:2][ph:1][qg:5][qh:3])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "It is Black’s option here to make the invasion look like a 3–3 invasion, by playing 4 this way. Then White’s ○ stones become weak. It should be easy for Black to build up the centre by attacking them.\n\nWe therefore recognise a problem with both of the common invasions: they offer Black a choice of options, one of which is easy to play.",
+					"figures": [
+						{
+							"id": "c15s2-f3",
+							"caption": "",
+							"moves": 12,
+							"steps": 13,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cc][df][dg][dh][ed][jg][nc][oe][pg]AW[be][ce][cg][ch][pc][qe]TR[pc][qe];W[ph]LB[ph:1]TR[pc][qe];B[oh]LB[oh:2]TR[pc][qe];W[qh]LB[qh:3]TR[pc][qe];B[qg]LB[qg:4]TR[pc][qe];W[oi]LB[oi:5]TR[pc][qe];B[nh]LB[nh:6]TR[pc][qe];W[ni]LB[ni:7]TR[pc][qe];B[mh]LB[mh:8]TR[pc][qe];W[rg]LB[rg:9]TR[pc][qe];B[rf]LB[rf:10]TR[pc][qe];W[rh]LB[rh:11]TR[pc][qe];B[qf]LB[qf:12]TR[pc][qe];LB[mh:8][nh:6][ni:7][oh:2][oi:5][ph:1][qf:12][qg:4][qh:3][rf:10][rg:9][rh:11]TR[pc][qe])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "The reduction plays at the points marked ‘x’ are at the depth suggested by 9.3. However they seem not to have a great effect on Black.",
+					"figures": [
+						{
+							"id": "c15s2-f4",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cc][df][dg][dh][ed][jg][nc][oe][pg]AW[be][ce][cg][ch][pc][qe]LB[ic:x][jc:x])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Following the thought also in 9.3, to bias a reduction play to the weaker side, one might come up with this suggestion. White 1 goes a little deeper, having in mind the play 3 to cut across the knight’s move. This does attack Black’s thinnest shape directly. It must however be said that White’s shape has defects too. Black will immediately push up into the centre.",
+					"figures": [
+						{
+							"id": "c15s2-f5",
+							"caption": "",
+							"moves": 9,
+							"steps": 10,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cc][df][dg][dh][ed][jg][nc][oe][pg]AW[be][ce][cg][ch][pc][qe];W[kd]LB[kd:1];B[kf]LB[kf:2];W[nd]LB[nd:3];B[od]LB[od:4];W[oc]LB[oc:5];B[md]LB[md:6];W[nb]LB[nb:7];B[mc]LB[mc:8];W[mb]LB[mb:9];LB[kd:1][kf:2][mb:9][mc:8][md:6][nb:7][nd:3][oc:5][od:4])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "This is the actual sequence from the game. Black is doing well. White 3 at 4 would be a heavy play, and likely to run into trouble as Black plays moves that threaten also the left-hand corner. However White 3 here still leaves problems in handling the group. From the point of view of direction, it is clear that the fight is taking place near Black’strength, rather than close to the thinner Black position to the right. White is fighting in the wrong place.",
+					"figures": [
+						{
+							"id": "c15s2-f6",
+							"caption": "",
+							"moves": 15,
+							"steps": 16,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cc][df][dg][dh][ed][jg][nc][oe][pg]AW[be][ce][cg][ch][pc][qe];W[jh]LB[jh:1];B[kh]LB[kh:2];W[ig]LB[ig:3];B[ih]LB[ih:4];W[ji]LB[ji:5];B[ii]LB[ii:6];W[jf]LB[jf:7];B[kg]LB[kg:8];W[hg]LB[hg:9];B[gh]LB[gh:10];W[gg]LB[gg:11];B[fh]LB[fh:12];W[gd]LB[gd:13];B[gb]LB[gb:14];W[ic]LB[ic:15];LB[fh:12][gb:14][gd:13][gg:11][gh:10][hg:9][ic:15][ig:3][ih:4][ii:6][jf:7][jh:1][ji:5][kg:8][kh:2])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "White chose the contact play 1, but the result wasn’t good. That might have been anticipated on the basis of 15.1: this pattern is likely to work really well for White, only in the presence of a White stone at W. This is a clue.\n\nWe are going to offer a ‘correct’ answer for White in the starting position. So far the plays tried out for White seem either to be ineffectual, or to offer Black excess choice. What is required is a key point play, which therefore has an effect on Black, but one making Black’s subsequent choice of direction of play less important than in the variations shown up to now. In the case of the invasions considered so far, Black has been able to get a good result by blocking on the correct side.\n\nThe choice between invasion and reduction here comes down in favour of invasion. This decision ought to be a matter of whittling away ineffective plays, for example reductions that are too shallow from the point of view of counting (13.7), and promoting consideration of invasions that conform to ideas in 13.2 to 13.6. There is probably a real difficulty, for players below strong amateur status, in playing methodically in such a position.",
+					"figures": [
+						{
+							"id": "c15s2-f7",
+							"caption": "",
+							"moves": 6,
+							"steps": 7,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cc][df][dg][dh][ed][jg][nc][oe][pg]AW[be][ce][cg][ch][pc][qe];W[jh]LB[jh:1];B[kh]LB[kh:2];W[ki]LB[ki:3];B[ih]LB[ih:4];W[ji]LB[ji:5];B[lh]LB[lh:6];LB[ih:4][jh:1][ji:5][kh:2][ki:3][lh:6][nh:W])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Let’s examine this choice of White 1. We consider this idea to be the best conceptual play. One aim is the sequence shown, related to 15.1 (White can slide to the 10–2 point, also). On the other hand, White 1 sets up a play at 2, too. Black will not be able to prevent White making sabaki.",
+					"figures": [
+						{
+							"id": "c15s2-f8",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cc][df][dg][dh][ed][jg][nc][oe][pg]AW[be][ce][cg][ch][pc][qe];W[nh]LB[nh:1];B[ph]LB[ph:2];W[jh]LB[jh:3];B[kh]LB[kh:4];W[ki]LB[ki:5];LB[jh:3][kh:4][ki:5][nh:1][ph:2])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Black 6 here is no good for Black when the ○ stone is already in position. We can see this as White using the miai idea from 13.3. White 1 is the key point: it relates well to this counter-hane tactic on the side, and also to a cross-cut tactic in the corner. It isn’t so bad to offer Black options that are true miai, rather than a clear choice.",
+					"figures": [
+						{
+							"id": "c15s2-f9",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cc][df][dg][dh][ed][jg][kh][nc][oe][pg][ph]AW[be][ce][cg][ch][jh][ki][nh][pc][qe]TR[nh];B[ih]LB[ih:6]TR[nh];W[ji]LB[ji:7]TR[nh];LB[ih:6][ji:7]TR[nh])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "If Black simple-mindedly takes one white stone with 6 and 8, White will be able to push out into the centre like this. The exchange of the marked stones is a minus for White, but Black’s large loss to the left is obvious.",
+					"figures": [
+						{
+							"id": "c15s2-f10",
+							"caption": "",
+							"moves": 0,
+							"steps": 15,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cc][df][dg][dh][ed][jg][kh][nc][oe][pg][ph]AW[be][ce][cg][ch][jh][ki][nh][pc][qe]TR[nh][ph];AB[ji]LB[ji:6]TR[nh][ph];AW[ih]LB[ih:7]TR[nh][ph];AB[li]LB[li:8]TR[nh][ph];AW[kg]LB[kg:9]TR[nh][ph];AB[lh]LB[lh:10]TR[nh][ph];AW[ii]LB[ii:11]TR[nh][ph];AE[ki]AB[kj]LB[kj:12]TR[nh][ph];AW[ig]LB[ig:13]TR[nh][ph];AB[jf]LB[jf:14]TR[nh][ph];AW[if]LB[if:15]TR[nh][ph];AB[je]LB[je:16]TR[nh][ph];AW[ie]LB[ie:17]TR[nh][ph];AB[jd]LB[jd:18]TR[nh][ph];AW[hc]LB[hc:19]TR[nh][ph];AW[ki]LB[hc:19][ie:17][if:15][ig:13][ih:7][ii:11][jd:18][je:16][jf:14][ji:6][kg:9][kj:12][lh:10][li:8]TR[nh][ph])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "In this case the diagonal attachment 2 isn’t good shape for Black. White 3 and 5 leave Black no very good way to defend against both A and B.",
+					"figures": [
+						{
+							"id": "c15s2-f11",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[jp][nl][on][pp]AW[pl][qn];W[nq]LB[nq:1];B[oq]LB[oq:2];W[np]LB[np:3];LB[np:3][nq:1][oq:2])"
+						},
+						{
+							"id": "c15s2-f12",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jp][nl][on][oq][pp]AW[np][nq][pl][qn];B[pn]LB[pn:4];W[qo]LB[qo:5];LB[pn:4][po:A][qo:5][qp:B])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "It is therefore natural for Black to approach from the other side, as in this diagram. Now White has a chance to exploit Black’s rather thin position in the centre. However cutting through directly isn’t the way.",
+					"figures": [
+						{
+							"id": "c15s2-f13",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cc][df][dg][dh][ed][jg][nc][oe][pg]AW[be][ce][cg][ch][pc][qe];W[nh]LB[nh:1];B[lh]LB[lh:2];LB[lh:2][nh:1])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "White cross-cuts with 3 and 5. This leaves White’s stones well placed, and Black’s stones in the centre looking too distant from the action. There are quite a number of variations. But perhaps the reader will get the feeling that things are starting to go well for White.\n\nIt wouldn’t be reasonable for White to hope to nullify the entire framework, but taking a large corner would improve White’s position greatly.",
+					"figures": [
+						{
+							"id": "c15s2-f14",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cc][df][dg][dh][ed][jg][lh][nc][oe][pg]AW[be][ce][cg][ch][nh][pc][qe];W[ph]LB[ph:3];B[qh]LB[qh:4];W[qg]LB[qg:5];LB[ph:3][qg:5][qh:4])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "This is Black’s best way to play now. White must play 9 to connect to the outside, and then Black 10 takes territory cleanly. However White’s corner has become substantial: nearly 20 points.",
+					"figures": [
+						{
+							"id": "c15s2-f15",
+							"caption": "",
+							"moves": 6,
+							"steps": 7,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cc][df][dg][dh][ed][jg][lh][nc][oe][pg][qh]AW[be][ce][cg][ch][nh][pc][ph][qe][qg];B[oh]LB[oh:6];W[pi]LB[pi:7];B[og]LB[og:8];W[rg]LB[rg:9];B[oi]LB[oi:10];W[qi]LB[qi:11];LB[og:8][oh:6][oi:10][pi:7][qi:11][rg:9])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Black 10 here is a significant mistake (it goes against theory in 13.2, and shape from 7.4 ). White has an endgame trick: White A, Black B, White C.\n\nThe meaning of sabaki\n\nIt may be easier to recognise sabaki than to define it. It is an aim, not a kind of shape. Its main characteristic is that with a sabaki sequence you can play where your opponent is already strong, and achieve a useful result. The most common technique is the deliberate creation of disposable stones; and the aim is an end result (‘disposal’) in the form of a light shape, live group, or weakening of some of the opponent’s stones. Naturally this requires skill, too, as well as good intentions.\n\nWhen you learn to capture you are a soldier on the go board. When you learn to count you become a businessman. Knowledge of shape and tesuji makes you an engineer, aware of structural matters in the building of groups. But mastery of sabaki qualifies you as an alchemist, able to transform the fundamental nature of positions.\n\nOverview\n\nGo players, or at least the more thoughtful amongst them, often express a yearning for a better, more comprehensive understanding of the game. In some cases this amounts to a genuine intellectual hunger for explanations. The authors of go books can take the attitude that asking for the moon is all very well but a trifle unrealistic: go is a complex matter, mastery of it tends to exclude all other considerations in life at least for a while, and there is no royal road.\n\nAmateur players, like both authors of this book, can take a more pleasurable attitude towards go-playing skill than is possible for professional players, who indeed depend on it for a living. For example good shape and technique are assumed of both sides in a professional game. Simply making correct shape isn’t typically enough to win, proper plays alone aren’t sufficiently telling. A player such as Otake Hideo who puts a high value on shape has to back it up with deep resources of fighting power. In fact his long career at the top bears witness to the validity of his approach, a comment that must be qualified by pointing to the successes of other players who for example rely more on positional judgement or reading. But for amateurs concentrating on good shape and vital points, letting the opponent make shape mistakes or push the game fruitlessly into patterns with no corresponding advantage, can be a major step forward into the realm of good play.\n\nSo shape as a topic belongs in a realm of major aspects of go, required for progress to higher levels, but not sufficient in itself to become strong. Other such pillars of the game are direction of play, judgement, reading, the evaluation of exchanges, opening theory. Strength fans out as many skills. It may seem to many players that power in all-out fighting is the master of them all. When games boil up into decisive conflicts that may be true, if there is nothing else to choose between the players’ positions.\n\nIn practice a fight may come down to a difference of one liberty, or to a fraction of eye shape, or a final desperate chance to cut. But there is nothing random in this. One doesn’t have to master shape, simply to apprehend its basic principles, to see that these matters are for good management and not to be left to luck.",
+					"figures": [
+						{
+							"id": "c15s2-f16",
+							"caption": "",
+							"moves": 8,
+							"steps": 9,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cc][df][dg][dh][ed][jg][lh][nc][oe][pg][qh]AW[be][ce][cg][ch][nh][pc][ph][qe][qg];B[oh]LB[oh:6];W[pi]LB[pi:7];B[qf]LB[qf:8];W[rg]LB[rg:9];B[pf]LB[pf:10];W[rf]LB[rf:11];B[oi]LB[oi:12];W[qi]LB[qi:13];LB[mi:C][ni:B][oh:6][oi:12][oj:A][pf:10][pi:7][qf:8][qi:13][rf:11][rg:9])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": [
+		{
+			"fromChapter": 15,
+			"fromSection": "15.2",
+			"fromAnchor": "c15s2",
+			"fromLessonAnchor": "c15s2",
+			"label": "15.1",
+			"href": "#c15s1",
+			"toChapter": 15,
+			"toSection": "15.1",
+			"toAnchor": "c15s1",
+			"toLesson": "15 - Sabaki/lesson-88.json",
+			"context": "Given the topic of 15.1, it is natural to give some attention to this 4–3 invasion. White should also think about the 3–3 invasion (White 1 at 3). These are both normal measures to take. After White 5, the White right-hand corner has become quite large. The position isn’t so easy to evaluate after Black 6; but will this variation actually occur"
+		},
+		{
+			"fromChapter": 15,
+			"fromSection": "15.2",
+			"fromAnchor": "c15s2",
+			"fromLessonAnchor": "c15s2",
+			"label": "9.3",
+			"href": "ch9.xhtml#c9s3",
+			"toChapter": 9,
+			"toSection": "9.3",
+			"toAnchor": "c9s3",
+			"toLesson": "9 - Escapology/lesson-64.json",
+			"context": "The reduction plays at the points marked ‘x’ are at the depth suggested by 9.3. However they seem not to have a great effect on Black."
+		},
+		{
+			"fromChapter": 15,
+			"fromSection": "15.2",
+			"fromAnchor": "c15s2",
+			"fromLessonAnchor": "c15s2",
+			"label": "13.7",
+			"href": "ch13.xhtml#c13s7",
+			"toChapter": 13,
+			"toSection": "13.6",
+			"toAnchor": "c13s7",
+			"toLesson": "13 - Theory Applying to Effective Play/lesson-83.json",
+			"context": "The choice between invasion and reduction here comes down in favour of invasion. This decision ought to be a matter of whittling away ineffective plays, for example reductions that are too shallow from the point of view of counting (13.7), and promoting consideration of invasions that conform to ideas in 13.2 to 13.6. There is probably a real difficulty, for players below strong amateur status, in playing methodically in such a position."
+		},
+		{
+			"fromChapter": 15,
+			"fromSection": "15.2",
+			"fromAnchor": "c15s2",
+			"fromLessonAnchor": "c15s2",
+			"label": "13.2",
+			"href": "ch13.xhtml#c13s2",
+			"toChapter": 13,
+			"toSection": "13.2",
+			"toAnchor": "c13s2",
+			"toLesson": "13 - Theory Applying to Effective Play/lesson-79.json",
+			"context": "The choice between invasion and reduction here comes down in favour of invasion. This decision ought to be a matter of whittling away ineffective plays, for example reductions that are too shallow from the point of view of counting (13.7), and promoting consideration of invasions that conform to ideas in 13.2 to 13.6. There is probably a real difficulty, for players below strong amateur status, in playing methodically in such a position."
+		},
+		{
+			"fromChapter": 15,
+			"fromSection": "15.2",
+			"fromAnchor": "c15s2",
+			"fromLessonAnchor": "c15s2",
+			"label": "13.6",
+			"href": "ch13.xhtml#c13s6",
+			"toChapter": 13,
+			"toSection": "13.6",
+			"toAnchor": "c13s6",
+			"toLesson": "13 - Theory Applying to Effective Play/lesson-83.json",
+			"context": "The choice between invasion and reduction here comes down in favour of invasion. This decision ought to be a matter of whittling away ineffective plays, for example reductions that are too shallow from the point of view of counting (13.7), and promoting consideration of invasions that conform to ideas in 13.2 to 13.6. There is probably a real difficulty, for players below strong amateur status, in playing methodically in such a position."
+		},
+		{
+			"fromChapter": 15,
+			"fromSection": "15.2",
+			"fromAnchor": "c15s2",
+			"fromLessonAnchor": "c15s2",
+			"label": "13.3",
+			"href": "ch13.xhtml#c13s3",
+			"toChapter": 13,
+			"toSection": "13.3",
+			"toAnchor": "c13s3",
+			"toLesson": "13 - Theory Applying to Effective Play/lesson-80.json",
+			"context": "Black 6 here is no good for Black when the ○ stone is already in position. We can see this as White using the miai idea from 13.3. White 1 is the key point: it relates well to this counter-hane tactic on the side, and also to a cross-cut tactic in the corner. It isn’t so bad to offer Black options that are true miai, rather than a clear choice."
+		},
+		{
+			"fromChapter": 15,
+			"fromSection": "15.2",
+			"fromAnchor": "c15s2",
+			"fromLessonAnchor": "c15s2",
+			"label": "7.4",
+			"href": "ch7.xhtml#c7s4",
+			"toChapter": 7,
+			"toSection": "7.4",
+			"toAnchor": "c7s4",
+			"toLesson": "7 - Eight Faces of Cutting/lesson-52.json",
+			"context": "Black 10 here is a significant mistake (it goes against theory in 13.2, and shape from 7.4 ). White has an endgame trick: White A, Black B, White C."
+		}
+	]
+}

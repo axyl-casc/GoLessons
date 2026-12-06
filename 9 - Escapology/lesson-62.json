@@ -1,0 +1,252 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-62",
+	"title": "9.1 Escape tactics",
+	"rank": "5k",
+	"level": null,
+	"description": "The point of view in Chapter 6 was simply to describe good shape for blocking off, and for preventing it happening to you. In the middlegame the need to escape will add another dimension. There is more to escape than just avoiding being shut in. Escaping is about finding a way out to the centre with a weak group. If your weak group cannot escape, it may actually die. But that’s not all. Being shut in normally causes. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 62,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "e6508f54-bac8-561a-b68a-24804cf02a3e",
+			"type": "lesson",
+			"title": "Guided lesson: 9.1 Escape tactics",
+			"file": "/api/lessonbuilder/lesson-62/sgf/e6508f54-bac8-561a-b68a-24804cf02a3e",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gm][go][ho][ip][iq][jq][jr][kq]AW[eq][hp][hq][hr][io][ir][jo][kp][mq]C[Shape Up! Chapter 9: Escapology\n\n9.1 Escape tactics];C[Making an exit\n\nThe point of view in Chapter 6 was simply to describe good shape for blocking off, and for preventing it happening to you. In the middlegame the need to escape will add another dimension.\n\nThere is more to escape than just avoiding being shut in. Escaping is about finding a way out to the centre with a weak group. If your weak group cannot escape, it may actually die. But that’s not all. Being shut in normally causes at the very least a loss in endgame terms: the opponent will be able to play some moves in sente, since ignoring plays threatening the eye space of a group that has become shut in is normally not an option. Escaping in good style, rather than just anyhow, is a prime defensive skill.];C[Figure 1];B[nr]LB[nr:1];W[mr]LB[mr:2];B[lp]LB[lp:3];W[lo]LB[lo:4];B[mp]LB[mp:5];LB[lo:4][lp:3][lq:A][mp:5][mr:2][nq:B][nr:1];C[In this tight corner from 7.1, Black has an unexpected resource at 1, setting up plays at A or B to follow on from 5. There is nothing much tactical and new under the go-playing sun: this idea is in the Guanzi Pu (Japanese reading Kanzufu) published four centuries ago in China.];AE[lo][lp][mp][mr][nr]C[Figure 2];B[nr]LB[nr:1];W[lq]LB[lq:2];B[lr]LB[lr:3];W[mr]LB[mr:4];B[ms]LB[ms:5];W[nq]LB[nq:6];B[or]LB[or:7];LB[js:C][lq:2][lr:3][mr:4][ms:5][nq:6][nr:1][or:7];C[However White can let Black escape in a very low position instead. Without C Black has no eye shape. Therefore Black has little to be proud of here.\n\nGreat escapes];AE[eq][gm][go][ho][hp][hq][hr][io][ip][iq][ir][jo][jq][jr][kp][kq][lq][lr][mq][mr][ms][nq][nr][or]AB[gf][gg][hh]AW[gh][gi][hg][ig]C[Figure 3];B[jh]LB[jh:1]TR[hh];W[ih]LB[ih:2]TR[hh];B[hi]LB[hi:3]TR[hh];W[ji]LB[ji:4]TR[hh];B[hj]LB[hj:5]TR[hh];LB[hi:3][hj:5][ih:2][jh:1][ji:4]TR[hh];AE[hi][hj][ih][jh][ji]C[Figure 4];B[ii]LB[ii:1];W[ji]LB[ji:2];B[ij]LB[ij:3];W[ih]LB[ih:4];B[hi]LB[hi:5];W[gj]LB[gj:6];LB[gj:6][hi:5][ih:4][ii:1][ij:3][ji:2];C[There are some stylish ideas for avoiding a net. Black 1 (left) is good when Black anyway is interested in moving out towards 5, weakening the stones to the left. The escape with the diagonal play (right) is just as bad shape, as when exactly this pattern arose in 7.6 from a push into a knight’s move.];AE[ih][ii][ij][ji]C[Figure 5];B[jj]LB[jj:1];W[hj]LB[hj:2];B[jh]LB[jh:3];LB[hj:2][jh:3][jj:1];AE[hj][jh][jj]C[Figure 6];B[jj]LB[jj:1];W[ii]LB[ii:2];B[hj]LB[hj:3];W[ij]LB[ij:4];B[hk]LB[hk:5];LB[hj:3][hk:5][ii:2][ij:4][jj:1];C[For two stones about to be netted, there is Black 1 here. (Left) If White 2 is the bend, Black 3 is good shape. (Right) As before, assume Black has taken into account White 2, and is happy with the effect of this fight. See 13.3 for some theory about this position.])"
+		},
+		{
+			"id": "53291b3c-22d7-5b96-92f3-33015e66ef06",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 9.1 Escape tactics",
+			"file": "/api/lessonbuilder/lesson-62/sgf/53291b3c-22d7-5b96-92f3-33015e66ef06",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gm][go][ho][ip][iq][jq][jr][kq]AW[eq][hp][hq][hr][io][ir][jo][kp][mq]C[The point of view in Chapter 6 was simply to describe good shape for blocking off, and for preventing it happening to you. In the middlegame the need to escape will add another dimension.\n\nThere is more to escape than just avoiding being shut in. Escaping is about finding a way out to the centre with a weak group. If your weak group cannot escape, it may actually die. But that’s not all. Being shut in normally causes at the very least a loss in endgame terms: the opponent will be able to play some moves in sente, since ignoring plays threatening the eye space of a group that has become shut in is normally not an option. Escaping in good style, rather than just anyhow, is a prime defensive skill.\n\nBlack to play. Find the next move.];B[nr]TE[1]LB[nr:1]C[In this tight corner from 7.1, Black has an unexpected resource at 1, setting up plays at A or B to follow on from 5. There is nothing much tactical and new under the go-playing sun: this idea is in the Guanzi Pu (Japanese reading Kanzufu) published four centuries ago in China.];W[mr]LB[mr:2];B[lp]LB[lp:3];W[lo]LB[lo:4];B[mp]LB[mp:5])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-9",
+				"shape",
+				"eye",
+				"endgame"
+			],
+			"conceptReferences": [
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/cap"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/knights_move_slide"
+				},
+				{
+					"type": "concept",
+					"id": "terms/eye"
+				},
+				{
+					"type": "concept",
+					"id": "terms/false-eye"
+				},
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "9.1 Escape tactics",
+		"rank": "5k",
+		"lessonNumber": 62,
+		"content": "The point of view in Chapter 6 was simply to describe good shape for blocking off, and for preventing it happening to you. In the middlegame the need to escape will add another dimension. There is more to escape than just avoiding being shut in. Escaping is about finding a way out to the centre with a weak group. If your weak group cannot escape, it may actually die. But that’s not all. Being shut in normally causes. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-62",
+			"lessonNumber": 62,
+			"lessonTitle": "9.1 Escape tactics",
+			"introSgf": "/api/lessonbuilder/lesson-62/sgf/e6508f54-bac8-561a-b68a-24804cf02a3e",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-62/sgf/53291b3c-22d7-5b96-92f3-33015e66ef06"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-62"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-9",
+		"shape",
+		"eye",
+		"endgame"
+	],
+	"conceptReferences": [
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/cap"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/knights_move_slide"
+		},
+		{
+			"type": "concept",
+			"id": "terms/eye"
+		},
+		{
+			"type": "concept",
+			"id": "terms/false-eye"
+		},
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 9,
+		"chapterTitle": "Escapology",
+		"section": "9.1",
+		"sectionTitle": "9.1 Escape tactics",
+		"anchor": "c9s1",
+		"figures": [
+			"c9s1-f1",
+			"c9s1-f2",
+			"c9s1-f3",
+			"c9s1-f4",
+			"c9s1-f5",
+			"c9s1-f6"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "The point of view in Chapter 6 was simply to describe good shape for blocking off, and for preventing it happening to you. In the middlegame the need to escape will add another dimension.\n\nThere is more to escape than just avoiding being shut in. Escaping is about finding a way out to the centre with a weak group. If your weak group cannot escape, it may actually die. But that’s not all. Being shut in normally causes at the very least a loss in endgame terms: the opponent will be able to play some moves in sente, since ignoring plays threatening the eye space of a group that has become shut in is normally not an option. Escaping in good style, rather than just anyhow, is a prime defensive skill.",
+			"groups": [
+				{
+					"heading": "Making an exit",
+					"text": "In this tight corner from 7.1, Black has an unexpected resource at 1, setting up plays at A or B to follow on from 5. There is nothing much tactical and new under the go-playing sun: this idea is in the Guanzi Pu (Japanese reading Kanzufu) published four centuries ago in China.",
+					"figures": [
+						{
+							"id": "c9s1-f1",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gm][go][ho][ip][iq][jq][jr][kq]AW[eq][hp][hq][hr][io][ir][jo][kp][mq];B[nr]LB[nr:1];W[mr]LB[mr:2];B[lp]LB[lp:3];W[lo]LB[lo:4];B[mp]LB[mp:5];LB[lo:4][lp:3][lq:A][mp:5][mr:2][nq:B][nr:1])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "However White can let Black escape in a very low position instead. Without C Black has no eye shape. Therefore Black has little to be proud of here.",
+					"figures": [
+						{
+							"id": "c9s1-f2",
+							"caption": "",
+							"moves": 7,
+							"steps": 8,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gm][go][ho][ip][iq][jq][jr][kq]AW[eq][hp][hq][hr][io][ir][jo][kp][mq];B[nr]LB[nr:1];W[lq]LB[lq:2];B[lr]LB[lr:3];W[mr]LB[mr:4];B[ms]LB[ms:5];W[nq]LB[nq:6];B[or]LB[or:7];LB[js:C][lq:2][lr:3][mr:4][ms:5][nq:6][nr:1][or:7])"
+						}
+					]
+				},
+				{
+					"heading": "Great escapes",
+					"text": "There are some stylish ideas for avoiding a net. Black 1 (left) is good when Black anyway is interested in moving out towards 5, weakening the stones to the left. The escape with the diagonal play (right) is just as bad shape, as when exactly this pattern arose in 7.6 from a push into a knight’s move.",
+					"figures": [
+						{
+							"id": "c9s1-f3",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gf][gg][hh]AW[gh][gi][hg][ig]TR[hh];B[jh]LB[jh:1]TR[hh];W[ih]LB[ih:2]TR[hh];B[hi]LB[hi:3]TR[hh];W[ji]LB[ji:4]TR[hh];B[hj]LB[hj:5]TR[hh];LB[hi:3][hj:5][ih:2][jh:1][ji:4]TR[hh])"
+						},
+						{
+							"id": "c9s1-f4",
+							"caption": "",
+							"moves": 6,
+							"steps": 7,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gf][gg][hh]AW[gh][gi][hg][ig];B[ii]LB[ii:1];W[ji]LB[ji:2];B[ij]LB[ij:3];W[ih]LB[ih:4];B[hi]LB[hi:5];W[gj]LB[gj:6];LB[gj:6][hi:5][ih:4][ii:1][ij:3][ji:2])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "For two stones about to be netted, there is Black 1 here. (Left) If White 2 is the bend, Black 3 is good shape. (Right) As before, assume Black has taken into account White 2, and is happy with the effect of this fight. See 13.3 for some theory about this position.",
+					"figures": [
+						{
+							"id": "c9s1-f5",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gf][gg][hh][hi]AW[gh][gi][gj][hg][ig];B[jj]LB[jj:1];W[hj]LB[hj:2];B[jh]LB[jh:3];LB[hj:2][jh:3][jj:1])"
+						},
+						{
+							"id": "c9s1-f6",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gf][gg][hh][hi]AW[gh][gi][gj][hg][ig];B[jj]LB[jj:1];W[ii]LB[ii:2];B[hj]LB[hj:3];W[ij]LB[ij:4];B[hk]LB[hk:5];LB[hj:3][hk:5][ii:2][ij:4][jj:1])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": [
+		{
+			"fromChapter": 9,
+			"fromSection": "9.1",
+			"fromAnchor": "c9s1",
+			"fromLessonAnchor": "c9s1",
+			"label": "Chapter 6",
+			"href": "ch6.xhtml",
+			"toChapter": 6,
+			"toSection": "",
+			"toAnchor": "",
+			"toLesson": "6 - Blocking Off/lesson-45.json",
+			"context": "The point of view in Chapter 6 was simply to describe good shape for blocking off, and for preventing it happening to you. In the middlegame the need to escape will add another dimension."
+		},
+		{
+			"fromChapter": 9,
+			"fromSection": "9.1",
+			"fromAnchor": "c9s1",
+			"fromLessonAnchor": "c9s1",
+			"label": "7.1",
+			"href": "ch7.xhtml#c7s1",
+			"toChapter": 7,
+			"toSection": "7.1",
+			"toAnchor": "c7s1",
+			"toLesson": "7 - Eight Faces of Cutting/lesson-49.json",
+			"context": "In this tight corner from 7.1, Black has an unexpected resource at 1, setting up plays at A or B to follow on from 5. There is nothing much tactical and new under the go-playing sun: this idea is in the Guanzi Pu (Japanese reading Kanzufu) published four centuries ago in China."
+		},
+		{
+			"fromChapter": 9,
+			"fromSection": "9.1",
+			"fromAnchor": "c9s1",
+			"fromLessonAnchor": "c9s1",
+			"label": "7.6",
+			"href": "ch7.xhtml#c7s6",
+			"toChapter": 7,
+			"toSection": "7.6",
+			"toAnchor": "c7s6",
+			"toLesson": "7 - Eight Faces of Cutting/lesson-54.json",
+			"context": "There are some stylish ideas for avoiding a net. Black 1 (left) is good when Black anyway is interested in moving out towards 5, weakening the stones to the left. The escape with the diagonal play (right) is just as bad shape, as when exactly this pattern arose in 7.6 from a push into a knight’s move."
+		},
+		{
+			"fromChapter": 9,
+			"fromSection": "9.1",
+			"fromAnchor": "c9s1",
+			"fromLessonAnchor": "c9s1",
+			"label": "13.3",
+			"href": "ch13.xhtml#c13s3",
+			"toChapter": 13,
+			"toSection": "13.3",
+			"toAnchor": "c13s3",
+			"toLesson": "13 - Theory Applying to Effective Play/lesson-80.json",
+			"context": "For two stones about to be netted, there is Black 1 here. (Left) If White 2 is the bend, Black 3 is good shape. (Right) As before, assume Black has taken into account White 2, and is happy with the effect of this fight. See 13.3 for some theory about this position."
+		}
+	]
+}

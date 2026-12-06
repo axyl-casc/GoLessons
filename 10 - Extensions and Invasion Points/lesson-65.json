@@ -1,0 +1,252 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-65",
+	"title": "10.2 The three-point extension",
+	"rank": "1k",
+	"level": null,
+	"description": "This extension with a two-point gap is the fundamental building block for play on the sides. Much of the ordinary reasoning about finding a base for groups in the opening centres on extending in this way. Of all the ways to construct a two-stone group on the side, this one is the most stable. We shall see in the rest of this chapter how each of the other members of the family of common extensions has some drawback. T. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 65,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "0f485236-5f7d-53fb-a328-bcf888a4cc38",
+			"type": "lesson",
+			"title": "Guided lesson: 10.2 The three-point extension",
+			"file": "/api/lessonbuilder/lesson-65/sgf/0f485236-5f7d-53fb-a328-bcf888a4cc38",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gq][jq]C[Shape Up! Chapter 10: Extensions and Invasion Points\n\n10.2 The three-point extension];C[Figure 1];C[This extension with a two-point gap is the fundamental building block for play on the sides. Much of the ordinary reasoning about finding a base for groups in the opening centres on extending in this way.\n\nOf all the ways to construct a two-stone group on the side, this one is the most stable. We shall see in the rest of this chapter how each of the other members of the family of common extensions has some drawback.\n\nThat by no means says that the two-point extension is the only shape you need to know. In some cases you can play low moves, with an eye to getting immediate life. On other occasions overall strategy dictates the use of plays on the fourth line, climbing quickly to pivotal or focal points.\n\nThe feature that we bring out in this chapter is the existence of invasion points, vital points of shape where an invasion is possible (or may become possible later). There is some discussion in 13.7 of the question of whether such invasions in small spaces are worthwhile.\n\nThe two-point extension is not exempt from attack itself. We consider this topic in Chapter 11.];AE[gq][jq]AW[dd][pd]C[Figure 2];B[jc]LB[jc:1];W[lc]LB[lc:2];B[fc]LB[fc:3];W[df]LB[df:4];B[db]LB[db:5];W[cc]LB[cc:6];B[hd]LB[hd:7];LB[cc:6][db:5][df:4][fc:3][hd:7][jc:1][lc:2];C[The three-point extension on the third line is useful in this sort of situation. Black builds a secure group.];AE[cc][db][dd][df][hd][lc][pd]C[Figure 3];C[Figure 4];W[hc]LB[hc:1];B[hb]LB[hb:2];W[ib]LB[ib:3];B[ic]LB[ic:4];W[gb]LB[gb:5];B[hd]LB[hd:6];W[gc]LB[gc:7];B[gd]LB[gd:8];W[fb]LB[fb:9];LB[fb:9][gb:5][gc:7][gd:8][hb:2][hc:1][hd:6][ib:3][ic:4];C[Considered on its own, the three-point extension is a light shape, that is, one that may be defended by sacrificial means. There is an invasion point at A. (Right) Depending on the context, Black can usually cope this way, giving up one stone.];AE[fb][fc][gb][gc][gd][hb][hc][hd][ib][ic][jc]AW[dd][pd]C[Figure 5];B[jc]LB[jc:1];W[lc]LB[lc:2];B[fc]LB[fc:3];W[hc]LB[hc:4];B[fe]LB[fe:5];W[df]LB[df:6];B[id]LB[id:7];LB[df:6][fc:3][fe:5][hc:4][id:7][jc:1][lc:2];C[In professional go, the first sequence of this section would be thought to lack severity by White. Instead one expects to see White invade at once, and then give up the invasion stone for the moment, as here. It has very good chances of later revival, unless Black plays once more to suppress it.])"
+		},
+		{
+			"id": "f97f5660-d3c2-59b3-ab7b-f96e0f49d808",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 10.2 The three-point extension",
+			"file": "/api/lessonbuilder/lesson-65/sgf/f97f5660-d3c2-59b3-ab7b-f96e0f49d808",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AW[dd][pd]C[This extension with a two-point gap is the fundamental building block for play on the sides. Much of the ordinary reasoning about finding a base for groups in the opening centres on extending in this way.\n\nOf all the ways to construct a two-stone group on the side, this one is the most stable. We shall see in the rest of this chapter how each of the other members of the family of common extensions has some drawback.\n\nThat by no means says that the two-point extension is the only shape you need to know. In some cases you can play low moves, with an eye to getting immediate life. On other occasions overall strategy dictates the use of plays on the fourth line, climbing quickly to pivotal or focal points.\n\nThe feature that we bring out in this chapter is the existence of invasion points, vital points of shape where an invasion is possible (or may become possible later). There is some discussion in 13.7 of the question of whether such invasions in small spaces are worthwhile.\n\nThe two-point extension is not exempt from attack itself. We consider this topic in Chapter 11.\n\nBlack to play. Find the next move.];B[jc]TE[1]LB[jc:1]C[The three-point extension on the third line is useful in this sort of situation. Black builds a secure group.];W[lc]LB[lc:2];B[fc]LB[fc:3];W[df]LB[df:4];B[db]LB[db:5];W[cc]LB[cc:6];B[hd]LB[hd:7])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-10",
+				"shape",
+				"eye",
+				"invasion",
+				"opening"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/extend"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/33-invasion"
+				},
+				{
+					"type": "concept",
+					"id": "terms/eye"
+				},
+				{
+					"type": "concept",
+					"id": "terms/false-eye"
+				},
+				{
+					"type": "concept",
+					"id": "terms/invasion"
+				},
+				{
+					"type": "concept",
+					"id": "terms/third-line"
+				},
+				{
+					"type": "concept",
+					"id": "terms/fourth-line"
+				},
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				},
+				{
+					"type": "concept",
+					"id": "terms/flexible"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "10.2 The three-point extension",
+		"rank": "1k",
+		"lessonNumber": 65,
+		"content": "This extension with a two-point gap is the fundamental building block for play on the sides. Much of the ordinary reasoning about finding a base for groups in the opening centres on extending in this way. Of all the ways to construct a two-stone group on the side, this one is the most stable. We shall see in the rest of this chapter how each of the other members of the family of common extensions has some drawback. T. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-65",
+			"lessonNumber": 65,
+			"lessonTitle": "10.2 The three-point extension",
+			"introSgf": "/api/lessonbuilder/lesson-65/sgf/0f485236-5f7d-53fb-a328-bcf888a4cc38",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-65/sgf/f97f5660-d3c2-59b3-ab7b-f96e0f49d808"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-65"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-10",
+		"shape",
+		"eye",
+		"invasion",
+		"opening"
+	],
+	"conceptReferences": [
+		{
+			"type": "concept",
+			"id": "terms/extend"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/33-invasion"
+		},
+		{
+			"type": "concept",
+			"id": "terms/eye"
+		},
+		{
+			"type": "concept",
+			"id": "terms/false-eye"
+		},
+		{
+			"type": "concept",
+			"id": "terms/invasion"
+		},
+		{
+			"type": "concept",
+			"id": "terms/third-line"
+		},
+		{
+			"type": "concept",
+			"id": "terms/fourth-line"
+		},
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		},
+		{
+			"type": "concept",
+			"id": "terms/flexible"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 10,
+		"chapterTitle": "Extensions and Invasion Points",
+		"section": "10.2",
+		"sectionTitle": "10.2 The three-point extension",
+		"anchor": "c10s2",
+		"figures": [
+			"c10s2-f1",
+			"c10s2-f2",
+			"c10s2-f3",
+			"c10s2-f4",
+			"c10s2-f5"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "This extension with a two-point gap is the fundamental building block for play on the sides. Much of the ordinary reasoning about finding a base for groups in the opening centres on extending in this way.\n\nOf all the ways to construct a two-stone group on the side, this one is the most stable. We shall see in the rest of this chapter how each of the other members of the family of common extensions has some drawback.\n\nThat by no means says that the two-point extension is the only shape you need to know. In some cases you can play low moves, with an eye to getting immediate life. On other occasions overall strategy dictates the use of plays on the fourth line, climbing quickly to pivotal or focal points.\n\nThe feature that we bring out in this chapter is the existence of invasion points, vital points of shape where an invasion is possible (or may become possible later). There is some discussion in 13.7 of the question of whether such invasions in small spaces are worthwhile.\n\nThe two-point extension is not exempt from attack itself. We consider this topic in Chapter 11.",
+					"figures": [
+						{
+							"id": "c10s2-f1",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gq][jq])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "The three-point extension on the third line is useful in this sort of situation. Black builds a secure group.",
+					"figures": [
+						{
+							"id": "c10s2-f2",
+							"caption": "",
+							"moves": 7,
+							"steps": 8,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AW[dd][pd];B[jc]LB[jc:1];W[lc]LB[lc:2];B[fc]LB[fc:3];W[df]LB[df:4];B[db]LB[db:5];W[cc]LB[cc:6];B[hd]LB[hd:7];LB[cc:6][db:5][df:4][fc:3][hd:7][jc:1][lc:2])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Considered on its own, the three-point extension is a light shape, that is, one that may be defended by sacrificial means. There is an invasion point at A. (Right) Depending on the context, Black can usually cope this way, giving up one stone.",
+					"figures": [
+						{
+							"id": "c10s2-f3",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[fc][jc]LB[hc:A])"
+						},
+						{
+							"id": "c10s2-f4",
+							"caption": "",
+							"moves": 9,
+							"steps": 10,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[fc][jc];W[hc]LB[hc:1];B[hb]LB[hb:2];W[ib]LB[ib:3];B[ic]LB[ic:4];W[gb]LB[gb:5];B[hd]LB[hd:6];W[gc]LB[gc:7];B[gd]LB[gd:8];W[fb]LB[fb:9];LB[fb:9][gb:5][gc:7][gd:8][hb:2][hc:1][hd:6][ib:3][ic:4])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "In professional go, the first sequence of this section would be thought to lack severity by White. Instead one expects to see White invade at once, and then give up the invasion stone for the moment, as here. It has very good chances of later revival, unless Black plays once more to suppress it.",
+					"figures": [
+						{
+							"id": "c10s2-f5",
+							"caption": "",
+							"moves": 7,
+							"steps": 8,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AW[dd][pd];B[jc]LB[jc:1];W[lc]LB[lc:2];B[fc]LB[fc:3];W[hc]LB[hc:4];B[fe]LB[fe:5];W[df]LB[df:6];B[id]LB[id:7];LB[df:6][fc:3][fe:5][hc:4][id:7][jc:1][lc:2])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": [
+		{
+			"fromChapter": 10,
+			"fromSection": "10.1",
+			"fromAnchor": "c10s1",
+			"fromLessonAnchor": "c10s2",
+			"label": "13.7",
+			"href": "ch13.xhtml#c13s7",
+			"toChapter": 13,
+			"toSection": "13.6",
+			"toAnchor": "c13s7",
+			"toLesson": "13 - Theory Applying to Effective Play/lesson-83.json",
+			"context": "The feature that we bring out in this chapter is the existence of invasion points, vital points of shape where an invasion is possible (or may become possible later). There is some discussion in 13.7 of the question of whether such invasions in small spaces are worthwhile."
+		},
+		{
+			"fromChapter": 10,
+			"fromSection": "10.1",
+			"fromAnchor": "c10s1",
+			"fromLessonAnchor": "c10s2",
+			"label": "Chapter 11",
+			"href": "ch11.xhtml",
+			"toChapter": 11,
+			"toSection": "",
+			"toAnchor": "",
+			"toLesson": "11 - Cramp/lesson-70.json",
+			"context": "The two-point extension is not exempt from attack itself. We consider this topic in Chapter 11."
+		}
+	]
+}

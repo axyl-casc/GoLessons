@@ -1,0 +1,231 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-79",
+	"title": "13.2 123 and use of threats",
+	"rank": "10k",
+	"level": null,
+	"description": "The central character in Pushkin’s Queen of Spades is led to his downfall by overriding his cherished principle, of ‘not risking the necessary to gain the superfluous’. In go, it is often hard to understand how to distinguish the two. One aspect of improving your strength is to shed all unnecessary plays. In a sense this is more important than making good shape. The gain in making the correct shape may only be a coup. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 79,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "dc780e6f-3625-5fb0-b2e1-c237c978f65f",
+			"type": "lesson",
+			"title": "Guided lesson: 13.2 123 and use of threats",
+			"file": "/api/lessonbuilder/lesson-79/sgf/dc780e6f-3625-5fb0-b2e1-c237c978f65f",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ei][fh][fj][fk][gg][gk][hh][ii][il][jj][jk]AW[fi][gh][gi][gj][hj][ij]C[Shape Up! Chapter 13: Theory Applying to Effective Play\n\n13.2 123 and use of threats];C[The central character in Pushkin’s Queen of Spades is led to his downfall by overriding his cherished principle, of ‘not risking the necessary to gain the superfluous’. In go, it is often hard to understand how to distinguish the two. One aspect of improving your strength is to shed all unnecessary plays. In a sense this is more important than making good shape. The gain in making the correct shape may only be a couple of points, compared with the second-best play. Some misdirected moves are almost completely wasted.\n\nIt is common to characterise inferior moves as 80% or 50% of full value, and so on. An amateur 1 dan probably plays 90% moves, on average over the game; top players operate at around 98% or 99% efficiency. These figures do assume that perfect play in go resembles what can be seen in professional go. This is simply a hypothesis, extrapolating from the current state of knowledge, and it is hard to see how to test it.\n\nWhat are the most common causes of wasted plays? High on the list are:\n\n- playing to save a group that is already alive;\n- threatening a group with a play that isn’t in fact sente;\n- capturing stones that have no strategic meaning;\n- defending territory that is badly located (e.g. open- skirted);\n- carrying on in a set sequence through momentum alone.\n\nGeneral classes of mistakes are safety plays (nothing safe about playing badly), miscalculations about the burden of proof (if a forcing play isn’t clearly forcing and clearly required right now, it is quite likely to be bad), and misconceptions about which are the key areas or stones.];C[Figure 1];W[fg]LB[fg:1];B[eh]LB[eh:2];W[hg]LB[hg:3];B[gf]LB[gf:4];W[ih]LB[ih:5];LB[eh:2][fg:1][gf:4][hg:3][ih:5];AE[eh][fg][gf][hg][ih]C[Figure 2];W[hg]LB[hg:1];B[fg]LB[fg:2];W[ih]LB[ih:3];LB[fg:2][hg:1][ih:3];C[Both of these sequences allow White to escape. But in the left-hand diagram Black gains more outside influence. Since the exchange of White 1 for Black 2 in that diagram isn’t necessary, it should be omitted.];AE[ei][fg][fh][fi][fj][fk][gg][gh][gi][gj][gk][hg][hh][hj][ih][ii][ij][il][jj][jk]AB[kp][oq][or][po][pp][pq]AW[nq][pr][qn][qp][qq][qr]C[Figure 3];B[qo]LB[qo:1];W[ro]LB[ro:2];B[pn]LB[pn:3];W[qm]LB[qm:4];LB[pn:3][qm:4][qo:1][ro:2];AE[kp][nq][oq][or][pn][po][pp][pq][pr][qm][qn][qo][qp][qq][qr][ro]AB[jh][ki]AW[ji][kh]C[Figure 4];B[lh]LB[lh:1];W[kg]LB[kg:2];B[kj]LB[kj:3];LB[ih:A][jg:C][jj:B][kg:2][kj:3][lh:1][mi:D];C[Don’t play 1–2–3, just play at 3.];C[(Left) There is no good reason to play 1 here. It loses Black a liberty, and a ko threat; and also some potential for later play with Black at 2 or one point above. (Right) A cross-cut: see section 7.1, Windmills to pancakes for Black 3 connecting solidly after Black 1 atari. A very common case of the principle is: ‘don’t play atari and then connect’. That can look like planless play. Black 3 in this diagram is part of a plan, to sacrifice one stone, with White A, Black B, White C, Black D. That builds strong shape for Black in one direction. Quite generally, if your play 1 has an obvious answer, you should have play 3 already lined up.\n\nOne of the key proverbs is don’t go back to patch up. Effective play normally aims to generates sustainable forward momentum.])"
+		},
+		{
+			"id": "b6626eaf-b664-5fbf-a994-c6c8db3c4ccb",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 13.2 123 and use of threats",
+			"file": "/api/lessonbuilder/lesson-79/sgf/b6626eaf-b664-5fbf-a994-c6c8db3c4ccb",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ei][fh][fj][fk][gg][gk][hh][ii][il][jj][jk]AW[fi][gh][gi][gj][hj][ij]C[The central character in Pushkin’s Queen of Spades is led to his downfall by overriding his cherished principle, of ‘not risking the necessary to gain the superfluous’. In go, it is often hard to understand how to distinguish the two. One aspect of improving your strength is to shed all unnecessary plays. In a sense this is more important than making good shape. The gain in making the correct shape may only be a couple of points, compared with the second-best play. Some misdirected moves are almost completely wasted.\n\nIt is common to characterise inferior moves as 80% or 50% of full value, and so on. An amateur 1 dan probably plays 90% moves, on average over the game; top players operate at around 98% or 99% efficiency. These figures do assume that perfect play in go resembles what can be seen in professional go. This is simply a hypothesis, extrapolating from the current state of knowledge, and it is hard to see how to test it.\n\nWhat are the most common causes of wasted plays? High on the list are:\n\n- playing to save a group that is already alive;\n- threatening a group with a play that isn’t in fact sente;\n- capturing stones that have no strategic meaning;\n- defending territory that is badly located (e.g. open- skirted);\n- carrying on in a set sequence through momentum alone.\n\nGeneral classes of mistakes are safety plays (nothing safe about playing badly), miscalculations about the burden of proof (if a forcing play isn’t clearly forcing and clearly required right now, it is quite likely to be bad), and misconceptions about which are the key areas or stones.\n\nWhite to play. Find the next move.];W[fg]TE[1]LB[fg:1]C[Both of these sequences allow White to escape. But in the left-hand diagram Black gains more outside influence. Since the exchange of White 1 for Black 2 in that diagram isn’t necessary, it should be omitted.];B[eh]LB[eh:2];W[hg]LB[hg:3];B[gf]LB[gf:4];W[ih]LB[ih:5])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-13",
+				"shape",
+				"cut",
+				"territory",
+				"influence",
+				"forcing"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/miai"
+				},
+				{
+					"type": "concept",
+					"id": "terms/kikashi"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/crosscut"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/cap"
+				},
+				{
+					"type": "concept",
+					"id": "terms/liberties"
+				},
+				{
+					"type": "concept",
+					"id": "terms/connection"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/atari"
+				},
+				{
+					"type": "concept",
+					"id": "terms/territory"
+				},
+				{
+					"type": "concept",
+					"id": "terms/influence"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "13.2 123 and use of threats",
+		"rank": "10k",
+		"lessonNumber": 79,
+		"content": "The central character in Pushkin’s Queen of Spades is led to his downfall by overriding his cherished principle, of ‘not risking the necessary to gain the superfluous’. In go, it is often hard to understand how to distinguish the two. One aspect of improving your strength is to shed all unnecessary plays. In a sense this is more important than making good shape. The gain in making the correct shape may only be a coup. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-79",
+			"lessonNumber": 79,
+			"lessonTitle": "13.2 123 and use of threats",
+			"introSgf": "/api/lessonbuilder/lesson-79/sgf/dc780e6f-3625-5fb0-b2e1-c237c978f65f",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-79/sgf/b6626eaf-b664-5fbf-a994-c6c8db3c4ccb"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-79"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-13",
+		"shape",
+		"cut",
+		"territory",
+		"influence",
+		"forcing"
+	],
+	"conceptReferences": [
+		{
+			"type": "concept",
+			"id": "terms/miai"
+		},
+		{
+			"type": "concept",
+			"id": "terms/kikashi"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/crosscut"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/cap"
+		},
+		{
+			"type": "concept",
+			"id": "terms/liberties"
+		},
+		{
+			"type": "concept",
+			"id": "terms/connection"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/atari"
+		},
+		{
+			"type": "concept",
+			"id": "terms/territory"
+		},
+		{
+			"type": "concept",
+			"id": "terms/influence"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 13,
+		"chapterTitle": "Theory Applying to Effective Play",
+		"section": "13.2",
+		"sectionTitle": "13.2 123 and use of threats",
+		"anchor": "c13s2",
+		"figures": [
+			"c13s2-f1",
+			"c13s2-f2",
+			"c13s2-f3",
+			"c13s2-f4"
+		],
+		"boxes": [
+			"box"
+		],
+		"guide": {
+			"intro": "The central character in Pushkin’s Queen of Spades is led to his downfall by overriding his cherished principle, of ‘not risking the necessary to gain the superfluous’. In go, it is often hard to understand how to distinguish the two. One aspect of improving your strength is to shed all unnecessary plays. In a sense this is more important than making good shape. The gain in making the correct shape may only be a couple of points, compared with the second-best play. Some misdirected moves are almost completely wasted.\n\nIt is common to characterise inferior moves as 80% or 50% of full value, and so on. An amateur 1 dan probably plays 90% moves, on average over the game; top players operate at around 98% or 99% efficiency. These figures do assume that perfect play in go resembles what can be seen in professional go. This is simply a hypothesis, extrapolating from the current state of knowledge, and it is hard to see how to test it.\n\nWhat are the most common causes of wasted plays? High on the list are:\n\n- playing to save a group that is already alive;\n- threatening a group with a play that isn’t in fact sente;\n- capturing stones that have no strategic meaning;\n- defending territory that is badly located (e.g. open- skirted);\n- carrying on in a set sequence through momentum alone.\n\nGeneral classes of mistakes are safety plays (nothing safe about playing badly), miscalculations about the burden of proof (if a forcing play isn’t clearly forcing and clearly required right now, it is quite likely to be bad), and misconceptions about which are the key areas or stones.",
+			"groups": [
+				{
+					"heading": "",
+					"text": "Both of these sequences allow White to escape. But in the left-hand diagram Black gains more outside influence. Since the exchange of White 1 for Black 2 in that diagram isn’t necessary, it should be omitted.",
+					"figures": [
+						{
+							"id": "c13s2-f1",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ei][fh][fj][fk][gg][gk][hh][ii][il][jj][jk]AW[fi][gh][gi][gj][hj][ij];W[fg]LB[fg:1];B[eh]LB[eh:2];W[hg]LB[hg:3];B[gf]LB[gf:4];W[ih]LB[ih:5];LB[eh:2][fg:1][gf:4][hg:3][ih:5])"
+						},
+						{
+							"id": "c13s2-f2",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ei][fh][fj][fk][gg][gk][hh][ii][il][jj][jk]AW[fi][gh][gi][gj][hj][ij];W[hg]LB[hg:1];B[fg]LB[fg:2];W[ih]LB[ih:3];LB[fg:2][hg:1][ih:3])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Don’t play 1–2–3, just play at 3.\n\n(Left) There is no good reason to play 1 here. It loses Black a liberty, and a ko threat; and also some potential for later play with Black at 2 or one point above. (Right) A cross-cut: see section 7.1, Windmills to pancakes for Black 3 connecting solidly after Black 1 atari. A very common case of the principle is: ‘don’t play atari and then connect’. That can look like planless play. Black 3 in this diagram is part of a plan, to sacrifice one stone, with White A, Black B, White C, Black D. That builds strong shape for Black in one direction. Quite generally, if your play 1 has an obvious answer, you should have play 3 already lined up.\n\nOne of the key proverbs is don’t go back to patch up. Effective play normally aims to generates sustainable forward momentum.",
+					"figures": [
+						{
+							"id": "c13s2-f3",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[kp][oq][or][po][pp][pq]AW[nq][pr][qn][qp][qq][qr];B[qo]LB[qo:1];W[ro]LB[ro:2];B[pn]LB[pn:3];W[qm]LB[qm:4];LB[pn:3][qm:4][qo:1][ro:2])"
+						},
+						{
+							"id": "c13s2-f4",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jh][ki]AW[ji][kh];B[lh]LB[lh:1];W[kg]LB[kg:2];B[kj]LB[kj:3];LB[ih:A][jg:C][jj:B][kg:2][kj:3][lh:1][mi:D])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": [
+		{
+			"fromChapter": 13,
+			"fromSection": "13.2",
+			"fromAnchor": "c13s2",
+			"fromLessonAnchor": "c13s2",
+			"label": "7.1, Windmills to pancakes",
+			"href": "ch7.xhtml#c7s1",
+			"toChapter": 7,
+			"toSection": "7.1",
+			"toAnchor": "c7s1",
+			"toLesson": "7 - Eight Faces of Cutting/lesson-49.json",
+			"context": "(Left) There is no good reason to play 1 here. It loses Black a liberty, and a ko threat; and also some potential for later play with Black at 2 or one point above. (Right) A cross-cut: see section 7.1, Windmills to pancakes for Black 3 connecting solidly after Black 1 atari. A very common case of the principle is: ‘don’t play atari and then connect’. That can look like planless play. Black 3 in this diagram is part of a plan, to sacrifice one stone, with White A, Black B, White C, Black D. That builds strong shape for Black in one direction. Quite generally, if your play 1 has an obvious answ"
+		}
+	]
+}

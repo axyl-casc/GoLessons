@@ -1,0 +1,147 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-28",
+	"title": "3.4 Compound shapes",
+	"rank": "10k",
+	"level": null,
+	"description": "Imagine a single stone sitting in the middle of the board somewhere. The most important friendly and enemy stones as far as it is concerned are those as close as the two marked ones, or on the other ‘x’ points. What we call a compound shape is a shape of three stones of the same colour, not containing any solid connection, that can be made by adding two plays such as the marked ones to the central stone. All 15 types. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 28,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "0787d1d4-af01-5f82-b051-32dc97a27a38",
+			"type": "lesson",
+			"title": "Guided lesson: 3.4 Compound shapes",
+			"file": "/api/lessonbuilder/lesson-28/sgf/0787d1d4-af01-5f82-b051-32dc97a27a38",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AW[gh][hj][ii]LB[fi:x][fj:x][fk:x][gi:x][gj:x][gk:x][gl:x][hh:x][hi:x][hk:x][hl:x][ih:x][ij:x][ik:x][il:x][ji:x][jj:x][jk:x]TR[gh][ii]C[Shape Up! Chapter 3: Close Range Play 1\n\n3.4 Compound shapes];LB[fi:x][fj:x][fk:x][gi:x][gj:x][gk:x][gl:x][hh:x][hi:x][hk:x][hl:x][ih:x][ij:x][ik:x][il:x][ji:x][jj:x][jk:x]TR[gh][ii]C[Figure 1];C[Imagine a single stone sitting in the middle of the board somewhere. The most important friendly and enemy stones as far as it is concerned are those as close as the two marked ones, or on the other ‘x’ points.\n\nWhat we call a compound shape is a shape of three stones of the same colour, not containing any solid connection, that can be made by adding two plays such as the marked ones to the central stone. All 15 types are listed in the next section, to refer to at need.\n\nRote learning disasters];AE[ii]AB[gh][gk][hh][hk]AW[fi][gi][jj]C[Figure 2];B[hi]LB[hi:1]TR[gi][hj][jj];AE[fi][gh][gi][gk][hh][hi][hj][hk][jj]AB[he][hf][kf][kg]AW[if][je][jg][kd]C[Figure 3];B[jf]LB[jf:1]TR[if][je][jg];C[There are some elementary tactical hazards involved in learning compound shapes as connected or not.];C[In these examples, an underlying White shape (the ○ stones) is properly connected, unless Black is strong nearby. White presumably made them when that was true, and simply failed to check that later developments hadn’t changed the tactical position.\n\nIn fact the plays Black 1, when put in place, clearly do cut White. This sort of mistake by White is quite common.])"
+		},
+		{
+			"id": "8af6a675-5c0f-51ef-81be-b0899da876a8",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 3.4 Compound shapes",
+			"file": "/api/lessonbuilder/lesson-28/sgf/8af6a675-5c0f-51ef-81be-b0899da876a8",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gh][gk][hh][hk]AW[fi][gi][hj][jj]TR[gi][hj][jj]C[Imagine a single stone sitting in the middle of the board somewhere. The most important friendly and enemy stones as far as it is concerned are those as close as the two marked ones, or on the other ‘x’ points.\n\nWhat we call a compound shape is a shape of three stones of the same colour, not containing any solid connection, that can be made by adding two plays such as the marked ones to the central stone. All 15 types are listed in the next section, to refer to at need.\n\nBlack to play. Find the next move.];B[hi]TE[1]LB[hi:1]TR[gi][hj][jj]C[There are some elementary tactical hazards involved in learning compound shapes as connected or not.\n\nIn these examples, an underlying White shape (the ○ stones) is properly connected, unless Black is strong nearby. White presumably made them when that was true, and simply failed to check that later developments hadn’t changed the tactical position.\n\nIn fact the plays Black 1, when put in place, clearly do cut White. This sort of mistake by White is quite common.])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-3",
+				"shape",
+				"connection",
+				"cut"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/connection"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "3.4 Compound shapes",
+		"rank": "10k",
+		"lessonNumber": 28,
+		"content": "Imagine a single stone sitting in the middle of the board somewhere. The most important friendly and enemy stones as far as it is concerned are those as close as the two marked ones, or on the other ‘x’ points. What we call a compound shape is a shape of three stones of the same colour, not containing any solid connection, that can be made by adding two plays such as the marked ones to the central stone. All 15 types. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-28",
+			"lessonNumber": 28,
+			"lessonTitle": "3.4 Compound shapes",
+			"introSgf": "/api/lessonbuilder/lesson-28/sgf/0787d1d4-af01-5f82-b051-32dc97a27a38",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-28/sgf/8af6a675-5c0f-51ef-81be-b0899da876a8"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-28"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-3",
+		"shape",
+		"connection",
+		"cut"
+	],
+	"conceptReferences": [
+		{
+			"type": "concept",
+			"id": "terms/connection"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 3,
+		"chapterTitle": "Close Range Play 1",
+		"section": "3.4",
+		"sectionTitle": "3.4 Compound shapes",
+		"anchor": "c3s4",
+		"figures": [
+			"c3s4-f1",
+			"c3s4-f2",
+			"c3s4-f3"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "Imagine a single stone sitting in the middle of the board somewhere. The most important friendly and enemy stones as far as it is concerned are those as close as the two marked ones, or on the other ‘x’ points.\n\nWhat we call a compound shape is a shape of three stones of the same colour, not containing any solid connection, that can be made by adding two plays such as the marked ones to the central stone. All 15 types are listed in the next section, to refer to at need.",
+					"figures": [
+						{
+							"id": "c3s4-f1",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AW[gh][hj][ii]LB[fi:x][fj:x][fk:x][gi:x][gj:x][gk:x][gl:x][hh:x][hi:x][hk:x][hl:x][ih:x][ij:x][ik:x][il:x][ji:x][jj:x][jk:x]TR[gh][ii])"
+						}
+					]
+				},
+				{
+					"heading": "Rote learning disasters",
+					"text": "There are some elementary tactical hazards involved in learning compound shapes as connected or not.\n\nIn these examples, an underlying White shape (the ○ stones) is properly connected, unless Black is strong nearby. White presumably made them when that was true, and simply failed to check that later developments hadn’t changed the tactical position.\n\nIn fact the plays Black 1, when put in place, clearly do cut White. This sort of mistake by White is quite common.",
+					"figures": [
+						{
+							"id": "c3s4-f2",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gh][gk][hh][hk]AW[fi][gi][hj][jj]TR[gi][hj][jj];B[hi]LB[hi:1]TR[gi][hj][jj])"
+						},
+						{
+							"id": "c3s4-f3",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[he][hf][kf][kg]AW[if][je][jg][kd]TR[if][je][jg];B[jf]LB[jf:1]TR[if][je][jg])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": []
+}

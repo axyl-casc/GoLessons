@@ -1,0 +1,461 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-26",
+	"title": "3.2 One-point jump: an extended study",
+	"rank": "5k",
+	"level": null,
+	"description": "Questions of breadth of choice come up, just as much as depth of reading. The complexity of go isn’t all of one piece. If you find it irritating to be told ‘good shape is intuitive’, you may find the detailed analysis helpful. Here is fairly full discussion in this section of a position arising from the wedge weakness in the one-point jump. Ladders, nets, squeezes and sacrifices, choice of connection, anti-squeeze ta. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 26,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "51c88244-33cd-51f1-b9e8-633f09ea7f18",
+			"type": "lesson",
+			"title": "Guided lesson: 3.2 One-point jump: an extended study",
+			"file": "/api/lessonbuilder/lesson-26/sgf/51c88244-33cd-51f1-b9e8-633f09ea7f18",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AW[ih][ik][kk]TR[ih]C[Shape Up! Chapter 3: Close Range Play 1\n\n3.2 One-point jump: an extended study];C[Questions of breadth of choice come up, just as much as depth of reading. The complexity of go isn’t all of one piece. If you find it irritating to be told ‘good shape is intuitive’, you may find the detailed analysis helpful.\n\nHere is fairly full discussion in this section of a position arising from the wedge weakness in the one-point jump. Ladders, nets, squeezes and sacrifices, choice of connection, anti-squeeze tactics and questions of direction are all on display.];TR[ih]C[Figure 1];B[jk]LB[jk:1]TR[ih];W[jj]LB[jj:2]TR[ih];B[jl]LB[jl:3]TR[ih];LB[jj:2][jk:1][jl:3]TR[ih];C[This is our text. White has the stone marked here in support, and Black tries the wedge. There is quite a range of replies to be tried for White 4. Even with the restriction we shall make to White playing atari from above, there are half-a-dozen to consider.];AW[ki]C[A];AE[ki]AW[kj]C[B];AE[kj]AW[li]C[C];AE[li]AW[kh]C[D];AE[kh]AW[ji]C[E];AE[ji]AW[lj]C[F];C[White can imagine playing any one of A to F, when it comes to covering the two cutting points.];AE[lj]AW[ki]C[Figure 8];B[ij]LB[ij:1];W[hj]LB[hj:2];LB[hj:2][ij:1];AE[hj][ij]C[Figure 9];B[lj]LB[lj:1];W[kj]LB[kj:2];LB[kj:2][lj:1];AE[kj][lj]C[Figure 10];B[kl]LB[kl:1];W[ll]LB[ll:2];B[lk]LB[lk:3];LB[kl:1][lk:3][ll:2];C[(Left) This cut fails against A. (Centre) However this peep is useful for Black. (Right) If Black pushes to the right, A is not well placed.];AE[ki][kl][lk][ll]AW[kj]C[Figure 11];B[kl]LB[kl:1];W[ll]LB[ll:2];LB[kl:1][ll:2];AE[kl][ll]C[Figure 12];B[ij]LB[ij:1];W[hj]LB[hj:2];B[ii]LB[ii:3];W[hi]LB[hi:4];B[ji]LB[ji:5];W[kh]LB[kh:6];LB[hi:4][hj:2][ii:3][ij:1][ji:5][kh:6];AE[hi][hj][ii][ij][ji][kh][kj]AW[li]C[Figure 13];B[kl]LB[kl:1];W[lk]LB[lk:2];B[ij]LB[ij:3];LB[ij:3][kl:1][lk:2];C[(Left) B is better placed to resist Black’s push 1. (Centre) It also covers the cut at 1 here, with a net. (Right) C is an interesting study after 1 and 3.];AE[ih][ij][jj][jl][kk][kl][li][lk]AB[gj][hk][hl][il]AW[gh][gk][hj][ji][jk]C[Figure 14];W[hi]LB[hi:4];C[Figure 15];AB[fk]LB[fk:5];AW[fj]LB[fj:6];AE[gk]AB[gl]LB[gl:7];AW[fi]LB[fi:8];AW[gk]LB[fi:8][fj:6][fk:5][gl:7];AE[fi][fj][fk][gl][hi]C[Figure 16];W[fj]LB[fj:4];B[gi]LB[gi:5];W[fi]LB[fi:6];B[hi]LB[hi:7];W[hh]LB[hh:8];LB[fi:6][fj:4][gi:5][hh:8][hi:7];C[(Left) Avoiding a ladder, White can make a strong shape, aiming to sacrifice (centre). (Right) White can also plan to squeeze Black, for influence.];C[Figure 17];B[ii]LB[ii:9];W[ih]LB[ih:10];B[ij]LB[ij:11];W[jj]LB[jj:12];W[hj]LB[ih:10][ii:9][ij:11][jj:12];AE[fi][fj][gh][gk][hh][hk][hl][il][jj]AB[ii][ij][ji][jk][jl][ki][kj][kl]AW[hi][jh][kh][kk][li][lj][lk]C[Figure 18];B[jj]LB[jj:13];W[lg]LB[lg:14];B[hh]LB[hh:15];LB[hh:15][jj:13][lg:14];AE[ih][ii][ij][jh][jj][jl][kh][ki][kj][kk][kl][lg][li][lj][lk]AB[gi][gj][hi][hk][hl][il]AW[fi][fj][gh][gk][hh][ji][jk]C[Figure 19];B[ij]LB[ij:9];W[ii]LB[ii:10];W[hj]LB[ii:10][ij:9];C[(Left, centre) Black 9 here helps White build an outside wall. (Right) It should be better for Black to capture with 9, considering White’s defects.];AE[fi][fj][gh][gk][hj][hk][hl][ik][il][ji]AB[ih][ii][jh][jj][jk][ki][kk]AW[hi][ig][ij][jg][kh][kj][lh][lj]C[Figure 20];B[ji]LB[ji:11];W[hg]LB[hg:12];LB[hg:12][ji:11];C[Figure 21];B[kg]LB[kg:1];W[lf]LB[lf:2];B[kf]LB[kf:3];W[ke]LB[ke:4];B[jf]LB[jf:5];W[lg]LB[lg:6];B[je]LB[je:7];W[jd]LB[jd:8];LB[he:B][if:A][jd:8][je:7][jf:5][ke:4][kf:3][kg:1][lf:2][lg:6];C[White can connect at 12 in the position shown earlier in this section. What if Black cuts at 1 in the right-hand diagram, to spoil White’s influence? After 2 and 4 White can connect at 6 and fight hard. There is also White 6 at 7, Black A, White B to consider. In that variation White is able to build solid thickness by sacrificing stones, but will lose the initiative.];AE[hg][hh][hi][ig][ii][ij][jd][je][jf][jg][jh][ji][ke][kf][kg][ki][kj][lf][lg][lh][lj]AB[jl]AW[ih][ik][jj][kk]C[Figure 22];B[ij]LB[ij:1];W[hj]LB[hj:2];B[ii]LB[ii:3];W[hi]LB[hi:4];B[ji]LB[ji:5];W[kj]LB[kj:6];LB[hi:4][hj:2][ii:3][ij:1][ji:5][kj:6];AE[ih][ii][ik][ji][jj][jk][jl][kh][kj][kk]AB[hj][hk]AW[gg][gj][hh][ij]C[Figure 23];AB[ii]LB[ii:1];AW[ji]LB[ji:2];AB[ih]LB[ih:3];AW[jg]LB[jg:4];AB[jj]LB[jj:5];AW[ig]LB[ig:6];AE[ij]AB[ik]LB[ik:7];AW[ij]LB[ig:6][ih:3][ii:1][ik:7][jg:4][ji:2][jj:5];AE[gg][gj][hi][hj][ig][ih][jg]AB[il][ji][jl][kk]AW[hk][ii][jh][kh][kj]C[Figure 24];W[lj]LB[lj:8];C[(Left) Case D: Black’s cut at 1 runs into a net already seen. (Centre) White at E leads to a further pair of squeezes. First we look at Black 5 here. (Right) White gets at least an adequate result with 8. In fact capturing one white stone hasn’t achieved so much for Black.];AE[ik][il][jh][jj][jl][kh][kj][kk][lj]AB[hj][hk][ih][ii]AW[gg][gj][hi][jg][ji]C[Figure 25];B[ig]LB[ig:5];W[if]LB[if:6];B[jj]LB[jj:7];W[jh]LB[jh:8];B[ik]LB[ik:9];W[hg]LB[hg:10];W[ij]LB[hg:10][if:6][ig:5][ik:9][jh:8][jj:7];AE[gg][gj][hg][hh][hi][hj][hk][if][ij][jg]AB[jk][jl][kh][ki][kj][kl][lk]AW[ih][ik][jj][kg][lh][li][lj]C[Figure 26];B[kk]LB[kk:11];W[lg]LB[lg:12];LB[if:B][jg:A][kk:11][lg:12];AE[ih][ik][jh][jj][jk][jl][kg][kh][ki][kj][kk][kl][lg][lh][li][lj][lk]AB[hj][hk]AW[gg][gj][hi][ij]C[13: connects];AB[gi]LB[gi:1];AW[fi]LB[fi:2];AB[gh]LB[gh:3];AW[fh]LB[fh:4];AB[hh]LB[hh:5];AW[hg]LB[hg:6];AB[ih]LB[ih:7];AW[jg]LB[jg:8];AB[ig]LB[ig:9];AW[if]LB[if:10];AE[hi]AB[ii]LB[ii:11];AW[jh]LB[jh:12];AB[hi]LB[hi:13];AW[ff]LB[ff:14];AW[hi]LB[ff:14][fh:4][fi:2][gh:3][gi:1][hg:6][hh:5][if:10][ig:9][ih:7][ii:11][jg:8][jh:12];C[(Left) Black 5 here is required, leading (centre) to another position in which the cut at A is covered by a ladder or squeeze with B. (Right) White at F, leading to a further squeeze, but with serious cutting points for White.];C[The 20 variations given do not perhaps exhaust the position. Can one give a summary? The box that follows gives the story as seen on a purely shape basis, to compare with all this tactical analysis.\n\nIn Brief\n\nThe shapes B and C have the most to recommend them. They have the potential to become the table shapes shown here.];AE[ff][fh][fi][gh][gi][hg][hh][if][ih][jg][jh][ji]AW[ig][ii]C[Figure 28];AE[gg][gj][hi][hj][hk][ig][ii][ij]AB[jk][jl]AW[ih][ik][ji][jj][kk][li][lk]C[Figure 29])"
+		},
+		{
+			"id": "445d0b50-a110-52f1-9f75-adc64db9957a",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 3.2 One-point jump: an extended study",
+			"file": "/api/lessonbuilder/lesson-26/sgf/445d0b50-a110-52f1-9f75-adc64db9957a",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AW[ih][ik][kk]TR[ih]C[Questions of breadth of choice come up, just as much as depth of reading. The complexity of go isn’t all of one piece. If you find it irritating to be told ‘good shape is intuitive’, you may find the detailed analysis helpful.\n\nHere is fairly full discussion in this section of a position arising from the wedge weakness in the one-point jump. Ladders, nets, squeezes and sacrifices, choice of connection, anti-squeeze tactics and questions of direction are all on display.\n\nBlack to play. Find the next move.];B[jk]TE[1]LB[jk:1]TR[ih]C[This is our text. White has the stone marked here in support, and Black tries the wedge. There is quite a range of replies to be tried for White 4. Even with the restriction we shall make to White playing atari from above, there are half-a-dozen to consider.];W[jj]LB[jj:2]TR[ih];B[jl]LB[jl:3]TR[ih])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-3",
+				"shape",
+				"connection",
+				"cut",
+				"jump",
+				"influence"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/connection"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/high_table1"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/wedge"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/one_space_jump"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/cap"
+				},
+				{
+					"type": "concept",
+					"id": "terms/atari"
+				},
+				{
+					"type": "concept",
+					"id": "terms/influence"
+				},
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "3.2 One-point jump: an extended study",
+		"rank": "5k",
+		"lessonNumber": 26,
+		"content": "Questions of breadth of choice come up, just as much as depth of reading. The complexity of go isn’t all of one piece. If you find it irritating to be told ‘good shape is intuitive’, you may find the detailed analysis helpful. Here is fairly full discussion in this section of a position arising from the wedge weakness in the one-point jump. Ladders, nets, squeezes and sacrifices, choice of connection, anti-squeeze ta. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-26",
+			"lessonNumber": 26,
+			"lessonTitle": "3.2 One-point jump: an extended study",
+			"introSgf": "/api/lessonbuilder/lesson-26/sgf/51c88244-33cd-51f1-b9e8-633f09ea7f18",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-26/sgf/445d0b50-a110-52f1-9f75-adc64db9957a"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-26"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-3",
+		"shape",
+		"connection",
+		"cut",
+		"jump",
+		"influence"
+	],
+	"conceptReferences": [
+		{
+			"type": "concept",
+			"id": "terms/connection"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/high_table1"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/wedge"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/one_space_jump"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/cap"
+		},
+		{
+			"type": "concept",
+			"id": "terms/atari"
+		},
+		{
+			"type": "concept",
+			"id": "terms/influence"
+		},
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 3,
+		"chapterTitle": "Close Range Play 1",
+		"section": "3.2",
+		"sectionTitle": "3.2 One-point jump: an extended study",
+		"anchor": "c3s2",
+		"figures": [
+			"c3s2-f1",
+			"c3s2-f2",
+			"c3s2-f3",
+			"c3s2-f4",
+			"c3s2-f5",
+			"c3s2-f6",
+			"c3s2-f7",
+			"c3s2-f8",
+			"c3s2-f9",
+			"c3s2-f10",
+			"c3s2-f11",
+			"c3s2-f12",
+			"c3s2-f13",
+			"c3s2-f14",
+			"c3s2-f15",
+			"c3s2-f16",
+			"c3s2-f17",
+			"c3s2-f18",
+			"c3s2-f19",
+			"c3s2-f20",
+			"c3s2-f21",
+			"c3s2-f22",
+			"c3s2-f23",
+			"c3s2-f24",
+			"c3s2-f25",
+			"c3s2-f26",
+			"c3s2-f27",
+			"c3s2-f28",
+			"c3s2-f29"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "Questions of breadth of choice come up, just as much as depth of reading. The complexity of go isn’t all of one piece. If you find it irritating to be told ‘good shape is intuitive’, you may find the detailed analysis helpful.\n\nHere is fairly full discussion in this section of a position arising from the wedge weakness in the one-point jump. Ladders, nets, squeezes and sacrifices, choice of connection, anti-squeeze tactics and questions of direction are all on display.",
+			"groups": [
+				{
+					"heading": "",
+					"text": "This is our text. White has the stone marked here in support, and Black tries the wedge. There is quite a range of replies to be tried for White 4. Even with the restriction we shall make to White playing atari from above, there are half-a-dozen to consider.",
+					"figures": [
+						{
+							"id": "c3s2-f1",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AW[ih][ik][kk]TR[ih];B[jk]LB[jk:1]TR[ih];W[jj]LB[jj:2]TR[ih];B[jl]LB[jl:3]TR[ih];LB[jj:2][jk:1][jl:3]TR[ih])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "",
+					"figures": [
+						{
+							"id": "c3s2-f2",
+							"caption": "A",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jk][jl]AW[ih][ik][jj][ki][kk]TR[ki]C[A])"
+						},
+						{
+							"id": "c3s2-f3",
+							"caption": "B",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jk][jl]AW[ih][ik][jj][kj][kk]TR[kj]C[B])"
+						},
+						{
+							"id": "c3s2-f4",
+							"caption": "C",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jk][jl]AW[ih][ik][jj][kk][li]TR[li]C[C])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "White can imagine playing any one of A to F, when it comes to covering the two cutting points.",
+					"figures": [
+						{
+							"id": "c3s2-f5",
+							"caption": "D",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jk][jl]AW[ih][ik][jj][kh][kk]TR[kh]C[D])"
+						},
+						{
+							"id": "c3s2-f6",
+							"caption": "E",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jk][jl]AW[ih][ik][ji][jj][kk]TR[ji]C[E])"
+						},
+						{
+							"id": "c3s2-f7",
+							"caption": "F",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jk][jl]AW[ih][ik][jj][kk][lj]TR[lj]C[F])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) This cut fails against A. (Centre) However this peep is useful for Black. (Right) If Black pushes to the right, A is not well placed.",
+					"figures": [
+						{
+							"id": "c3s2-f8",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jk][jl]AW[ih][ik][jj][ki][kk];B[ij]LB[ij:1];W[hj]LB[hj:2];LB[hj:2][ij:1])"
+						},
+						{
+							"id": "c3s2-f9",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jk][jl]AW[ih][ik][jj][ki][kk];B[lj]LB[lj:1];W[kj]LB[kj:2];LB[kj:2][lj:1])"
+						},
+						{
+							"id": "c3s2-f10",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jk][jl]AW[ih][ik][jj][ki][kk];B[kl]LB[kl:1];W[ll]LB[ll:2];B[lk]LB[lk:3];LB[kl:1][lk:3][ll:2])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) B is better placed to resist Black’s push 1. (Centre) It also covers the cut at 1 here, with a net. (Right) C is an interesting study after 1 and 3.",
+					"figures": [
+						{
+							"id": "c3s2-f11",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jk][jl]AW[ih][ik][jj][kj][kk];B[kl]LB[kl:1];W[ll]LB[ll:2];LB[kl:1][ll:2])"
+						},
+						{
+							"id": "c3s2-f12",
+							"caption": "",
+							"moves": 6,
+							"steps": 7,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jk][jl]AW[ih][ik][jj][kj][kk];B[ij]LB[ij:1];W[hj]LB[hj:2];B[ii]LB[ii:3];W[hi]LB[hi:4];B[ji]LB[ji:5];W[kh]LB[kh:6];LB[hi:4][hj:2][ii:3][ij:1][ji:5][kh:6])"
+						},
+						{
+							"id": "c3s2-f13",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jk][jl]AW[ih][ik][jj][kk][li];B[kl]LB[kl:1];W[lk]LB[lk:2];B[ij]LB[ij:3];LB[ij:3][kl:1][lk:2])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) Avoiding a ladder, White can make a strong shape, aiming to sacrifice (centre). (Right) White can also plan to squeeze Black, for influence.",
+					"figures": [
+						{
+							"id": "c3s2-f14",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[gj][hk][hl][il]AW[gh][gk][hj][ik][ji][jk];W[hi]LB[hi:4])"
+						},
+						{
+							"id": "c3s2-f15",
+							"caption": "",
+							"moves": 0,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gj][hk][hl][il]AW[gh][gk][hi][hj][ik][ji][jk];AB[fk]LB[fk:5];AW[fj]LB[fj:6];AE[gk]AB[gl]LB[gl:7];AW[fi]LB[fi:8];AW[gk]LB[fi:8][fj:6][fk:5][gl:7])"
+						},
+						{
+							"id": "c3s2-f16",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[gj][hk][hl][il]AW[gh][gk][hj][ik][ji][jk];W[fj]LB[fj:4];B[gi]LB[gi:5];W[fi]LB[fi:6];B[hi]LB[hi:7];W[hh]LB[hh:8];LB[fi:6][fj:4][gi:5][hh:8][hi:7])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left, centre) Black 9 here helps White build an outside wall. (Right) It should be better for Black to capture with 9, considering White’s defects.",
+					"figures": [
+						{
+							"id": "c3s2-f17",
+							"caption": "",
+							"moves": 5,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gi][gj][hi][hk][hl][il]AW[fi][fj][gh][gk][hh][hj][ik][ji][jk];B[ii]LB[ii:9];W[ih]LB[ih:10];B[ij]LB[ij:11];W[jj]LB[jj:12];W[hj]LB[ih:10][ii:9][ij:11][jj:12])"
+						},
+						{
+							"id": "c3s2-f18",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ii][ij][ji][jk][jl][ki][kj][kl]AW[hi][hj][ih][ik][jh][kh][kk][li][lj][lk];B[jj]LB[jj:13];W[lg]LB[lg:14];B[hh]LB[hh:15];LB[hh:15][jj:13][lg:14])"
+						},
+						{
+							"id": "c3s2-f19",
+							"caption": "",
+							"moves": 3,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gi][gj][hi][hk][hl][il]AW[fi][fj][gh][gk][hh][hj][ik][ji][jk];B[ij]LB[ij:9];W[ii]LB[ii:10];W[hj]LB[ii:10][ij:9])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "White can connect at 12 in the position shown earlier in this section. What if Black cuts at 1 in the right-hand diagram, to spoil White’s influence? After 2 and 4 White can connect at 6 and fight hard. There is also White 6 at 7, Black A, White B to consider. In that variation White is able to build solid thickness by sacrificing stones, but will lose the initiative.",
+					"figures": [
+						{
+							"id": "c3s2-f20",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ih][ii][jh][jj][jk][ki][kk]AW[hh][hi][ig][ij][jg][kh][kj][lh][lj];B[ji]LB[ji:11];W[hg]LB[hg:12];LB[hg:12][ji:11])"
+						},
+						{
+							"id": "c3s2-f21",
+							"caption": "",
+							"moves": 8,
+							"steps": 9,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ih][ii][jh][ji][jj][jk][ki][kk]AW[hg][hh][hi][ig][ij][jg][kh][kj][lh][lj];B[kg]LB[kg:1];W[lf]LB[lf:2];B[kf]LB[kf:3];W[ke]LB[ke:4];B[jf]LB[jf:5];W[lg]LB[lg:6];B[je]LB[je:7];W[jd]LB[jd:8];LB[he:B][if:A][jd:8][je:7][jf:5][ke:4][kf:3][kg:1][lf:2][lg:6])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) Case D: Black’s cut at 1 runs into a net already seen. (Centre) White at E leads to a further pair of squeezes. First we look at Black 5 here. (Right) White gets at least an adequate result with 8. In fact capturing one white stone hasn’t achieved so much for Black.",
+					"figures": [
+						{
+							"id": "c3s2-f22",
+							"caption": "",
+							"moves": 6,
+							"steps": 7,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jk][jl]AW[ih][ik][jj][kh][kk];B[ij]LB[ij:1];W[hj]LB[hj:2];B[ii]LB[ii:3];W[hi]LB[hi:4];B[ji]LB[ji:5];W[kj]LB[kj:6];LB[hi:4][hj:2][ii:3][ij:1][ji:5][kj:6])"
+						},
+						{
+							"id": "c3s2-f23",
+							"caption": "",
+							"moves": 0,
+							"steps": 8,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[hj][hk]AW[gg][gj][hh][hi][ij];AB[ii]LB[ii:1];AW[ji]LB[ji:2];AB[ih]LB[ih:3];AW[jg]LB[jg:4];AB[jj]LB[jj:5];AW[ig]LB[ig:6];AE[ij]AB[ik]LB[ik:7];AW[ij]LB[ig:6][ih:3][ii:1][ik:7][jg:4][ji:2][jj:5])"
+						},
+						{
+							"id": "c3s2-f24",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ik][il][ji][jj][jl][kk]AW[hh][hk][ii][ij][jh][kh][kj];W[lj]LB[lj:8])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) Black 5 here is required, leading (centre) to another position in which the cut at A is covered by a ladder or squeeze with B. (Right) White at F, leading to a further squeeze, but with serious cutting points for White.\n\nThe 20 variations given do not perhaps exhaust the position. Can one give a summary? The box that follows gives the story as seen on a purely shape basis, to compare with all this tactical analysis.",
+					"figures": [
+						{
+							"id": "c3s2-f25",
+							"caption": "",
+							"moves": 7,
+							"steps": 7,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[hj][hk][ih][ii]AW[gg][gj][hh][hi][ij][jg][ji];B[ig]LB[ig:5];W[if]LB[if:6];B[jj]LB[jj:7];W[jh]LB[jh:8];B[ik]LB[ik:9];W[hg]LB[hg:10];W[ij]LB[hg:10][if:6][ig:5][ik:9][jh:8][jj:7])"
+						},
+						{
+							"id": "c3s2-f26",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jk][jl][kh][ki][kj][kl][lk]AW[ih][ik][jh][ji][jj][kg][lh][li][lj];B[kk]LB[kk:11];W[lg]LB[lg:12];LB[if:B][jg:A][kk:11][lg:12])"
+						},
+						{
+							"id": "c3s2-f27",
+							"caption": "13: connects",
+							"moves": 0,
+							"steps": 15,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[hj][hk]AW[gg][gj][hi][ij][ji]C[13: connects];AB[gi]LB[gi:1];AW[fi]LB[fi:2];AB[gh]LB[gh:3];AW[fh]LB[fh:4];AB[hh]LB[hh:5];AW[hg]LB[hg:6];AB[ih]LB[ih:7];AW[jg]LB[jg:8];AB[ig]LB[ig:9];AW[if]LB[if:10];AE[hi]AB[ii]LB[ii:11];AW[jh]LB[jh:12];AB[hi]LB[hi:13];AW[ff]LB[ff:14];AW[hi]LB[ff:14][fh:4][fi:2][gh:3][gi:1][hg:6][hh:5][if:10][ig:9][ih:7][ii:11][jg:8][jh:12])"
+						}
+					]
+				},
+				{
+					"heading": "In Brief",
+					"text": "The shapes B and C have the most to recommend them. They have the potential to become the table shapes shown here.",
+					"figures": [
+						{
+							"id": "c3s2-f28",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[hj][hk]AW[gg][gj][hi][ig][ii][ij]TR[ig][ii])"
+						},
+						{
+							"id": "c3s2-f29",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jk][jl]AW[ih][ik][ji][jj][kk][li][lk]TR[ji][li][lk])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": []
+}

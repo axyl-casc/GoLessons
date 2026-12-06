@@ -1,0 +1,351 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-92",
+	"title": "Problem Set 3: Advanced Shape Problems",
+	"rank": "1k",
+	"level": null,
+	"description": "Practise the problems in Problem Set 3: Advanced Shape Problems. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 92,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "d7cc2d39-c00a-52c4-80e1-ecb08f00c497",
+			"type": "lesson",
+			"title": "Guided lesson: Problem Set 3",
+			"file": "/api/lessonbuilder/lesson-92/sgf/d7cc2d39-c00a-52c4-80e1-ecb08f00c497",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[od][pd][pf]AW[mc][qc][qd][qe]C[Problem Set 3: Advanced Shape Problems. Each problem is a puzzle. Read the position, choose the move you believe is best, and the lesson will explain why the book's answer works.];C[The first problem is shown above. The problems use the book's own answer diagrams; wrong choices are marked as bad moves.])"
+		},
+		{
+			"id": "0b5f9b22-3845-500b-910b-eab629647e71",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 1",
+			"file": "/api/lessonbuilder/lesson-92/sgf/0b5f9b22-3845-500b-910b-eab629647e71",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[od][pd][pf]AW[mc][qc][qd][qe]C[Black to play.](;B[ld]TE[1]LB[ld:1]C[The shoulderhit Black 1 settles the shape on the top side first. Both diagrams show Black in a position to block off the right side.];W[md]LB[md:2];B[me]LB[me:3];W[le]LB[le:4];B[lf]LB[lf:5];W[ke]LB[ke:6];B[mf]LB[mf:7];W[kd]LB[kd:8];B[qf]LB[qf:9]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-3",
+				"advanced",
+				"shape",
+				"problems"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		},
+		{
+			"id": "c62ed96b-3991-5f88-ad91-8fb898b56223",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 2",
+			"file": "/api/lessonbuilder/lesson-92/sgf/c62ed96b-3991-5f88-ad91-8fb898b56223",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ld][nd][pe][qd]AW[mc][nc][oc][pf][qf]C[Black to play.](;B[ne]TE[1]LB[ne:1]C[The plain extension (left) is a good play. After it Black can attack on the right side. (Right) Black 1 here is heavy, and still leaves the cut at A behind.];W[kc]LB[kc:2];B[pj]LB[pj:3];W[oi]LB[oi:4]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-3",
+				"advanced",
+				"shape",
+				"problems"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		},
+		{
+			"id": "120c7739-83fd-5333-8194-5d219116b0db",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 3",
+			"file": "/api/lessonbuilder/lesson-92/sgf/120c7739-83fd-5333-8194-5d219116b0db",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[oq][pn][po][qq]AW[jq][pm][qk][qm][qo][qp]C[Black to play.](;B[pp]TE[1]LB[pp:1]C[In this case Black should play tightly at the bulge point (left). After 5 White cannot hold the corner and defend the side. (Right) Playing in the corner is loose; Black needs 3 also.];W[rq]LB[rq:2];B[rr]LB[rr:3];W[qr]LB[qr:4];B[pq]LB[pq:5]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-3",
+				"advanced",
+				"shape",
+				"problems"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		},
+		{
+			"id": "25dd4115-438b-5216-ad03-efbaac6f6109",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 4",
+			"file": "/api/lessonbuilder/lesson-92/sgf/25dd4115-438b-5216-ad03-efbaac6f6109",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gf][hf][if][je][ke][le][ne]AW[ed][ge][he][ie][jd][kc][kf][nc]C[Black to play.](;B[lc]TE[1]LB[lc:1]C[This is an example of weak shape for White. Black cross-cuts with 1 and 3, and is able to break in.];W[lb]LB[lb:2];B[kb]LB[kb:3];W[ld]LB[ld:4]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-3",
+				"advanced",
+				"shape",
+				"problems"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		},
+		{
+			"id": "235af51d-15a1-5378-ae9e-50d499d6661f",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 5",
+			"file": "/api/lessonbuilder/lesson-92/sgf/235af51d-15a1-5378-ae9e-50d499d6661f",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[kn][ko][lp][lq][lr]AW[jp][kp][kq][kr][lo][mo][pp]C[Black to play.](;B[nq]TE[1]LB[nq:1]C[The jump at the centre of three stones (left) is correct, leading to a ko. Black 11 is a local threat. (Right) Black plays into bad shape and trouble.];W[np]LB[np:2];B[oq]LB[oq:3];W[pq]LB[pq:4];B[pr]LB[pr:5];W[qr]LB[qr:6];B[nr]LB[nr:7];W[ps]LB[ps:8];B[os]LB[os:9];W[or]LB[or:10];B[op]LB[op:11]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-3",
+				"advanced",
+				"shape",
+				"problems"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		},
+		{
+			"id": "905c863a-5ea1-54c9-bc9f-78f52fb4afe8",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 6",
+			"file": "/api/lessonbuilder/lesson-92/sgf/905c863a-5ea1-54c9-bc9f-78f52fb4afe8",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[no][np][pj][po][pp][pq][qn]AW[jq][mp][nq][oq][pn][qm]C[Black to play.](;B[mq]TE[1]LB[mq:1]C[Black should cut at 1, widening the field of action. In either variation Black 5 becomes a good play. Black 1 functions as a useful probe.];W[lq]LB[lq:2];B[mr]LB[mr:3];W[lr]LB[lr:4];B[pm]LB[pm:5];W[on]LB[on:6];B[lp]LB[lp:7]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-3",
+				"advanced",
+				"shape",
+				"problems"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		},
+		{
+			"id": "648fcdb2-6d1d-5dd8-8ad3-adcca75fcfee",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 7",
+			"file": "/api/lessonbuilder/lesson-92/sgf/648fcdb2-6d1d-5dd8-8ad3-adcca75fcfee",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[kf][lc][nc][nd]AW[jd][kc][ld][oc][pd][pf]C[Black to play.](;B[le]TE[1]LB[le:1]C[The clamp Black 1 makes good shape. White’s attempts to cut Black thereafter are unfruitful: in either case up to Black 9 White is getting nowhere.];W[me]LB[me:2];B[md]LB[md:3];W[kd]LB[kd:4];B[nf]LB[nf:5];W[mf]LB[mf:6];B[mg]LB[mg:7];W[lf]LB[lf:8];B[lg]LB[lg:9]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-3",
+				"advanced",
+				"shape",
+				"problems"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		},
+		{
+			"id": "7cc9b1ca-9d95-5b75-b884-c4df1fb57827",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 8",
+			"file": "/api/lessonbuilder/lesson-92/sgf/7cc9b1ca-9d95-5b75-b884-c4df1fb57827",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[mc][od][pc][qc]AW[kc][ke][pf][qd][rb][rc]C[Black to play.](;B[mf]TE[1]LB[mf:1]C[The two-point jump at 1 is good in this case. The diagrams show two ways in which White’s attacks can be held off.];W[me]LB[me:2];B[of]LB[of:3]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-3",
+				"advanced",
+				"shape",
+				"problems"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		},
+		{
+			"id": "1bcf5fe6-66e1-5c94-a831-ae7fc1fe66ea",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 9",
+			"file": "/api/lessonbuilder/lesson-92/sgf/1bcf5fe6-66e1-5c94-a831-ae7fc1fe66ea",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[kc][qe]AW[od][qc][qi]C[Black to play.](;B[og]TE[1]LB[og:1]C[The diagonal jump 1 sets up miai at A and 3 of the left-hand diagram.];W[oi]LB[oi:2];B[oe]LB[oe:3]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-3",
+				"advanced",
+				"shape",
+				"problems"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		},
+		{
+			"id": "b1faa571-4027-5758-8efb-f3d99f67abf7",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 10",
+			"file": "/api/lessonbuilder/lesson-92/sgf/b1faa571-4027-5758-8efb-f3d99f67abf7",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ae][bb][bd][cc][cg][dc][dd][df][dg][ec][ee][fc][ff]AW[be][bf][bg][bh][cd][ce][cf][de][di][ed][fd][gc][gd]C[Black to play.](;B[hg]TE[1]LB[hg:1]C[The knight’s move 1 sets up miai on the left and top sides.];W[jd]LB[jd:2];B[ck]LB[ck:3]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-3",
+				"advanced",
+				"shape",
+				"problems"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		},
+		{
+			"id": "6f0a0621-724b-5e91-baa5-8b7606a16923",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 11",
+			"file": "/api/lessonbuilder/lesson-92/sgf/6f0a0621-724b-5e91-baa5-8b7606a16923",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[lc][pc][qd]AW[nc][pd][qe]C[Black to play.](;B[qc]TE[1]LB[qc:1]C[Black should make the solid staircase connection 1. Then Black can cut and fight White in good shape. (Right) White has this alternative way to play. Both these results are reasonable; what Black should not allow White is the chance to cut or play forcing moves.];W[pe]LB[pe:2];B[oc]LB[oc:3];W[nd]LB[nd:4];B[od]LB[od:5];W[oe]LB[oe:6];B[ne]LB[ne:7];W[ld]LB[ld:8];B[nb]LB[nb:9]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-3",
+				"advanced",
+				"shape",
+				"problems"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		},
+		{
+			"id": "577e2759-ccc5-5c58-ad26-a20e4b57a0f8",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 12",
+			"file": "/api/lessonbuilder/lesson-92/sgf/577e2759-ccc5-5c58-ad26-a20e4b57a0f8",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[pg]AW[kc][ke][qd][qf]C[Black to play.](;B[pd]TE[1]LB[pd:1]C[The contact play Black 1 works well for sabaki. In these two variations Black becomes strong.];W[pe]LB[pe:2];B[qc]LB[qc:3];W[pc]LB[pc:4];B[od]LB[od:5];W[qb]LB[qb:6];B[ld]LB[ld:7];W[kd]LB[kd:8];B[rc]LB[rc:9];W[oc]LB[oc:10];B[oe]LB[oe:11];W[qg]LB[qg:12];B[nc]LB[nc:13];W[rb]LB[rb:14];B[ph]LB[ph:15];W[ri]LB[ri:16];B[nb]LB[nb:17];W[pb]LB[pb:18];B[kg]LB[kg:19]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-3",
+				"advanced",
+				"shape",
+				"problems"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "Problem Set 3: Advanced Shape Problems",
+		"rank": "1k",
+		"lessonNumber": 92,
+		"content": "Practise the problems in Problem Set 3: Advanced Shape Problems. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-92",
+			"lessonNumber": 92,
+			"lessonTitle": "Problem Set 3: Advanced Shape Problems",
+			"introSgf": "/api/lessonbuilder/lesson-92/sgf/d7cc2d39-c00a-52c4-80e1-ecb08f00c497",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-92/sgf/0b5f9b22-3845-500b-910b-eab629647e71",
+				"/api/lessonbuilder/lesson-92/sgf/c62ed96b-3991-5f88-ad91-8fb898b56223",
+				"/api/lessonbuilder/lesson-92/sgf/120c7739-83fd-5333-8194-5d219116b0db",
+				"/api/lessonbuilder/lesson-92/sgf/25dd4115-438b-5216-ad03-efbaac6f6109",
+				"/api/lessonbuilder/lesson-92/sgf/235af51d-15a1-5378-ae9e-50d499d6661f",
+				"/api/lessonbuilder/lesson-92/sgf/905c863a-5ea1-54c9-bc9f-78f52fb4afe8",
+				"/api/lessonbuilder/lesson-92/sgf/648fcdb2-6d1d-5dd8-8ad3-adcca75fcfee",
+				"/api/lessonbuilder/lesson-92/sgf/7cc9b1ca-9d95-5b75-b884-c4df1fb57827",
+				"/api/lessonbuilder/lesson-92/sgf/1bcf5fe6-66e1-5c94-a831-ae7fc1fe66ea",
+				"/api/lessonbuilder/lesson-92/sgf/b1faa571-4027-5758-8efb-f3d99f67abf7",
+				"/api/lessonbuilder/lesson-92/sgf/6f0a0621-724b-5e91-baa5-8b7606a16923",
+				"/api/lessonbuilder/lesson-92/sgf/577e2759-ccc5-5c58-ad26-a20e4b57a0f8"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-92"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"problem-set-3",
+		"advanced",
+		"shape",
+		"problems"
+	],
+	"conceptReferences": [
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"problemSet": 3,
+		"title": "Advanced Shape Problems",
+		"problems": [
+			1,
+			2,
+			3,
+			4,
+			5,
+			6,
+			7,
+			8,
+			9,
+			10,
+			11,
+			12
+		]
+	},
+	"crossReferences": []
+}

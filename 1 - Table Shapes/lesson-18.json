@@ -1,0 +1,201 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-18",
+	"title": "1.5 Beyond table shapes",
+	"rank": "5k",
+	"level": null,
+	"description": "Here Black can jump out, rather than complete the table shape at A, regarding the exchange of the two marked stones as pure gain. (Right) This sequence (White 9 connects), emphasising the capture of stones, is dreadful for White. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 18,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "b2ad1058-970c-54bb-88c4-8670187dfc34",
+			"type": "lesson",
+			"title": "Guided lesson: 1.5 Beyond table shapes",
+			"file": "/api/lessonbuilder/lesson-18/sgf/b2ad1058-970c-54bb-88c4-8670187dfc34",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jo][jq][lp]AW[gq][lq][mq][op]TR[lp][mq]C[Shape Up! Chapter 1: Table Shapes\n\n1.5 Beyond table shapes];TR[lp][mq]C[Figure 1];B[ln]LB[ln:1][lo:A]TR[lp][mq];C[9: connects];AW[kp]LB[kp:1];AB[kq]LB[kq:2];AW[lo]LB[lo:3];AB[ko]LB[ko:4];AE[lp]AW[mp]LB[mp:5];AB[km]LB[km:6];AW[jp]LB[jp:7];AB[ip]LB[ip:8];AW[lp]LB[lp:9];AB[io]LB[io:10];AW[iq]LB[iq:11];AB[hq]LB[hq:12];AW[ir]LB[ir:13];AB[hr]LB[hr:14];AW[kr]LB[kr:15];AB[gp]LB[gp:16];AB[lp]LB[gp:16][hq:12][hr:14][io:10][ip:8][iq:11][ir:13][jp:7][km:6][ko:4][kp:1][kq:2][kr:15][lo:3][mp:5];C[Here Black can jump out, rather than complete the table shape at A, regarding the exchange of the two marked stones as pure gain. (Right) This sequence (White 9 connects), emphasising the capture of stones, is dreadful for White.];AE[gp][gq][hq][hr][io][ip][iq][ir][jo][jp][jq][km][ko][kp][kq][kr][ln][lo][lp][lq][mp][mq][op]AB[cc][cd][eb]AW[dd][de]C[Figure 3];W[fc]LB[fc:1];B[ec]LB[ec:2];W[ge]LB[ge:3];LB[ec:2][fc:1][fe:A][ge:3];TR[dd][de][fc]C[Figure 4];B[fe]LB[fe:4]TR[dd][de][fc];W[ff]LB[ff:5]TR[dd][de][fc];B[ee]LB[ee:6]TR[dd][de][fc];W[ef]LB[ef:7]TR[dd][de][fc];B[ed]LB[ed:8]TR[dd][de][fc];W[gf]LB[gf:9]TR[dd][de][fc];B[df]LB[df:10]TR[dd][de][fc];W[dg]LB[dg:11]TR[dd][de][fc];B[cf]LB[cf:12]TR[dd][de][fc];W[cg]LB[cg:13]TR[dd][de][fc];LB[cf:12][cg:13][df:10][dg:11][ed:8][ee:6][ef:7][fe:4][ff:5][gf:9]TR[dd][de][fc];C[(Left) With 1, inducing 2, and then 3 rather than A, White makes a lighter shape. (Right) Black continues to attack at the key point, but White is ready to sacrifice all the ○ stones, for outer strength.];AE[cc][cd][cf][cg][dd][de][df][dg][eb][ec][ed][ee][ef][fc][fe][ff][ge][gf]AB[kc][od][oi][pi][qd][qh][qi]AW[nh][pg][ph]C[Figure 5];W[mf]LB[mf:1][nf:A];C[Figure 6];B[oh]LB[oh:1];W[og]LB[og:2];B[ng]LB[ng:3];W[mg]LB[mg:4];B[nf]LB[nf:5];W[ne]LB[ne:6];B[of]LB[of:7];W[oe]LB[oe:8];B[pf]LB[pf:9];W[pe]LB[pe:10];B[qf]LB[qf:11];W[qe]LB[qe:12];LB[mg:4][ne:6][nf:5][ng:3][oe:8][of:7][og:2][oh:1][pe:10][pf:9][qe:12][qf:11];C[In this case White 1 moves out more quickly into the centre than A. (Right) Black cannot gain by an immediate cut. There is a small gain in captures, but a large loss to come at the top.];C[The common theme here is light play, sacrificing when it is appropriate, rather than the solid virtues of the table shape.])"
+		},
+		{
+			"id": "c1c1d7ec-266b-530f-b215-851eb78649bd",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 1.5 Beyond table shapes",
+			"file": "/api/lessonbuilder/lesson-18/sgf/c1c1d7ec-266b-530f-b215-851eb78649bd",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jo][jq][lp]AW[gq][lq][mq][op]TR[lp][mq]C[Here Black can jump out, rather than complete the table shape at A, regarding the exchange of the two marked stones as pure gain. (Right) This sequence (White 9 connects), emphasising the capture of stones, is dreadful for White.\n\nBlack to play. Find the next move.];B[ln]TE[1]LB[ln:1][lo:A]TR[lp][mq]C[Here Black can jump out, rather than complete the table shape at A, regarding the exchange of the two marked stones as pure gain. (Right) This sequence (White 9 connects), emphasising the capture of stones, is dreadful for White.])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-1",
+				"shape",
+				"cut",
+				"jump"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/high_table1"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/cap"
+				},
+				{
+					"type": "concept",
+					"id": "terms/connection"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/flexible"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "1.5 Beyond table shapes",
+		"rank": "5k",
+		"lessonNumber": 18,
+		"content": "Here Black can jump out, rather than complete the table shape at A, regarding the exchange of the two marked stones as pure gain. (Right) This sequence (White 9 connects), emphasising the capture of stones, is dreadful for White. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-18",
+			"lessonNumber": 18,
+			"lessonTitle": "1.5 Beyond table shapes",
+			"introSgf": "/api/lessonbuilder/lesson-18/sgf/b2ad1058-970c-54bb-88c4-8670187dfc34",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-18/sgf/c1c1d7ec-266b-530f-b215-851eb78649bd"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-18"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-1",
+		"shape",
+		"cut",
+		"jump"
+	],
+	"conceptReferences": [
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/high_table1"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/cap"
+		},
+		{
+			"type": "concept",
+			"id": "terms/connection"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/flexible"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 1,
+		"chapterTitle": "Table Shapes",
+		"section": "1.5",
+		"sectionTitle": "1.5 Beyond table shapes",
+		"anchor": "c1s5",
+		"figures": [
+			"c1s5-f1",
+			"c1s5-f2",
+			"c1s5-f3",
+			"c1s5-f4",
+			"c1s5-f5",
+			"c1s5-f6"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "Here Black can jump out, rather than complete the table shape at A, regarding the exchange of the two marked stones as pure gain. (Right) This sequence (White 9 connects), emphasising the capture of stones, is dreadful for White.",
+					"figures": [
+						{
+							"id": "c1s5-f1",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jo][jq][lp]AW[gq][lq][mq][op]TR[lp][mq];B[ln]LB[ln:1][lo:A]TR[lp][mq])"
+						},
+						{
+							"id": "c1s5-f2",
+							"caption": "9: connects",
+							"moves": 0,
+							"steps": 17,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[jo][jq][ln][lp]AW[gq][lq][mq][op]C[9: connects];AW[kp]LB[kp:1];AB[kq]LB[kq:2];AW[lo]LB[lo:3];AB[ko]LB[ko:4];AE[lp]AW[mp]LB[mp:5];AB[km]LB[km:6];AW[jp]LB[jp:7];AB[ip]LB[ip:8];AW[lp]LB[lp:9];AB[io]LB[io:10];AW[iq]LB[iq:11];AB[hq]LB[hq:12];AW[ir]LB[ir:13];AB[hr]LB[hr:14];AW[kr]LB[kr:15];AB[gp]LB[gp:16];AB[lp]LB[gp:16][hq:12][hr:14][io:10][ip:8][iq:11][ir:13][jp:7][km:6][ko:4][kp:1][kq:2][kr:15][lo:3][mp:5])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) With 1, inducing 2, and then 3 rather than A, White makes a lighter shape. (Right) Black continues to attack at the key point, but White is ready to sacrifice all the ○ stones, for outer strength.",
+					"figures": [
+						{
+							"id": "c1s5-f3",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cc][cd][eb]AW[dd][de];W[fc]LB[fc:1];B[ec]LB[ec:2];W[ge]LB[ge:3];LB[ec:2][fc:1][fe:A][ge:3])"
+						},
+						{
+							"id": "c1s5-f4",
+							"caption": "",
+							"moves": 10,
+							"steps": 11,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cc][cd][eb][ec]AW[dd][de][fc][ge]TR[dd][de][fc];B[fe]LB[fe:4]TR[dd][de][fc];W[ff]LB[ff:5]TR[dd][de][fc];B[ee]LB[ee:6]TR[dd][de][fc];W[ef]LB[ef:7]TR[dd][de][fc];B[ed]LB[ed:8]TR[dd][de][fc];W[gf]LB[gf:9]TR[dd][de][fc];B[df]LB[df:10]TR[dd][de][fc];W[dg]LB[dg:11]TR[dd][de][fc];B[cf]LB[cf:12]TR[dd][de][fc];W[cg]LB[cg:13]TR[dd][de][fc];LB[cf:12][cg:13][df:10][dg:11][ed:8][ee:6][ef:7][fe:4][ff:5][gf:9]TR[dd][de][fc])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "In this case White 1 moves out more quickly into the centre than A. (Right) Black cannot gain by an immediate cut. There is a small gain in captures, but a large loss to come at the top.\n\nThe common theme here is light play, sacrificing when it is appropriate, rather than the solid virtues of the table shape.",
+					"figures": [
+						{
+							"id": "c1s5-f5",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[kc][od][oi][pi][qd][qh][qi]AW[nh][pg][ph];W[mf]LB[mf:1][nf:A])"
+						},
+						{
+							"id": "c1s5-f6",
+							"caption": "",
+							"moves": 12,
+							"steps": 13,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[kc][od][oi][pi][qd][qh][qi]AW[mf][nh][pg][ph];B[oh]LB[oh:1];W[og]LB[og:2];B[ng]LB[ng:3];W[mg]LB[mg:4];B[nf]LB[nf:5];W[ne]LB[ne:6];B[of]LB[of:7];W[oe]LB[oe:8];B[pf]LB[pf:9];W[pe]LB[pe:10];B[qf]LB[qf:11];W[qe]LB[qe:12];LB[mg:4][ne:6][nf:5][ng:3][oe:8][of:7][og:2][oh:1][pe:10][pf:9][qe:12][qf:11])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": []
+}

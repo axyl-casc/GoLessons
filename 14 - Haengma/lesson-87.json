@@ -1,0 +1,261 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-87",
+	"title": "14.5 Quadrilaterals as ideal shapes",
+	"rank": "1k",
+	"level": null,
+	"description": "The looser haengma may be used to construct shapes that are very good, even excellent, if the opponent doesn’t prevent their formation. This trapezium is an ideal way to strengthen a two-point jump or extension. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 87,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "a25462d4-4382-5780-b30a-77b555b64720",
+			"type": "lesson",
+			"title": "Guided lesson: 14.5 Quadrilaterals as ideal shapes",
+			"file": "/api/lessonbuilder/lesson-87/sgf/a25462d4-4382-5780-b30a-77b555b64720",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[gd][gg][id][if]C[Shape Up! Chapter 14: Haengma\n\n14.5 Quadrilaterals as ideal shapes];C[Figure 1];AE[gd][gg][id][if]AB[go][gq][jq]AW[eo][eq][lq]C[Figure 2];W[ko]LB[ko:1];B[io]LB[io:2];LB[io:2][ko:1];C[The looser haengma may be used to construct shapes that are very good, even excellent, if the opponent doesn’t prevent their formation. This trapezium is an ideal way to strengthen a two-point jump or extension.];AE[eo][eq][go][gq][io][jq][ko][lq]AB[cd]C[Figure 3];W[fd]LB[fd:1];B[hc]LB[hc:2];W[dd]LB[dd:3];B[cc]LB[cc:4];W[df]LB[df:5];B[ce]LB[ce:6];W[gf]LB[gf:7];LB[cc:4][ce:6][dd:3][df:5][fd:1][gf:7][hc:2];AE[cc][cd][ce][dd][df][fd][gf][hc]AB[bq][cl][cn][cp][hm][hp]AW[cq][el][en][ep]C[Figure 4];B[fo]LB[fo:1]TR[hm][hp];W[eo]LB[eo:2]TR[hm][hp];B[fm]LB[fm:3]TR[hm][hp];W[em]LB[em:4]TR[hm][hp];LB[dp:A][em:4][eo:2][fm:3][fo:1]TR[hm][hp];C[(Left) A normal opening sequence, after which White will be able to block off the left side, or attack on the top side. (Right) These peeping plays for Black will make an important difference in the running fight, making shape for the ● stones. White should therefore resist, playing 2 at A.];AE[bq][cl][cn][cp][cq][el][em][en][eo][ep][fm][fo][hm][hp]AB[iq][jo]AW[fq][lo][lq]C[Figure 5];B[go]LB[go:1][gp:C][gq:A][hp:B];AE[fq][iq]AB[jq]AW[ep][gq]C[Figure 6];W[hq]LB[hq:1];C[(Left) This play 1 aims for the trapezium shape at A; if White B Black C. (Right) White 1 is on the key point of this shape, and Black may now have difficulties with these stones.];AE[ep][go][gq][hq][jo][jq][lo][lq]AB[dj][dn][dp][eq][jp]AW[fp][fq][hp]C[Figure 7];W[gm]LB[gm:1]TR[fp][hp];B[em]LB[em:2]TR[fp][hp];W[im]LB[im:3]TR[fp][hp];LB[em:2][gm:1][go:A][im:3]TR[fp][hp];AE[dj][dn][dp][em][eq][fp][fq][gm][hp][im][jp]AB[pq][qk]C[Figure 8];W[po]LB[po:1];B[qq]LB[qq:2];W[mo]LB[mo:3];B[mq]LB[mq:4];W[pl]LB[pl:5];B[pk]LB[pk:6];W[ml]LB[ml:7];LB[ml:7][mo:3][mq:4][pk:6][pl:5][po:1][qq:2];C[(Left) White 1 makes miai of 2 and 3 for a parallelogram based on the ○ stones, generally an efficient way of covering the weakness at A. (Right) This large square has occurred in pro play; it is a light shape.];AE[ml][mo][mq][pk][pl][po][pq][qk][qq]AW[fk][gi][hl]C[Figure 9];W[ij]LB[ij:1]TR[gi][hl];AE[fk][gi][hl][ij]AW[ff][gd][ig][je]C[Figure 10];C[These further examples are of robust, influential shapes that do happen occasionally in real games. Normally one’s opponent will intervene to stop their completion. The left-hand one is a combination of two ‘big bulge’ shapes based on an initial large knight’s move. As a general comment on strong shapes: their efficiency depends on the state of the fighting.])"
+		},
+		{
+			"id": "9460f555-ac89-54ab-893c-10955df0c781",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 14.5 Quadrilaterals as ideal shapes",
+			"file": "/api/lessonbuilder/lesson-87/sgf/9460f555-ac89-54ab-893c-10955df0c781",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[go][gq][jq]AW[eo][eq][lq]C[The looser haengma may be used to construct shapes that are very good, even excellent, if the opponent doesn’t prevent their formation. This trapezium is an ideal way to strengthen a two-point jump or extension.\n\nWhite to play. Find the next move.];W[ko]TE[1]LB[ko:1]C[The looser haengma may be used to construct shapes that are very good, even excellent, if the opponent doesn’t prevent their formation. This trapezium is an ideal way to strengthen a two-point jump or extension.];B[io]LB[io:2])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-14",
+				"shape",
+				"jump",
+				"opening"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/keima"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/two_space_jump"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/big_bulge"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/knights_move_slide"
+				},
+				{
+					"type": "concept",
+					"id": "terms/miai"
+				},
+				{
+					"type": "concept",
+					"id": "terms/extend"
+				},
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				},
+				{
+					"type": "concept",
+					"id": "terms/flexible"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "14.5 Quadrilaterals as ideal shapes",
+		"rank": "1k",
+		"lessonNumber": 87,
+		"content": "The looser haengma may be used to construct shapes that are very good, even excellent, if the opponent doesn’t prevent their formation. This trapezium is an ideal way to strengthen a two-point jump or extension. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-87",
+			"lessonNumber": 87,
+			"lessonTitle": "14.5 Quadrilaterals as ideal shapes",
+			"introSgf": "/api/lessonbuilder/lesson-87/sgf/a25462d4-4382-5780-b30a-77b555b64720",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-87/sgf/9460f555-ac89-54ab-893c-10955df0c781"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-87"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-14",
+		"shape",
+		"jump",
+		"opening"
+	],
+	"conceptReferences": [
+		{
+			"type": "concept",
+			"id": "terms/keima"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/two_space_jump"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/big_bulge"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/knights_move_slide"
+		},
+		{
+			"type": "concept",
+			"id": "terms/miai"
+		},
+		{
+			"type": "concept",
+			"id": "terms/extend"
+		},
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		},
+		{
+			"type": "concept",
+			"id": "terms/flexible"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 14,
+		"chapterTitle": "Haengma",
+		"section": "14.5",
+		"sectionTitle": "14.5 Quadrilaterals as ideal shapes",
+		"anchor": "c14s5",
+		"figures": [
+			"c14s5-f1",
+			"c14s5-f2",
+			"c14s5-f3",
+			"c14s5-f4",
+			"c14s5-f5",
+			"c14s5-f6",
+			"c14s5-f7",
+			"c14s5-f8",
+			"c14s5-f9",
+			"c14s5-f10"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "The looser haengma may be used to construct shapes that are very good, even excellent, if the opponent doesn’t prevent their formation. This trapezium is an ideal way to strengthen a two-point jump or extension.",
+					"figures": [
+						{
+							"id": "c14s5-f1",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gd][gg][id][if])"
+						},
+						{
+							"id": "c14s5-f2",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[go][gq][jq]AW[eo][eq][lq];W[ko]LB[ko:1];B[io]LB[io:2];LB[io:2][ko:1])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) A normal opening sequence, after which White will be able to block off the left side, or attack on the top side. (Right) These peeping plays for Black will make an important difference in the running fight, making shape for the ● stones. White should therefore resist, playing 2 at A.",
+					"figures": [
+						{
+							"id": "c14s5-f3",
+							"caption": "",
+							"moves": 7,
+							"steps": 8,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cd];W[fd]LB[fd:1];B[hc]LB[hc:2];W[dd]LB[dd:3];B[cc]LB[cc:4];W[df]LB[df:5];B[ce]LB[ce:6];W[gf]LB[gf:7];LB[cc:4][ce:6][dd:3][df:5][fd:1][gf:7][hc:2])"
+						},
+						{
+							"id": "c14s5-f4",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[bq][cl][cn][cp][hm][hp]AW[cq][el][en][ep]TR[hm][hp];B[fo]LB[fo:1]TR[hm][hp];W[eo]LB[eo:2]TR[hm][hp];B[fm]LB[fm:3]TR[hm][hp];W[em]LB[em:4]TR[hm][hp];LB[dp:A][em:4][eo:2][fm:3][fo:1]TR[hm][hp])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) This play 1 aims for the trapezium shape at A; if White B Black C. (Right) White 1 is on the key point of this shape, and Black may now have difficulties with these stones.",
+					"figures": [
+						{
+							"id": "c14s5-f5",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[iq][jo]AW[fq][lo][lq];B[go]LB[go:1][gp:C][gq:A][hp:B])"
+						},
+						{
+							"id": "c14s5-f6",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[go][jo][jq]AW[ep][gq][lo][lq];W[hq]LB[hq:1])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) White 1 makes miai of 2 and 3 for a parallelogram based on the ○ stones, generally an efficient way of covering the weakness at A. (Right) This large square has occurred in pro play; it is a light shape.",
+					"figures": [
+						{
+							"id": "c14s5-f7",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dj][dn][dp][eq][jp]AW[fp][fq][hp]TR[fp][hp];W[gm]LB[gm:1]TR[fp][hp];B[em]LB[em:2]TR[fp][hp];W[im]LB[im:3]TR[fp][hp];LB[em:2][gm:1][go:A][im:3]TR[fp][hp])"
+						},
+						{
+							"id": "c14s5-f8",
+							"caption": "",
+							"moves": 7,
+							"steps": 8,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[pq][qk];W[po]LB[po:1];B[qq]LB[qq:2];W[mo]LB[mo:3];B[mq]LB[mq:4];W[pl]LB[pl:5];B[pk]LB[pk:6];W[ml]LB[ml:7];LB[ml:7][mo:3][mq:4][pk:6][pl:5][po:1][qq:2])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "These further examples are of robust, influential shapes that do happen occasionally in real games. Normally one’s opponent will intervene to stop their completion. The left-hand one is a combination of two ‘big bulge’ shapes based on an initial large knight’s move. As a general comment on strong shapes: their efficiency depends on the state of the fighting.",
+					"figures": [
+						{
+							"id": "c14s5-f9",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AW[fk][gi][hl]TR[gi][hl];W[ij]LB[ij:1]TR[gi][hl])"
+						},
+						{
+							"id": "c14s5-f10",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AW[ff][gd][ig][je])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": []
+}

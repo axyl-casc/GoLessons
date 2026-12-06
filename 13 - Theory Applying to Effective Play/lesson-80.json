@@ -1,0 +1,194 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-80",
+	"title": "13.3 Miai and ABC",
+	"rank": "5k",
+	"level": null,
+	"description": "Don’t play either of A-B-C or B-A-C, just play C. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 80,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "3040b282-7744-5960-a371-e3fdcb67b8ad",
+			"type": "lesson",
+			"title": "Guided lesson: 13.3 Miai and ABC",
+			"file": "/api/lessonbuilder/lesson-80/sgf/3040b282-7744-5960-a371-e3fdcb67b8ad",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[jp][no][np][pj][pn][pp][pq]AW[mp][nq][oq]C[Shape Up! Chapter 13: Theory Applying to Effective Play\n\n13.3 Miai and ABC];C[Figure 1];W[ko]LB[ko:1];B[kp]LB[kp:2];W[mo]LB[mo:3];LB[ko:1][kp:2][mo:3];AE[kp][mo]C[Figure 2];B[mo]LB[mo:2];W[kp]LB[kp:3];LB[kp:3][mo:2];C[A common phenomenon of fighting. White 1 sets up one of two good shape continuations with 3 (see 15.1 for more in the right-hand case).];AE[jp][ko][kp][mo][mp][no][np][nq][oq][pj][pn][pp][pq]AB[ef][eg][fh][fi]AW[eh][ei][ej][fg][gg]C[Figure 3];B[hj]LB[hj:1];W[fj]LB[fj:2];B[hh]LB[hh:3];LB[fj:2][hh:3][hj:1];AE[ef][eg][eh][ei][fg][fh][fi][gg][hh][hj]AB[di][dj][ek][el]AW[dk][dl][dm]C[Figure 4];B[gm]LB[gm:1];W[gk]LB[gk:2];B[em]LB[em:3];LB[em:3][gk:2][gm:1];C[The mechanism behind such plays is one aspect of the Japanese term miai. After playing 1 in this position, first seen in 9.1, Black will be content with either of the plays 3.];AE[em][gk][gm]C[Figure 5];C[Summing up, Black’s play at C makes A and B into miai, a pair of points of which Black can be sure of one. We can enunciate a further useful principle:\n\nDon’t play either of A-B-C or B-A-C, just play C.])"
+		},
+		{
+			"id": "4cbeb0b0-e9fe-55b0-b4be-dc925781cafd",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 13.3 Miai and ABC",
+			"file": "/api/lessonbuilder/lesson-80/sgf/4cbeb0b0-e9fe-55b0-b4be-dc925781cafd",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[jp][no][np][pj][pn][pp][pq]AW[mp][nq][oq]C[Don’t play either of A-B-C or B-A-C, just play C.\n\nWhite to play. Find the next move.];W[ko]TE[1]LB[ko:1]C[A common phenomenon of fighting. White 1 sets up one of two good shape continuations with 3 (see 15.1 for more in the right-hand case).];B[kp]LB[kp:2];W[mo]LB[mo:3])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-13",
+				"shape"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/miai"
+				},
+				{
+					"type": "concept",
+					"id": "terms/kikashi"
+				},
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "13.3 Miai and ABC",
+		"rank": "5k",
+		"lessonNumber": 80,
+		"content": "Don’t play either of A-B-C or B-A-C, just play C. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-80",
+			"lessonNumber": 80,
+			"lessonTitle": "13.3 Miai and ABC",
+			"introSgf": "/api/lessonbuilder/lesson-80/sgf/3040b282-7744-5960-a371-e3fdcb67b8ad",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-80/sgf/4cbeb0b0-e9fe-55b0-b4be-dc925781cafd"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-80"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-13",
+		"shape"
+	],
+	"conceptReferences": [
+		{
+			"type": "concept",
+			"id": "terms/miai"
+		},
+		{
+			"type": "concept",
+			"id": "terms/kikashi"
+		},
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 13,
+		"chapterTitle": "Theory Applying to Effective Play",
+		"section": "13.3",
+		"sectionTitle": "13.3 Miai and ABC",
+		"anchor": "c13s3",
+		"figures": [
+			"c13s3-f1",
+			"c13s3-f2",
+			"c13s3-f3",
+			"c13s3-f4",
+			"c13s3-f5"
+		],
+		"boxes": [
+			"box"
+		],
+		"guide": {
+			"intro": "Don’t play either of A-B-C or B-A-C, just play C.",
+			"groups": [
+				{
+					"heading": "",
+					"text": "A common phenomenon of fighting. White 1 sets up one of two good shape continuations with 3 (see 15.1 for more in the right-hand case).",
+					"figures": [
+						{
+							"id": "c13s3-f1",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[jp][no][np][pj][pn][pp][pq]AW[mp][nq][oq];W[ko]LB[ko:1];B[kp]LB[kp:2];W[mo]LB[mo:3];LB[ko:1][kp:2][mo:3])"
+						},
+						{
+							"id": "c13s3-f2",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jp][no][np][pj][pn][pp][pq]AW[ko][mp][nq][oq];B[mo]LB[mo:2];W[kp]LB[kp:3];LB[kp:3][mo:2])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "The mechanism behind such plays is one aspect of the Japanese term miai. After playing 1 in this position, first seen in 9.1, Black will be content with either of the plays 3.",
+					"figures": [
+						{
+							"id": "c13s3-f3",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ef][eg][fh][fi]AW[eh][ei][ej][fg][gg];B[hj]LB[hj:1];W[fj]LB[fj:2];B[hh]LB[hh:3];LB[fj:2][hh:3][hj:1])"
+						},
+						{
+							"id": "c13s3-f4",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[di][dj][ek][el]AW[dk][dl][dm][ej][fj];B[gm]LB[gm:1];W[gk]LB[gk:2];B[em]LB[em:3];LB[em:3][gk:2][gm:1])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Summing up, Black’s play at C makes A and B into miai, a pair of points of which Black can be sure of one. We can enunciate a further useful principle:\n\nDon’t play either of A-B-C or B-A-C, just play C.",
+					"figures": [
+						{
+							"id": "c13s3-f5",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[di][dj][ek][el]AW[dk][dl][dm][ej][fj]LB[em:A][gk:B][gm:C])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": [
+		{
+			"fromChapter": 13,
+			"fromSection": "13.3",
+			"fromAnchor": "c13s3",
+			"fromLessonAnchor": "c13s3",
+			"label": "15.1",
+			"href": "ch15.xhtml#c15s1",
+			"toChapter": 15,
+			"toSection": "15.1",
+			"toAnchor": "c15s1",
+			"toLesson": "15 - Sabaki/lesson-88.json",
+			"context": "A common phenomenon of fighting. White 1 sets up one of two good shape continuations with 3 (see 15.1 for more in the right-hand case)."
+		},
+		{
+			"fromChapter": 13,
+			"fromSection": "13.3",
+			"fromAnchor": "c13s3",
+			"fromLessonAnchor": "c13s3",
+			"label": "9.1",
+			"href": "ch9.xhtml#c9s1",
+			"toChapter": 9,
+			"toSection": "9.1",
+			"toAnchor": "c9s1",
+			"toLesson": "9 - Escapology/lesson-62.json",
+			"context": "The mechanism behind such plays is one aspect of the Japanese term miai. After playing 1 in this position, first seen in 9.1, Black will be content with either of the plays 3."
+		}
+	]
+}

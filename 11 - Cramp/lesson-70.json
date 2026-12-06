@@ -1,0 +1,279 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-70",
+	"title": "11.1 Two-point extension: the placement",
+	"rank": "10k",
+	"level": null,
+	"description": "This chapter gives the other side of the story on the two-point extension. When it is cramped by two White stones, as shown in the left-hand diagram, it can be attacked in many ways. The placement (right) at 1 or A is something of a revelation, when you first discover it. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 70,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "63f90fb8-532a-51ba-a29c-4386caf59f76",
+			"type": "lesson",
+			"title": "Guided lesson: 11.1 Two-point extension: the placement",
+			"file": "/api/lessonbuilder/lesson-70/sgf/63f90fb8-532a-51ba-a29c-4386caf59f76",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ic][lc]AW[gc][nc]C[Shape Up! Chapter 11: Cramp\n\n11.1 Two-point extension: the placement];C[Figure 1];C[Figure 2];W[jb]LB[jb:1][kb:A];C[This chapter gives the other side of the story on the two-point extension. When it is cramped by two White stones, as shown in the left-hand diagram, it can be attacked in many ways. The placement (right) at 1 or A is something of a revelation, when you first discover it.];AE[jb]C[Figure 3];W[jb]LB[jb:1];B[ib]LB[ib:2];W[lb]LB[lb:3];LB[ib:2][jb:1][lb:3];AE[ib][jb][lb]C[Figure 4];W[jb]LB[jb:1];B[ib]LB[ib:2];W[kc]LB[kc:3];LB[ib:2][jb:1][kc:3];C[Next if Black blocks at 2, White should play 3 in the left-hand diagram; the other choice (right) can be criticised.];AE[kc]C[Figure 5];W[lb]LB[lb:3];B[mb]LB[mb:4];W[kc]LB[kc:5];B[la]LB[la:6];W[kb]LB[kb:7];B[mc]LB[mc:8];W[kd]LB[kd:9];LB[kb:7][kc:5][kd:9][la:6][lb:3][mb:4][mc:8];AE[kb][kc][kd][la][lb][mb][mc]C[Figure 6];W[lb]LB[lb:3];B[kc]LB[kc:4];W[kb]LB[kb:5];B[ie]LB[ie:6];LB[ie:6][kb:5][kc:4][lb:3];C[Black can’t hope to resist as in the left-hand diagram. What about the right-hand way?];AE[ie][kb][kc][lb]C[Figure 7];W[lb]LB[lb:3];B[jc]LB[jc:4];W[kb]LB[kb:5];B[je]LB[je:6];LB[jc:4][je:6][kb:5][kc:A][lb:3];AE[jc][je][kb][lb]C[Figure 8];W[kc]LB[kc:3];B[kd]LB[kd:4];W[lb]LB[lb:5];B[jc]LB[jc:6];W[kb]LB[kb:7];B[je]LB[je:8];LB[jc:6][je:8][kb:7][kc:3][kd:4][lb:5];C[(Left) Black makes better shape with this choice of 4. White should just play 5, rather than A. (Right) This way of playing 3 is a little vulgar; the exchange of 3 and 4 benefits Black.];AE[jc][je][kb][kc][kd][lb]C[Figure 9];W[kc]LB[kc:3];B[lb]LB[lb:4];W[kd]LB[kd:5];B[kb]LB[kb:6];W[jc]LB[jc:7];B[ja]LB[ja:8];LB[ja:8][jc:7][kb:6][kc:3][kd:5][lb:4];AE[ib][ja][jb][jc][kb][kc][kd][lb]C[Figure 10];W[jb]LB[jb:1];B[jc]LB[jc:2];W[kb]LB[kb:3];LB[jb:1][jc:2][kb:3];C[There is also a chance Black will resist (left), leading to a wild position, both having bad shape. (Right) If Black plays 2 White 3 is inevitable.];AE[kb]C[Figure 11];W[kb]LB[kb:3];B[kc]LB[kc:4];LB[kb:3][kc:4];AE[kb][kc]C[Figure 12];W[kb]LB[kb:3];B[lb]LB[lb:4];LB[kb:3][lb:4];C[(Left) White can connect out either side, but is thin. (Right) Black blocks with the intention of sacrificing if necessary.];AE[lb]C[Figure 13];B[lb]LB[lb:4];W[kc]LB[kc:5];B[kd]LB[kd:6];W[ib]LB[ib:7];B[ld]LB[ld:8];LB[ib:7][kc:5][kd:6][lb:4][ld:8];C[Figure 14];W[jd]LB[jd:9];B[je]LB[je:10];W[id]LB[id:11];B[ie]LB[ie:12];W[hd]LB[hd:13];B[lf]LB[lf:14];LB[hd:13][id:11][ie:12][jd:9][je:10][lf:14];C[White 5 here is reasonable. But cutting at 9 just helps Black make good shape up to 14. White should attack on a larger scale than this.])"
+		},
+		{
+			"id": "a6efef33-1284-5a47-922b-22aab3531f05",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 11.1 Two-point extension: the placement",
+			"file": "/api/lessonbuilder/lesson-70/sgf/a6efef33-1284-5a47-922b-22aab3531f05",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ic][lc]AW[gc][nc]C[This chapter gives the other side of the story on the two-point extension. When it is cramped by two White stones, as shown in the left-hand diagram, it can be attacked in many ways. The placement (right) at 1 or A is something of a revelation, when you first discover it.\n\nWhite to play. Find the next move.];W[jb]TE[1]LB[jb:1][kb:A]C[This chapter gives the other side of the story on the two-point extension. When it is cramped by two White stones, as shown in the left-hand diagram, it can be attacked in many ways. The placement (right) at 1 or A is something of a revelation, when you first discover it.])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-11",
+				"shape",
+				"cut"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/overconcentration"
+				},
+				{
+					"type": "concept",
+					"id": "terms/connection"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/extend"
+				},
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "11.1 Two-point extension: the placement",
+		"rank": "10k",
+		"lessonNumber": 70,
+		"content": "This chapter gives the other side of the story on the two-point extension. When it is cramped by two White stones, as shown in the left-hand diagram, it can be attacked in many ways. The placement (right) at 1 or A is something of a revelation, when you first discover it. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-70",
+			"lessonNumber": 70,
+			"lessonTitle": "11.1 Two-point extension: the placement",
+			"introSgf": "/api/lessonbuilder/lesson-70/sgf/63f90fb8-532a-51ba-a29c-4386caf59f76",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-70/sgf/a6efef33-1284-5a47-922b-22aab3531f05"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-70"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-11",
+		"shape",
+		"cut"
+	],
+	"conceptReferences": [
+		{
+			"type": "concept",
+			"id": "terms/overconcentration"
+		},
+		{
+			"type": "concept",
+			"id": "terms/connection"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/extend"
+		},
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 11,
+		"chapterTitle": "Cramp",
+		"section": "11.1",
+		"sectionTitle": "11.1 Two-point extension: the placement",
+		"anchor": "c11s1",
+		"figures": [
+			"c11s1-f1",
+			"c11s1-f2",
+			"c11s1-f3",
+			"c11s1-f4",
+			"c11s1-f5",
+			"c11s1-f6",
+			"c11s1-f7",
+			"c11s1-f8",
+			"c11s1-f9",
+			"c11s1-f10",
+			"c11s1-f11",
+			"c11s1-f12",
+			"c11s1-f13",
+			"c11s1-f14"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "This chapter gives the other side of the story on the two-point extension. When it is cramped by two White stones, as shown in the left-hand diagram, it can be attacked in many ways. The placement (right) at 1 or A is something of a revelation, when you first discover it.",
+					"figures": [
+						{
+							"id": "c11s1-f1",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ic][lc]AW[gc][nc])"
+						},
+						{
+							"id": "c11s1-f2",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ic][lc]AW[gc][nc];W[jb]LB[jb:1][kb:A])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Next if Black blocks at 2, White should play 3 in the left-hand diagram; the other choice (right) can be criticised.",
+					"figures": [
+						{
+							"id": "c11s1-f3",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ic][lc]AW[gc][nc];W[jb]LB[jb:1];B[ib]LB[ib:2];W[lb]LB[lb:3];LB[ib:2][jb:1][lb:3])"
+						},
+						{
+							"id": "c11s1-f4",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ic][lc]AW[gc][nc];W[jb]LB[jb:1];B[ib]LB[ib:2];W[kc]LB[kc:3];LB[ib:2][jb:1][kc:3])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Black can’t hope to resist as in the left-hand diagram. What about the right-hand way?",
+					"figures": [
+						{
+							"id": "c11s1-f5",
+							"caption": "",
+							"moves": 7,
+							"steps": 8,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ib][ic][lc]AW[gc][jb][nc];W[lb]LB[lb:3];B[mb]LB[mb:4];W[kc]LB[kc:5];B[la]LB[la:6];W[kb]LB[kb:7];B[mc]LB[mc:8];W[kd]LB[kd:9];LB[kb:7][kc:5][kd:9][la:6][lb:3][mb:4][mc:8])"
+						},
+						{
+							"id": "c11s1-f6",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ib][ic][lc]AW[gc][jb][nc];W[lb]LB[lb:3];B[kc]LB[kc:4];W[kb]LB[kb:5];B[ie]LB[ie:6];LB[ie:6][kb:5][kc:4][lb:3])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) Black makes better shape with this choice of 4. White should just play 5, rather than A. (Right) This way of playing 3 is a little vulgar; the exchange of 3 and 4 benefits Black.",
+					"figures": [
+						{
+							"id": "c11s1-f7",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ib][ic][lc]AW[gc][jb][nc];W[lb]LB[lb:3];B[jc]LB[jc:4];W[kb]LB[kb:5];B[je]LB[je:6];LB[jc:4][je:6][kb:5][kc:A][lb:3])"
+						},
+						{
+							"id": "c11s1-f8",
+							"caption": "",
+							"moves": 6,
+							"steps": 7,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ib][ic][lc]AW[gc][jb][nc];W[kc]LB[kc:3];B[kd]LB[kd:4];W[lb]LB[lb:5];B[jc]LB[jc:6];W[kb]LB[kb:7];B[je]LB[je:8];LB[jc:6][je:8][kb:7][kc:3][kd:4][lb:5])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "There is also a chance Black will resist (left), leading to a wild position, both having bad shape. (Right) If Black plays 2 White 3 is inevitable.",
+					"figures": [
+						{
+							"id": "c11s1-f9",
+							"caption": "",
+							"moves": 6,
+							"steps": 7,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ib][ic][lc]AW[gc][jb][nc];W[kc]LB[kc:3];B[lb]LB[lb:4];W[kd]LB[kd:5];B[kb]LB[kb:6];W[jc]LB[jc:7];B[ja]LB[ja:8];LB[ja:8][jc:7][kb:6][kc:3][kd:5][lb:4])"
+						},
+						{
+							"id": "c11s1-f10",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ic][lc]AW[gc][nc];W[jb]LB[jb:1];B[jc]LB[jc:2];W[kb]LB[kb:3];LB[jb:1][jc:2][kb:3])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) White can connect out either side, but is thin. (Right) Black blocks with the intention of sacrificing if necessary.",
+					"figures": [
+						{
+							"id": "c11s1-f11",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ic][jc][lc]AW[gc][jb][nc];W[kb]LB[kb:3];B[kc]LB[kc:4];LB[kb:3][kc:4])"
+						},
+						{
+							"id": "c11s1-f12",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ic][jc][lc]AW[gc][jb][nc];W[kb]LB[kb:3];B[lb]LB[lb:4];LB[kb:3][lb:4])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "White 5 here is reasonable. But cutting at 9 just helps Black make good shape up to 14. White should attack on a larger scale than this.",
+					"figures": [
+						{
+							"id": "c11s1-f13",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ic][jc][lc]AW[gc][jb][kb][nc];B[lb]LB[lb:4];W[kc]LB[kc:5];B[kd]LB[kd:6];W[ib]LB[ib:7];B[ld]LB[ld:8];LB[ib:7][kc:5][kd:6][lb:4][ld:8])"
+						},
+						{
+							"id": "c11s1-f14",
+							"caption": "",
+							"moves": 6,
+							"steps": 7,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ic][jc][kd][lb][lc][ld]AW[gc][ib][jb][kb][kc][nc];W[jd]LB[jd:9];B[je]LB[je:10];W[id]LB[id:11];B[ie]LB[ie:12];W[hd]LB[hd:13];B[lf]LB[lf:14];LB[hd:13][id:11][ie:12][jd:9][je:10][lf:14])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": []
+}

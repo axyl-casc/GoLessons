@@ -1,0 +1,261 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-77",
+	"title": "12.3 Around enclosures",
+	"rank": "1k",
+	"level": null,
+	"description": "It is inevitable to feel some local disadvantage in playing near a well-fortified enclosure. These examples are about building viable shape. The contact play White 2 is a good defensive resource. Black 3 in the right-hand diagram is a little passive. White 6 and 8 are light. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 77,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "86f035b4-7550-5f16-9931-38445953841b",
+			"type": "lesson",
+			"title": "Guided lesson: 12.3 Around enclosures",
+			"file": "/api/lessonbuilder/lesson-77/sgf/86f035b4-7550-5f16-9931-38445953841b",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cd][cj][ec]AW[cg]C[Shape Up! Chapter 12: Outnumbered\n\n12.3 Around enclosures];C[Figure 1];B[dh]LB[dh:1];W[ce]LB[ce:2];LB[ce:2][dh:1];C[Figure 2];B[dd]LB[dd:3];W[bd]LB[bd:4];B[bc]LB[bc:5];W[ee]LB[ee:6];B[de]LB[de:7];W[eg]LB[eg:8];LB[bc:5][bd:4][dd:3][de:7][ee:6][eg:8];C[It is inevitable to feel some local disadvantage in playing near a well-fortified enclosure. These examples are about building viable shape.];C[The contact play White 2 is a good defensive resource. Black 3 in the right-hand diagram is a little passive. White 6 and 8 are light.];AE[bc][bd][dd][de][ee][eg]C[Figure 3];B[de]LB[de:3];W[df]LB[df:4];B[be]LB[be:5];W[bf]LB[bf:6];LB[be:5][bf:6][de:3][df:4];AE[be][bf][de][df]C[Figure 4];B[bd]LB[bd:3];W[ee]LB[ee:4];LB[bd:3][dg:A][ee:4][ge:B];C[(Left) If Black plays 3 as hane on top, White can resort to a ko. (Right) Another passive reply by Black. White jumps out, aiming at A and B.];C[Figure 5];B[fd]LB[fd:5];W[gf]LB[gf:6];B[dg]LB[dg:7];W[fe]LB[fe:8];LB[dc:A][dg:7][fd:5][fe:8][gf:6];AE[dg][fe]C[Figure 6];B[fe]LB[fe:7];W[ff]LB[ff:8];B[ef]LB[ef:9];W[eg]LB[eg:10];B[df]LB[df:11];W[dg]LB[dg:12];B[de]LB[de:13];W[fi]LB[fi:14];LB[de:13][df:11][dg:12][ef:9][eg:10][fe:7][ff:8][fi:14];C[When Black replies at 5 here, White 6 is good. Black 7 and White 8 in the left-hand diagram are natural; White retains some hope of playing later at A. White is happy to be jumping ahead out into the centre. (Right) This immediate cut by Black is a big failure.];AE[bd][ce][cg][cj][de][df][dg][dh][ec][ee][ef][eg][fd][fe][ff][fi][gf]AB[fc]C[Figure 7];W[cf]LB[cf:1];B[ch]LB[ch:2];W[ed]LB[ed:3];LB[cc:A][cf:1][ch:2][ed:3];C[Figure 8];B[ec]LB[ec:4];W[bd]LB[bd:5];B[bc]LB[bc:6];W[dd]LB[dd:7];B[cc]LB[cc:8];W[ef]LB[ef:9];LB[bc:6][bd:5][cc:8][dd:7][ec:4][ef:9];C[These diagrams look at direct, frontal approaches to other enclosures. In this case White 3 is a vital point to make shape (outside, cf.10.3; White can also play at A for life in the corner, depending on the overall position.) White can be satisfied with the good shape built in the right-hand diagram.];AE[bc][bd][cc][cf][ch][dd][ec][ed][ef][fc]AB[fd]C[Figure 9];W[cf]LB[cf:1];B[ci]LB[ci:2];W[dd]LB[dd:3];B[dc]LB[dc:4];W[cc]LB[cc:5];LB[cc:5][cf:1][ci:2][dc:4][dd:3];C[Figure 10];B[de]LB[de:6];W[bd]LB[bd:7];B[ed]LB[ed:8];W[ce]LB[ce:9];W[dd]LB[bd:7][ce:9][de:6][ed:8];C[With the two-point enclosure, White can take immediate action with 3 and 5. White will live, though Black becomes thick.];AE[bd][cc][ce][cf][ci][dc][dd][de][fd]AB[cd]C[Figure 11];W[cf]LB[cf:1];B[ci]LB[ci:2];W[cc]LB[cc:3];LB[cc:3][cf:1][ci:2];C[Figure 12];AB[dc]LB[dc:4];AW[bd]LB[bd:5];AB[bc]LB[bc:6];AW[ce]LB[ce:7];AE[cc]AB[cb]LB[cb:8];AW[ef]LB[ef:9];AW[cc]LB[bc:6][bd:5][cb:8][ce:7][dc:4][ef:9];C[In the case of the one-point enclosure, White 1 isn’t a good idea. White 3 at the 3–3 point looks interesting, but White shouldn’t expect a good result. Black can secure the corner, and take sente to deal with the left side. Comparing with the two-point enclosure variation just given, White has done poorly. In any case, White must be acutely aware of the key points of the particular enclosure in planning a defence.])"
+		},
+		{
+			"id": "11ca3d8d-7c5e-5bbc-bc3d-8545f61ac7a0",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 12.3 Around enclosures",
+			"file": "/api/lessonbuilder/lesson-77/sgf/11ca3d8d-7c5e-5bbc-bc3d-8545f61ac7a0",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cd][cj][ec]AW[cg]C[It is inevitable to feel some local disadvantage in playing near a well-fortified enclosure. These examples are about building viable shape.\n\nThe contact play White 2 is a good defensive resource. Black 3 in the right-hand diagram is a little passive. White 6 and 8 are light.\n\nBlack to play. Find the next move.];B[dh]TE[1]LB[dh:1]C[It is inevitable to feel some local disadvantage in playing near a well-fortified enclosure. These examples are about building viable shape.\n\nThe contact play White 2 is a good defensive resource. Black 3 in the right-hand diagram is a little passive. White 6 and 8 are light.];W[ce]LB[ce:2])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-12",
+				"shape",
+				"cut",
+				"hane",
+				"jump"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/enclosure"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/approaches"
+				},
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				},
+				{
+					"type": "concept",
+					"id": "terms/flexible"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "12.3 Around enclosures",
+		"rank": "1k",
+		"lessonNumber": 77,
+		"content": "It is inevitable to feel some local disadvantage in playing near a well-fortified enclosure. These examples are about building viable shape. The contact play White 2 is a good defensive resource. Black 3 in the right-hand diagram is a little passive. White 6 and 8 are light. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-77",
+			"lessonNumber": 77,
+			"lessonTitle": "12.3 Around enclosures",
+			"introSgf": "/api/lessonbuilder/lesson-77/sgf/86f035b4-7550-5f16-9931-38445953841b",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-77/sgf/11ca3d8d-7c5e-5bbc-bc3d-8545f61ac7a0"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-77"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-12",
+		"shape",
+		"cut",
+		"hane",
+		"jump"
+	],
+	"conceptReferences": [
+		{
+			"type": "concept",
+			"id": "terms/enclosure"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/approaches"
+		},
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		},
+		{
+			"type": "concept",
+			"id": "terms/flexible"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 12,
+		"chapterTitle": "Outnumbered",
+		"section": "12.3",
+		"sectionTitle": "12.3 Around enclosures",
+		"anchor": "c12s3",
+		"figures": [
+			"c12s3-f1",
+			"c12s3-f2",
+			"c12s3-f3",
+			"c12s3-f4",
+			"c12s3-f5",
+			"c12s3-f6",
+			"c12s3-f7",
+			"c12s3-f8",
+			"c12s3-f9",
+			"c12s3-f10",
+			"c12s3-f11",
+			"c12s3-f12"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "It is inevitable to feel some local disadvantage in playing near a well-fortified enclosure. These examples are about building viable shape.\n\nThe contact play White 2 is a good defensive resource. Black 3 in the right-hand diagram is a little passive. White 6 and 8 are light.",
+					"figures": [
+						{
+							"id": "c12s3-f1",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cd][cj][ec]AW[cg];B[dh]LB[dh:1];W[ce]LB[ce:2];LB[ce:2][dh:1])"
+						},
+						{
+							"id": "c12s3-f2",
+							"caption": "",
+							"moves": 6,
+							"steps": 7,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cd][cj][dh][ec]AW[ce][cg];B[dd]LB[dd:3];W[bd]LB[bd:4];B[bc]LB[bc:5];W[ee]LB[ee:6];B[de]LB[de:7];W[eg]LB[eg:8];LB[bc:5][bd:4][dd:3][de:7][ee:6][eg:8])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) If Black plays 3 as hane on top, White can resort to a ko. (Right) Another passive reply by Black. White jumps out, aiming at A and B.",
+					"figures": [
+						{
+							"id": "c12s3-f3",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cd][cj][dh][ec]AW[ce][cg];B[de]LB[de:3];W[df]LB[df:4];B[be]LB[be:5];W[bf]LB[bf:6];LB[be:5][bf:6][de:3][df:4])"
+						},
+						{
+							"id": "c12s3-f4",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cd][cj][dh][ec]AW[ce][cg];B[bd]LB[bd:3];W[ee]LB[ee:4];LB[bd:3][dg:A][ee:4][ge:B])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "When Black replies at 5 here, White 6 is good. Black 7 and White 8 in the left-hand diagram are natural; White retains some hope of playing later at A. White is happy to be jumping ahead out into the centre. (Right) This immediate cut by Black is a big failure.",
+					"figures": [
+						{
+							"id": "c12s3-f5",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[bd][cd][cj][dh][ec]AW[ce][cg][ee];B[fd]LB[fd:5];W[gf]LB[gf:6];B[dg]LB[dg:7];W[fe]LB[fe:8];LB[dc:A][dg:7][fd:5][fe:8][gf:6])"
+						},
+						{
+							"id": "c12s3-f6",
+							"caption": "",
+							"moves": 8,
+							"steps": 9,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[bd][cd][cj][dh][ec][fd]AW[ce][cg][ee][gf];B[fe]LB[fe:7];W[ff]LB[ff:8];B[ef]LB[ef:9];W[eg]LB[eg:10];B[df]LB[df:11];W[dg]LB[dg:12];B[de]LB[de:13];W[fi]LB[fi:14];LB[de:13][df:11][dg:12][ef:9][eg:10][fe:7][ff:8][fi:14])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "These diagrams look at direct, frontal approaches to other enclosures. In this case White 3 is a vital point to make shape (outside, cf.10.3; White can also play at A for life in the corner, depending on the overall position.) White can be satisfied with the good shape built in the right-hand diagram.",
+					"figures": [
+						{
+							"id": "c12s3-f7",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cd][fc];W[cf]LB[cf:1];B[ch]LB[ch:2];W[ed]LB[ed:3];LB[cc:A][cf:1][ch:2][ed:3])"
+						},
+						{
+							"id": "c12s3-f8",
+							"caption": "",
+							"moves": 6,
+							"steps": 7,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cd][ch][fc]AW[cf][ed];B[ec]LB[ec:4];W[bd]LB[bd:5];B[bc]LB[bc:6];W[dd]LB[dd:7];B[cc]LB[cc:8];W[ef]LB[ef:9];LB[bc:6][bd:5][cc:8][dd:7][ec:4][ef:9])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "With the two-point enclosure, White can take immediate action with 3 and 5. White will live, though Black becomes thick.",
+					"figures": [
+						{
+							"id": "c12s3-f9",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cd][fd];W[cf]LB[cf:1];B[ci]LB[ci:2];W[dd]LB[dd:3];B[dc]LB[dc:4];W[cc]LB[cc:5];LB[cc:5][cf:1][ci:2][dc:4][dd:3])"
+						},
+						{
+							"id": "c12s3-f10",
+							"caption": "",
+							"moves": 5,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cd][ci][dc][fd]AW[cc][cf][dd];B[de]LB[de:6];W[bd]LB[bd:7];B[ed]LB[ed:8];W[ce]LB[ce:9];W[dd]LB[bd:7][ce:9][de:6][ed:8])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "In the case of the one-point enclosure, White 1 isn’t a good idea. White 3 at the 3–3 point looks interesting, but White shouldn’t expect a good result. Black can secure the corner, and take sente to deal with the left side. Comparing with the two-point enclosure variation just given, White has done poorly. In any case, White must be acutely aware of the key points of the particular enclosure in planning a defence.",
+					"figures": [
+						{
+							"id": "c12s3-f11",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cd][ed];W[cf]LB[cf:1];B[ci]LB[ci:2];W[cc]LB[cc:3];LB[cc:3][cf:1][ci:2])"
+						},
+						{
+							"id": "c12s3-f12",
+							"caption": "",
+							"moves": 0,
+							"steps": 7,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cd][ci][ed]AW[cc][cf];AB[dc]LB[dc:4];AW[bd]LB[bd:5];AB[bc]LB[bc:6];AW[ce]LB[ce:7];AE[cc]AB[cb]LB[cb:8];AW[ef]LB[ef:9];AW[cc]LB[bc:6][bd:5][cb:8][ce:7][dc:4][ef:9])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": []
+}

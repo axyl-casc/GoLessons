@@ -1,0 +1,207 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-35",
+	"title": "4.6 Play at the centre of three stones",
+	"rank": "10k",
+	"level": null,
+	"description": "These next sections are pivotal, and integrate ideas from all the first four chapters. White 1 is good shape for moving out. It anticipates the double hane, and prepares a table shape. This stone symmetrically placed at the centre of three stones defends a vital point. (Right) The single marked White stone is also more efficient than the two marked Black stones. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 35,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "5512d2f7-1ead-5df3-83ce-c18788df9232",
+			"type": "lesson",
+			"title": "Guided lesson: 4.6 Play at the centre of three stones",
+			"file": "/api/lessonbuilder/lesson-35/sgf/5512d2f7-1ead-5df3-83ce-c18788df9232",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[jg][jk][kh][ki][kj]AW[jh][ji][jj]C[Shape Up! Chapter 4: Starting from Hane\n\n4.6 Play at the centre of three stones];C[Figure 1];W[hi]LB[hi:1];B[ig]LB[ig:2];W[ik]LB[ik:3];B[il]LB[il:4];W[hk]LB[hk:5];LB[hi:1][hk:5][ig:2][ik:3][il:4];AE[hi][hk][ik][il][jg][jh][ji][kh][ki][kj]AB[jj][jl][lj][ll]AW[gh][ig][ih][ii]C[Figure 2];C[These next sections are pivotal, and integrate ideas from all the first four chapters. White 1 is good shape for moving out. It anticipates the double hane, and prepares a table shape. This stone symmetrically placed at the centre of three stones defends a vital point. (Right) The single marked White stone is also more efficient than the two marked Black stones.];AE[gh][ig][ih][ii][jl][lj][ll]AB[hi][jg][kh][ki][kj]AW[jh][ji][jj]C[Figure 3];AB[if][il][kg][kk]AW[hg][hi][hk][ig][ik]C[Figure 4];C[The triangles formed by these marked stones are ideal examples of attacking shape (left), and defence at the key point (right).];AE[hi]C[Figure 5];B[hi]LB[hi:1];W[gi]LB[gi:2];B[ih]LB[ih:3];W[ij]LB[ij:4];B[gj]LB[gj:5];LB[gi:2][gj:5][hh:A][hi:1][hj:B][ih:3][ij:4];AE[gi][gj][hg][hi][hk][if][ig][ih][ik][il][jg][jk][kg][kh][ki][kk]AB[hh][jj]AW[hj]C[Figure 6];C[(Left) Black takes the key point, and White’s eye shape is gone (White A, Black B leaves a false eye, Black 3 could be omitted). (Right) Compare with this basic eye-stealing pattern and the double table (1.1).])"
+		},
+		{
+			"id": "0b1e3ce9-69fe-5b42-a6af-4b325d2e6178",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 4.6 Play at the centre of three stones",
+			"file": "/api/lessonbuilder/lesson-35/sgf/0b1e3ce9-69fe-5b42-a6af-4b325d2e6178",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[jg][jk][kh][ki][kj]AW[jh][ji][jj]C[These next sections are pivotal, and integrate ideas from all the first four chapters. White 1 is good shape for moving out. It anticipates the double hane, and prepares a table shape. This stone symmetrically placed at the centre of three stones defends a vital point. (Right) The single marked White stone is also more efficient than the two marked Black stones.\n\nWhite to play. Find the next move.];W[hi]TE[1]LB[hi:1]C[These next sections are pivotal, and integrate ideas from all the first four chapters. White 1 is good shape for moving out. It anticipates the double hane, and prepares a table shape. This stone symmetrically placed at the centre of three stones defends a vital point. (Right) The single marked White stone is also more efficient than the two marked Black stones.];B[ig]LB[ig:2];W[ik]LB[ik:3];B[il]LB[il:4];W[hk]LB[hk:5])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-4",
+				"shape",
+				"eye",
+				"hane"
+			],
+			"conceptReferences": [
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/hane_at_headof2"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/high_table1"
+				},
+				{
+					"type": "concept",
+					"id": "terms/eye"
+				},
+				{
+					"type": "concept",
+					"id": "terms/false-eye"
+				},
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "4.6 Play at the centre of three stones",
+		"rank": "10k",
+		"lessonNumber": 35,
+		"content": "These next sections are pivotal, and integrate ideas from all the first four chapters. White 1 is good shape for moving out. It anticipates the double hane, and prepares a table shape. This stone symmetrically placed at the centre of three stones defends a vital point. (Right) The single marked White stone is also more efficient than the two marked Black stones. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-35",
+			"lessonNumber": 35,
+			"lessonTitle": "4.6 Play at the centre of three stones",
+			"introSgf": "/api/lessonbuilder/lesson-35/sgf/5512d2f7-1ead-5df3-83ce-c18788df9232",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-35/sgf/0b1e3ce9-69fe-5b42-a6af-4b325d2e6178"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-35"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-4",
+		"shape",
+		"eye",
+		"hane"
+	],
+	"conceptReferences": [
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/hane_at_headof2"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/high_table1"
+		},
+		{
+			"type": "concept",
+			"id": "terms/eye"
+		},
+		{
+			"type": "concept",
+			"id": "terms/false-eye"
+		},
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 4,
+		"chapterTitle": "Starting from Hane",
+		"section": "4.6",
+		"sectionTitle": "4.6 Play at the centre of three stones",
+		"anchor": "c4s6",
+		"figures": [
+			"c4s6-f1",
+			"c4s6-f2",
+			"c4s6-f3",
+			"c4s6-f4",
+			"c4s6-f5",
+			"c4s6-f6"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "These next sections are pivotal, and integrate ideas from all the first four chapters. White 1 is good shape for moving out. It anticipates the double hane, and prepares a table shape. This stone symmetrically placed at the centre of three stones defends a vital point. (Right) The single marked White stone is also more efficient than the two marked Black stones.",
+					"figures": [
+						{
+							"id": "c4s6-f1",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[jg][jk][kh][ki][kj]AW[jh][ji][jj];W[hi]LB[hi:1];B[ig]LB[ig:2];W[ik]LB[ik:3];B[il]LB[il:4];W[hk]LB[hk:5];LB[hi:1][hk:5][ig:2][ik:3][il:4])"
+						},
+						{
+							"id": "c4s6-f2",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jj][jk][jl][lj][ll]AW[gh][ig][ih][ii]TR[gh][lj][ll])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "The triangles formed by these marked stones are ideal examples of attacking shape (left), and defence at the key point (right).",
+					"figures": [
+						{
+							"id": "c4s6-f3",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[hi][jg][jk][kh][ki][kj]AW[jh][ji][jj]TR[hi][jg][jk])"
+						},
+						{
+							"id": "c4s6-f4",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[if][il][jg][jk][kg][kh][ki][kj][kk]AW[hg][hi][hk][ig][ik][jh][ji][jj]TR[hi][jg][jk])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) Black takes the key point, and White’s eye shape is gone (White A, Black B leaves a false eye, Black 3 could be omitted). (Right) Compare with this basic eye-stealing pattern and the double table (1.1).",
+					"figures": [
+						{
+							"id": "c4s6-f5",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[if][il][jg][jk][kg][kh][ki][kj][kk]AW[hg][hk][ig][ik][jh][ji][jj];B[hi]LB[hi:1];W[gi]LB[gi:2];B[ih]LB[ih:3];W[ij]LB[ij:4];B[gj]LB[gj:5];LB[gi:2][gj:5][hh:A][hi:1][hj:B][ih:3][ij:4])"
+						},
+						{
+							"id": "c4s6-f6",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[hh][jj][kj]AW[hj][ij][jh][ji]TR[hh][jj])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": [
+		{
+			"fromChapter": 4,
+			"fromSection": "4.6",
+			"fromAnchor": "c4s6",
+			"fromLessonAnchor": "c4s6",
+			"label": "1.1",
+			"href": "ch1.xhtml#c1s1",
+			"toChapter": 1,
+			"toSection": "1.1",
+			"toAnchor": "c1s1",
+			"toLesson": "1 - Table Shapes/lesson-14.json",
+			"context": "(Left) Black takes the key point, and White’s eye shape is gone (White A, Black B leaves a false eye, Black 3 could be omitted). (Right) Compare with this basic eye-stealing pattern and the double table (1.1)."
+		}
+	]
+}

@@ -1,0 +1,246 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-83",
+	"title": "13.6 Probes: information-led effects",
+	"rank": "1k",
+	"level": null,
+	"description": "A probe is a play that makes the opponent reveal information. It is a forcing play in a sense, but of a different kind. After a successful probe you should feel your opponent has made some sort of commitment or concession, about which you were previously uncertain. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 83,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "213f700b-778f-5dd8-a887-dbcf36c3cd8a",
+			"type": "lesson",
+			"title": "Guided lesson: 13.6 Probes: information-led effects",
+			"file": "/api/lessonbuilder/lesson-83/sgf/213f700b-778f-5dd8-a887-dbcf36c3cd8a",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cd][ec]C[Shape Up! Chapter 13: Theory Applying to Effective Play\n\n13.6 Probes: information-led effects];C[A probe is a play that makes the opponent reveal information. It is a forcing play in a sense, but of a different kind. After a successful probe you should feel your opponent has made some sort of commitment or concession, about which you were previously uncertain.];C[Figure 1];W[bd]LB[bd:1];B[ce]LB[ce:2];LB[bc:A][bd:1][be:C][cc:B][ce:2];C[Figure 2];W[cc]LB[cc:3];B[dc]LB[dc:4];LB[ac:G][be:F][cb:D][cc:3][db:E][dc:4];C[White 1 gets the answer Black 2, meaning that White may later be able to live in the corner with B. Black could have answered at A, B or C also. Having discovered Black’s intention to emphasise the outside, White may be able to turn elsewhere on the board. Whether White returns to play at B, before Black suppresses White’s stone with C, depends on the rest of the board.];C[The right-hand diagram shows a further probe White 3. If Black answers with 4, White can live by playing at D (then Black F, White G). If Black became strong in the centre it is conceivable that Black would later answer White 3 with Black D. Then White at 4, Black at E sends White running out into the centre. If this is a real possibility White can play 3 to test Black’s reaction, without necessarily making life in the corner in gote.\n\nAn ineffective way to play is start or continue a strategy that has no chance of winning the game, even if it works in its own terms.\n\nThis may seem to be so obvious as not to require saying. On the other hand, unless you count the game, you may fall into this trap without realising it. If you do count carefully enough to reveal that you are a little behind in a game, there is still the question of what you do about it. Playing on in the hope that the opponent will make a mistake is a practical strategy; but not one which will lead you to much improvement (except in the endgame). All in all, when offered a chance to pursue a plan which leads down a cul-de-sac, you should shun it. Each play of yours should aim to put you ahead of the opponent; so that simply playing a passive big point or simplifying matters by starting the endgame is not an option for the other side.\n\nEvaluating the effects of middlegame plans\n\nConsider three kinds of vigorous middlegame play that have been seen earlier in this book: cross-cut fights, invasions, and reduction plays. These are typical of actions one may take when apparently behind in the game. They still require some counting in order to assess their results.\n\nThis is most clearly necessary in the case of reduction plays (see 9.3). If the deepest reduction play one can safely make still leaves the opponent enough secure territory to win, this plan must be rejected. Other possibilities to be considered are: reduce with a deeper play and hope for the best (amateurish), invade deeply and challenge the opponent to kill you outright, or try to build up strength on the basis of an attack in another part of the board first.\n\nIn the case of invasions of extensions on the side, which was the topic of Chapter 10, the point of view of counting throws up an instructive paradox. The territory defined by the group invaded might be only six or eight points. The creation of a small living group inside might be worth the same again: total about 12 to 15 points. This is the value of a large endgame play, no more. The value of the biggest opening points is twice this much, and plays in the middlegame rarely drop much below 20 points (and are often considerably more valuable).\n\nOne has, though, also to count negative values for any weak groups created, in the range 10 to 20 points. This number can be explained: assume the opponent will play the equivalent of one substantial endgame play against them, in sente, before they are settled. An invasion that creates a weak group is very different from one that simply affects territory.\n\nWith that in mind, it can be seen that the true assessment of cross-cut fights, such as were seen in 7.1, is mostly to do with valuations of up to four weak groups created in them. The first example in Problems 15 and 16 of Problem Set 1 resulted in two settled groups for White, a small insecure corner and a weak central group for Black. It was therefore favourable for White.\n\nIt seems that an acute sense of positional judgement does naturally link to objectivity about the position on the board, and to finding an effective plan of play, one that has some chance of winning the game if it succeeds.])"
+		},
+		{
+			"id": "3949e3d0-0d6b-5d32-88b9-153a1d5d4fd0",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 13.6 Probes: information-led effects",
+			"file": "/api/lessonbuilder/lesson-83/sgf/3949e3d0-0d6b-5d32-88b9-153a1d5d4fd0",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cd][ec]C[A probe is a play that makes the opponent reveal information. It is a forcing play in a sense, but of a different kind. After a successful probe you should feel your opponent has made some sort of commitment or concession, about which you were previously uncertain.\n\nWhite to play. Find the next move.];W[bd]TE[1]LB[bd:1]C[White 1 gets the answer Black 2, meaning that White may later be able to live in the corner with B. Black could have answered at A, B or C also. Having discovered Black’s intention to emphasise the outside, White may be able to turn elsewhere on the board. Whether White returns to play at B, before Black suppresses White’s stone with C, depends on the rest of the board.\n\nThe right-hand diagram shows a further probe White 3. If Black answers with 4, White can live by playing at D (then Black F, White G). If Black became strong in the centre it is conceivable that Black would later answer White 3 with Black D. Then White at 4, Black at E sends White running out into the centre. If this is a real possibility White can play 3 to test Black’s reaction, without necessarily making life in the corner in gote.\n\nAn ineffective way to play is start or continue a strategy that has no chance of winning the game, even if it works in its own terms.\n\nThis may seem to be so obvious as not to require saying. On the other hand, unless you count the game, you may fall into this trap without realising it. If you do count carefully enough to reveal that you are a little behind in a game, there is still the question of what you do about it. Playing on in the hope that the opponent will make a mistake is a practical strategy; but not one which will lead you to much improvement (except in the endgame). All in all, when offered a chance to pursue a plan which leads down a cul-de-sac, you should shun it. Each play of yours should aim to put you ahead of the opponent; so that simply playing a passive big point or simplifying matters by starting the endgame is not an option for the other side.];B[ce]LB[ce:2])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-13",
+				"cut",
+				"invasion",
+				"reduction",
+				"endgame",
+				"opening",
+				"territory",
+				"probe",
+				"forcing"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/miai"
+				},
+				{
+					"type": "concept",
+					"id": "terms/kikashi"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/crosscut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/probe"
+				},
+				{
+					"type": "concept",
+					"id": "terms/territory"
+				},
+				{
+					"type": "concept",
+					"id": "terms/invasion"
+				},
+				{
+					"type": "concept",
+					"id": "terms/reduction"
+				},
+				{
+					"type": "concept",
+					"id": "terms/extend"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "13.6 Probes: information-led effects",
+		"rank": "1k",
+		"lessonNumber": 83,
+		"content": "A probe is a play that makes the opponent reveal information. It is a forcing play in a sense, but of a different kind. After a successful probe you should feel your opponent has made some sort of commitment or concession, about which you were previously uncertain. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-83",
+			"lessonNumber": 83,
+			"lessonTitle": "13.6 Probes: information-led effects",
+			"introSgf": "/api/lessonbuilder/lesson-83/sgf/213f700b-778f-5dd8-a887-dbcf36c3cd8a",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-83/sgf/3949e3d0-0d6b-5d32-88b9-153a1d5d4fd0"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-83"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-13",
+		"cut",
+		"invasion",
+		"reduction",
+		"endgame",
+		"opening",
+		"territory",
+		"probe",
+		"forcing"
+	],
+	"conceptReferences": [
+		{
+			"type": "concept",
+			"id": "terms/miai"
+		},
+		{
+			"type": "concept",
+			"id": "terms/kikashi"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/crosscut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/probe"
+		},
+		{
+			"type": "concept",
+			"id": "terms/territory"
+		},
+		{
+			"type": "concept",
+			"id": "terms/invasion"
+		},
+		{
+			"type": "concept",
+			"id": "terms/reduction"
+		},
+		{
+			"type": "concept",
+			"id": "terms/extend"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 13,
+		"chapterTitle": "Theory Applying to Effective Play",
+		"section": "13.6",
+		"sectionTitle": "13.6 Probes: information-led effects",
+		"anchor": "c13s6",
+		"figures": [
+			"c13s6-f1",
+			"c13s6-f2"
+		],
+		"boxes": [
+			"Evaluating the effects of middlegame plans"
+		],
+		"guide": {
+			"intro": "A probe is a play that makes the opponent reveal information. It is a forcing play in a sense, but of a different kind. After a successful probe you should feel your opponent has made some sort of commitment or concession, about which you were previously uncertain.",
+			"groups": [
+				{
+					"heading": "",
+					"text": "White 1 gets the answer Black 2, meaning that White may later be able to live in the corner with B. Black could have answered at A, B or C also. Having discovered Black’s intention to emphasise the outside, White may be able to turn elsewhere on the board. Whether White returns to play at B, before Black suppresses White’s stone with C, depends on the rest of the board.\n\nThe right-hand diagram shows a further probe White 3. If Black answers with 4, White can live by playing at D (then Black F, White G). If Black became strong in the centre it is conceivable that Black would later answer White 3 with Black D. Then White at 4, Black at E sends White running out into the centre. If this is a real possibility White can play 3 to test Black’s reaction, without necessarily making life in the corner in gote.\n\nAn ineffective way to play is start or continue a strategy that has no chance of winning the game, even if it works in its own terms.\n\nThis may seem to be so obvious as not to require saying. On the other hand, unless you count the game, you may fall into this trap without realising it. If you do count carefully enough to reveal that you are a little behind in a game, there is still the question of what you do about it. Playing on in the hope that the opponent will make a mistake is a practical strategy; but not one which will lead you to much improvement (except in the endgame). All in all, when offered a chance to pursue a plan which leads down a cul-de-sac, you should shun it. Each play of yours should aim to put you ahead of the opponent; so that simply playing a passive big point or simplifying matters by starting the endgame is not an option for the other side.\n\nEvaluating the effects of middlegame plans\n\nConsider three kinds of vigorous middlegame play that have been seen earlier in this book: cross-cut fights, invasions, and reduction plays. These are typical of actions one may take when apparently behind in the game. They still require some counting in order to assess their results.\n\nThis is most clearly necessary in the case of reduction plays (see 9.3). If the deepest reduction play one can safely make still leaves the opponent enough secure territory to win, this plan must be rejected. Other possibilities to be considered are: reduce with a deeper play and hope for the best (amateurish), invade deeply and challenge the opponent to kill you outright, or try to build up strength on the basis of an attack in another part of the board first.\n\nIn the case of invasions of extensions on the side, which was the topic of Chapter 10, the point of view of counting throws up an instructive paradox. The territory defined by the group invaded might be only six or eight points. The creation of a small living group inside might be worth the same again: total about 12 to 15 points. This is the value of a large endgame play, no more. The value of the biggest opening points is twice this much, and plays in the middlegame rarely drop much below 20 points (and are often considerably more valuable).\n\nOne has, though, also to count negative values for any weak groups created, in the range 10 to 20 points. This number can be explained: assume the opponent will play the equivalent of one substantial endgame play against them, in sente, before they are settled. An invasion that creates a weak group is very different from one that simply affects territory.\n\nWith that in mind, it can be seen that the true assessment of cross-cut fights, such as were seen in 7.1, is mostly to do with valuations of up to four weak groups created in them. The first example in Problems 15 and 16 of Problem Set 1 resulted in two settled groups for White, a small insecure corner and a weak central group for Black. It was therefore favourable for White.\n\nIt seems that an acute sense of positional judgement does naturally link to objectivity about the position on the board, and to finding an effective plan of play, one that has some chance of winning the game if it succeeds.",
+					"figures": [
+						{
+							"id": "c13s6-f1",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cd][ec];W[bd]LB[bd:1];B[ce]LB[ce:2];LB[bc:A][bd:1][be:C][cc:B][ce:2])"
+						},
+						{
+							"id": "c13s6-f2",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cd][ce][ec]AW[bd];W[cc]LB[cc:3];B[dc]LB[dc:4];LB[ac:G][be:F][cb:D][cc:3][db:E][dc:4])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": [
+		{
+			"fromChapter": 13,
+			"fromSection": "13.7",
+			"fromAnchor": "c13s7",
+			"fromLessonAnchor": "c13s6",
+			"label": "9.3",
+			"href": "ch9.xhtml#c9s3",
+			"toChapter": 9,
+			"toSection": "9.3",
+			"toAnchor": "c9s3",
+			"toLesson": "9 - Escapology/lesson-64.json",
+			"context": "This is most clearly necessary in the case of reduction plays (see 9.3). If the deepest reduction play one can safely make still leaves the opponent enough secure territory to win, this plan must be rejected. Other possibilities to be considered are: reduce with a deeper play and hope for the best (amateurish), invade deeply and challenge the opponent to kill you outright, or try to build up strength on the basis of an attack in another part of the board first."
+		},
+		{
+			"fromChapter": 13,
+			"fromSection": "13.7",
+			"fromAnchor": "c13s7",
+			"fromLessonAnchor": "c13s6",
+			"label": "Chapter 10",
+			"href": "ch10.xhtml",
+			"toChapter": 10,
+			"toSection": "",
+			"toAnchor": "",
+			"toLesson": "10 - Extensions and Invasion Points/lesson-65.json",
+			"context": "In the case of invasions of extensions on the side, which was the topic of Chapter 10, the point of view of counting throws up an instructive paradox. The territory defined by the group invaded might be only six or eight points. The creation of a small living group inside might be worth the same again: total about 12 to 15 points. This is the value of a large endgame play, no more. The value of the biggest opening points is twice this much, and plays in the middlegame rarely drop much below 20 points (and are often considerably more valuable)."
+		},
+		{
+			"fromChapter": 13,
+			"fromSection": "13.7",
+			"fromAnchor": "c13s7",
+			"fromLessonAnchor": "c13s6",
+			"label": "7.1",
+			"href": "ch7.xhtml#c7s1",
+			"toChapter": 7,
+			"toSection": "7.1",
+			"toAnchor": "c7s1",
+			"toLesson": "7 - Eight Faces of Cutting/lesson-49.json",
+			"context": "With that in mind, it can be seen that the true assessment of cross-cut fights, such as were seen in 7.1, is mostly to do with valuations of up to four weak groups created in them. The first example in Problems 15 and 16 of Problem Set 1 resulted in two settled groups for White, a small insecure corner and a weak central group for Black. It was therefore favourable for White."
+		},
+		{
+			"fromChapter": 13,
+			"fromSection": "13.7",
+			"fromAnchor": "c13s7",
+			"fromLessonAnchor": "c13s6",
+			"label": "Problems 15 and 16 of Problem Set 1",
+			"href": "ps1.xhtml#ps1p15",
+			"toChapter": "ps1",
+			"toSection": "",
+			"toAnchor": "ps1p15",
+			"toLesson": "Problem Set 1 - Creating Good Shape/lesson-90.json",
+			"context": "With that in mind, it can be seen that the true assessment of cross-cut fights, such as were seen in 7.1, is mostly to do with valuations of up to four weak groups created in them. The first example in Problems 15 and 16 of Problem Set 1 resulted in two settled groups for White, a small insecure corner and a weak central group for Black. It was therefore favourable for White."
+		}
+	]
+}

@@ -1,0 +1,217 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-19",
+	"title": "2.1 Introduction: functions and comparisons",
+	"rank": "10k",
+	"level": null,
+	"description": "Chapter 1 showed some strong and useful shapes, but you need principles as well. The first steps in understanding shape come not with looking at specific patterns, but with the idea that certain plays work well, where others disappoint. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 19,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "65e08c4b-51b0-5f7f-b1b5-4932d4683dc2",
+			"type": "lesson",
+			"title": "Guided lesson: 2.1 Introduction: functions and comparisons",
+			"file": "/api/lessonbuilder/lesson-19/sgf/65e08c4b-51b0-5f7f-b1b5-4932d4683dc2",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[fq][jp]AW[hp]C[Shape Up! Chapter 2: Shape Basics\n\n2.1 Introduction: functions and comparisons];C[Chapter 1 showed some strong and useful shapes, but you need principles as well. The first steps in understanding shape come not with looking at specific patterns, but with the idea that certain plays work well, where others disappoint.];C[Figure 1];W[hn]LB[hn:1];B[hq]LB[hq:2];W[iq]LB[iq:3];B[ip]LB[ip:4];W[gq]LB[gq:5];B[hr]LB[hr:6];LB[gp:A][gq:5][gr:B][hn:1][hq:2][hr:6][ip:4][iq:3];AE[gq][hn][hq][hr][ip][iq]C[Figure 2];W[go]LB[go:1];B[hq]LB[hq:2];W[iq]LB[iq:3];B[ip]LB[ip:4];W[gq]LB[gq:5];B[hr]LB[hr:6];W[gr]LB[gr:7];LB[go:1][gq:5][gr:7][hq:2][hr:6][ip:4][iq:3];C[The one-point jump White 1 in the left-hand diagram doesn’t allow White to keep the two Black stones separate: after Black 6 Black will be able to play at A or B. But the diagonal play 1 (right) works perfectly.];AE[fq][go][gq][gr][hp][hq][hr]AB[im][jm][jq][jr][kn][ko][lp]AW[ip][ir][jn][jo][kl][km]C[Figure 3];W[hn]LB[hn:1]TR[jn][jo];AE[hn]C[Figure 4];W[ho]LB[ho:1];B[hn]LB[hn:2];W[io]LB[io:3];B[fn]LB[fn:4];LB[fn:4][hn:2][ho:1][io:3];C[The one-point jump (left) is the way to defend the two ○ stones, since the diagonal play (right) allows Black the snapback threat at 2.];AE[fn][hn][ho][im][io][ip][iq][ir][jm][jn][jo][jp][jq][jr][kl][km][kn][ko][lp]AB[do][dp][eo][fo][gp][gq]AW[ep][fp][gn][go][hp][hq]C[Figure 5];B[fr]LB[fr:1];W[gr]LB[gr:2];B[fq]LB[fq:3];W[in]LB[in:4];LB[fq:3][fr:1][gr:2][in:4];AE[fq][fr][gr][in]C[Figure 6];B[gr]LB[gr:1];W[hr]LB[hr:2];B[eq]LB[eq:3];W[in]LB[in:4];LB[eq:3][fr:A][gr:1][hr:2][in:4];C[Black should use the diagonal play 1 (left) to capture the two White stones. Playing down towards the edge (right) is clumsy: Black 3 is needed because of the threat of White A. Now Black cannot capture a white stone on the edge, a big endgame play that also creates a cutting point.])"
+		},
+		{
+			"id": "a810e28e-e654-5f0e-9c64-8d09ca202885",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 2.1 Introduction: functions and comparisons",
+			"file": "/api/lessonbuilder/lesson-19/sgf/a810e28e-e654-5f0e-9c64-8d09ca202885",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[fq][jp]AW[hp]C[Chapter 1 showed some strong and useful shapes, but you need principles as well. The first steps in understanding shape come not with looking at specific patterns, but with the idea that certain plays work well, where others disappoint.\n\nWhite to play. Find the next move.];W[hn]TE[1]LB[hn:1]C[The one-point jump White 1 in the left-hand diagram doesn’t allow White to keep the two Black stones separate: after Black 6 Black will be able to play at A or B. But the diagonal play 1 (right) works perfectly.];B[hq]LB[hq:2];W[iq]LB[iq:3];B[ip]LB[ip:4];W[gq]LB[gq:5];B[hr]LB[hr:6])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-2",
+				"shape",
+				"cut",
+				"jump",
+				"endgame"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/liberties"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/empty_triangle"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/one_space_jump"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/cap"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "2.1 Introduction: functions and comparisons",
+		"rank": "10k",
+		"lessonNumber": 19,
+		"content": "Chapter 1 showed some strong and useful shapes, but you need principles as well. The first steps in understanding shape come not with looking at specific patterns, but with the idea that certain plays work well, where others disappoint. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-19",
+			"lessonNumber": 19,
+			"lessonTitle": "2.1 Introduction: functions and comparisons",
+			"introSgf": "/api/lessonbuilder/lesson-19/sgf/65e08c4b-51b0-5f7f-b1b5-4932d4683dc2",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-19/sgf/a810e28e-e654-5f0e-9c64-8d09ca202885"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-19"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-2",
+		"shape",
+		"cut",
+		"jump",
+		"endgame"
+	],
+	"conceptReferences": [
+		{
+			"type": "concept",
+			"id": "terms/liberties"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/empty_triangle"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/one_space_jump"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/cap"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 2,
+		"chapterTitle": "Shape Basics",
+		"section": "2.1",
+		"sectionTitle": "2.1 Introduction: functions and comparisons",
+		"anchor": "c2s1",
+		"figures": [
+			"c2s1-f1",
+			"c2s1-f2",
+			"c2s1-f3",
+			"c2s1-f4",
+			"c2s1-f5",
+			"c2s1-f6"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "Chapter 1 showed some strong and useful shapes, but you need principles as well. The first steps in understanding shape come not with looking at specific patterns, but with the idea that certain plays work well, where others disappoint.",
+			"groups": [
+				{
+					"heading": "",
+					"text": "The one-point jump White 1 in the left-hand diagram doesn’t allow White to keep the two Black stones separate: after Black 6 Black will be able to play at A or B. But the diagonal play 1 (right) works perfectly.",
+					"figures": [
+						{
+							"id": "c2s1-f1",
+							"caption": "",
+							"moves": 6,
+							"steps": 7,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[fq][jp]AW[hp];W[hn]LB[hn:1];B[hq]LB[hq:2];W[iq]LB[iq:3];B[ip]LB[ip:4];W[gq]LB[gq:5];B[hr]LB[hr:6];LB[gp:A][gq:5][gr:B][hn:1][hq:2][hr:6][ip:4][iq:3])"
+						},
+						{
+							"id": "c2s1-f2",
+							"caption": "",
+							"moves": 7,
+							"steps": 8,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[fq][jp]AW[hp];W[go]LB[go:1];B[hq]LB[hq:2];W[iq]LB[iq:3];B[ip]LB[ip:4];W[gq]LB[gq:5];B[hr]LB[hr:6];W[gr]LB[gr:7];LB[go:1][gq:5][gr:7][hq:2][hr:6][ip:4][iq:3])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "The one-point jump (left) is the way to defend the two ○ stones, since the diagonal play (right) allows Black the snapback threat at 2.",
+					"figures": [
+						{
+							"id": "c2s1-f3",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[im][jm][jp][jq][jr][kn][ko][lp]AW[ip][iq][ir][jn][jo][kl][km]TR[jn][jo];W[hn]LB[hn:1]TR[jn][jo])"
+						},
+						{
+							"id": "c2s1-f4",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[im][jm][jp][jq][jr][kn][ko][lp]AW[ip][iq][ir][jn][jo][kl][km];W[ho]LB[ho:1];B[hn]LB[hn:2];W[io]LB[io:3];B[fn]LB[fn:4];LB[fn:4][hn:2][ho:1][io:3])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Black should use the diagonal play 1 (left) to capture the two White stones. Playing down towards the edge (right) is clumsy: Black 3 is needed because of the threat of White A. Now Black cannot capture a white stone on the edge, a big endgame play that also creates a cutting point.",
+					"figures": [
+						{
+							"id": "c2s1-f5",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[do][dp][eo][fo][gp][gq]AW[ep][fp][gn][go][hp][hq];B[fr]LB[fr:1];W[gr]LB[gr:2];B[fq]LB[fq:3];W[in]LB[in:4];LB[fq:3][fr:1][gr:2][in:4])"
+						},
+						{
+							"id": "c2s1-f6",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[do][dp][eo][fo][gp][gq]AW[ep][fp][gn][go][hp][hq];B[gr]LB[gr:1];W[hr]LB[hr:2];B[eq]LB[eq:3];W[in]LB[in:4];LB[eq:3][fr:A][gr:1][hr:2][in:4])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": [
+		{
+			"fromChapter": 2,
+			"fromSection": "2.1",
+			"fromAnchor": "c2s1",
+			"fromLessonAnchor": "c2s1",
+			"label": "Chapter 1",
+			"href": "ch1.xhtml",
+			"toChapter": 1,
+			"toSection": "",
+			"toAnchor": "",
+			"toLesson": "1 - Table Shapes/lesson-14.json",
+			"context": "Chapter 1 showed some strong and useful shapes, but you need principles as well. The first steps in understanding shape come not with looking at specific patterns, but with the idea that certain plays work well, where others disappoint."
+		}
+	]
+}

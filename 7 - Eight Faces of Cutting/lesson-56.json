@@ -1,0 +1,173 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-56",
+	"title": "7.8 Any fool can connect against a peep",
+	"rank": "5k",
+	"level": null,
+	"description": "(Left) Black can connect at 4 here almost without thinking, and White will continue with A or B depending on the outside situation. (Right) If Black plays at 1 here instead, White takes the corner and is quite content. White A now is greedy (Black plays C), so White chooses 8 from B and C. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 56,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "cbd5e216-6c3e-5ab1-a491-7df4d4911996",
+			"type": "lesson",
+			"title": "Guided lesson: 7.8 Any fool can connect against a peep",
+			"file": "/api/lessonbuilder/lesson-56/sgf/cbd5e216-6c3e-5ab1-a491-7df4d4911996",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ce][dd][fd][jc]AW[cf][df]C[Shape Up! Chapter 7: Eight Faces of Cutting\n\n7.8 Any fool can connect against a peep];C[Figure 1];W[cc]LB[cc:1];B[be]LB[be:2];W[ec]LB[ec:3];B[ed]LB[ed:4];LB[be:2][cc:1][ec:3][ed:4][fb:B][fc:A];AE[ed]C[Figure 2];B[dc]LB[dc:1];W[ed]LB[ed:2];B[ee]LB[ee:3];W[de]LB[de:4];B[eb]LB[eb:5];W[cd]LB[cd:6];B[fc]LB[fc:7];AW[ec][ed]LB[bd:B][bf:C][cb:A][cd:6][dc:1][de:4][eb:5][ed:2][ee:3][fc:7];C[(Left) Black can connect at 4 here almost without thinking, and White will continue with A or B depending on the outside situation. (Right) If Black plays at 1 here instead, White takes the corner and is quite content. White A now is greedy (Black plays C), so White chooses 8 from B and C.];AE[be][cc][cd][ce][cf][dc][dd][de][df][eb][ec][ed][ee][fc][fd][jc]AB[gf][gh]C[Figure 3];W[hg]LB[hf:A][hg:1][hh:B][ig:C];AB[fg]AW[ef][ff]C[Figure 4];B[hf]LB[hf:1];W[ig]LB[ig:2];B[gg]LB[gg:3];LB[gg:3][hf:1][ig:2];C[Connection should not be automatic. Black plays at A, B, or C can be considered. (Right) White 2 is heavy; Black has gained fighting momentum.];AE[ef][ff][fg][gf][gg][gh][hf][hg][ig]AB[ho][hq]AW[fq]C[Figure 5];W[ip]LB[ip:1];B[jp]LB[jp:2];W[hp]LB[hp:3];B[io]LB[io:4];W[iq]LB[iq:5];B[jq]LB[jq:6];W[jr]LB[jr:7];B[kr]LB[kr:8];W[ir]LB[ir:9];B[ko]LB[ko:10];LB[hp:3][io:4][ip:1][iq:5][ir:9][jp:2][jq:6][jr:7][ko:10][kr:8];AE[fq][ho][hp][hq][io][ip][iq][ir][jp][jq][jr][ko][kr]AB[jc][je][ke][kh][mg][nf][pd][pf][qc][qi][ri]AW[jf][kc][ld][le][lf][nc][ni][oh][pb][qe][qh][rf][rh]C[Figure 6];B[nd]LB[mc:A][nd:1][oc:B]TR[qe];C[(Left) This idea isn’t so much a standard pattern as a repertoire addition, something to keep at the back of one’s mind for a good occasion. (Right) Black 1, with the threats of A or B, is a good answer to the ○ stone.])"
+		},
+		{
+			"id": "1cd33820-e97a-58a2-a9ca-45ee83b1b78c",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 7.8 Any fool can connect against a peep",
+			"file": "/api/lessonbuilder/lesson-56/sgf/1cd33820-e97a-58a2-a9ca-45ee83b1b78c",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ce][dd][fd][jc]AW[cf][df]C[(Left) Black can connect at 4 here almost without thinking, and White will continue with A or B depending on the outside situation. (Right) If Black plays at 1 here instead, White takes the corner and is quite content. White A now is greedy (Black plays C), so White chooses 8 from B and C.\n\nWhite to play. Find the next move.];W[cc]TE[1]LB[cc:1]C[(Left) Black can connect at 4 here almost without thinking, and White will continue with A or B depending on the outside situation. (Right) If Black plays at 1 here instead, White takes the corner and is quite content. White A now is greedy (Black plays C), so White chooses 8 from B and C.];B[be]LB[be:2];W[ec]LB[ec:3];B[ed]LB[ed:4])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-7",
+				"connection"
+			],
+			"conceptReferences": [
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/crosscut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/connection"
+				},
+				{
+					"type": "concept",
+					"id": "terms/overconcentration"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "7.8 Any fool can connect against a peep",
+		"rank": "5k",
+		"lessonNumber": 56,
+		"content": "(Left) Black can connect at 4 here almost without thinking, and White will continue with A or B depending on the outside situation. (Right) If Black plays at 1 here instead, White takes the corner and is quite content. White A now is greedy (Black plays C), so White chooses 8 from B and C. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-56",
+			"lessonNumber": 56,
+			"lessonTitle": "7.8 Any fool can connect against a peep",
+			"introSgf": "/api/lessonbuilder/lesson-56/sgf/cbd5e216-6c3e-5ab1-a491-7df4d4911996",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-56/sgf/1cd33820-e97a-58a2-a9ca-45ee83b1b78c"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-56"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-7",
+		"connection"
+	],
+	"conceptReferences": [
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/crosscut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/connection"
+		},
+		{
+			"type": "concept",
+			"id": "terms/overconcentration"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 7,
+		"chapterTitle": "Eight Faces of Cutting",
+		"section": "7.8",
+		"sectionTitle": "7.8 Any fool can connect against a peep",
+		"anchor": "c7s8",
+		"figures": [
+			"c7s8-f1",
+			"c7s8-f2",
+			"c7s8-f3",
+			"c7s8-f4",
+			"c7s8-f5",
+			"c7s8-f6"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "(Left) Black can connect at 4 here almost without thinking, and White will continue with A or B depending on the outside situation. (Right) If Black plays at 1 here instead, White takes the corner and is quite content. White A now is greedy (Black plays C), so White chooses 8 from B and C.",
+					"figures": [
+						{
+							"id": "c7s8-f1",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ce][dd][fd][jc]AW[cf][df];W[cc]LB[cc:1];B[be]LB[be:2];W[ec]LB[ec:3];B[ed]LB[ed:4];LB[be:2][cc:1][ec:3][ed:4][fb:B][fc:A])"
+						},
+						{
+							"id": "c7s8-f2",
+							"caption": "",
+							"moves": 7,
+							"steps": 8,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[be][ce][dd][fd][jc]AW[cc][cf][df][ec];B[dc]LB[dc:1];W[ed]LB[ed:2];B[ee]LB[ee:3];W[de]LB[de:4];B[eb]LB[eb:5];W[cd]LB[cd:6];B[fc]LB[fc:7];AW[ec][ed]LB[bd:B][bf:C][cb:A][cd:6][dc:1][de:4][eb:5][ed:2][ee:3][fc:7])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Connection should not be automatic. Black plays at A, B, or C can be considered. (Right) White 2 is heavy; Black has gained fighting momentum.",
+					"figures": [
+						{
+							"id": "c7s8-f3",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[gf][gh];W[hg]LB[hf:A][hg:1][hh:B][ig:C])"
+						},
+						{
+							"id": "c7s8-f4",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[fg][gf][gh]AW[ef][ff][hg];B[hf]LB[hf:1];W[ig]LB[ig:2];B[gg]LB[gg:3];LB[gg:3][hf:1][ig:2])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) This idea isn’t so much a standard pattern as a repertoire addition, something to keep at the back of one’s mind for a good occasion. (Right) Black 1, with the threats of A or B, is a good answer to the ○ stone.",
+					"figures": [
+						{
+							"id": "c7s8-f5",
+							"caption": "",
+							"moves": 10,
+							"steps": 11,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ho][hq]AW[fq];W[ip]LB[ip:1];B[jp]LB[jp:2];W[hp]LB[hp:3];B[io]LB[io:4];W[iq]LB[iq:5];B[jq]LB[jq:6];W[jr]LB[jr:7];B[kr]LB[kr:8];W[ir]LB[ir:9];B[ko]LB[ko:10];LB[hp:3][io:4][ip:1][iq:5][ir:9][jp:2][jq:6][jr:7][ko:10][kr:8])"
+						},
+						{
+							"id": "c7s8-f6",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jc][je][ke][kh][mg][nf][pd][pf][qc][qi][ri]AW[jf][kc][ld][le][lf][nc][ni][oh][pb][qe][qh][rf][rh]TR[qe];B[nd]LB[mc:A][nd:1][oc:B]TR[qe])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": []
+}

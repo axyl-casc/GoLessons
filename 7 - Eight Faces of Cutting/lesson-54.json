@@ -1,0 +1,207 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-54",
+	"title": "7.6 Pushing into a knight’s move",
+	"rank": "10k",
+	"level": null,
+	"description": "A necessary comment about 7.5 is that White’s way of cutting in the left-hand diagram, with 1 and 3, is bad shape. White 8 (left) creates an empty triangle. (Right) However Black 7 here loses the ● stone after 8. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 54,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "0e8bca9e-ef76-5e4b-97ef-e01bf6f76d16",
+			"type": "lesson",
+			"title": "Guided lesson: 7.6 Pushing into a knight’s move",
+			"file": "/api/lessonbuilder/lesson-54/sgf/0e8bca9e-ef76-5e4b-97ef-e01bf6f76d16",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ji]AW[hi][ig]C[Shape Up! Chapter 7: Eight Faces of Cutting\n\n7.6 Pushing into a knight’s move];C[Figure 1];B[ih]LB[ih:1];W[hh]LB[hh:2];B[hg]LB[hg:3];W[jg]LB[jg:4];B[hf]LB[hf:5];W[jj]LB[jj:6];B[ki]LB[ki:7];W[ii]LB[ii:8];B[jh]LB[jh:9];W[kg]LB[kg:10];LB[hf:5][hg:3][hh:2][ih:1][ii:8][jg:4][jh:9][jj:6][kg:10][ki:7];AE[hf][hg][ig][ih][jg][jh][jj][kg][ki]AB[hh][hi][ij][jk]AW[hj][hk][ji]C[Figure 2];W[jl]LB[jl:6]TR[ij];B[kl]LB[kl:7]TR[ij];W[kk]LB[kk:8]TR[ij];LB[jl:6][kk:8][kl:7]TR[ij];C[A necessary comment about 7.5 is that White’s way of cutting in the left-hand diagram, with 1 and 3, is bad shape. White 8 (left) creates an empty triangle. (Right) However Black 7 here loses the ● stone after 8.];AE[hh][hi][hj][hk][ii][ij][ji][jk][jl][kk][kl]AB[jq]AW[hq][io]C[Figure 3];B[ip]LB[ip:1];W[hp]LB[hp:2];B[jo]LB[jo:3];W[in]LB[in:4];LB[hp:2][in:4][ip:1][jo:3][jr:A];AE[hp][in][ip][jo]C[Figure 4];B[jo]LB[jo:1];W[in]LB[in:2];LB[hp:A][in:2][jo:1];C[In general, pushing into the knight’s move, without cutting, makes ugly shape. Black 1 (left) should be omitted; White A has become a possible good play. (Right) Simply playing this way is normally better for Black. There is a chance left of cutting at A, later.];AE[hq][in][io][jo][jq]AB[dp][fo][fp]AW[fq][gp]C[Figure 5];W[dr]LB[dr:1];B[eq]LB[eq:2];LB[dr:1][eq:2];AE[eq][fo][fp][gp]AB[cn][hq]AW[cq]C[Figure 6];B[eq]LB[eq:1];W[er]LB[er:2];B[fp]LB[fp:3];LB[eq:1][er:2][fp:3];C[In these cases pushing into the knight’s move is acceptable. (Left) White 1 is bad shape, and Black 2 is appropriate. White has no good answer. (Right) In this opening normally Black plays 1 before 3, fixing the shape here.])"
+		},
+		{
+			"id": "cdaa3992-f3fb-5b1a-a972-b61633d764da",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 7.6 Pushing into a knight’s move",
+			"file": "/api/lessonbuilder/lesson-54/sgf/cdaa3992-f3fb-5b1a-a972-b61633d764da",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ji]AW[hi][ig]C[A necessary comment about 7.5 is that White’s way of cutting in the left-hand diagram, with 1 and 3, is bad shape. White 8 (left) creates an empty triangle. (Right) However Black 7 here loses the ● stone after 8.\n\nBlack to play. Find the next move.];B[ih]TE[1]LB[ih:1]C[A necessary comment about 7.5 is that White’s way of cutting in the left-hand diagram, with 1 and 3, is bad shape. White 8 (left) creates an empty triangle. (Right) However Black 7 here loses the ● stone after 8.];W[hh]LB[hh:2];B[hg]LB[hg:3];W[jg]LB[jg:4];B[hf]LB[hf:5];W[jj]LB[jj:6];B[ki]LB[ki:7];W[ii]LB[ii:8];B[jh]LB[jh:9];W[kg]LB[kg:10])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-7",
+				"shape",
+				"cut",
+				"opening"
+			],
+			"conceptReferences": [
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/crosscut"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/empty_triangle"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/knights_move_slide"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "7.6 Pushing into a knight’s move",
+		"rank": "10k",
+		"lessonNumber": 54,
+		"content": "A necessary comment about 7.5 is that White’s way of cutting in the left-hand diagram, with 1 and 3, is bad shape. White 8 (left) creates an empty triangle. (Right) However Black 7 here loses the ● stone after 8. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-54",
+			"lessonNumber": 54,
+			"lessonTitle": "7.6 Pushing into a knight’s move",
+			"introSgf": "/api/lessonbuilder/lesson-54/sgf/0e8bca9e-ef76-5e4b-97ef-e01bf6f76d16",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-54/sgf/cdaa3992-f3fb-5b1a-a972-b61633d764da"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-54"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-7",
+		"shape",
+		"cut",
+		"opening"
+	],
+	"conceptReferences": [
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/crosscut"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/empty_triangle"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/knights_move_slide"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 7,
+		"chapterTitle": "Eight Faces of Cutting",
+		"section": "7.6",
+		"sectionTitle": "7.6 Pushing into a knight’s move",
+		"anchor": "c7s6",
+		"figures": [
+			"c7s6-f1",
+			"c7s6-f2",
+			"c7s6-f3",
+			"c7s6-f4",
+			"c7s6-f5",
+			"c7s6-f6"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "A necessary comment about 7.5 is that White’s way of cutting in the left-hand diagram, with 1 and 3, is bad shape. White 8 (left) creates an empty triangle. (Right) However Black 7 here loses the ● stone after 8.",
+					"figures": [
+						{
+							"id": "c7s6-f1",
+							"caption": "",
+							"moves": 10,
+							"steps": 11,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ji]AW[hi][ig];B[ih]LB[ih:1];W[hh]LB[hh:2];B[hg]LB[hg:3];W[jg]LB[jg:4];B[hf]LB[hf:5];W[jj]LB[jj:6];B[ki]LB[ki:7];W[ii]LB[ii:8];B[jh]LB[jh:9];W[kg]LB[kg:10];LB[hf:5][hg:3][hh:2][ih:1][ii:8][jg:4][jh:9][jj:6][kg:10][ki:7])"
+						},
+						{
+							"id": "c7s6-f2",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[hh][hi][ij][jk]AW[hj][hk][ii][ji]TR[ij];W[jl]LB[jl:6]TR[ij];B[kl]LB[kl:7]TR[ij];W[kk]LB[kk:8]TR[ij];LB[jl:6][kk:8][kl:7]TR[ij])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "In general, pushing into the knight’s move, without cutting, makes ugly shape. Black 1 (left) should be omitted; White A has become a possible good play. (Right) Simply playing this way is normally better for Black. There is a chance left of cutting at A, later.",
+					"figures": [
+						{
+							"id": "c7s6-f3",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jq]AW[hq][io];B[ip]LB[ip:1];W[hp]LB[hp:2];B[jo]LB[jo:3];W[in]LB[in:4];LB[hp:2][in:4][ip:1][jo:3][jr:A])"
+						},
+						{
+							"id": "c7s6-f4",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jq]AW[hq][io];B[jo]LB[jo:1];W[in]LB[in:2];LB[hp:A][in:2][jo:1])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "In these cases pushing into the knight’s move is acceptable. (Left) White 1 is bad shape, and Black 2 is appropriate. White has no good answer. (Right) In this opening normally Black plays 1 before 3, fixing the shape here.",
+					"figures": [
+						{
+							"id": "c7s6-f5",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dp][fo][fp]AW[fq][gp];W[dr]LB[dr:1];B[eq]LB[eq:2];LB[dr:1][eq:2])"
+						},
+						{
+							"id": "c7s6-f6",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cn][dp][hq]AW[cq][dr][fq];B[eq]LB[eq:1];W[er]LB[er:2];B[fp]LB[fp:3];LB[eq:1][er:2][fp:3])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": [
+		{
+			"fromChapter": 7,
+			"fromSection": "7.6",
+			"fromAnchor": "c7s6",
+			"fromLessonAnchor": "c7s6",
+			"label": "7.5",
+			"href": "#c7s5",
+			"toChapter": 7,
+			"toSection": "7.5",
+			"toAnchor": "c7s5",
+			"toLesson": "7 - Eight Faces of Cutting/lesson-53.json",
+			"context": "A necessary comment about 7.5 is that White’s way of cutting in the left-hand diagram, with 1 and 3, is bad shape. White 8 (left) creates an empty triangle. (Right) However Black 7 here loses the ● stone after 8."
+		}
+	]
+}

@@ -1,0 +1,193 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-73",
+	"title": "11.4 Another cramped group",
+	"rank": "5k",
+	"level": null,
+	"description": "The principles of attack and defence are the same with other examples of groups on the side subject to cramp, though the details naturally vary. Here White plays into trouble with 3 and 5. (Right) There is a telling placement at 5, prepared by 1 and 3 here. White should have nothing to do with this, playing 2 directly at A. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 73,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "b606a0cb-1335-5aec-b37c-915279745c9a",
+			"type": "lesson",
+			"title": "Guided lesson: 11.4 Another cramped group",
+			"file": "/api/lessonbuilder/lesson-73/sgf/b606a0cb-1335-5aec-b37c-915279745c9a",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dd][df][jc]C[Shape Up! Chapter 11: Cramp\n\n11.4 Another cramped group];C[Figure 1];W[dc]LB[dc:1];B[cc]LB[cc:2];W[ec]LB[ec:3];B[cb]LB[cb:4];W[hc]LB[hc:5];LB[cb:4][cc:2][dc:1][ec:3][hc:5];C[Figure 2];B[ed]LB[ed:1];W[fd]LB[fd:2];B[fe]LB[fe:3];W[gd]LB[gd:4];B[gb]LB[gb:5];W[hb]LB[hb:6];B[eb]LB[eb:7];LB[eb:7][ed:1][fd:2][fe:3][gb:5][gd:4][hb:6][he:A];C[The principles of attack and defence are the same with other examples of groups on the side subject to cramp, though the details naturally vary. Here White plays into trouble with 3 and 5. (Right) There is a telling placement at 5, prepared by 1 and 3 here. White should have nothing to do with this, playing 2 directly at A.];AE[eb][ed][fd][fe][gb][gd][hb][hc]C[Figure 3];W[fe]LB[fe:1];B[ed]LB[ed:2];W[fd]LB[fd:3];B[fc]LB[fc:4];W[gc]LB[gc:5];B[fb]LB[fb:6];W[gb]LB[gb:7];B[eb]LB[eb:8];W[he]LB[he:9];LB[eb:8][ed:2][fb:6][fc:4][fd:3][fe:1][gb:7][gc:5][he:9];AE[eb][ed][fb][fc][fd][fe][gb][gc][he]C[Figure 4];W[fe]LB[fe:1];B[gc]LB[gc:2];W[fc]LB[fc:3];B[gd]LB[gd:4];W[ee]LB[ee:5];B[eg]LB[eg:6];LB[ee:5][eg:6][fc:3][fe:1][gc:2][gd:4];C[White could play out with the knight’s move first. (Left) White does well if Black takes the bait. (Right) Black should peep with 2 and 4, and attack.];AE[ee][eg][fc][fe][gc][gd]C[Figure 5];W[ed]LB[ed:1];B[de]LB[de:2];W[hc]LB[hc:3];B[he]LB[he:4];W[jb]LB[jb:5];LB[de:2][ed:1][hc:3][he:4][jb:5];AE[cb][cc][dc][de][ec][ed][hc][he][jb]C[Figure 6];W[dc]LB[dc:1];B[cc]LB[cc:2];W[ed]LB[ed:3];B[de]LB[de:4];W[fc]LB[fc:5];B[db]LB[db:6];W[eb]LB[eb:7];LB[cc:2][db:6][dc:1][de:4][eb:7][ed:3][fc:5];C[(Left) Therefore best is for White to play 1 here before extending; the variations seen above reveal this as a key point. The cap at 4 is properly answered by 5, as in 11.2. (Right) Setting up a ko is a lighter way to deal with Black’s framework; White 3 is again the vital point, threatening 4.])"
+		},
+		{
+			"id": "e9d21157-80f2-5057-8447-7f90281b5f2c",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 11.4 Another cramped group",
+			"file": "/api/lessonbuilder/lesson-73/sgf/e9d21157-80f2-5057-8447-7f90281b5f2c",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dd][df][jc]C[The principles of attack and defence are the same with other examples of groups on the side subject to cramp, though the details naturally vary. Here White plays into trouble with 3 and 5. (Right) There is a telling placement at 5, prepared by 1 and 3 here. White should have nothing to do with this, playing 2 directly at A.\n\nWhite to play. Find the next move.];W[dc]TE[1]LB[dc:1]C[The principles of attack and defence are the same with other examples of groups on the side subject to cramp, though the details naturally vary. Here White plays into trouble with 3 and 5. (Right) There is a telling placement at 5, prepared by 1 and 3 here. White should have nothing to do with this, playing 2 directly at A.];B[cc]LB[cc:2];W[ec]LB[ec:3];B[cb]LB[cb:4];W[hc]LB[hc:5])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-11"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/overconcentration"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/cap"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/knights_move_slide"
+				},
+				{
+					"type": "concept",
+					"id": "terms/flexible"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "11.4 Another cramped group",
+		"rank": "5k",
+		"lessonNumber": 73,
+		"content": "The principles of attack and defence are the same with other examples of groups on the side subject to cramp, though the details naturally vary. Here White plays into trouble with 3 and 5. (Right) There is a telling placement at 5, prepared by 1 and 3 here. White should have nothing to do with this, playing 2 directly at A. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-73",
+			"lessonNumber": 73,
+			"lessonTitle": "11.4 Another cramped group",
+			"introSgf": "/api/lessonbuilder/lesson-73/sgf/b606a0cb-1335-5aec-b37c-915279745c9a",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-73/sgf/e9d21157-80f2-5057-8447-7f90281b5f2c"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-73"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-11"
+	],
+	"conceptReferences": [
+		{
+			"type": "concept",
+			"id": "terms/overconcentration"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/cap"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/knights_move_slide"
+		},
+		{
+			"type": "concept",
+			"id": "terms/flexible"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 11,
+		"chapterTitle": "Cramp",
+		"section": "11.4",
+		"sectionTitle": "11.4 Another cramped group",
+		"anchor": "c11s4",
+		"figures": [
+			"c11s4-f1",
+			"c11s4-f2",
+			"c11s4-f3",
+			"c11s4-f4",
+			"c11s4-f5",
+			"c11s4-f6"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "The principles of attack and defence are the same with other examples of groups on the side subject to cramp, though the details naturally vary. Here White plays into trouble with 3 and 5. (Right) There is a telling placement at 5, prepared by 1 and 3 here. White should have nothing to do with this, playing 2 directly at A.",
+					"figures": [
+						{
+							"id": "c11s4-f1",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dd][df][jc];W[dc]LB[dc:1];B[cc]LB[cc:2];W[ec]LB[ec:3];B[cb]LB[cb:4];W[hc]LB[hc:5];LB[cb:4][cc:2][dc:1][ec:3][hc:5])"
+						},
+						{
+							"id": "c11s4-f2",
+							"caption": "",
+							"moves": 7,
+							"steps": 8,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cb][cc][dd][df][jc]AW[dc][ec][hc];B[ed]LB[ed:1];W[fd]LB[fd:2];B[fe]LB[fe:3];W[gd]LB[gd:4];B[gb]LB[gb:5];W[hb]LB[hb:6];B[eb]LB[eb:7];LB[eb:7][ed:1][fd:2][fe:3][gb:5][gd:4][hb:6][he:A])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "White could play out with the knight’s move first. (Left) White does well if Black takes the bait. (Right) Black should peep with 2 and 4, and attack.",
+					"figures": [
+						{
+							"id": "c11s4-f3",
+							"caption": "",
+							"moves": 9,
+							"steps": 10,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cb][cc][dd][df][jc]AW[dc][ec];W[fe]LB[fe:1];B[ed]LB[ed:2];W[fd]LB[fd:3];B[fc]LB[fc:4];W[gc]LB[gc:5];B[fb]LB[fb:6];W[gb]LB[gb:7];B[eb]LB[eb:8];W[he]LB[he:9];LB[eb:8][ed:2][fb:6][fc:4][fd:3][fe:1][gb:7][gc:5][he:9])"
+						},
+						{
+							"id": "c11s4-f4",
+							"caption": "",
+							"moves": 6,
+							"steps": 7,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cb][cc][dd][df][jc]AW[dc][ec];W[fe]LB[fe:1];B[gc]LB[gc:2];W[fc]LB[fc:3];B[gd]LB[gd:4];W[ee]LB[ee:5];B[eg]LB[eg:6];LB[ee:5][eg:6][fc:3][fe:1][gc:2][gd:4])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) Therefore best is for White to play 1 here before extending; the variations seen above reveal this as a key point. The cap at 4 is properly answered by 5, as in 11.2. (Right) Setting up a ko is a lighter way to deal with Black’s framework; White 3 is again the vital point, threatening 4.",
+					"figures": [
+						{
+							"id": "c11s4-f5",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cb][cc][dd][df][jc]AW[dc][ec];W[ed]LB[ed:1];B[de]LB[de:2];W[hc]LB[hc:3];B[he]LB[he:4];W[jb]LB[jb:5];LB[de:2][ed:1][hc:3][he:4][jb:5])"
+						},
+						{
+							"id": "c11s4-f6",
+							"caption": "",
+							"moves": 7,
+							"steps": 8,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dd][df][jc];W[dc]LB[dc:1];B[cc]LB[cc:2];W[ed]LB[ed:3];B[de]LB[de:4];W[fc]LB[fc:5];B[db]LB[db:6];W[eb]LB[eb:7];LB[cc:2][db:6][dc:1][de:4][eb:7][ed:3][fc:5])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": [
+		{
+			"fromChapter": 11,
+			"fromSection": "11.4",
+			"fromAnchor": "c11s4",
+			"fromLessonAnchor": "c11s4",
+			"label": "11.2",
+			"href": "#c11s2",
+			"toChapter": 11,
+			"toSection": "11.2",
+			"toAnchor": "c11s2",
+			"toLesson": "11 - Cramp/lesson-71.json",
+			"context": "(Left) Therefore best is for White to play 1 here before extending; the variations seen above reveal this as a key point. The cap at 4 is properly answered by 5, as in 11.2. (Right) Setting up a ko is a lighter way to deal with Black’s framework; White 3 is again the vital point, threatening 4."
+		}
+	]
+}

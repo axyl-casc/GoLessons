@@ -1,0 +1,322 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-72",
+	"title": "11.3 Other ways to attack",
+	"rank": "1k",
+	"level": null,
+	"description": "White plays at A, B, C or D may be useful in other contexts. (Right) White 1 here looks more to territorial gain than to the balance of power. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 72,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "51ffaf5b-d968-521e-8cd4-011e4e21ff63",
+			"type": "lesson",
+			"title": "Guided lesson: 11.3 Other ways to attack",
+			"file": "/api/lessonbuilder/lesson-72/sgf/51ffaf5b-d968-521e-8cd4-011e4e21ff63",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ic][lc]AW[gc][nc]LB[hb:A][he:B][id:C][jd:D][kd:D][ld:C][mb:A][me:B]C[Shape Up! Chapter 11: Cramp\n\n11.3 Other ways to attack];LB[hb:A][he:B][id:C][jd:D][kd:D][ld:C][mb:A][me:B]C[Figure 1];C[Figure 2];W[hb]LB[hb:1];B[ie]LB[ie:2];LB[hb:1][ie:2];C[White plays at A, B, C or D may be useful in other contexts. (Right) White 1 here looks more to territorial gain than to the balance of power.];AE[hb][ie]C[Figure 3];W[he]LB[he:1];B[le]LB[le:2];LB[he:1][le:2];AE[le]C[Figure 4];B[le]LB[le:2];W[jd]LB[jd:3];B[jc]LB[jc:4];W[kd]LB[kd:5];LB[jc:4][jd:3][kd:5][le:2];C[The knight’s move (choice B) would be indicated if White wishes to build territory or framework. White C is similar in terms of direction, but is a contact play, and so is probably employed more as a defensive play. White D emphasises the centre. (Right) Both Black 2 to jump out, and White 3 to explore defects in Black’s shape, are natural. White should not expect too much from the double peep at 5.];AE[kd]C[Figure 5];W[kd]LB[kd:5];B[ld]LB[ld:6];W[kc]LB[kc:7];B[kb]LB[kb:8];W[jb]LB[jb:9];B[lb]LB[lb:10];W[ib]LB[ib:11];B[id]LB[id:12];LB[ib:11][id:12][jb:9][kb:8][kc:7][kd:5][lb:10][ld:6];AE[ib][id][jb][kb][kc][kd][lb][ld]C[Figure 6];W[kd]LB[kd:5];B[ld]LB[ld:6];W[mb]LB[mb:7];B[lb]LB[lb:8];W[jf]LB[jf:9];LB[jf:9][kd:5][lb:8][ld:6][mb:7];C[As White’s attack continues, the immediate attempt to cut Black (left) fails for White, because of shortage of liberties: after Black 12 White will lose some stones. (Right) White 7 followed by 9 is a more reasonable way to sustain a profitable attack.];AE[he][jc][jd][jf][kd][lb][ld][le][mb]C[Figure 7];W[he]LB[he:1];B[ie]LB[ie:2];W[hf]LB[hf:3];B[ke]LB[ke:4];LB[he:1][hf:3][ie:2][ke:4];AE[he][hf][ie][ke]C[Figure 8];W[he]LB[he:1];B[gb]LB[gb:2];W[hb]LB[hb:3];B[hc]LB[hc:4];W[ib]LB[ib:5];B[jc]LB[jc:6];W[fb]LB[fb:7];B[gd]LB[gd:8];W[fc]LB[fc:9];B[hd]LB[hd:10];LB[fb:7][fc:9][gb:2][gd:8][hb:3][hc:4][hd:10][he:1][ib:5][jc:6];C[Black can play contact moves to defend. (Left) Black 2 and 4 are good shape (14.5), but White has succeeded in developing to the left. (Right) White can be satisfied here to have taken profit, since Black 10 is bad shape.];AE[fb][fc][gb][gc][gd][hb][hc][hd][he][ib][ic][jc][lc][nc]AB[ce][dc][pd][pe][qe][qi]AW[ci][nd][ob][qc][qd]C[Figure 9];B[ic]LB[ic:1];W[kc]LB[kc:2];LB[ic:1][kc:2];C[In this game sequence, White should have answered the extension 1, which was held back one line, by extending at 2. White 2 as shown makes territory, protects White’s shape, and prepares a later invasion of the top left.];AE[kc]C[Figure 10];W[ei]LB[ei:2];B[lc]LB[lc:3];W[mb]LB[mb:4];LB[ei:2][lc:3][mb:4];C[As it was, White used a play to build up on the left side, and Black played 3. This should have been at 4, to which White has no good answer. White 4 is correct shape to defend, but the exchange was a gain for Black.];C[Figure 11];W[gc]LB[gc:1];B[if]LB[if:2];W[ec]LB[ec:3];B[dd]LB[dd:4];W[ff]LB[ff:5];LB[dd:4][ec:3][ff:5][gc:1][ie:A][if:2];C[Later in the game White invaded at 1. Considering White’s stones on the left and right, Black 2 (rather than A) was a good play. The reason can be seen after White 3 and 5. Black prefers to be one line further out into the centre, since the base of the Black group on the edge is uncertain. Plays 2 and 5 lead on to the haengma concept of Chapter 14. (Shaw-Matthews, British Championship Challenger’s League 1997.)])"
+		},
+		{
+			"id": "215f9f96-b5e7-5e9a-b32e-4c98f022c5bf",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 11.3 Other ways to attack",
+			"file": "/api/lessonbuilder/lesson-72/sgf/215f9f96-b5e7-5e9a-b32e-4c98f022c5bf",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ic][lc]AW[gc][nc]C[White plays at A, B, C or D may be useful in other contexts. (Right) White 1 here looks more to territorial gain than to the balance of power.\n\nWhite to play. Find the next move.];W[hb]TE[1]LB[hb:1]C[White plays at A, B, C or D may be useful in other contexts. (Right) White 1 here looks more to territorial gain than to the balance of power.];B[ie]LB[ie:2])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-11",
+				"shape",
+				"cut",
+				"liberties",
+				"jump",
+				"invasion",
+				"territory"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/overconcentration"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/knights_move_slide"
+				},
+				{
+					"type": "concept",
+					"id": "terms/liberties"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/territory"
+				},
+				{
+					"type": "concept",
+					"id": "terms/invasion"
+				},
+				{
+					"type": "concept",
+					"id": "terms/extend"
+				},
+				{
+					"type": "concept",
+					"id": "terms/keima"
+				},
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "11.3 Other ways to attack",
+		"rank": "1k",
+		"lessonNumber": 72,
+		"content": "White plays at A, B, C or D may be useful in other contexts. (Right) White 1 here looks more to territorial gain than to the balance of power. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-72",
+			"lessonNumber": 72,
+			"lessonTitle": "11.3 Other ways to attack",
+			"introSgf": "/api/lessonbuilder/lesson-72/sgf/51ffaf5b-d968-521e-8cd4-011e4e21ff63",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-72/sgf/215f9f96-b5e7-5e9a-b32e-4c98f022c5bf"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-72"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-11",
+		"shape",
+		"cut",
+		"liberties",
+		"jump",
+		"invasion",
+		"territory"
+	],
+	"conceptReferences": [
+		{
+			"type": "concept",
+			"id": "terms/overconcentration"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/knights_move_slide"
+		},
+		{
+			"type": "concept",
+			"id": "terms/liberties"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/territory"
+		},
+		{
+			"type": "concept",
+			"id": "terms/invasion"
+		},
+		{
+			"type": "concept",
+			"id": "terms/extend"
+		},
+		{
+			"type": "concept",
+			"id": "terms/keima"
+		},
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 11,
+		"chapterTitle": "Cramp",
+		"section": "11.3",
+		"sectionTitle": "11.3 Other ways to attack",
+		"anchor": "c11s3",
+		"figures": [
+			"c11s3-f1",
+			"c11s3-f2",
+			"c11s3-f3",
+			"c11s3-f4",
+			"c11s3-f5",
+			"c11s3-f6",
+			"c11s3-f7",
+			"c11s3-f8",
+			"c11s3-f9",
+			"c11s3-f10",
+			"c11s3-f11"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "White plays at A, B, C or D may be useful in other contexts. (Right) White 1 here looks more to territorial gain than to the balance of power.",
+					"figures": [
+						{
+							"id": "c11s3-f1",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ic][lc]AW[gc][nc]LB[hb:A][he:B][id:C][jd:D][kd:D][ld:C][mb:A][me:B])"
+						},
+						{
+							"id": "c11s3-f2",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ic][lc]AW[gc][nc];W[hb]LB[hb:1];B[ie]LB[ie:2];LB[hb:1][ie:2])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "The knight’s move (choice B) would be indicated if White wishes to build territory or framework. White C is similar in terms of direction, but is a contact play, and so is probably employed more as a defensive play. White D emphasises the centre. (Right) Both Black 2 to jump out, and White 3 to explore defects in Black’s shape, are natural. White should not expect too much from the double peep at 5.",
+					"figures": [
+						{
+							"id": "c11s3-f3",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ic][lc]AW[gc][nc];W[he]LB[he:1];B[le]LB[le:2];LB[he:1][le:2])"
+						},
+						{
+							"id": "c11s3-f4",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ic][lc]AW[gc][he][nc];B[le]LB[le:2];W[jd]LB[jd:3];B[jc]LB[jc:4];W[kd]LB[kd:5];LB[jc:4][jd:3][kd:5][le:2])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "As White’s attack continues, the immediate attempt to cut Black (left) fails for White, because of shortage of liberties: after Black 12 White will lose some stones. (Right) White 7 followed by 9 is a more reasonable way to sustain a profitable attack.",
+					"figures": [
+						{
+							"id": "c11s3-f5",
+							"caption": "",
+							"moves": 8,
+							"steps": 9,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ic][jc][lc][le]AW[gc][he][jd][nc];W[kd]LB[kd:5];B[ld]LB[ld:6];W[kc]LB[kc:7];B[kb]LB[kb:8];W[jb]LB[jb:9];B[lb]LB[lb:10];W[ib]LB[ib:11];B[id]LB[id:12];LB[ib:11][id:12][jb:9][kb:8][kc:7][kd:5][lb:10][ld:6])"
+						},
+						{
+							"id": "c11s3-f6",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ic][jc][lc][le]AW[gc][he][jd][nc];W[kd]LB[kd:5];B[ld]LB[ld:6];W[mb]LB[mb:7];B[lb]LB[lb:8];W[jf]LB[jf:9];LB[jf:9][kd:5][lb:8][ld:6][mb:7])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Black can play contact moves to defend. (Left) Black 2 and 4 are good shape (14.5), but White has succeeded in developing to the left. (Right) White can be satisfied here to have taken profit, since Black 10 is bad shape.",
+					"figures": [
+						{
+							"id": "c11s3-f7",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ic][lc]AW[gc][nc];W[he]LB[he:1];B[ie]LB[ie:2];W[hf]LB[hf:3];B[ke]LB[ke:4];LB[he:1][hf:3][ie:2][ke:4])"
+						},
+						{
+							"id": "c11s3-f8",
+							"caption": "",
+							"moves": 10,
+							"steps": 11,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ic][lc]AW[gc][nc];W[he]LB[he:1];B[gb]LB[gb:2];W[hb]LB[hb:3];B[hc]LB[hc:4];W[ib]LB[ib:5];B[jc]LB[jc:6];W[fb]LB[fb:7];B[gd]LB[gd:8];W[fc]LB[fc:9];B[hd]LB[hd:10];LB[fb:7][fc:9][gb:2][gd:8][hb:3][hc:4][hd:10][he:1][ib:5][jc:6])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "In this game sequence, White should have answered the extension 1, which was held back one line, by extending at 2. White 2 as shown makes territory, protects White’s shape, and prepares a later invasion of the top left.",
+					"figures": [
+						{
+							"id": "c11s3-f9",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ce][dc][pd][pe][qe][qi]AW[ci][nd][ob][qc][qd];B[ic]LB[ic:1];W[kc]LB[kc:2];LB[ic:1][kc:2])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "As it was, White used a play to build up on the left side, and Black played 3. This should have been at 4, to which White has no good answer. White 4 is correct shape to defend, but the exchange was a gain for Black.",
+					"figures": [
+						{
+							"id": "c11s3-f10",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ce][dc][ic][pd][pe][qe][qi]AW[ci][nd][ob][qc][qd];W[ei]LB[ei:2];B[lc]LB[lc:3];W[mb]LB[mb:4];LB[ei:2][lc:3][mb:4])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Later in the game White invaded at 1. Considering White’s stones on the left and right, Black 2 (rather than A) was a good play. The reason can be seen after White 3 and 5. Black prefers to be one line further out into the centre, since the base of the Black group on the edge is uncertain. Plays 2 and 5 lead on to the haengma concept of Chapter 14. (Shaw-Matthews, British Championship Challenger’s League 1997.)",
+					"figures": [
+						{
+							"id": "c11s3-f11",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ce][dc][ic][lc][pd][pe][qe][qi]AW[ci][ei][mb][nd][ob][qc][qd];W[gc]LB[gc:1];B[if]LB[if:2];W[ec]LB[ec:3];B[dd]LB[dd:4];W[ff]LB[ff:5];LB[dd:4][ec:3][ff:5][gc:1][ie:A][if:2])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": [
+		{
+			"fromChapter": 11,
+			"fromSection": "11.3",
+			"fromAnchor": "c11s3",
+			"fromLessonAnchor": "c11s3",
+			"label": "14.5",
+			"href": "ch14.xhtml#c14s5",
+			"toChapter": 14,
+			"toSection": "14.5",
+			"toAnchor": "c14s5",
+			"toLesson": "14 - Haengma/lesson-87.json",
+			"context": "Black can play contact moves to defend. (Left) Black 2 and 4 are good shape (14.5), but White has succeeded in developing to the left. (Right) White can be satisfied here to have taken profit, since Black 10 is bad shape."
+		},
+		{
+			"fromChapter": 11,
+			"fromSection": "11.3",
+			"fromAnchor": "c11s3",
+			"fromLessonAnchor": "c11s3",
+			"label": "Chapter 14",
+			"href": "ch14.xhtml",
+			"toChapter": 14,
+			"toSection": "",
+			"toAnchor": "",
+			"toLesson": "14 - Haengma/lesson-84.json",
+			"context": "Later in the game White invaded at 1. Considering White’s stones on the left and right, Black 2 (rather than A) was a good play. The reason can be seen after White 3 and 5. Black prefers to be one line further out into the centre, since the base of the Black group on the edge is uncertain. Plays 2 and 5 lead on to the haengma concept of Chapter 14. (Shaw-Matthews, British Championship Challenger’s League 1997.)"
+		}
+	]
+}

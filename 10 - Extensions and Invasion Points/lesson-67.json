@@ -1,0 +1,334 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-67",
+	"title": "10.4 On the second and third lines",
+	"rank": "1k",
+	"level": null,
+	"description": "You can say that a play on the second line early in the game always has some strategic purpose, to compensate for its low position. Here Black 1 is a ‘mole’ play (6.2), trying to live in a White framework. (Right) A marks the normal invasion point in this shape. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 67,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "4d5e6b94-9971-5b27-abd2-59a57ade24d0",
+			"type": "lesson",
+			"title": "Guided lesson: 10.4 On the second and third lines",
+			"file": "/api/lessonbuilder/lesson-67/sgf/4d5e6b94-9971-5b27-abd2-59a57ade24d0",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AW[dd][df][jd]C[Shape Up! Chapter 10: Extensions and Invasion Points\n\n10.4 On the second and third lines];C[Figure 1];B[eb]LB[eb:1];W[dc]LB[dc:2];B[hc]LB[hc:3];W[jc]LB[jc:4];B[he]LB[he:5];LB[dc:2][eb:1][hc:3][he:5][jc:4];AE[dc][dd][df][eb][hc][he][jd]AB[gb][jc]C[Figure 2];C[You can say that a play on the second line early in the game always has some strategic purpose, to compensate for its low position. Here Black 1 is a ‘mole’ play (6.2), trying to live in a White framework. (Right) A marks the normal invasion point in this shape.];AE[gb][jc]AW[dd]C[Figure 3];B[gc]LB[gc:1];W[cg]LB[cg:2];B[db]LB[db:3];W[cc]LB[cc:4];B[jc]LB[jc:5];LB[cc:4][cg:2][db:3][gc:1][jc:5];C[Figure 4];W[fb]LB[fb:1];B[fc]LB[fc:2];W[eb]LB[eb:3];B[ec]LB[ec:4];W[dc]LB[dc:5];B[gb]LB[gb:6];W[cb]LB[cb:7];LB[cb:7][dc:5][eb:3][ec:4][fb:1][fc:2][gb:6];C[This is an opening pattern with efficient shape for both sides. (Right) White can take a profit by invading here later; but Black ends up strengthened.];AE[cb][cc][cg][db][dc][eb][ec][fb][fc][gb][gc][jc]AW[df][kd][qd]C[Figure 5];B[eb]LB[eb:1];W[dc]LB[dc:2];B[ic]LB[ic:3];LB[dc:2][eb:1][gb:A][gc:B][hc:C][ic:3];C[This is one idea for invading White’s framework, set up in the revised or high Chinese opening style. There is room for Black to extend to 3. The resulting position is complex; White has plays at A, B or C to consider. Why would Black play this way? With another play at B, Black is settled. But White may intervene, a point already made in 2.3.];AE[kd][qd]C[Figure 6];W[gb]LB[gb:1];B[gc]LB[gc:2];W[fc]LB[fc:3];B[fb]LB[fb:4];W[hc]LB[hc:5];B[hb]LB[hb:6];W[gd]LB[gd:7];B[ga]LB[ga:8];B[gc]LB[fb:4][fc:3][ga:8][gb:1][gc:2][gd:7][hb:6][hc:5];AE[fb][fc][ga][gc][gd][hb][hc]C[Figure 7];W[gc]LB[gc:1];B[gb]LB[gb:2];W[hb]LB[hb:3];B[hc]LB[hc:4];W[fb]LB[fb:5];B[fc]LB[fc:6];W[ga]LB[ga:7];B[gd]LB[gd:8];B[gb]LB[fb:5][fc:6][ga:7][gb:2][gc:1][gd:8][hb:3][hc:4];C[There are these potential ko fights (both of them examples of the ko lock idea from Chapter 5). These are big fights, and hard to judge.];AE[fb][fc][ga][gb][gd][hb][hc]AW[kd][qd]C[Figure 8];AW[hc]LB[hc:1];AB[hb]LB[hb:2];AW[gb]LB[gb:3];AB[gc]LB[gc:4];AW[hd]LB[hd:5];AB[fb]LB[fb:6];AW[ib]LB[ib:7];AE[gb]AB[ga]LB[ga:8];AW[jc]LB[jc:9];AB[ge]LB[ge:10];AW[gb]LB[fb:6][ga:8][gb:3][gc:4][ge:10][hb:2][hc:1][hd:5][ib:7][jc:9];C[There is also this attack for White. Up to 10 Black has lived, and also avoided being shut in.];AE[gb][kd][qd]C[Figure 9];W[gd]LB[gd:1]TR[ge];B[fd]LB[fd:2]TR[ge];W[fe]LB[fe:3]TR[ge];B[ff]LB[ff:4]TR[ge];W[ee]LB[ee:5]TR[ge];B[id]LB[id:6]TR[ge];LB[cb:A][ee:5][fd:2][fe:3][ff:4][gd:1][id:6]TR[ge];AE[ee][fd][fe][ff][gd][ge][id]C[Figure 10];W[fc]LB[fc:1];B[db]LB[db:2];W[cb]LB[cb:3];B[cc]LB[cc:4];W[cd]LB[cd:5];B[gd]LB[gd:6];W[he]LB[he:7];B[ge]LB[ge:8];W[gf]LB[gf:9];B[ff]LB[ff:10];LB[cb:3][cc:4][cd:5][db:2][fc:1][ff:10][gd:6][ge:8][gf:9][he:7];C[Black would probably not die without Black 10 of the last diagram. But it is still important to play it, to retain access to the centre and preserve a big endgame play in the corner at A. (Left) Unreasonable for White to cut Black now the ● stone is played. (Right) The immediate clamp play White 1 is too simple-minded to kill Black (cf. 2.6), and is a loss. Black could play as shown, cutting at 4 to set up a liberty shortage, or hold back 2 and 4 for later, since Black 2 here is normally worse in endgame terms than jumping in to 3. But Black cannot rely on White attacking so bluntly: White will wait for an inconvenient moment.])"
+		},
+		{
+			"id": "726cf8db-a6d3-525d-9d57-805916e86ae1",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 10.4 On the second and third lines",
+			"file": "/api/lessonbuilder/lesson-67/sgf/726cf8db-a6d3-525d-9d57-805916e86ae1",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AW[dd][df][jd]C[You can say that a play on the second line early in the game always has some strategic purpose, to compensate for its low position. Here Black 1 is a ‘mole’ play (6.2), trying to live in a White framework. (Right) A marks the normal invasion point in this shape.\n\nBlack to play. Find the next move.];B[eb]TE[1]LB[eb:1]C[You can say that a play on the second line early in the game always has some strategic purpose, to compensate for its low position. Here Black 1 is a ‘mole’ play (6.2), trying to live in a White framework. (Right) A marks the normal invasion point in this shape.];W[dc]LB[dc:2];B[hc]LB[hc:3];W[jc]LB[jc:4];B[he]LB[he:5])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-10",
+				"shape",
+				"cut",
+				"jump",
+				"invasion",
+				"endgame",
+				"opening"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/extend"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/33-invasion"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/clamp"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/ko_lock"
+				},
+				{
+					"type": "concept",
+					"id": "terms/liberties"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/invasion"
+				},
+				{
+					"type": "concept",
+					"id": "terms/third-line"
+				},
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "10.4 On the second and third lines",
+		"rank": "1k",
+		"lessonNumber": 67,
+		"content": "You can say that a play on the second line early in the game always has some strategic purpose, to compensate for its low position. Here Black 1 is a ‘mole’ play (6.2), trying to live in a White framework. (Right) A marks the normal invasion point in this shape. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-67",
+			"lessonNumber": 67,
+			"lessonTitle": "10.4 On the second and third lines",
+			"introSgf": "/api/lessonbuilder/lesson-67/sgf/4d5e6b94-9971-5b27-abd2-59a57ade24d0",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-67/sgf/726cf8db-a6d3-525d-9d57-805916e86ae1"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-67"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-10",
+		"shape",
+		"cut",
+		"jump",
+		"invasion",
+		"endgame",
+		"opening"
+	],
+	"conceptReferences": [
+		{
+			"type": "concept",
+			"id": "terms/extend"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/33-invasion"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/clamp"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/ko_lock"
+		},
+		{
+			"type": "concept",
+			"id": "terms/liberties"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/invasion"
+		},
+		{
+			"type": "concept",
+			"id": "terms/third-line"
+		},
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 10,
+		"chapterTitle": "Extensions and Invasion Points",
+		"section": "10.4",
+		"sectionTitle": "10.4 On the second and third lines",
+		"anchor": "c10s4",
+		"figures": [
+			"c10s4-f1",
+			"c10s4-f2",
+			"c10s4-f3",
+			"c10s4-f4",
+			"c10s4-f5",
+			"c10s4-f6",
+			"c10s4-f7",
+			"c10s4-f8",
+			"c10s4-f9",
+			"c10s4-f10"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "You can say that a play on the second line early in the game always has some strategic purpose, to compensate for its low position. Here Black 1 is a ‘mole’ play (6.2), trying to live in a White framework. (Right) A marks the normal invasion point in this shape.",
+					"figures": [
+						{
+							"id": "c10s4-f1",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AW[dd][df][jd];B[eb]LB[eb:1];W[dc]LB[dc:2];B[hc]LB[hc:3];W[jc]LB[jc:4];B[he]LB[he:5];LB[dc:2][eb:1][hc:3][he:5][jc:4])"
+						},
+						{
+							"id": "c10s4-f2",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gb][jc]LB[ib:A])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "This is an opening pattern with efficient shape for both sides. (Right) White can take a profit by invading here later; but Black ends up strengthened.",
+					"figures": [
+						{
+							"id": "c10s4-f3",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AW[dd];B[gc]LB[gc:1];W[cg]LB[cg:2];B[db]LB[db:3];W[cc]LB[cc:4];B[jc]LB[jc:5];LB[cc:4][cg:2][db:3][gc:1][jc:5])"
+						},
+						{
+							"id": "c10s4-f4",
+							"caption": "",
+							"moves": 7,
+							"steps": 8,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[db][gc][jc]AW[cc][cg][dd];W[fb]LB[fb:1];B[fc]LB[fc:2];W[eb]LB[eb:3];B[ec]LB[ec:4];W[dc]LB[dc:5];B[gb]LB[gb:6];W[cb]LB[cb:7];LB[cb:7][dc:5][eb:3][ec:4][fb:1][fc:2][gb:6])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "This is one idea for invading White’s framework, set up in the revised or high Chinese opening style. There is room for Black to extend to 3. The resulting position is complex; White has plays at A, B or C to consider. Why would Black play this way? With another play at B, Black is settled. But White may intervene, a point already made in 2.3.",
+					"figures": [
+						{
+							"id": "c10s4-f5",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AW[dd][df][kd][qd];B[eb]LB[eb:1];W[dc]LB[dc:2];B[ic]LB[ic:3];LB[dc:2][eb:1][gb:A][gc:B][hc:C][ic:3])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "There are these potential ko fights (both of them examples of the ko lock idea from Chapter 5). These are big fights, and hard to judge.",
+					"figures": [
+						{
+							"id": "c10s4-f6",
+							"caption": "",
+							"moves": 9,
+							"steps": 9,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[eb][ic]AW[dc][dd][df];W[gb]LB[gb:1];B[gc]LB[gc:2];W[fc]LB[fc:3];B[fb]LB[fb:4];W[hc]LB[hc:5];B[hb]LB[hb:6];W[gd]LB[gd:7];B[ga]LB[ga:8];B[gc]LB[fb:4][fc:3][ga:8][gb:1][gc:2][gd:7][hb:6][hc:5])"
+						},
+						{
+							"id": "c10s4-f7",
+							"caption": "",
+							"moves": 9,
+							"steps": 9,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[eb][ic]AW[dc][dd][df];W[gc]LB[gc:1];B[gb]LB[gb:2];W[hb]LB[hb:3];B[hc]LB[hc:4];W[fb]LB[fb:5];B[fc]LB[fc:6];W[ga]LB[ga:7];B[gd]LB[gd:8];B[gb]LB[fb:5][fc:6][ga:7][gb:2][gc:1][gd:8][hb:3][hc:4])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "There is also this attack for White. Up to 10 Black has lived, and also avoided being shut in.",
+					"figures": [
+						{
+							"id": "c10s4-f8",
+							"caption": "",
+							"moves": 0,
+							"steps": 11,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[eb][ic]AW[dc][dd][df][kd][qd];AW[hc]LB[hc:1];AB[hb]LB[hb:2];AW[gb]LB[gb:3];AB[gc]LB[gc:4];AW[hd]LB[hd:5];AB[fb]LB[fb:6];AW[ib]LB[ib:7];AE[gb]AB[ga]LB[ga:8];AW[jc]LB[jc:9];AB[ge]LB[ge:10];AW[gb]LB[fb:6][ga:8][gb:3][gc:4][ge:10][hb:2][hc:1][hd:5][ib:7][jc:9])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Black would probably not die without Black 10 of the last diagram. But it is still important to play it, to retain access to the centre and preserve a big endgame play in the corner at A. (Left) Unreasonable for White to cut Black now the ● stone is played. (Right) The immediate clamp play White 1 is too simple-minded to kill Black (cf. 2.6), and is a loss. Black could play as shown, cutting at 4 to set up a liberty shortage, or hold back 2 and 4 for later, since Black 2 here is normally worse in endgame terms than jumping in to 3. But Black cannot rely on White attacking so bluntly: White will wait for an inconvenient moment.",
+					"figures": [
+						{
+							"id": "c10s4-f9",
+							"caption": "",
+							"moves": 6,
+							"steps": 7,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[eb][fb][ga][gc][ge][hb][ic]AW[dc][dd][df][hc][hd][ib][jc]TR[ge];W[gd]LB[gd:1]TR[ge];B[fd]LB[fd:2]TR[ge];W[fe]LB[fe:3]TR[ge];B[ff]LB[ff:4]TR[ge];W[ee]LB[ee:5]TR[ge];B[id]LB[id:6]TR[ge];LB[cb:A][ee:5][fd:2][fe:3][ff:4][gd:1][id:6]TR[ge])"
+						},
+						{
+							"id": "c10s4-f10",
+							"caption": "",
+							"moves": 10,
+							"steps": 11,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[eb][fb][ga][gc][hb][ic]AW[dc][dd][df][hc][hd][ib][jc];W[fc]LB[fc:1];B[db]LB[db:2];W[cb]LB[cb:3];B[cc]LB[cc:4];W[cd]LB[cd:5];B[gd]LB[gd:6];W[he]LB[he:7];B[ge]LB[ge:8];W[gf]LB[gf:9];B[ff]LB[ff:10];LB[cb:3][cc:4][cd:5][db:2][fc:1][ff:10][gd:6][ge:8][gf:9][he:7])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": [
+		{
+			"fromChapter": 10,
+			"fromSection": "10.4",
+			"fromAnchor": "c10s4",
+			"fromLessonAnchor": "c10s4",
+			"label": "6.2",
+			"href": "ch6.xhtml#c6s2",
+			"toChapter": 6,
+			"toSection": "6.2",
+			"toAnchor": "c6s2",
+			"toLesson": "6 - Blocking Off/lesson-46.json",
+			"context": "You can say that a play on the second line early in the game always has some strategic purpose, to compensate for its low position. Here Black 1 is a ‘mole’ play (6.2), trying to live in a White framework. (Right) A marks the normal invasion point in this shape."
+		},
+		{
+			"fromChapter": 10,
+			"fromSection": "10.4",
+			"fromAnchor": "c10s4",
+			"fromLessonAnchor": "c10s4",
+			"label": "2.3",
+			"href": "ch2.xhtml#c2s3",
+			"toChapter": 2,
+			"toSection": "2.3",
+			"toAnchor": "c2s3",
+			"toLesson": "2 - Shape Basics/lesson-21.json",
+			"context": "This is one idea for invading White’s framework, set up in the revised or high Chinese opening style. There is room for Black to extend to 3. The resulting position is complex; White has plays at A, B or C to consider. Why would Black play this way With another play at B, Black is settled. But White may intervene, a point already made in 2.3."
+		},
+		{
+			"fromChapter": 10,
+			"fromSection": "10.4",
+			"fromAnchor": "c10s4",
+			"fromLessonAnchor": "c10s4",
+			"label": "Chapter 5",
+			"href": "ch5.xhtml",
+			"toChapter": 5,
+			"toSection": "",
+			"toAnchor": "",
+			"toLesson": "5 - Close Range Play 2/lesson-39.json",
+			"context": "There are these potential ko fights (both of them examples of the ko lock idea from Chapter 5). These are big fights, and hard to judge."
+		},
+		{
+			"fromChapter": 10,
+			"fromSection": "10.4",
+			"fromAnchor": "c10s4",
+			"fromLessonAnchor": "c10s4",
+			"label": "2.6",
+			"href": "ch2.xhtml#c2s6",
+			"toChapter": 2,
+			"toSection": "2.6",
+			"toAnchor": "c2s6",
+			"toLesson": "2 - Shape Basics/lesson-24.json",
+			"context": "Black would probably not die without Black 10 of the last diagram. But it is still important to play it, to retain access to the centre and preserve a big endgame play in the corner at A. (Left) Unreasonable for White to cut Black now the ● stone is played. (Right) The immediate clamp play White 1 is too simple-minded to kill Black (cf. 2.6), and is a loss. Black could play as shown, cutting at 4 to set up a liberty shortage, or hold back 2 and 4 for later, since Black 2 here is normally worse in endgame terms than jumping in to 3. But Black cannot rely on White attacking so bluntly: White wil"
+		}
+	]
+}

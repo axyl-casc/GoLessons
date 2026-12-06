@@ -1,0 +1,141 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-82",
+	"title": "13.5 Forcing: playing for definite effect",
+	"rank": "1k",
+	"level": null,
+	"description": "A forcing play is one that the opponent will answer, in practice. Here White 1 is a professional-level forcing play. When Black answers at 2, White has miai points at A or B to live. Without this exchange it may be possible later for Black to kill White (right). But once it is played the White group is definitely alive. (From analysis of the 1999 British Championship.) It is quite tempting therefore for Black to igno. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 82,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "8167bf87-b60e-58c1-903d-19b5e9cc4194",
+			"type": "lesson",
+			"title": "Guided lesson: 13.5 Forcing: playing for definite effect",
+			"file": "/api/lessonbuilder/lesson-82/sgf/8167bf87-b60e-58c1-903d-19b5e9cc4194",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cb][cd][dc][dd][df]AW[bb][bc][bd][cc]C[Shape Up! Chapter 13: Theory Applying to Effective Play\n\n13.5 Forcing: playing for definite effect];C[Figure 1];W[ce]LB[ce:1];B[de]LB[de:2];LB[ce:1][cf:B][db:A][de:2];AE[ce][de]C[Figure 2];B[db]LB[db:1];W[bf]LB[bf:2];B[bg]LB[bg:3];W[cg]LB[cg:4];B[bh]LB[bh:5];W[ba]LB[ba:6];B[ab]LB[ab:7];W[cf]LB[cf:8];B[af]LB[af:9];W[ae]LB[ae:10];B[ce]LB[ce:11];W[be]LB[be:12];B[ac]LB[ac:13];LB[ab:7][ac:13][ae:10][af:9][ba:6][be:12][bf:2][bg:3][bh:5][ce:11][cf:8][cg:4][db:1];C[A forcing play is one that the opponent will answer, in practice. Here White 1 is a professional-level forcing play. When Black answers at 2, White has miai points at A or B to live. Without this exchange it may be possible later for Black to kill White (right). But once it is played the White group is definitely alive. (From analysis of the 1999 British Championship.)];C[It is quite tempting therefore for Black to ignore White 1, when it is played. However Black’s shape then is full of cutting points. If White follows up by pushing at 2 in the left-hand diagram Black will have a very unfavourable fighting position.\n\nForcing plays are highly effective if they achieve something definite, retain the initiative, and can be abandoned once played.\n\nYou should question the value of a forcing play if any of the following might be true:\n\n- ignoring it is a real option for the opponent;\n- it will provoke an exchange of plays that doesn’t do anything clear-cut for you, or even benefits the opponent;\n- it might be better later on to play another way in that part of the board;\n- it wastes a ko threat;\n- it might be answered in a way that resists your intention, or leads the game down an unexpected road;\n- you feel some obligation to save the stone played, or may be drawn into a local fight that loses the initiative.\n\nAll strong players seem to be generally agreed on matters of shape, but the same cannot be said about forcing plays. Play forcing moves early, and the game will have an abundance of fixed shapes, that have no further flexibility. Fixed shapes were a feature of the games of the great champion Sakata Eio.])"
+		},
+		{
+			"id": "aa3fe6ac-5331-597e-984a-fcf2e9de6403",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 13.5 Forcing: playing for definite effect",
+			"file": "/api/lessonbuilder/lesson-82/sgf/aa3fe6ac-5331-597e-984a-fcf2e9de6403",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cb][cd][dc][dd][df]AW[bb][bc][bd][cc]C[A forcing play is one that the opponent will answer, in practice. Here White 1 is a professional-level forcing play. When Black answers at 2, White has miai points at A or B to live. Without this exchange it may be possible later for Black to kill White (right). But once it is played the White group is definitely alive. (From analysis of the 1999 British Championship.)\n\nIt is quite tempting therefore for Black to ignore White 1, when it is played. However Black’s shape then is full of cutting points. If White follows up by pushing at 2 in the left-hand diagram Black will have a very unfavourable fighting position.\n\nForcing plays are highly effective if they achieve something definite, retain the initiative, and can be abandoned once played.\n\nYou should question the value of a forcing play if any of the following might be true:\n\n- ignoring it is a real option for the opponent;\n- it will provoke an exchange of plays that doesn’t do anything clear-cut for you, or even benefits the opponent;\n- it might be better later on to play another way in that part of the board;\n- it wastes a ko threat;\n- it might be answered in a way that resists your intention, or leads the game down an unexpected road;\n- you feel some obligation to save the stone played, or may be drawn into a local fight that loses the initiative.\n\nAll strong players seem to be generally agreed on matters of shape, but the same cannot be said about forcing plays. Play forcing moves early, and the game will have an abundance of fixed shapes, that have no further flexibility. Fixed shapes were a feature of the games of the great champion Sakata Eio.\n\nWhite to play. Find the next move.];W[ce]TE[1]LB[ce:1]C[A forcing play is one that the opponent will answer, in practice. Here White 1 is a professional-level forcing play. When Black answers at 2, White has miai points at A or B to live. Without this exchange it may be possible later for Black to kill White (right). But once it is played the White group is definitely alive. (From analysis of the 1999 British Championship.)\n\nIt is quite tempting therefore for Black to ignore White 1, when it is played. However Black’s shape then is full of cutting points. If White follows up by pushing at 2 in the left-hand diagram Black will have a very unfavourable fighting position.\n\nForcing plays are highly effective if they achieve something definite, retain the initiative, and can be abandoned once played.\n\nYou should question the value of a forcing play if any of the following might be true:\n\n- ignoring it is a real option for the opponent;\n- it will provoke an exchange of plays that doesn’t do anything clear-cut for you, or even benefits the opponent;\n- it might be better later on to play another way in that part of the board;\n- it wastes a ko threat;\n- it might be answered in a way that resists your intention, or leads the game down an unexpected road;\n- you feel some obligation to save the stone played, or may be drawn into a local fight that loses the initiative.\n\nAll strong players seem to be generally agreed on matters of shape, but the same cannot be said about forcing plays. Play forcing moves early, and the game will have an abundance of fixed shapes, that have no further flexibility. Fixed shapes were a feature of the games of the great champion Sakata Eio.];B[de]LB[de:2])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-13",
+				"shape",
+				"cut",
+				"forcing"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/miai"
+				},
+				{
+					"type": "concept",
+					"id": "terms/kikashi"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "13.5 Forcing: playing for definite effect",
+		"rank": "1k",
+		"lessonNumber": 82,
+		"content": "A forcing play is one that the opponent will answer, in practice. Here White 1 is a professional-level forcing play. When Black answers at 2, White has miai points at A or B to live. Without this exchange it may be possible later for Black to kill White (right). But once it is played the White group is definitely alive. (From analysis of the 1999 British Championship.) It is quite tempting therefore for Black to igno. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-82",
+			"lessonNumber": 82,
+			"lessonTitle": "13.5 Forcing: playing for definite effect",
+			"introSgf": "/api/lessonbuilder/lesson-82/sgf/8167bf87-b60e-58c1-903d-19b5e9cc4194",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-82/sgf/aa3fe6ac-5331-597e-984a-fcf2e9de6403"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-82"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-13",
+		"shape",
+		"cut",
+		"forcing"
+	],
+	"conceptReferences": [
+		{
+			"type": "concept",
+			"id": "terms/miai"
+		},
+		{
+			"type": "concept",
+			"id": "terms/kikashi"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 13,
+		"chapterTitle": "Theory Applying to Effective Play",
+		"section": "13.5",
+		"sectionTitle": "13.5 Forcing: playing for definite effect",
+		"anchor": "c13s5",
+		"figures": [
+			"c13s5-f1",
+			"c13s5-f2"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "A forcing play is one that the opponent will answer, in practice. Here White 1 is a professional-level forcing play. When Black answers at 2, White has miai points at A or B to live. Without this exchange it may be possible later for Black to kill White (right). But once it is played the White group is definitely alive. (From analysis of the 1999 British Championship.)\n\nIt is quite tempting therefore for Black to ignore White 1, when it is played. However Black’s shape then is full of cutting points. If White follows up by pushing at 2 in the left-hand diagram Black will have a very unfavourable fighting position.\n\nForcing plays are highly effective if they achieve something definite, retain the initiative, and can be abandoned once played.\n\nYou should question the value of a forcing play if any of the following might be true:\n\n- ignoring it is a real option for the opponent;\n- it will provoke an exchange of plays that doesn’t do anything clear-cut for you, or even benefits the opponent;\n- it might be better later on to play another way in that part of the board;\n- it wastes a ko threat;\n- it might be answered in a way that resists your intention, or leads the game down an unexpected road;\n- you feel some obligation to save the stone played, or may be drawn into a local fight that loses the initiative.\n\nAll strong players seem to be generally agreed on matters of shape, but the same cannot be said about forcing plays. Play forcing moves early, and the game will have an abundance of fixed shapes, that have no further flexibility. Fixed shapes were a feature of the games of the great champion Sakata Eio.",
+					"figures": [
+						{
+							"id": "c13s5-f1",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cb][cd][dc][dd][df]AW[bb][bc][bd][cc];W[ce]LB[ce:1];B[de]LB[de:2];LB[ce:1][cf:B][db:A][de:2])"
+						},
+						{
+							"id": "c13s5-f2",
+							"caption": "",
+							"moves": 13,
+							"steps": 14,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cb][cd][dc][dd][df]AW[bb][bc][bd][cc];B[db]LB[db:1];W[bf]LB[bf:2];B[bg]LB[bg:3];W[cg]LB[cg:4];B[bh]LB[bh:5];W[ba]LB[ba:6];B[ab]LB[ab:7];W[cf]LB[cf:8];B[af]LB[af:9];W[ae]LB[ae:10];B[ce]LB[ce:11];W[be]LB[be:12];B[ac]LB[ac:13];LB[ab:7][ac:13][ae:10][af:9][ba:6][be:12][bf:2][bg:3][bh:5][ce:11][cf:8][cg:4][db:1])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": []
+}

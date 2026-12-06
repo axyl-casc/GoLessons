@@ -1,0 +1,522 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-91",
+	"title": "Problem Set 2: Cutting Points",
+	"rank": "10k",
+	"level": null,
+	"description": "Practise the problems in Problem Set 2: Cutting Points. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 91,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "19570cae-b9a7-5c92-8b94-5ce820c1c3a2",
+			"type": "lesson",
+			"title": "Guided lesson: Problem Set 2",
+			"file": "/api/lessonbuilder/lesson-91/sgf/19570cae-b9a7-5c92-8b94-5ce820c1c3a2",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ap][bo][cp][cq][dr]AW[bn][cn][co][do][dp][dq][er]LB[cr:A][cs:B]C[Problem Set 2: Cutting Points. Each problem is a puzzle. Read the position, choose the move you believe is best, and the lesson will explain why the book's answer works.];C[The first problem is shown above. The problems use the book's own answer diagrams; wrong choices are marked as bad moves.])"
+		},
+		{
+			"id": "89636baf-0048-5d97-bb2c-9bea5764f831",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 1",
+			"file": "/api/lessonbuilder/lesson-91/sgf/89636baf-0048-5d97-bb2c-9bea5764f831",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ap][bo][cp][cq][dr]AW[bn][cn][co][do][dp][dq][er]LB[cr:A][cs:B]C[Black to play at A or B.](;B[cr]TE[1]LB[cr:1]C[Correct is answer A. This is a common position, and by connecting solidly Black makes immediate life. White’s attack in the right-hand diagram is worth playing only in the endgame.];W[ar]LB[ar:2];B[br]LB[br:3];W[an]LB[an:4];B[aq]LB[aq:5];W[bp]LB[bp:6];B[as]LB[as:7])(;B[cs]BM[1]C[Incorrect. Answer B is not the book solution.]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-2",
+				"cutting",
+				"points"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				}
+			]
+		},
+		{
+			"id": "b0e1a197-1e02-5afa-ad79-7072ebb7eb74",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 2",
+			"file": "/api/lessonbuilder/lesson-91/sgf/b0e1a197-1e02-5afa-ad79-7072ebb7eb74",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[fb][gc][gd]AW[eb][ec][fc][jd]LB[gb:A][hb:B]C[Black to play at A or B.](;B[hb]TE[1]LB[hb:1]C[In this case Black should make the hanging connection (answer B) in order to have more outside influence. In the right-hand diagram Black 3 is now possible.];W[fa]LB[fa:2];B[kc]LB[kc:3])(;B[gb]BM[1]C[Incorrect. Answer A is not the book solution.]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-2",
+				"cutting",
+				"points"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				}
+			]
+		},
+		{
+			"id": "86f3d711-f823-562c-a623-88aec5252a7b",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 3",
+			"file": "/api/lessonbuilder/lesson-91/sgf/86f3d711-f823-562c-a623-88aec5252a7b",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gj][gk][gl][hj][hm][im][jm][km]AW[fm][gm][hk][hl][jl][kk][li][lk]LB[ik:A][jk:B]C[Black to play at A or B.](;B[jk]TE[1]LB[jk:1]C[By playing B Black can capture the two cutting stones.];W[jj]LB[jj:2];B[ik]LB[ik:3])(;B[ik]BM[1]C[Incorrect. To play atari (answer A) here is a clear failure.]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-2",
+				"cutting",
+				"points"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				}
+			]
+		},
+		{
+			"id": "bc934ac9-a60a-500e-bafe-14b37ff201da",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 4",
+			"file": "/api/lessonbuilder/lesson-91/sgf/bc934ac9-a60a-500e-bafe-14b37ff201da",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[dq][dr][fq][fr][fs][gp][hp][ip][jq][jr][kq]AW[fo][fp][gq][gr][hq][ir][js][kr][lq][lr]LB[hs:A][iq:B]C[Black to play at A or B.](;B[iq]TE[1]LB[iq:1]C[Choice B is correct, making use of the ● stone to capture the cutting stone. (This well-hidden sort of play, creating a cutting point from a diagonal play, is called atekomi, “aim inside”, in Japanese.)];W[is]LB[is:2];B[hr]LB[hr:3];W[hs]LB[hs:4];B[gs]LB[gs:5])(;B[hs]BM[1]C[Incorrect. The placement Black A, at the key point for eye shape, has the disadvantage that it doesn’t actually work to capture anything.]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-2",
+				"cutting",
+				"points"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				}
+			]
+		},
+		{
+			"id": "33042bfa-ddff-5ae7-9fec-7ad9d4076b93",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 5",
+			"file": "/api/lessonbuilder/lesson-91/sgf/33042bfa-ddff-5ae7-9fec-7ad9d4076b93",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ar][br][cr][dr][eq][fq][hp]AW[aq][bq][cq][do][dq][ep][fp][go][gp][gq][gr]LB[es:A][fs:B]C[Black to play at A or B.](;B[es]TE[1]LB[es:1]C[The hanging connection (answer A) is the way for Black to live here, and save two stones. When White plays 2 Black plays 3 to avoid the snapback.];W[fs]LB[fs:2];B[er]LB[er:3])(;B[fs]BM[1]C[Incorrect. Answer B is not the book solution.]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-2",
+				"cutting",
+				"points"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				}
+			]
+		},
+		{
+			"id": "ce299711-d451-5fee-b366-6d982e55f6dc",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 6",
+			"file": "/api/lessonbuilder/lesson-91/sgf/ce299711-d451-5fee-b366-6d982e55f6dc",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ar][br][cr][dr][er][fq][gq][ho]AW[aq][bq][cq][do][dq][eq][fp][gp][hp][hq][hr][ip]LB[gr:A][gs:B]C[Black to play at A or B.](;B[gs]TE[1]LB[gs:1]C[This problem is about correct endgame play, not life-and-death. In this case answer B, the one-point jump, takes most points. (Right) Black expects to play here in sente.];W[gr]LB[gr:2];B[fr]LB[fr:3])(;B[gr]BM[1]C[Incorrect. Answer A is not the book solution.]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-2",
+				"cutting",
+				"points"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				}
+			]
+		},
+		{
+			"id": "d702a602-6031-5f38-a4e5-ad10994c1994",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 7",
+			"file": "/api/lessonbuilder/lesson-91/sgf/d702a602-6031-5f38-a4e5-ad10994c1994",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[lq][nq][op][qo]AW[nr][oq][pq]LB[mq:A][np:B]C[Black to play at A or B.](;B[np]TE[1]LB[np:1]C[With answer B Black obeys the pattern of 7.4. That is best in this case. White 2 occupies the bulge point, but Black 3 makes good shape in the centre and prepares to block the lower side.];W[mr]LB[mr:2];B[ln]LB[ln:3])(;B[mq]BM[1]C[Incorrect. Answer A is not the book solution.]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-2",
+				"cutting",
+				"points"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				}
+			]
+		},
+		{
+			"id": "d55f59f7-d4f4-5e80-be8c-ff3f4223f670",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 8",
+			"file": "/api/lessonbuilder/lesson-91/sgf/d55f59f7-d4f4-5e80-be8c-ff3f4223f670",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[db][fc][gb]AW[dd][df][ec][gc]LB[eb:A][hc:B]C[Black to play at A or B.](;B[hc]TE[1]LB[hc:1]C[Here Black should allow disconnection (answer B). White takes the corner with 2 and 4, and then Black extends with 5. (This line is accepted in Korea; Japanese professional opinion may differ…)];W[eb]LB[eb:2];B[fb]LB[fb:3];W[ea]LB[ea:4];B[kc]LB[kc:5])(;B[eb]BM[1]C[Incorrect. Answer A is not the book solution.]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-2",
+				"cutting",
+				"points"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				}
+			]
+		},
+		{
+			"id": "b191dcd6-0b1c-55ba-863f-0598dd5d11f3",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 9",
+			"file": "/api/lessonbuilder/lesson-91/sgf/b191dcd6-0b1c-55ba-863f-0598dd5d11f3",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[co][dj][dn][do][dp][jj][jp]AW[cn][dm][en][gm]LB[cl:A][dl:B]C[Black to play at A or B.](;B[dl]TE[1]LB[dl:1]C[The correct way to play here is the clamp (answer B). If White 2, the cut at 3 is more painful for White and Black can pile on the pressure.];W[cm]LB[cm:2];B[em]LB[em:3];W[el]LB[el:4];B[fm]LB[fm:5];W[fl]LB[fl:6];B[fn]LB[fn:7];W[dk]LB[dk:8];B[cl]LB[cl:9];W[ck]LB[ck:10];B[bl]LB[bl:11];W[ej]LB[ej:12];B[gl]LB[gl:13])(;B[cl]BM[1]C[Incorrect. Answer A is not the book solution.]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-2",
+				"cutting",
+				"points"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				}
+			]
+		},
+		{
+			"id": "c5f3cdc7-5f28-5ef8-af15-0b74c2980dae",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 10",
+			"file": "/api/lessonbuilder/lesson-91/sgf/c5f3cdc7-5f28-5ef8-af15-0b74c2980dae",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cq][dr][fq]AW[ck][cn][cp][dp][hq]LB[fo:A][fp:B]C[Black to play at A or B.](;B[fp]TE[1]LB[fp:1]C[The correct way for Black to move out is with the solid connection (answer B). Then Black’s shape is proof against White 2 and 4.];W[dq]LB[dq:2];B[br]LB[br:3];W[bq]LB[bq:4];B[cr]LB[cr:5])(;B[fo]BM[1]C[Incorrect. Answer A is not the book solution.]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-2",
+				"cutting",
+				"points"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				}
+			]
+		},
+		{
+			"id": "e1fa0410-2f62-562a-ae89-b7303916c859",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 11",
+			"file": "/api/lessonbuilder/lesson-91/sgf/e1fa0410-2f62-562a-ae89-b7303916c859",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cc][dd][de][df][jc]AW[dc][eb][ed]LB[db:A][fc:B]C[Black to play at A or B.](;B[fc]TE[1]LB[fc:1]C[Black should peep first (answer B), and then defend the corner with 3. The ● stones then are well placed, while White has an inefficient shape, and has to worry about Black C later.];W[ec]LB[ec:2])(;B[db]BM[1]C[Incorrect. Answer A is not the book solution.]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-2",
+				"cutting",
+				"points"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				}
+			]
+		},
+		{
+			"id": "13b77fe8-cae5-5bb9-9686-d93e71dd9c67",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 12",
+			"file": "/api/lessonbuilder/lesson-91/sgf/13b77fe8-cae5-5bb9-9686-d93e71dd9c67",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ep][fp][fq][gp][hq][ip]AW[dq][eq][fr][gq][gr][ir][kq][lp]LB[hr:A][jr:B]C[Black to play at A or B.](;B[jr]TE[1]LB[jr:1]C[The correct answer is B, to cut successfully. (Right) White is caught in a typical shortage of liberties.];W[jq]LB[jq:2];B[hr]LB[hr:3];W[hs]LB[hs:4];B[iq]LB[iq:5];W[is]LB[is:6];B[js]LB[js:7];W[gs]LB[gs:8];B[er]LB[er:9])(;B[hr]BM[1]C[Incorrect. Answer A is not the book solution.]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-2",
+				"cutting",
+				"points"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				}
+			]
+		},
+		{
+			"id": "c96d2e73-8846-5ada-b2b1-2f6095e2673f",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 13",
+			"file": "/api/lessonbuilder/lesson-91/sgf/c96d2e73-8846-5ada-b2b1-2f6095e2673f",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gp][gq][hp][hr][ip][jp][jr][kq]AW[er][fq][gr][hq][hs][iq][jq]LB[ir:A][is:B]C[Black to play at A or B.](;B[is]TE[1]LB[is:1]C[Since answer B sets up a snapback to capture the three white stones, it is clearly the better way to play in endgame terms. The exchange of marked stones is a plus for Black.])(;B[ir]BM[1]C[Incorrect. Answer A is not the book solution.]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-2",
+				"cutting",
+				"points"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				}
+			]
+		},
+		{
+			"id": "140827ab-48c0-5cb2-8b23-221dca3eefcf",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 14",
+			"file": "/api/lessonbuilder/lesson-91/sgf/140827ab-48c0-5cb2-8b23-221dca3eefcf",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cf][dd][ec][fb][fd][gc][hc]AW[cc][ce][db][dc][ed][ee]LB[be:A][df:B]C[Black to play at A or B.](;B[df]TE[1]LB[df:1]C[It is correct for Black to peep first (answer B). Then Black 3 is a preparation for a play at C, fencing White in.];W[de]LB[de:2];B[be]LB[be:3];W[bd]LB[bd:4])(;B[be]BM[1]C[Incorrect. Answer A is not the book solution.]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-2",
+				"cutting",
+				"points"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				}
+			]
+		},
+		{
+			"id": "a7d2949c-59f9-5007-b83a-972b47dda52f",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 15",
+			"file": "/api/lessonbuilder/lesson-91/sgf/a7d2949c-59f9-5007-b83a-972b47dda52f",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[bc][bg][cg][ch][dh][dj][ei]AW[cd][ce][cf][dc][dg][ef][eh][fh][gh][ic][ie][ig]LB[ae:A][af:B]C[Black to play at A or B.](;B[af]TE[1]LB[af:1]C[It is correct for Black to connect with B. White has no chance of cutting the monkey-jump relation (right).];W[ad]LB[ad:2];B[bd]LB[bd:3];W[be]LB[be:4];B[ae]LB[ae:5])(;B[ae]BM[1]C[The problem with answer A is that White can cut by combining plays at the ‘x’ points. (Right) This is the wrong order, though it works; White should play at 4 to give fewer points away.]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-2",
+				"cutting",
+				"points"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				}
+			]
+		},
+		{
+			"id": "0a8c7395-bb4a-5309-a3ff-5ea060e17024",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 16",
+			"file": "/api/lessonbuilder/lesson-91/sgf/0a8c7395-bb4a-5309-a3ff-5ea060e17024",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ag][ai][be][bg][bi][cf][cg][ch][dh][dj][ei]AW[bf][cd][ce][dc][df][dg][eh][fh][gh][hg][ic][ie]LB[ad:A][bd:B]C[Black to play at A or B.](;B[ad]TE[1]LB[ad:1]C[The quiet diagonal play A is worth more here, because White is left with a cutting point on the second line. (Right) White 4 is advisable, to avoid a ko.];W[bd]LB[bd:2];B[af]LB[af:3])(;B[bd]BM[1]C[Incorrect. Answer B is not the book solution.]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-2",
+				"cutting",
+				"points"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				}
+			]
+		},
+		{
+			"id": "877069ac-a19a-5882-87e5-aeaa1e3bfd7b",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 17",
+			"file": "/api/lessonbuilder/lesson-91/sgf/877069ac-a19a-5882-87e5-aeaa1e3bfd7b",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[bp][bq][cq][dq][eq][fq][fr]AW[bo][cn][cp][dk][dp][ep][fp][gl][gq][jm][jp]LB[gr:B][hq:A]C[Black to play at A or B.](;B[hq]TE[1]LB[hq:1]C[The clamp at A enables Black to break into the White territory. White cannot cut Black by pushing down at 2 (if White 4 at 5, Black cuts at 4).];W[gr]LB[gr:2];B[hr]LB[hr:3];W[gp]LB[gp:4];B[gs]LB[gs:5])(;B[gr]BM[1]C[Incorrect. Answer B is not the book solution.]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-2",
+				"cutting",
+				"points"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				}
+			]
+		},
+		{
+			"id": "c6df3cc2-5760-5dd1-89d9-05c320133bae",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 18",
+			"file": "/api/lessonbuilder/lesson-91/sgf/c6df3cc2-5760-5dd1-89d9-05c320133bae",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[do][en][ep][fn][fp][gn][gp][hl][hq][kl][kn][lp][lq][lr]AW[dp][dq][eq][fq][gq][gr][hp]LB[iq:A][ir:B]C[Black to play at A or B.](;B[iq]TE[1]LB[iq:1]C[The best shape here is answer A, the solid extension. White will probably answer it by playing 2 a little later.];W[hr]LB[hr:2];B[ir]LB[ir:3])(;B[ir]BM[1]C[Incorrect. Answer B is not the book solution.]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-2",
+				"cutting",
+				"points"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				}
+			]
+		},
+		{
+			"id": "54b0fa9a-103b-527f-98b7-3ec4de431beb",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 19",
+			"file": "/api/lessonbuilder/lesson-91/sgf/54b0fa9a-103b-527f-98b7-3ec4de431beb",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[dg][dh][di][ec][ee][ef][fg][fi][ic][if][ii][jd][jg]AW[bf][cg][dc][dd][de][df][eg]LB[eb:A][fb:B]C[Black to play at A or B.](;B[fb]TE[1]LB[fb:1]C[The diagonal play at B is the way to repair Black’s shape. White can play 2 and 4 in sente, but Black is left the capture at C (worth 10 points).];W[ed]LB[ed:2];B[fd]LB[fd:3];W[eb]LB[eb:4];B[fc]LB[fc:5])(;B[eb]BM[1]C[Incorrect. (Left) White 2 is an interesting tactic in positions of this type; but Black shouldn’t play at 3 as shown here, rather at 4, when it is a little worse for White. (Right) Black 1 here, answer A, is clearly bad.]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-2",
+				"cutting",
+				"points"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				}
+			]
+		},
+		{
+			"id": "9673bf7a-4ff7-524c-8c58-bd7d92597618",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 20",
+			"file": "/api/lessonbuilder/lesson-91/sgf/9673bf7a-4ff7-524c-8c58-bd7d92597618",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[bd][be][cb][cc][cd][cf][cg][ch][db][fc][ga][gc][gf][ie]AW[bf][bg][bh][ce][ci][dc][dd][de][di][eb][ec][ei][gh][ib][ic][if][ig][jd][je][jf]LB[ea:A][fb:B]C[Black to play at A or B.](;B[ea]TE[1]LB[ea:1]C[Black can play at A to connect out. White has a problem with shortage of liberties, meaning White can’t disconnect Black along the edge.];W[fb]LB[fb:2];B[gb]LB[gb:3];W[fa]LB[fa:4];B[df]LB[df:5];W[ee]LB[ee:6];B[ef]LB[ef:7];W[fe]LB[fe:8];B[ge]LB[ge:9])(;B[fb]BM[1]C[Incorrect. Answer B is not the book solution.]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-2",
+				"cutting",
+				"points"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "Problem Set 2: Cutting Points",
+		"rank": "10k",
+		"lessonNumber": 91,
+		"content": "Practise the problems in Problem Set 2: Cutting Points. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-91",
+			"lessonNumber": 91,
+			"lessonTitle": "Problem Set 2: Cutting Points",
+			"introSgf": "/api/lessonbuilder/lesson-91/sgf/19570cae-b9a7-5c92-8b94-5ce820c1c3a2",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-91/sgf/89636baf-0048-5d97-bb2c-9bea5764f831",
+				"/api/lessonbuilder/lesson-91/sgf/b0e1a197-1e02-5afa-ad79-7072ebb7eb74",
+				"/api/lessonbuilder/lesson-91/sgf/86f3d711-f823-562c-a623-88aec5252a7b",
+				"/api/lessonbuilder/lesson-91/sgf/bc934ac9-a60a-500e-bafe-14b37ff201da",
+				"/api/lessonbuilder/lesson-91/sgf/33042bfa-ddff-5ae7-9fec-7ad9d4076b93",
+				"/api/lessonbuilder/lesson-91/sgf/ce299711-d451-5fee-b366-6d982e55f6dc",
+				"/api/lessonbuilder/lesson-91/sgf/d702a602-6031-5f38-a4e5-ad10994c1994",
+				"/api/lessonbuilder/lesson-91/sgf/d55f59f7-d4f4-5e80-be8c-ff3f4223f670",
+				"/api/lessonbuilder/lesson-91/sgf/b191dcd6-0b1c-55ba-863f-0598dd5d11f3",
+				"/api/lessonbuilder/lesson-91/sgf/c5f3cdc7-5f28-5ef8-af15-0b74c2980dae",
+				"/api/lessonbuilder/lesson-91/sgf/e1fa0410-2f62-562a-ae89-b7303916c859",
+				"/api/lessonbuilder/lesson-91/sgf/13b77fe8-cae5-5bb9-9686-d93e71dd9c67",
+				"/api/lessonbuilder/lesson-91/sgf/c96d2e73-8846-5ada-b2b1-2f6095e2673f",
+				"/api/lessonbuilder/lesson-91/sgf/140827ab-48c0-5cb2-8b23-221dca3eefcf",
+				"/api/lessonbuilder/lesson-91/sgf/a7d2949c-59f9-5007-b83a-972b47dda52f",
+				"/api/lessonbuilder/lesson-91/sgf/0a8c7395-bb4a-5309-a3ff-5ea060e17024",
+				"/api/lessonbuilder/lesson-91/sgf/877069ac-a19a-5882-87e5-aeaa1e3bfd7b",
+				"/api/lessonbuilder/lesson-91/sgf/c6df3cc2-5760-5dd1-89d9-05c320133bae",
+				"/api/lessonbuilder/lesson-91/sgf/54b0fa9a-103b-527f-98b7-3ec4de431beb",
+				"/api/lessonbuilder/lesson-91/sgf/9673bf7a-4ff7-524c-8c58-bd7d92597618"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-91"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"problem-set-2",
+		"cutting",
+		"points"
+	],
+	"conceptReferences": [
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"problemSet": 2,
+		"title": "Cutting Points",
+		"problems": [
+			1,
+			2,
+			3,
+			4,
+			5,
+			6,
+			7,
+			8,
+			9,
+			10,
+			11,
+			12,
+			13,
+			14,
+			15,
+			16,
+			17,
+			18,
+			19,
+			20
+		]
+	},
+	"crossReferences": []
+}

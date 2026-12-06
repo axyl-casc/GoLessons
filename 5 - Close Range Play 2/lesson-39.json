@@ -1,0 +1,143 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-39",
+	"title": "5.1 Approach plays and gain lines",
+	"rank": "10k",
+	"level": null,
+	"description": "Approach plays (kakari in Japanese) are the first elements learned in opening play. They can happen anywhere on the board. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 39,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "a70eba06-e94d-58b0-bf7a-764019fa2d3e",
+			"type": "lesson",
+			"title": "Guided lesson: 5.1 Approach plays and gain lines",
+			"file": "/api/lessonbuilder/lesson-39/sgf/a70eba06-e94d-58b0-bf7a-764019fa2d3e",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ii]AW[ki]C[Shape Up! Chapter 5: Close Range Play 2\n\n5.1 Approach plays and gain lines];C[Approach plays (kakari in Japanese) are the first elements learned in opening play. They can happen anywhere on the board.];C[Figure 1];AE[ii][ki]AB[hd]AW[je]C[Figure 2];C[Where they do occur, there is a confrontation, across a gain line, marked in these diagrams. One way to get a local advantage is to push your opponent back, relative to these lines.];AE[hd][je]AB[ii]AW[ki]C[Figure 3];B[kj]LB[kj:1];AE[ii][ki][kj]AB[hd]AW[je]C[Figure 4];B[jd]LB[jd:1];C[These plays, which are the conventional supported contact plays, are then of primary interest. In each case Black 1 tries for the maximum advantage, measured by getting over the gain line, while remaining close enough to the initial Black stone to see some benefit from its proximity. Because of their importance, and the variety of possible outcomes, we devote a section to each of them.])"
+		},
+		{
+			"id": "7512ab18-2f86-5cfb-b458-6675c4c1b070",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 5.1 Approach plays and gain lines",
+			"file": "/api/lessonbuilder/lesson-39/sgf/7512ab18-2f86-5cfb-b458-6675c4c1b070",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ii]AW[ki]C[Approach plays (kakari in Japanese) are the first elements learned in opening play. They can happen anywhere on the board.\n\nBlack to play. Find the next move.];B[kj]TE[1]LB[kj:1]C[These plays, which are the conventional supported contact plays, are then of primary interest. In each case Black 1 tries for the maximum advantage, measured by getting over the gain line, while remaining close enough to the initial Black stone to see some benefit from its proximity. Because of their importance, and the variety of possible outcomes, we devote a section to each of them.])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-5",
+				"opening"
+			],
+			"conceptReferences": [
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/ko_lock"
+				},
+				{
+					"type": "concept",
+					"id": "terms/approaches"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "5.1 Approach plays and gain lines",
+		"rank": "10k",
+		"lessonNumber": 39,
+		"content": "Approach plays (kakari in Japanese) are the first elements learned in opening play. They can happen anywhere on the board. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-39",
+			"lessonNumber": 39,
+			"lessonTitle": "5.1 Approach plays and gain lines",
+			"introSgf": "/api/lessonbuilder/lesson-39/sgf/a70eba06-e94d-58b0-bf7a-764019fa2d3e",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-39/sgf/7512ab18-2f86-5cfb-b458-6675c4c1b070"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-39"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-5",
+		"opening"
+	],
+	"conceptReferences": [
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/ko_lock"
+		},
+		{
+			"type": "concept",
+			"id": "terms/approaches"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 5,
+		"chapterTitle": "Close Range Play 2",
+		"section": "5.1",
+		"sectionTitle": "5.1 Approach plays and gain lines",
+		"anchor": "c5s1",
+		"figures": [
+			"c5s1-f1",
+			"c5s1-f2",
+			"c5s1-f3",
+			"c5s1-f4"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "Approach plays (kakari in Japanese) are the first elements learned in opening play. They can happen anywhere on the board.",
+			"groups": [
+				{
+					"heading": "",
+					"text": "Where they do occur, there is a confrontation, across a gain line, marked in these diagrams. One way to get a local advantage is to push your opponent back, relative to these lines.",
+					"figures": [
+						{
+							"id": "c5s1-f1",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ii]AW[ki])"
+						},
+						{
+							"id": "c5s1-f2",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[hd]AW[je])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "These plays, which are the conventional supported contact plays, are then of primary interest. In each case Black 1 tries for the maximum advantage, measured by getting over the gain line, while remaining close enough to the initial Black stone to see some benefit from its proximity. Because of their importance, and the variety of possible outcomes, we devote a section to each of them.",
+					"figures": [
+						{
+							"id": "c5s1-f3",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ii]AW[ki];B[kj]LB[kj:1])"
+						},
+						{
+							"id": "c5s1-f4",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[hd]AW[je];B[jd]LB[jd:1])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": []
+}

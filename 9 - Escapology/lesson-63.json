@@ -1,0 +1,288 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-63",
+	"title": "9.2 Capping plays and radius-five shapes",
+	"rank": "1k",
+	"level": null,
+	"description": "A radius-five shape is the combination of the ● stone and a play at A, B, C or D (between four and five units away). One of the standard ways to attack is to drive your opponent through a gap of this gauge. (Right) Narrower gaps, such as this one, invite simple plays to push out, since the Black stones on one side will end up too close. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 63,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "194f5f11-f2eb-5199-80c8-4fecf6d609ce",
+			"type": "lesson",
+			"title": "Guided lesson: 9.2 Capping plays and radius-five shapes",
+			"file": "/api/lessonbuilder/lesson-63/sgf/194f5f11-f2eb-5199-80c8-4fecf6d609ce",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[gi]LB[jf:A][kf:D][kg:C][kh:B]TR[gi]C[Shape Up! Chapter 9: Escapology\n\n9.2 Capping plays and radius-five shapes];LB[jf:A][kf:D][kg:C][kh:B]TR[gi]C[Figure 1];AE[gi]AB[fj]C[Figure 2];W[ij]LB[ij:1];B[ih]LB[ih:2];W[hi]LB[hi:3];B[hh]LB[hh:4];W[gi]LB[gi:5];B[fg]LB[fg:6];W[fi]LB[fi:7];LB[fg:6][fi:7][gi:5][hh:4][hi:3][ih:2][ij:1];C[A radius-five shape is the combination of the ● stone and a play at A, B, C or D (between four and five units away). One of the standard ways to attack is to drive your opponent through a gap of this gauge. (Right) Narrower gaps, such as this one, invite simple plays to push out, since the Black stones on one side will end up too close.];AE[fi][fj][gi][hh][hi][ih][ij]AW[ig]C[Figure 3];B[id]LB[id:1]TR[fg];W[gf]LB[gf:2]TR[fg];B[ff]LB[ff:3]TR[fg];W[ge]LB[ge:4]TR[fg];B[gg]LB[gg:5]TR[fg];W[ie]LB[ie:6]TR[fg];LB[ff:3][ge:4][gf:2][gg:5][id:1][ie:6]TR[fg];AE[ff][fg][ge][gf][gg][id][ie][ig]AB[fj]C[Figure 4];W[ii]LB[ii:1];B[ig]LB[ig:2];W[gi]LB[gi:3];B[fi]LB[fi:4];W[hg]LB[hg:5];LB[fh:A][fi:4][gg:C][gh:B][gi:3][hg:5][ig:2][ii:1];C[Type A. (Left) White emerges with good shape. (Right) White has no real problems with this capping play: A, B or C may do as well as 5. In these cases White’s task seems easy.];AE[fi][gi][hg][ig][ii]C[Figure 5];W[jk]LB[jk:1];B[ji]LB[ji:2];LB[ji:2][jk:1];C[Figure 6];W[hj]LB[hj:3];B[hi]LB[hi:4];W[gi]LB[gi:5];B[gj]LB[gj:6];W[ii]LB[ii:7];B[hh]LB[hh:8];W[ih]LB[ih:9];B[ij]LB[ij:10];LB[gi:5][gj:6][hh:8][hi:4][hj:3][ih:9][ii:7][ij:10];C[Type B. (Left) Maybe White came in too deep. (Right) White is in trouble, if this is the best than can be hoped for.];AE[gi][gj][hh][hi][hj][ih][ii][ij][ji][jk]C[Figure 7];W[jj]LB[jj:1];B[jh]LB[jh:2];W[hi]LB[hi:3];B[ij]LB[ij:4];LB[hi:3][ij:4][jh:2][jj:1];AE[hi][ij]C[Figure 8];W[hj]LB[hj:3];B[gh]LB[gh:4];LB[gh:4][hj:3];C[Type C fights. Black seems to have the shape advantage.];AE[gh][hj][jh][jj]C[Figure 9];W[ji]LB[ji:1];B[jg]LB[jg:2];W[gi]LB[gi:3];B[fi]LB[fi:4];W[gh]LB[gh:5];LB[fi:4][gh:5][gi:3][ii:A][jg:2][ji:1];AE[fi][gh][gi]C[Figure 10];W[hi]LB[hi:3];B[fh]LB[fh:4];W[ig]LB[ig:5];LB[fh:4][hi:3][ig:5];C[Type D fights, in which White does well, covering the cutting weakness at A in the left-hand diagram. (Right) Can Black resist White 5?];AE[ig]C[Figure 11];W[ig]LB[ig:5];B[ih]LB[ih:6];W[jh]LB[jh:7];B[hh]LB[hh:8];W[kg]LB[kg:9];B[jf]LB[jf:10];W[lh]LB[lh:11];LB[hh:8][ig:5][ih:6][jf:10][jh:7][kg:9][lh:11];AE[fh][fj][hh][hi][ig][ih][jf][jg][jh][kg][lh]AB[fk][ji]AW[hk][jk]C[Figure 12];W[ii]LB[ii:1];B[jh]LB[jh:2];W[fj]LB[fj:3];B[gj]LB[gj:4];W[gk]LB[gk:5];B[gi]LB[gi:6];W[fl]LB[fl:7];B[ek]LB[ek:8];W[gm]LB[gm:9];LB[ek:8][fj:3][fl:7][gi:6][gj:4][gk:5][gm:9][ii:1][jh:2];C[(Left) Black can indeed try the hane inside at 6, but it generally doesn’t prevent White from developing good shape. (Right) In this related formation, White can usually make the two contact plays 1 and 3, to emerge in good shape (see also Problems 9 and 10 of Problem Set 1). Black 4 leads to a position where White’s shape is better than Black’s, which has the kind of weaknesses associated with attacking too hard. These two last diagrams are examples for the amarigatachi concept mentioned in section 2.6, Fighting: eye shape. Black should refrain from aggressive gestures when they don’t work out well.])"
+		},
+		{
+			"id": "34173190-1fb0-5235-be50-99a45cb3baf1",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 9.2 Capping plays and radius-five shapes",
+			"file": "/api/lessonbuilder/lesson-63/sgf/34173190-1fb0-5235-be50-99a45cb3baf1",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[fj]C[A radius-five shape is the combination of the ● stone and a play at A, B, C or D (between four and five units away). One of the standard ways to attack is to drive your opponent through a gap of this gauge. (Right) Narrower gaps, such as this one, invite simple plays to push out, since the Black stones on one side will end up too close.\n\nWhite to play. Find the next move.];W[ij]TE[1]LB[ij:1]C[A radius-five shape is the combination of the ● stone and a play at A, B, C or D (between four and five units away). One of the standard ways to attack is to drive your opponent through a gap of this gauge. (Right) Narrower gaps, such as this one, invite simple plays to push out, since the Black stones on one side will end up too close.];B[ih]LB[ih:2];W[hi]LB[hi:3];B[hh]LB[hh:4];W[gi]LB[gi:5];B[fg]LB[fg:6];W[fi]LB[fi:7])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-9",
+				"shape",
+				"cut",
+				"eye",
+				"hane"
+			],
+			"conceptReferences": [
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/cap"
+				},
+				{
+					"type": "concept",
+					"id": "terms/eye"
+				},
+				{
+					"type": "concept",
+					"id": "terms/false-eye"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "9.2 Capping plays and radius-five shapes",
+		"rank": "1k",
+		"lessonNumber": 63,
+		"content": "A radius-five shape is the combination of the ● stone and a play at A, B, C or D (between four and five units away). One of the standard ways to attack is to drive your opponent through a gap of this gauge. (Right) Narrower gaps, such as this one, invite simple plays to push out, since the Black stones on one side will end up too close. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-63",
+			"lessonNumber": 63,
+			"lessonTitle": "9.2 Capping plays and radius-five shapes",
+			"introSgf": "/api/lessonbuilder/lesson-63/sgf/194f5f11-f2eb-5199-80c8-4fecf6d609ce",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-63/sgf/34173190-1fb0-5235-be50-99a45cb3baf1"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-63"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-9",
+		"shape",
+		"cut",
+		"eye",
+		"hane"
+	],
+	"conceptReferences": [
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/cap"
+		},
+		{
+			"type": "concept",
+			"id": "terms/eye"
+		},
+		{
+			"type": "concept",
+			"id": "terms/false-eye"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 9,
+		"chapterTitle": "Escapology",
+		"section": "9.2",
+		"sectionTitle": "9.2 Capping plays and radius-five shapes",
+		"anchor": "c9s2",
+		"figures": [
+			"c9s2-f1",
+			"c9s2-f2",
+			"c9s2-f3",
+			"c9s2-f4",
+			"c9s2-f5",
+			"c9s2-f6",
+			"c9s2-f7",
+			"c9s2-f8",
+			"c9s2-f9",
+			"c9s2-f10",
+			"c9s2-f11",
+			"c9s2-f12"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "A radius-five shape is the combination of the ● stone and a play at A, B, C or D (between four and five units away). One of the standard ways to attack is to drive your opponent through a gap of this gauge. (Right) Narrower gaps, such as this one, invite simple plays to push out, since the Black stones on one side will end up too close.",
+					"figures": [
+						{
+							"id": "c9s2-f1",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gi]LB[jf:A][kf:D][kg:C][kh:B]TR[gi])"
+						},
+						{
+							"id": "c9s2-f2",
+							"caption": "",
+							"moves": 7,
+							"steps": 8,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[fj];W[ij]LB[ij:1];B[ih]LB[ih:2];W[hi]LB[hi:3];B[hh]LB[hh:4];W[gi]LB[gi:5];B[fg]LB[fg:6];W[fi]LB[fi:7];LB[fg:6][fi:7][gi:5][hh:4][hi:3][ih:2][ij:1])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Type A. (Left) White emerges with good shape. (Right) White has no real problems with this capping play: A, B or C may do as well as 5. In these cases White’s task seems easy.",
+					"figures": [
+						{
+							"id": "c9s2-f3",
+							"caption": "",
+							"moves": 6,
+							"steps": 7,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[fg]AW[ig]TR[fg];B[id]LB[id:1]TR[fg];W[gf]LB[gf:2]TR[fg];B[ff]LB[ff:3]TR[fg];W[ge]LB[ge:4]TR[fg];B[gg]LB[gg:5]TR[fg];W[ie]LB[ie:6]TR[fg];LB[ff:3][ge:4][gf:2][gg:5][id:1][ie:6]TR[fg])"
+						},
+						{
+							"id": "c9s2-f4",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[fj];W[ii]LB[ii:1];B[ig]LB[ig:2];W[gi]LB[gi:3];B[fi]LB[fi:4];W[hg]LB[hg:5];LB[fh:A][fi:4][gg:C][gh:B][gi:3][hg:5][ig:2][ii:1])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Type B. (Left) Maybe White came in too deep. (Right) White is in trouble, if this is the best than can be hoped for.",
+					"figures": [
+						{
+							"id": "c9s2-f5",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[fj];W[jk]LB[jk:1];B[ji]LB[ji:2];LB[ji:2][jk:1])"
+						},
+						{
+							"id": "c9s2-f6",
+							"caption": "",
+							"moves": 8,
+							"steps": 9,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[fj][ji]AW[jk];W[hj]LB[hj:3];B[hi]LB[hi:4];W[gi]LB[gi:5];B[gj]LB[gj:6];W[ii]LB[ii:7];B[hh]LB[hh:8];W[ih]LB[ih:9];B[ij]LB[ij:10];LB[gi:5][gj:6][hh:8][hi:4][hj:3][ih:9][ii:7][ij:10])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Type C fights. Black seems to have the shape advantage.",
+					"figures": [
+						{
+							"id": "c9s2-f7",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[fj];W[jj]LB[jj:1];B[jh]LB[jh:2];W[hi]LB[hi:3];B[ij]LB[ij:4];LB[hi:3][ij:4][jh:2][jj:1])"
+						},
+						{
+							"id": "c9s2-f8",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[fj][jh]AW[jj];W[hj]LB[hj:3];B[gh]LB[gh:4];LB[gh:4][hj:3])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Type D fights, in which White does well, covering the cutting weakness at A in the left-hand diagram. (Right) Can Black resist White 5?",
+					"figures": [
+						{
+							"id": "c9s2-f9",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[fj];W[ji]LB[ji:1];B[jg]LB[jg:2];W[gi]LB[gi:3];B[fi]LB[fi:4];W[gh]LB[gh:5];LB[fi:4][gh:5][gi:3][ii:A][jg:2][ji:1])"
+						},
+						{
+							"id": "c9s2-f10",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[fj][jg]AW[ji];W[hi]LB[hi:3];B[fh]LB[fh:4];W[ig]LB[ig:5];LB[fh:4][hi:3][ig:5])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) Black can indeed try the hane inside at 6, but it generally doesn’t prevent White from developing good shape. (Right) In this related formation, White can usually make the two contact plays 1 and 3, to emerge in good shape (see also Problems 9 and 10 of Problem Set 1). Black 4 leads to a position where White’s shape is better than Black’s, which has the kind of weaknesses associated with attacking too hard. These two last diagrams are examples for the amarigatachi concept mentioned in section 2.6, Fighting: eye shape. Black should refrain from aggressive gestures when they don’t work out well.",
+					"figures": [
+						{
+							"id": "c9s2-f11",
+							"caption": "",
+							"moves": 7,
+							"steps": 8,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[fh][fj][jg]AW[hi][ji];W[ig]LB[ig:5];B[ih]LB[ih:6];W[jh]LB[jh:7];B[hh]LB[hh:8];W[kg]LB[kg:9];B[jf]LB[jf:10];W[lh]LB[lh:11];LB[hh:8][ig:5][ih:6][jf:10][jh:7][kg:9][lh:11])"
+						},
+						{
+							"id": "c9s2-f12",
+							"caption": "",
+							"moves": 9,
+							"steps": 10,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[fk][ji]AW[hk][jk];W[ii]LB[ii:1];B[jh]LB[jh:2];W[fj]LB[fj:3];B[gj]LB[gj:4];W[gk]LB[gk:5];B[gi]LB[gi:6];W[fl]LB[fl:7];B[ek]LB[ek:8];W[gm]LB[gm:9];LB[ek:8][fj:3][fl:7][gi:6][gj:4][gk:5][gm:9][ii:1][jh:2])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": [
+		{
+			"fromChapter": 9,
+			"fromSection": "9.2",
+			"fromAnchor": "c9s2",
+			"fromLessonAnchor": "c9s2",
+			"label": "Problems 9 and 10 of Problem Set 1",
+			"href": "ps1.xhtml#ps1p9",
+			"toChapter": "ps1",
+			"toSection": "",
+			"toAnchor": "ps1p9",
+			"toLesson": "Problem Set 1 - Creating Good Shape/lesson-90.json",
+			"context": "(Left) Black can indeed try the hane inside at 6, but it generally doesn’t prevent White from developing good shape. (Right) In this related formation, White can usually make the two contact plays 1 and 3, to emerge in good shape (see also Problems 9 and 10 of Problem Set 1). Black 4 leads to a position where White’s shape is better than Black’s, which has the kind of weaknesses associated with attacking too hard. These two last diagrams are examples for the amarigatachi concept mentioned in section 2.6, Fighting: eye shape. Black should refrain from aggressive gestures when they don’t work ou"
+		},
+		{
+			"fromChapter": 9,
+			"fromSection": "9.2",
+			"fromAnchor": "c9s2",
+			"fromLessonAnchor": "c9s2",
+			"label": "2.6, Fighting: eye shape",
+			"href": "ch2.xhtml#c2s6",
+			"toChapter": 2,
+			"toSection": "2.6",
+			"toAnchor": "c2s6",
+			"toLesson": "2 - Shape Basics/lesson-24.json",
+			"context": "(Left) Black can indeed try the hane inside at 6, but it generally doesn’t prevent White from developing good shape. (Right) In this related formation, White can usually make the two contact plays 1 and 3, to emerge in good shape (see also Problems 9 and 10 of Problem Set 1). Black 4 leads to a position where White’s shape is better than Black’s, which has the kind of weaknesses associated with attacking too hard. These two last diagrams are examples for the amarigatachi concept mentioned in section 2.6, Fighting: eye shape. Black should refrain from aggressive gestures when they don’t work ou"
+		}
+	]
+}

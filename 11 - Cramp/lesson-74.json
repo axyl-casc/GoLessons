@@ -1,0 +1,197 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-74",
+	"title": "11.5 Chinoiserie",
+	"rank": "1k",
+	"level": null,
+	"description": "Exploiting a cramped group is at the heart of the Chinese-style opening. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 74,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "1c78dad3-9dff-5046-81e0-43bd86fd2c69",
+			"type": "lesson",
+			"title": "Guided lesson: 11.5 Chinoiserie",
+			"file": "/api/lessonbuilder/lesson-74/sgf/1c78dad3-9dff-5046-81e0-43bd86fd2c69",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[pq][qk]C[Shape Up! Chapter 11: Cramp\n\n11.5 Chinoiserie];C[Exploiting a cramped group is at the heart of the Chinese-style opening.];C[Figure 1];W[po]LB[po:1];B[np]LB[np:2];W[qq]LB[qq:3];B[qr]LB[qr:4];W[qp]LB[qp:5];B[rr]LB[rr:6];W[qm]LB[qm:7];LB[nn:B][np:2][on:A][po:1][qm:7][qp:5][qq:3][qr:4][rr:6];C[Figure 2];AB[on]LB[on:1];AW[rk]LB[rk:2];AB[rl]LB[rl:3];AW[ql]LB[ql:4];AB[rj]LB[rj:5];AW[pk]LB[pk:6];AB[qj]LB[qj:7];AW[rm]LB[rm:8];AE[rk]AB[sk]LB[sk:9];AW[ol]LB[ol:10];AW[rk]LB[ol:10][on:1][pk:6][qj:7][ql:4][rj:5][rk:2][rl:3][rm:8][sk:9];C[White tries to settle here, but Black at A or B next makes White uncomfortable. (Right) White moves out with a sacrifice.];AE[ol][on][pk][qj][ql][rj][rk][rl][rm][sk]C[Figure 3];B[nn]LB[nn:1];W[om]LB[om:2];B[on]LB[on:3];LB[nn:1][om:2][on:3];C[Figure 4];W[pn]LB[pn:4];B[pl]LB[pl:5];W[pm]LB[pm:6];B[nk]LB[nk:7];LB[nk:7][pl:5][pm:6][pn:4];C[When Black jumps up, White 2 can be met by Black 3. (Right) Black’s plan. White has been confined, and has to worry about eye shape.];AE[nk][pm]C[Figure 5];W[rk]LB[rk:1];B[rj]LB[rj:2];W[rl]LB[rl:3];B[qj]LB[qj:4];W[pm]LB[pm:5];LB[pm:5][qj:4][rj:2][rk:1][rl:3];AE[pl][pm][pn][qj][rj][rk][rl]C[Figure 6];W[pk]LB[pk:1];B[pj]LB[pj:2];W[qj]LB[qj:3];B[pl]LB[pl:4];W[rk]LB[rk:5];B[ok]LB[ok:6];W[ql]LB[ql:7];W[pk]LB[ok:6][pj:2][pk:1][pl:4][qj:3][ql:7][rk:5];C[Therefore it is natural for White to ignore the peep, at least for a moment (left). (Right) This choice of 1 is an interesting alternate way to respond, when Black pushes down. It has appeared in professional play. The unusual cut at 3 works well here. By challenging Black to a ko on the edge, White has avoided passive play.])"
+		},
+		{
+			"id": "e54341aa-20f2-5ceb-8bd6-fe1b1ab5ef88",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 11.5 Chinoiserie",
+			"file": "/api/lessonbuilder/lesson-74/sgf/e54341aa-20f2-5ceb-8bd6-fe1b1ab5ef88",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[pq][qk]C[Exploiting a cramped group is at the heart of the Chinese-style opening.\n\nWhite to play. Find the next move.];W[po]TE[1]LB[po:1]C[White tries to settle here, but Black at A or B next makes White uncomfortable. (Right) White moves out with a sacrifice.];B[np]LB[np:2];W[qq]LB[qq:3];B[qr]LB[qr:4];W[qp]LB[qp:5];B[rr]LB[rr:6];W[qm]LB[qm:7])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-11",
+				"shape",
+				"cut",
+				"eye",
+				"jump",
+				"opening"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/overconcentration"
+				},
+				{
+					"type": "concept",
+					"id": "terms/eye"
+				},
+				{
+					"type": "concept",
+					"id": "terms/false-eye"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "11.5 Chinoiserie",
+		"rank": "1k",
+		"lessonNumber": 74,
+		"content": "Exploiting a cramped group is at the heart of the Chinese-style opening. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-74",
+			"lessonNumber": 74,
+			"lessonTitle": "11.5 Chinoiserie",
+			"introSgf": "/api/lessonbuilder/lesson-74/sgf/1c78dad3-9dff-5046-81e0-43bd86fd2c69",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-74/sgf/e54341aa-20f2-5ceb-8bd6-fe1b1ab5ef88"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-74"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-11",
+		"shape",
+		"cut",
+		"eye",
+		"jump",
+		"opening"
+	],
+	"conceptReferences": [
+		{
+			"type": "concept",
+			"id": "terms/overconcentration"
+		},
+		{
+			"type": "concept",
+			"id": "terms/eye"
+		},
+		{
+			"type": "concept",
+			"id": "terms/false-eye"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 11,
+		"chapterTitle": "Cramp",
+		"section": "11.5",
+		"sectionTitle": "11.5 Chinoiserie",
+		"anchor": "c11s5",
+		"figures": [
+			"c11s5-f1",
+			"c11s5-f2",
+			"c11s5-f3",
+			"c11s5-f4",
+			"c11s5-f5",
+			"c11s5-f6"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "Exploiting a cramped group is at the heart of the Chinese-style opening.",
+			"groups": [
+				{
+					"heading": "",
+					"text": "White tries to settle here, but Black at A or B next makes White uncomfortable. (Right) White moves out with a sacrifice.",
+					"figures": [
+						{
+							"id": "c11s5-f1",
+							"caption": "",
+							"moves": 7,
+							"steps": 8,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[pq][qk];W[po]LB[po:1];B[np]LB[np:2];W[qq]LB[qq:3];B[qr]LB[qr:4];W[qp]LB[qp:5];B[rr]LB[rr:6];W[qm]LB[qm:7];LB[nn:B][np:2][on:A][po:1][qm:7][qp:5][qq:3][qr:4][rr:6])"
+						},
+						{
+							"id": "c11s5-f2",
+							"caption": "",
+							"moves": 0,
+							"steps": 11,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[np][pq][qk][qr][rr]AW[po][qm][qp][qq];AB[on]LB[on:1];AW[rk]LB[rk:2];AB[rl]LB[rl:3];AW[ql]LB[ql:4];AB[rj]LB[rj:5];AW[pk]LB[pk:6];AB[qj]LB[qj:7];AW[rm]LB[rm:8];AE[rk]AB[sk]LB[sk:9];AW[ol]LB[ol:10];AW[rk]LB[ol:10][on:1][pk:6][qj:7][ql:4][rj:5][rk:2][rl:3][rm:8][sk:9])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "When Black jumps up, White 2 can be met by Black 3. (Right) Black’s plan. White has been confined, and has to worry about eye shape.",
+					"figures": [
+						{
+							"id": "c11s5-f3",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[np][pq][qk][qr][rr]AW[po][qm][qp][qq];B[nn]LB[nn:1];W[om]LB[om:2];B[on]LB[on:3];LB[nn:1][om:2][on:3])"
+						},
+						{
+							"id": "c11s5-f4",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[nn][np][on][pq][qk][qr][rr]AW[om][po][qm][qp][qq];W[pn]LB[pn:4];B[pl]LB[pl:5];W[pm]LB[pm:6];B[nk]LB[nk:7];LB[nk:7][pl:5][pm:6][pn:4])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Therefore it is natural for White to ignore the peep, at least for a moment (left). (Right) This choice of 1 is an interesting alternate way to respond, when Black pushes down. It has appeared in professional play. The unusual cut at 3 works well here. By challenging Black to a ko on the edge, White has avoided passive play.",
+					"figures": [
+						{
+							"id": "c11s5-f5",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[nn][np][on][pl][pq][qk][qr][rr]AW[om][pn][po][qm][qp][qq];W[rk]LB[rk:1];B[rj]LB[rj:2];W[rl]LB[rl:3];B[qj]LB[qj:4];W[pm]LB[pm:5];LB[pm:5][qj:4][rj:2][rk:1][rl:3])"
+						},
+						{
+							"id": "c11s5-f6",
+							"caption": "",
+							"moves": 8,
+							"steps": 8,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[nn][np][on][pq][qk][qr][rr]AW[om][po][qm][qp][qq];W[pk]LB[pk:1];B[pj]LB[pj:2];W[qj]LB[qj:3];B[pl]LB[pl:4];W[rk]LB[rk:5];B[ok]LB[ok:6];W[ql]LB[ql:7];W[pk]LB[ok:6][pj:2][pk:1][pl:4][qj:3][ql:7][rk:5])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": []
+}

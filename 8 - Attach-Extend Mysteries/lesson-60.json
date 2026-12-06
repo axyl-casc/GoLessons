@@ -1,0 +1,169 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-60",
+	"title": "8.4 The high pincer as good shape",
+	"rank": "1k",
+	"level": null,
+	"description": "The high pincer is versatile, turning up in other openings. Black 2 here allows Black 4 and 6, which leave it perfectly placed. (Right) This variation is recent research; Black will continue at A or B. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 60,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "9c9d1730-c005-541c-8100-a5d6f700c458",
+			"type": "lesson",
+			"title": "Guided lesson: 8.4 The high pincer as good shape",
+			"file": "/api/lessonbuilder/lesson-60/sgf/9c9d1730-c005-541c-8100-a5d6f700c458",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dd]C[Shape Up! Chapter 8: Attach-Extend Mysteries\n\n8.4 The high pincer as good shape];C[Figure 1];W[fc]LB[fc:1];B[id]LB[id:2];W[cf]LB[cf:3];B[fd]LB[fd:4];W[gd]LB[gd:5];B[fe]LB[fe:6];LB[cf:3][fc:1][fd:4][fe:6][gd:5][id:2];TR[id]C[Figure 2];W[ec]LB[ec:7]TR[id];B[dc]LB[dc:8]TR[id];W[ge]LB[ge:9]TR[id];B[df]LB[df:10]TR[id];W[dg]LB[dg:11]TR[id];B[gf]LB[gf:12]TR[id];W[de]LB[de:13]TR[id];B[ed]LB[ed:14]TR[id];W[hc]LB[hc:15]TR[id];B[ef]LB[ef:16]TR[id];W[ch]LB[ch:17]TR[id];LB[ch:17][cj:A][dc:8][de:13][df:10][dg:11][ec:7][ed:14][ef:16][ge:9][gf:12][hc:15][ic:B]TR[id];C[The high pincer is versatile, turning up in other openings. Black 2 here allows Black 4 and 6, which leave it perfectly placed. (Right) This variation is recent research; Black will continue at A or B.];AE[ch][dc][de][df][dg][ec][ed][ef][ge][gf][hc]C[Figure 3];W[cc]LB[cc:7];B[ec]LB[ec:8];W[cd]LB[cd:9];B[fb]LB[fb:10];LB[cc:7][cd:9][ec:8][fb:10];TR[id]C[Figure 4];W[gc]LB[gc:1]TR[id];B[gb]LB[gb:2]TR[id];W[ge]LB[ge:3]TR[id];B[gf]LB[gf:4]TR[id];LB[gb:2][gc:1][ge:3][gf:4]TR[id];C[When White 7 invades the corner instead, after Black 10 the pincer is on a ‘centre of three stones’ point (4.6), as the right-hand diagram reveals.])"
+		},
+		{
+			"id": "e807f958-dded-5c3e-a6c4-3becd7b26972",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 8.4 The high pincer as good shape",
+			"file": "/api/lessonbuilder/lesson-60/sgf/e807f958-dded-5c3e-a6c4-3becd7b26972",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dd]C[The high pincer is versatile, turning up in other openings. Black 2 here allows Black 4 and 6, which leave it perfectly placed. (Right) This variation is recent research; Black will continue at A or B.\n\nWhite to play. Find the next move.];W[fc]TE[1]LB[fc:1]C[The high pincer is versatile, turning up in other openings. Black 2 here allows Black 4 and 6, which leave it perfectly placed. (Right) This variation is recent research; Black will continue at A or B.];B[id]LB[id:2];W[cf]LB[cf:3];B[fd]LB[fd:4];W[gd]LB[gd:5];B[fe]LB[fe:6])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-8",
+				"shape",
+				"pincer",
+				"opening"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/pincer"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/keima_cut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "8.4 The high pincer as good shape",
+		"rank": "1k",
+		"lessonNumber": 60,
+		"content": "The high pincer is versatile, turning up in other openings. Black 2 here allows Black 4 and 6, which leave it perfectly placed. (Right) This variation is recent research; Black will continue at A or B. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-60",
+			"lessonNumber": 60,
+			"lessonTitle": "8.4 The high pincer as good shape",
+			"introSgf": "/api/lessonbuilder/lesson-60/sgf/9c9d1730-c005-541c-8100-a5d6f700c458",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-60/sgf/e807f958-dded-5c3e-a6c4-3becd7b26972"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-60"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-8",
+		"shape",
+		"pincer",
+		"opening"
+	],
+	"conceptReferences": [
+		{
+			"type": "concept",
+			"id": "terms/pincer"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/keima_cut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 8,
+		"chapterTitle": "Attach-Extend Mysteries",
+		"section": "8.4",
+		"sectionTitle": "8.4 The high pincer as good shape",
+		"anchor": "c8s4",
+		"figures": [
+			"c8s4-f1",
+			"c8s4-f2",
+			"c8s4-f3",
+			"c8s4-f4"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "The high pincer is versatile, turning up in other openings. Black 2 here allows Black 4 and 6, which leave it perfectly placed. (Right) This variation is recent research; Black will continue at A or B.",
+					"figures": [
+						{
+							"id": "c8s4-f1",
+							"caption": "",
+							"moves": 6,
+							"steps": 7,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dd];W[fc]LB[fc:1];B[id]LB[id:2];W[cf]LB[cf:3];B[fd]LB[fd:4];W[gd]LB[gd:5];B[fe]LB[fe:6];LB[cf:3][fc:1][fd:4][fe:6][gd:5][id:2])"
+						},
+						{
+							"id": "c8s4-f2",
+							"caption": "",
+							"moves": 11,
+							"steps": 12,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dd][fd][fe][id]AW[cf][fc][gd]TR[id];W[ec]LB[ec:7]TR[id];B[dc]LB[dc:8]TR[id];W[ge]LB[ge:9]TR[id];B[df]LB[df:10]TR[id];W[dg]LB[dg:11]TR[id];B[gf]LB[gf:12]TR[id];W[de]LB[de:13]TR[id];B[ed]LB[ed:14]TR[id];W[hc]LB[hc:15]TR[id];B[ef]LB[ef:16]TR[id];W[ch]LB[ch:17]TR[id];LB[ch:17][cj:A][dc:8][de:13][df:10][dg:11][ec:7][ed:14][ef:16][ge:9][gf:12][hc:15][ic:B]TR[id])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "When White 7 invades the corner instead, after Black 10 the pincer is on a ‘centre of three stones’ point (4.6), as the right-hand diagram reveals.",
+					"figures": [
+						{
+							"id": "c8s4-f3",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dd][fd][fe][id]AW[cf][fc][gd];W[cc]LB[cc:7];B[ec]LB[ec:8];W[cd]LB[cd:9];B[fb]LB[fb:10];LB[cc:7][cd:9][ec:8][fb:10])"
+						},
+						{
+							"id": "c8s4-f4",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dd][ec][fb][fd][fe][id]AW[cc][cd][cf][fc][gd]TR[id];W[gc]LB[gc:1]TR[id];B[gb]LB[gb:2]TR[id];W[ge]LB[ge:3]TR[id];B[gf]LB[gf:4]TR[id];LB[gb:2][gc:1][ge:3][gf:4]TR[id])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": [
+		{
+			"fromChapter": 8,
+			"fromSection": "8.4",
+			"fromAnchor": "c8s4",
+			"fromLessonAnchor": "c8s4",
+			"label": "4.6",
+			"href": "ch4.xhtml#c4s6",
+			"toChapter": 4,
+			"toSection": "4.6",
+			"toAnchor": "c4s6",
+			"toLesson": "4 - Starting from Hane/lesson-35.json",
+			"context": "When White 7 invades the corner instead, after Black 10 the pincer is on a ‘centre of three stones’ point (4.6), as the right-hand diagram reveals."
+		}
+	]
+}

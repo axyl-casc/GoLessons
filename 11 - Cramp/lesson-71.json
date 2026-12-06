@@ -1,0 +1,335 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-71",
+	"title": "11.2 Two-point extension: capping attack",
+	"rank": "5k",
+	"level": null,
+	"description": "The attack with the capping play White 1 is flexible, and normally better balanced than the placement. Black may move out with A or B, or try to build shape on the edge with one of the contact plays C. (Right) Black jumps out at 2. This is a common sense approach: avoid being shut in. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 71,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "fd6d950f-0f65-5250-9d29-b8ffd903e8d9",
+			"type": "lesson",
+			"title": "Guided lesson: 11.2 Two-point extension: capping attack",
+			"file": "/api/lessonbuilder/lesson-71/sgf/fd6d950f-0f65-5250-9d29-b8ffd903e8d9",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ic][lc]AW[gc][nc]C[Shape Up! Chapter 11: Cramp\n\n11.2 Two-point extension: capping attack];C[Figure 1];W[ie]LB[gb:C][hd:B][ie:1][le:A][nb:C];AE[ie]C[Figure 2];W[ie]LB[ie:1];B[le]LB[le:2];LB[ie:1][le:2];C[The attack with the capping play White 1 is flexible, and normally better balanced than the placement. Black may move out with A or B, or try to build shape on the edge with one of the contact plays C. (Right) Black jumps out at 2. This is a common sense approach: avoid being shut in.];AE[le]C[Figure 3];B[le]LB[le:2];W[kd]LB[kd:3];B[ld]LB[ld:4];W[jb]LB[jb:5];LB[jb:5][kd:3][ld:4][le:2];AE[jb]C[Figure 4];W[jb]LB[jb:5];B[jc]LB[jc:6];W[kc]LB[kc:7];LB[jb:5][jc:6][kc:7];C[Now White has an improved placement tactic at 5 if Black connects solidly in response to the peep at 3. (Right) The Black group has lost its base, and care is required. White 7 is strong if Black plays 6, so Black may play at 7.];AE[jb][jc][kc][kd][ld][le]C[Figure 5];B[hd]LB[hd:2];W[jb]LB[jb:3];LB[hd:2][jb:3];AE[jb]C[Figure 6];W[jb]LB[jb:3];B[ib]LB[ib:4];W[jc]LB[jc:5];B[jd]LB[jd:6];W[id]LB[id:7];B[kc]LB[kc:8];W[je]LB[je:9];B[kd]LB[kd:10];W[hc]LB[hc:11];B[kb]LB[kb:12];W[ge]LB[ge:13];LB[ge:13][hc:11][ib:4][id:7][jb:3][jc:5][jd:6][je:9][kb:12][kc:8][kd:10];C[The capping attack stands or fails by White’s response when Black plays through at 2 here (cf. 4.9). The placement at 3 is excellent. In the continuation up to 13 White builds central strength, while Black still only has one eye.];AE[ge][hc][ib][id][jb][jc][jd][je][kb][kc][kd]C[Figure 7];W[jb]LB[jb:3]TR[hd];B[ib]LB[ib:4]TR[hd];W[lb]LB[lb:5]TR[hd];B[jc]LB[jc:6]TR[hd];W[kb]LB[kb:7]TR[hd];B[je]LB[je:8]TR[hd];LB[ib:4][jb:3][jc:6][je:8][kb:7][lb:5]TR[hd];AE[ib][jb][jc][je][kb][lb]C[Figure 8];W[jb]LB[jb:3]TR[hd];B[jc]LB[jc:4]TR[hd];W[kb]LB[kb:5]TR[hd];B[le]LB[le:6]TR[hd];W[lb]LB[lb:7]TR[hd];LB[jb:3][jc:4][je:B][kb:5][kc:A][lb:7][le:6]TR[hd];C[Besides the sacrifice option just seen, White can attack Black’s base. (Left) Black’s ● stone ends up as a compromised diagonal (cf. 4.9). (Right) This is possible for Black (White A, Black B), but Black has poor eye shape because the capping stone is well placed relative to the ● stone.];AE[hd][ie][jb][jc][kb][lb][le]C[Figure 9];W[ie]LB[ie:1];B[nb]LB[nb:2];W[ob]LB[ob:3];B[mb]LB[mb:4];LB[ie:1][mb:4][nb:2][ob:3];AE[mb][nb][ob]C[Figure 10];B[nb]LB[nb:2];W[mb]LB[mb:3];B[mc]LB[mc:4];W[lb]LB[lb:5];B[kc]LB[kc:6];W[ob]LB[ob:7];B[nd]LB[nd:8];W[oc]LB[oc:9];B[lf]LB[lf:10];LB[kc:6][lb:5][lf:10][mb:3][mc:4][nb:2][nd:8][ob:7][oc:9];C[In practice Black will often play one of the contact moves in order to settle quickly. In the right-hand diagram White takes some profit, but Black emerges with good shape for running out.];AE[ie][kc][lb][lf][mb][mc][nb][nd][ob][oc]C[Figure 11];W[ie]LB[ie:1];B[gb]LB[gb:2];LB[gb:2][ie:1];AE[gb]C[Figure 12];B[gb]LB[gb:2]TR[ie];W[hb]LB[hb:3]TR[ie];B[hc]LB[hc:4]TR[ie];W[ib]LB[ib:5]TR[ie];B[jc]LB[jc:6]TR[ie];W[fb]LB[fb:7]TR[ie];B[gd]LB[gd:8]TR[ie];W[fc]LB[fc:9]TR[ie];B[he]LB[he:10]TR[ie];LB[fb:7][fc:9][gb:2][gd:8][hb:3][hc:4][he:10][ib:5][jc:6]TR[ie];C[The variations on the other side are similar, but there is one significant difference. White is less likely to follow the right-hand diagram, because the marked White capping stone ends up too close to Black’s strength. Since Black 10 is good shape and has an adverse effect on the ○ stone, Black should play contact in this fashion; and White 3 here isn’t best.];AE[gb][gd][hb][hc][he][ib][ic][ie][jc][lc][nc]AB[ac][ag][bc][be][bf][bh][cb][cc][cg][db][df][dg][dh][di][eb][fc][fe][gc][gg][ni][ph][qi]AW[ab][ad][ae][ba][bd][ca][cd][ce][cf][ch][dc][dd][ea][ec][ee][fa][gi][ji][qc][qf][rh]C[Figure 13];B[li]LB[li:1]TR[gg];W[kj]LB[kj:2]TR[gg];B[lj]LB[lj:3]TR[gg];W[jg]LB[jg:4]TR[gg];LB[jg:4][kj:2][li:1][lj:3]TR[gg];C[In this game White has ignored the capping play (● stone) and started a fight on the left, in which Black lost some stones but gained in influence. When Black played 1 to cramp White, simply defending with 2 and 4 here would have been good.];AE[ae][ag][ba][bf][bh][ch][dd][di][ec][ee][fc][fe][gc][gg][gi][jg][ji][kj][li][lj][ni][ph][qc][qf][qi][rh]AB[ab][af][bb][bd][bg][ca][cf][da][de][ea][fb][fd][gb][gf][lh][nh][pg][qh]AW[aa][ac][bc][cc][cg][db][eb][ed][gh][jh][qb][qe][rg]C[Figure 14];W[ig]LB[ig:2];B[ii]LB[ii:3];W[hi]LB[hi:4];B[ji]LB[ji:5];W[ih]LB[ih:6];B[kh]LB[kh:7];W[ei]LB[ei:8];B[hg]LB[hg:9];W[hh]LB[hh:10];B[jf]LB[jf:11];LB[ei:8][hg:9][hh:10][hi:4][ig:2][ih:6][ii:3][jf:11][ji:5][kh:7];C[White 2 here, from the game, led to the placement attack 3. White overestimated the chance of eyes on the edge, and Black’s blunt attacking moves succeeded in killing this group.])"
+		},
+		{
+			"id": "7c5315de-fe08-574c-b1db-6a1e986c1c45",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 11.2 Two-point extension: capping attack",
+			"file": "/api/lessonbuilder/lesson-71/sgf/7c5315de-fe08-574c-b1db-6a1e986c1c45",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ic][lc]AW[gc][nc]C[The attack with the capping play White 1 is flexible, and normally better balanced than the placement. Black may move out with A or B, or try to build shape on the edge with one of the contact plays C. (Right) Black jumps out at 2. This is a common sense approach: avoid being shut in.\n\nWhite to play. Find the next move.];W[ie]TE[1]LB[gb:C][hd:B][ie:1][le:A][nb:C]C[The attack with the capping play White 1 is flexible, and normally better balanced than the placement. Black may move out with A or B, or try to build shape on the edge with one of the contact plays C. (Right) Black jumps out at 2. This is a common sense approach: avoid being shut in.])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-11",
+				"shape",
+				"eye",
+				"jump",
+				"influence"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/overconcentration"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/cap"
+				},
+				{
+					"type": "concept",
+					"id": "terms/eye"
+				},
+				{
+					"type": "concept",
+					"id": "terms/false-eye"
+				},
+				{
+					"type": "concept",
+					"id": "terms/connection"
+				},
+				{
+					"type": "concept",
+					"id": "terms/influence"
+				},
+				{
+					"type": "concept",
+					"id": "terms/approaches"
+				},
+				{
+					"type": "concept",
+					"id": "terms/extend"
+				},
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "11.2 Two-point extension: capping attack",
+		"rank": "5k",
+		"lessonNumber": 71,
+		"content": "The attack with the capping play White 1 is flexible, and normally better balanced than the placement. Black may move out with A or B, or try to build shape on the edge with one of the contact plays C. (Right) Black jumps out at 2. This is a common sense approach: avoid being shut in. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-71",
+			"lessonNumber": 71,
+			"lessonTitle": "11.2 Two-point extension: capping attack",
+			"introSgf": "/api/lessonbuilder/lesson-71/sgf/fd6d950f-0f65-5250-9d29-b8ffd903e8d9",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-71/sgf/7c5315de-fe08-574c-b1db-6a1e986c1c45"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-71"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-11",
+		"shape",
+		"eye",
+		"jump",
+		"influence"
+	],
+	"conceptReferences": [
+		{
+			"type": "concept",
+			"id": "terms/overconcentration"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/cap"
+		},
+		{
+			"type": "concept",
+			"id": "terms/eye"
+		},
+		{
+			"type": "concept",
+			"id": "terms/false-eye"
+		},
+		{
+			"type": "concept",
+			"id": "terms/connection"
+		},
+		{
+			"type": "concept",
+			"id": "terms/influence"
+		},
+		{
+			"type": "concept",
+			"id": "terms/approaches"
+		},
+		{
+			"type": "concept",
+			"id": "terms/extend"
+		},
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 11,
+		"chapterTitle": "Cramp",
+		"section": "11.2",
+		"sectionTitle": "11.2 Two-point extension: capping attack",
+		"anchor": "c11s2",
+		"figures": [
+			"c11s2-f1",
+			"c11s2-f2",
+			"c11s2-f3",
+			"c11s2-f4",
+			"c11s2-f5",
+			"c11s2-f6",
+			"c11s2-f7",
+			"c11s2-f8",
+			"c11s2-f9",
+			"c11s2-f10",
+			"c11s2-f11",
+			"c11s2-f12",
+			"c11s2-f13",
+			"c11s2-f14"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "The attack with the capping play White 1 is flexible, and normally better balanced than the placement. Black may move out with A or B, or try to build shape on the edge with one of the contact plays C. (Right) Black jumps out at 2. This is a common sense approach: avoid being shut in.",
+					"figures": [
+						{
+							"id": "c11s2-f1",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ic][lc]AW[gc][nc];W[ie]LB[gb:C][hd:B][ie:1][le:A][nb:C])"
+						},
+						{
+							"id": "c11s2-f2",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ic][lc]AW[gc][nc];W[ie]LB[ie:1];B[le]LB[le:2];LB[ie:1][le:2])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Now White has an improved placement tactic at 5 if Black connects solidly in response to the peep at 3. (Right) The Black group has lost its base, and care is required. White 7 is strong if Black plays 6, so Black may play at 7.",
+					"figures": [
+						{
+							"id": "c11s2-f3",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ic][lc]AW[gc][ie][nc];B[le]LB[le:2];W[kd]LB[kd:3];B[ld]LB[ld:4];W[jb]LB[jb:5];LB[jb:5][kd:3][ld:4][le:2])"
+						},
+						{
+							"id": "c11s2-f4",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ic][lc][ld][le]AW[gc][ie][kd][nc];W[jb]LB[jb:5];B[jc]LB[jc:6];W[kc]LB[kc:7];LB[jb:5][jc:6][kc:7])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "The capping attack stands or fails by White’s response when Black plays through at 2 here (cf. 4.9). The placement at 3 is excellent. In the continuation up to 13 White builds central strength, while Black still only has one eye.",
+					"figures": [
+						{
+							"id": "c11s2-f5",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ic][lc]AW[gc][ie][nc];B[hd]LB[hd:2];W[jb]LB[jb:3];LB[hd:2][jb:3])"
+						},
+						{
+							"id": "c11s2-f6",
+							"caption": "",
+							"moves": 11,
+							"steps": 12,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[hd][ic][lc]AW[gc][ie][nc];W[jb]LB[jb:3];B[ib]LB[ib:4];W[jc]LB[jc:5];B[jd]LB[jd:6];W[id]LB[id:7];B[kc]LB[kc:8];W[je]LB[je:9];B[kd]LB[kd:10];W[hc]LB[hc:11];B[kb]LB[kb:12];W[ge]LB[ge:13];LB[ge:13][hc:11][ib:4][id:7][jb:3][jc:5][jd:6][je:9][kb:12][kc:8][kd:10])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Besides the sacrifice option just seen, White can attack Black’s base. (Left) Black’s ● stone ends up as a compromised diagonal (cf. 4.9). (Right) This is possible for Black (White A, Black B), but Black has poor eye shape because the capping stone is well placed relative to the ● stone.",
+					"figures": [
+						{
+							"id": "c11s2-f7",
+							"caption": "",
+							"moves": 6,
+							"steps": 7,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[hd][ic][lc]AW[gc][ie][nc]TR[hd];W[jb]LB[jb:3]TR[hd];B[ib]LB[ib:4]TR[hd];W[lb]LB[lb:5]TR[hd];B[jc]LB[jc:6]TR[hd];W[kb]LB[kb:7]TR[hd];B[je]LB[je:8]TR[hd];LB[ib:4][jb:3][jc:6][je:8][kb:7][lb:5]TR[hd])"
+						},
+						{
+							"id": "c11s2-f8",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[hd][ic][lc]AW[gc][ie][nc]TR[hd];W[jb]LB[jb:3]TR[hd];B[jc]LB[jc:4]TR[hd];W[kb]LB[kb:5]TR[hd];B[le]LB[le:6]TR[hd];W[lb]LB[lb:7]TR[hd];LB[jb:3][jc:4][je:B][kb:5][kc:A][lb:7][le:6]TR[hd])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "In practice Black will often play one of the contact moves in order to settle quickly. In the right-hand diagram White takes some profit, but Black emerges with good shape for running out.",
+					"figures": [
+						{
+							"id": "c11s2-f9",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ic][lc]AW[gc][nc];W[ie]LB[ie:1];B[nb]LB[nb:2];W[ob]LB[ob:3];B[mb]LB[mb:4];LB[ie:1][mb:4][nb:2][ob:3])"
+						},
+						{
+							"id": "c11s2-f10",
+							"caption": "",
+							"moves": 9,
+							"steps": 10,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ic][lc]AW[gc][ie][nc];B[nb]LB[nb:2];W[mb]LB[mb:3];B[mc]LB[mc:4];W[lb]LB[lb:5];B[kc]LB[kc:6];W[ob]LB[ob:7];B[nd]LB[nd:8];W[oc]LB[oc:9];B[lf]LB[lf:10];LB[kc:6][lb:5][lf:10][mb:3][mc:4][nb:2][nd:8][ob:7][oc:9])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "The variations on the other side are similar, but there is one significant difference. White is less likely to follow the right-hand diagram, because the marked White capping stone ends up too close to Black’s strength. Since Black 10 is good shape and has an adverse effect on the ○ stone, Black should play contact in this fashion; and White 3 here isn’t best.",
+					"figures": [
+						{
+							"id": "c11s2-f11",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ic][lc]AW[gc][nc];W[ie]LB[ie:1];B[gb]LB[gb:2];LB[gb:2][ie:1])"
+						},
+						{
+							"id": "c11s2-f12",
+							"caption": "",
+							"moves": 9,
+							"steps": 10,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ic][lc]AW[gc][ie][nc]TR[ie];B[gb]LB[gb:2]TR[ie];W[hb]LB[hb:3]TR[ie];B[hc]LB[hc:4]TR[ie];W[ib]LB[ib:5]TR[ie];B[jc]LB[jc:6]TR[ie];W[fb]LB[fb:7]TR[ie];B[gd]LB[gd:8]TR[ie];W[fc]LB[fc:9]TR[ie];B[he]LB[he:10]TR[ie];LB[fb:7][fc:9][gb:2][gd:8][hb:3][hc:4][he:10][ib:5][jc:6]TR[ie])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "In this game White has ignored the capping play (● stone) and started a fight on the left, in which Black lost some stones but gained in influence. When Black played 1 to cramp White, simply defending with 2 and 4 here would have been good.",
+					"figures": [
+						{
+							"id": "c11s2-f13",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ac][ag][bc][be][bf][bh][cb][cc][cg][db][df][dg][dh][di][eb][fc][fe][gc][gg][ni][ph][qi]AW[ab][ad][ae][ba][bd][ca][cd][ce][cf][ch][dc][dd][ea][ec][ee][fa][fb][gi][ji][qc][qf][rh]TR[gg];B[li]LB[li:1]TR[gg];W[kj]LB[kj:2]TR[gg];B[lj]LB[lj:3]TR[gg];W[jg]LB[jg:4]TR[gg];LB[jg:4][kj:2][li:1][lj:3]TR[gg])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "White 2 here, from the game, led to the placement attack 3. White overestimated the chance of eyes on the edge, and Black’s blunt attacking moves succeeded in killing this group.",
+					"figures": [
+						{
+							"id": "c11s2-f14",
+							"caption": "",
+							"moves": 10,
+							"steps": 11,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ab][af][bb][bd][be][bg][ca][cb][cf][da][de][df][dg][dh][ea][fb][fd][gb][gf][lh][nh][pg][qh]AW[aa][ac][ad][bc][cc][cd][ce][cg][db][dc][eb][ed][fa][gh][jh][qb][qe][rg];W[ig]LB[ig:2];B[ii]LB[ii:3];W[hi]LB[hi:4];B[ji]LB[ji:5];W[ih]LB[ih:6];B[kh]LB[kh:7];W[ei]LB[ei:8];B[hg]LB[hg:9];W[hh]LB[hh:10];B[jf]LB[jf:11];LB[ei:8][hg:9][hh:10][hi:4][ig:2][ih:6][ii:3][jf:11][ji:5][kh:7])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": [
+		{
+			"fromChapter": 11,
+			"fromSection": "11.2",
+			"fromAnchor": "c11s2",
+			"fromLessonAnchor": "c11s2",
+			"label": "4.9",
+			"href": "ch4.xhtml#c4s9",
+			"toChapter": 4,
+			"toSection": "4.9",
+			"toAnchor": "c4s9",
+			"toLesson": "4 - Starting from Hane/lesson-38.json",
+			"context": "The capping attack stands or fails by White’s response when Black plays through at 2 here (cf. 4.9). The placement at 3 is excellent. In the continuation up to 13 White builds central strength, while Black still only has one eye."
+		}
+	]
+}

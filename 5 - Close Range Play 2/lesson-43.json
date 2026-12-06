@@ -1,0 +1,218 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-43",
+	"title": "5.5 Unsupported contact and angle plays",
+	"rank": "5k",
+	"level": null,
+	"description": "These two kinds of immediate approaches have in common that an answer is very urgent, and the gain lines marked should in most cases be contested. Such very close plays should in general neither be feared, nor ignored when they are played. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 43,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "b4152ace-5d69-54e0-8eac-4c0766cbdb43",
+			"type": "lesson",
+			"title": "Guided lesson: 5.5 Unsupported contact and angle plays",
+			"file": "/api/lessonbuilder/lesson-43/sgf/b4152ace-5d69-54e0-8eac-4c0766cbdb43",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[hg]C[Shape Up! Chapter 5: Close Range Play 2\n\n5.5 Unsupported contact and angle plays];C[Figure 1];W[ig]LB[ig:1];AE[ig]C[Figure 2];W[ih]LB[ih:1];C[These two kinds of immediate approaches have in common that an answer is very urgent, and the gain lines marked should in most cases be contested.];C[Such very close plays should in general neither be feared, nor ignored when they are played.];AE[ih]AW[ig]C[Figure 3];B[if]LB[if:2];W[jg]LB[jg:3];B[hf]LB[hf:4];LB[hf:4][if:2][jg:3];AE[hf][if][jg]C[Figure 4];B[if]LB[if:2];W[hf]LB[hf:3];B[hh]LB[hh:4];LB[hf:3][hh:4][if:2];C[(Left) Black 2 hane is the competitive way to reply. Then Black 4 is the way to consolidate territorial gain. (Right) White may well cross-cut. Fighting after a cross-cut is addressed in 7.1 and 7.2.];AE[hf][hh][if][ig]AW[ih]C[Figure 5];B[ig]LB[ig:2];W[jh]LB[jh:3];B[hh]LB[hh:4];W[jg]LB[jg:5];B[jf]LB[jf:6];LB[hh:4][ig:2][jf:6][jg:5][jh:3];AE[hh][jf][jg][jh]C[Figure 6];W[jg]LB[jg:3];B[jh]LB[jh:4];LB[jg:3][jh:4];C[(Left) In the case of the angle play, Black can once more push across the gain line. (Right) A cross-cut again; normally White 3 looks unreasonable.])"
+		},
+		{
+			"id": "683c141d-79ff-5720-8edc-25a4eb05d4aa",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 5.5 Unsupported contact and angle plays",
+			"file": "/api/lessonbuilder/lesson-43/sgf/683c141d-79ff-5720-8edc-25a4eb05d4aa",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[hg]C[These two kinds of immediate approaches have in common that an answer is very urgent, and the gain lines marked should in most cases be contested.\n\nSuch very close plays should in general neither be feared, nor ignored when they are played.\n\nWhite to play. Find the next move.];W[ig]TE[1]LB[ig:1]C[These two kinds of immediate approaches have in common that an answer is very urgent, and the gain lines marked should in most cases be contested.\n\nSuch very close plays should in general neither be feared, nor ignored when they are played.])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-5",
+				"cut",
+				"hane"
+			],
+			"conceptReferences": [
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/ko_lock"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/crosscut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/territory"
+				},
+				{
+					"type": "concept",
+					"id": "terms/approaches"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "5.5 Unsupported contact and angle plays",
+		"rank": "5k",
+		"lessonNumber": 43,
+		"content": "These two kinds of immediate approaches have in common that an answer is very urgent, and the gain lines marked should in most cases be contested. Such very close plays should in general neither be feared, nor ignored when they are played. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-43",
+			"lessonNumber": 43,
+			"lessonTitle": "5.5 Unsupported contact and angle plays",
+			"introSgf": "/api/lessonbuilder/lesson-43/sgf/b4152ace-5d69-54e0-8eac-4c0766cbdb43",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-43/sgf/683c141d-79ff-5720-8edc-25a4eb05d4aa"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-43"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-5",
+		"cut",
+		"hane"
+	],
+	"conceptReferences": [
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/ko_lock"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/crosscut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/territory"
+		},
+		{
+			"type": "concept",
+			"id": "terms/approaches"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 5,
+		"chapterTitle": "Close Range Play 2",
+		"section": "5.5",
+		"sectionTitle": "5.5 Unsupported contact and angle plays",
+		"anchor": "c5s5",
+		"figures": [
+			"c5s5-f1",
+			"c5s5-f2",
+			"c5s5-f3",
+			"c5s5-f4",
+			"c5s5-f5",
+			"c5s5-f6"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "These two kinds of immediate approaches have in common that an answer is very urgent, and the gain lines marked should in most cases be contested.\n\nSuch very close plays should in general neither be feared, nor ignored when they are played.",
+					"figures": [
+						{
+							"id": "c5s5-f1",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[hg];W[ig]LB[ig:1])"
+						},
+						{
+							"id": "c5s5-f2",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[hg];W[ih]LB[ih:1])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) Black 2 hane is the competitive way to reply. Then Black 4 is the way to consolidate territorial gain. (Right) White may well cross-cut. Fighting after a cross-cut is addressed in 7.1 and 7.2.",
+					"figures": [
+						{
+							"id": "c5s5-f3",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[hg]AW[ig];B[if]LB[if:2];W[jg]LB[jg:3];B[hf]LB[hf:4];LB[hf:4][if:2][jg:3])"
+						},
+						{
+							"id": "c5s5-f4",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[hg]AW[ig];B[if]LB[if:2];W[hf]LB[hf:3];B[hh]LB[hh:4];LB[hf:3][hh:4][if:2])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) In the case of the angle play, Black can once more push across the gain line. (Right) A cross-cut again; normally White 3 looks unreasonable.",
+					"figures": [
+						{
+							"id": "c5s5-f5",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[hg]AW[ih];B[ig]LB[ig:2];W[jh]LB[jh:3];B[hh]LB[hh:4];W[jg]LB[jg:5];B[jf]LB[jf:6];LB[hh:4][ig:2][jf:6][jg:5][jh:3])"
+						},
+						{
+							"id": "c5s5-f6",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[hg][ig]AW[ih];W[jg]LB[jg:3];B[jh]LB[jh:4];LB[jg:3][jh:4])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": [
+		{
+			"fromChapter": 5,
+			"fromSection": "5.5",
+			"fromAnchor": "c5s5",
+			"fromLessonAnchor": "c5s5",
+			"label": "7.1",
+			"href": "ch7.xhtml#c7s1",
+			"toChapter": 7,
+			"toSection": "7.1",
+			"toAnchor": "c7s1",
+			"toLesson": "7 - Eight Faces of Cutting/lesson-49.json",
+			"context": "(Left) Black 2 hane is the competitive way to reply. Then Black 4 is the way to consolidate territorial gain. (Right) White may well cross-cut. Fighting after a cross-cut is addressed in 7.1 and 7.2."
+		},
+		{
+			"fromChapter": 5,
+			"fromSection": "5.5",
+			"fromAnchor": "c5s5",
+			"fromLessonAnchor": "c5s5",
+			"label": "7.2",
+			"href": "ch7.xhtml#c7s2",
+			"toChapter": 7,
+			"toSection": "7.2",
+			"toAnchor": "c7s2",
+			"toLesson": "7 - Eight Faces of Cutting/lesson-50.json",
+			"context": "(Left) Black 2 hane is the competitive way to reply. Then Black 4 is the way to consolidate territorial gain. (Right) White may well cross-cut. Fighting after a cross-cut is addressed in 7.1 and 7.2."
+		}
+	]
+}

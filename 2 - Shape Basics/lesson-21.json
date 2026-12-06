@@ -1,0 +1,382 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-21",
+	"title": "2.3 Around the table shape",
+	"rank": "10k",
+	"level": null,
+	"description": "The table shape from 1.1 was given without much explanation. That is typical of unadorned comments ‘it’s good shape’. This section looks at two ways forward from there. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 21,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "eaaa244a-0dc2-5a18-8378-779ea4bffbe2",
+			"type": "lesson",
+			"title": "Guided lesson: 2.3 Around the table shape",
+			"file": "/api/lessonbuilder/lesson-21/sgf/eaaa244a-0dc2-5a18-8378-779ea4bffbe2",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gk][hi][ii][ik]LB[hk:D][ij:A][il:C][jk:B]TR[ik]C[Shape Up! Chapter 2: Shape Basics\n\n2.3 Around the table shape];C[The table shape from 1.1 was given without much explanation. That is typical of unadorned comments ‘it’s good shape’. This section looks at two ways forward from there.\n\nAdjusting a single stone];LB[hk:D][ij:A][il:C][jk:B]TR[ik]C[Figure 1];C[The ● stone is most often better placed where it is, rather than at any of A, B, C, D. Why is that? For example A makes an empty triangle shape, not intrinsically a good idea.\n\nThe shape made with D is comparable with the bamboo joint. You could say that A and D are too close to the other black stones, so they may be less efficient than the other three plays. On the other hand B and C may turn out to be too far away. If that’s the case then the ● stone achieves a kind of balance.\n\nHowever that’s not the whole story. The shape made with C turned out to be good shape when seen in 1.4 and 1.5. It occurs also in the problems, later. The shape made with A is in 3.5L, in a very particular pattern. The shape made with D is very important (for example in Chapter 8). Perhaps only the shape after B is really unusual, and relatively rare as a good shape; when it occurs later in this section it is too loose.\n\nDevelopment and foresight\n\nStones are placed one by one on the board. Any shape more complex than the diagonal or jumps must be put together in full realisation that the opponent may intervene. The first ideas about shape may come from static patterns; but there is the underlying process to worry about, too.];AE[ik]C[Figure 2];C[We study this portion of the table shape. It contains three stones, but feels incomplete as it stands. It is expected to occur with some White stones, which might be distributed round it in a number of ways. The discussion of whether the Black stones are properly placed and connected becomes interesting and not too simple-minded.];AE[hi][ii]AW[gi]C[Figure 3];B[hi]LB[hi:1];W[hh]LB[hh:2];B[ii]LB[ii:3];LB[hh:2][hi:1][ii:3];C[Figure 4];W[ih]LB[ih:4];B[ik]LB[ik:5];W[gj]LB[gj:6];B[hk]LB[hk:7];LB[gj:6][hk:7][ih:4][ik:5];C[Now add some White stones, to reduce the level of abstraction, and bring in possible tactical variations. The development in the left-hand diagram is quite normal (more on this in Chapter 5). Black 5 makes a very solid shape (right), which is only confirmed when White plays 6 and Black answers at 7 for a bamboo joint.];AE[gj][hk][ih][ik]C[Figure 5];W[ih]LB[ih:4];B[jk]LB[jk:5];W[ji]LB[ji:6];B[ik]LB[ik:7];LB[ih:4][ik:7][ji:6][jk:5];AE[ik]C[Figure 6];B[jj]LB[jj:7];W[hk]LB[hk:8];LB[hk:8][jj:7];C[The looser choice of Black 5 here can bring some redundancy or leave future trouble. (Left) Here 5 and 7 are too close to each other, and Black’s shape is somewhat inefficient. (Right) The placement play 8 leaps to the eye. It is a skilful way later for White to cut Black.];C[Let’s ask why, though, this play White 8 is visibly on a vital point. It could be one of two reasons:\n\n- This is the point to complete the double table shape of 1.1.\n- This is the way to make an eye-stealing relationship with the white stone played as 6.\n\nIf you think about it, the first reason is related to eye shape too. So here is one way in which shape study isn’t so simple: eye shape may be involved in what at first sight is mainly a question of keeping connected.];AE[hh][hi][hk][ih][ii][ji][jj][jk]C[Figure 7];B[hi]LB[hi:1];W[gh]LB[gh:2];B[ik]LB[ik:3];W[hh]LB[hh:4];B[ii]LB[ii:5];LB[gh:2][hh:4][hi:1][ii:5][ik:3];AE[hh][ii]C[Figure 8];W[hj]LB[hj:4];B[gj]LB[gj:5];W[hk]LB[hk:6];B[hl]LB[hl:7];W[ij]LB[ij:8];B[jj]LB[jj:9];W[ii]LB[ii:10];B[gl]LB[gl:11];W[il]LB[il:12];B[jk]LB[jk:13];W[im]LB[im:14];B[jh]LB[jh:15];LB[gj:5][gl:11][hj:4][hk:6][hl:7][ii:10][ij:8][il:12][im:14][jh:15][jj:9][jk:13];C[If White had reacted more passively with 2 here, Black could jump to 3. (Left) An efficient result for Black. How dangerous is 3?];C[Perhaps White might resist with 4 (right). The meaning of the plays up to 14 isn’t hard to understand. Who has the advantage in this fight? After Black 15 it seems that the two black groups will be better developed; it isn’t so important that Black has sacrificed one stone.\n\nWhen there are a number of weak groups in the centre of the board, the balance of dynamic factors in the fighting is the most important thing. One of those factors is the good shape of groups, for running away or eyes.];AE[gj][gl][hj][hk][hl][ii][ij][ik][il][im][jh][jj][jk]C[Figure 9];B[ii]LB[ii:3];W[ik]LB[ik:4];LB[ii:3][ik:4];C[Figure 10];B[hj]LB[hj:5];C[Here 3 is odd: White will take the key point 4. (Right) A horrible result. Although Black remains connected, this shape has an empty triangle signalling inefficiency, and also a white stone sitting on a key eye shape point, generally called an angle point in relation to Black 5 (4.8, 4.9).])"
+		},
+		{
+			"id": "0465148b-93d7-510b-8b50-03554c757e38",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 2.3 Around the table shape",
+			"file": "/api/lessonbuilder/lesson-21/sgf/0465148b-93d7-510b-8b50-03554c757e38",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gk]AW[gi]C[The table shape from 1.1 was given without much explanation. That is typical of unadorned comments ‘it’s good shape’. This section looks at two ways forward from there.\n\nBlack to play. Find the next move.];B[hi]TE[1]LB[hi:1]C[Now add some White stones, to reduce the level of abstraction, and bring in possible tactical variations. The development in the left-hand diagram is quite normal (more on this in Chapter 5). Black 5 makes a very solid shape (right), which is only confirmed when White plays 6 and Black answers at 7 for a bamboo joint.];W[hh]LB[hh:2];B[ii]LB[ii:3])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-2",
+				"shape",
+				"cut",
+				"eye",
+				"jump"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/liberties"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/empty_triangle"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/high_table1"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/bamboo_joint"
+				},
+				{
+					"type": "concept",
+					"id": "terms/eye"
+				},
+				{
+					"type": "concept",
+					"id": "terms/false-eye"
+				},
+				{
+					"type": "concept",
+					"id": "terms/connection"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "2.3 Around the table shape",
+		"rank": "10k",
+		"lessonNumber": 21,
+		"content": "The table shape from 1.1 was given without much explanation. That is typical of unadorned comments ‘it’s good shape’. This section looks at two ways forward from there. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-21",
+			"lessonNumber": 21,
+			"lessonTitle": "2.3 Around the table shape",
+			"introSgf": "/api/lessonbuilder/lesson-21/sgf/eaaa244a-0dc2-5a18-8378-779ea4bffbe2",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-21/sgf/0465148b-93d7-510b-8b50-03554c757e38"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-21"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-2",
+		"shape",
+		"cut",
+		"eye",
+		"jump"
+	],
+	"conceptReferences": [
+		{
+			"type": "concept",
+			"id": "terms/liberties"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/empty_triangle"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/high_table1"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/bamboo_joint"
+		},
+		{
+			"type": "concept",
+			"id": "terms/eye"
+		},
+		{
+			"type": "concept",
+			"id": "terms/false-eye"
+		},
+		{
+			"type": "concept",
+			"id": "terms/connection"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 2,
+		"chapterTitle": "Shape Basics",
+		"section": "2.3",
+		"sectionTitle": "2.3 Around the table shape",
+		"anchor": "c2s3",
+		"figures": [
+			"c2s3-f1",
+			"c2s3-f2",
+			"c2s3-f3",
+			"c2s3-f4",
+			"c2s3-f5",
+			"c2s3-f6",
+			"c2s3-f7",
+			"c2s3-f8",
+			"c2s3-f9",
+			"c2s3-f10"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "The table shape from 1.1 was given without much explanation. That is typical of unadorned comments ‘it’s good shape’. This section looks at two ways forward from there.",
+			"groups": [
+				{
+					"heading": "Adjusting a single stone",
+					"text": "The ● stone is most often better placed where it is, rather than at any of A, B, C, D. Why is that? For example A makes an empty triangle shape, not intrinsically a good idea.\n\nThe shape made with D is comparable with the bamboo joint. You could say that A and D are too close to the other black stones, so they may be less efficient than the other three plays. On the other hand B and C may turn out to be too far away. If that’s the case then the ● stone achieves a kind of balance.\n\nHowever that’s not the whole story. The shape made with C turned out to be good shape when seen in 1.4 and 1.5. It occurs also in the problems, later. The shape made with A is in 3.5L, in a very particular pattern. The shape made with D is very important (for example in Chapter 8). Perhaps only the shape after B is really unusual, and relatively rare as a good shape; when it occurs later in this section it is too loose.",
+					"figures": [
+						{
+							"id": "c2s3-f1",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gk][hi][ii][ik]LB[hk:D][ij:A][il:C][jk:B]TR[ik])"
+						}
+					]
+				},
+				{
+					"heading": "Development and foresight",
+					"text": "Stones are placed one by one on the board. Any shape more complex than the diagonal or jumps must be put together in full realisation that the opponent may intervene. The first ideas about shape may come from static patterns; but there is the underlying process to worry about, too.\n\nWe study this portion of the table shape. It contains three stones, but feels incomplete as it stands. It is expected to occur with some White stones, which might be distributed round it in a number of ways. The discussion of whether the Black stones are properly placed and connected becomes interesting and not too simple-minded.",
+					"figures": [
+						{
+							"id": "c2s3-f2",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gk][hi][ii])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Now add some White stones, to reduce the level of abstraction, and bring in possible tactical variations. The development in the left-hand diagram is quite normal (more on this in Chapter 5). Black 5 makes a very solid shape (right), which is only confirmed when White plays 6 and Black answers at 7 for a bamboo joint.",
+					"figures": [
+						{
+							"id": "c2s3-f3",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gk]AW[gi];B[hi]LB[hi:1];W[hh]LB[hh:2];B[ii]LB[ii:3];LB[hh:2][hi:1][ii:3])"
+						},
+						{
+							"id": "c2s3-f4",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[gk][hi][ii]AW[gi][hh];W[ih]LB[ih:4];B[ik]LB[ik:5];W[gj]LB[gj:6];B[hk]LB[hk:7];LB[gj:6][hk:7][ih:4][ik:5])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "The looser choice of Black 5 here can bring some redundancy or leave future trouble. (Left) Here 5 and 7 are too close to each other, and Black’s shape is somewhat inefficient. (Right) The placement play 8 leaps to the eye. It is a skilful way later for White to cut Black.\n\nLet’s ask why, though, this play White 8 is visibly on a vital point. It could be one of two reasons:\n\n- This is the point to complete the double table shape of 1.1.\n- This is the way to make an eye-stealing relationship with the white stone played as 6.\n\nIf you think about it, the first reason is related to eye shape too. So here is one way in which shape study isn’t so simple: eye shape may be involved in what at first sight is mainly a question of keeping connected.",
+					"figures": [
+						{
+							"id": "c2s3-f5",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[gk][hi][ii]AW[gi][hh];W[ih]LB[ih:4];B[jk]LB[jk:5];W[ji]LB[ji:6];B[ik]LB[ik:7];LB[ih:4][ik:7][ji:6][jk:5])"
+						},
+						{
+							"id": "c2s3-f6",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gk][hi][ii][jk]AW[gi][hh][ih][ji];B[jj]LB[jj:7];W[hk]LB[hk:8];LB[hk:8][jj:7])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "If White had reacted more passively with 2 here, Black could jump to 3. (Left) An efficient result for Black. How dangerous is 3?\n\nPerhaps White might resist with 4 (right). The meaning of the plays up to 14 isn’t hard to understand. Who has the advantage in this fight? After Black 15 it seems that the two black groups will be better developed; it isn’t so important that Black has sacrificed one stone.\n\nWhen there are a number of weak groups in the centre of the board, the balance of dynamic factors in the fighting is the most important thing. One of those factors is the good shape of groups, for running away or eyes.",
+					"figures": [
+						{
+							"id": "c2s3-f7",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gk]AW[gi];B[hi]LB[hi:1];W[gh]LB[gh:2];B[ik]LB[ik:3];W[hh]LB[hh:4];B[ii]LB[ii:5];LB[gh:2][hh:4][hi:1][ii:5][ik:3])"
+						},
+						{
+							"id": "c2s3-f8",
+							"caption": "",
+							"moves": 12,
+							"steps": 13,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[gk][hi][ik]AW[gh][gi];W[hj]LB[hj:4];B[gj]LB[gj:5];W[hk]LB[hk:6];B[hl]LB[hl:7];W[ij]LB[ij:8];B[jj]LB[jj:9];W[ii]LB[ii:10];B[gl]LB[gl:11];W[il]LB[il:12];B[jk]LB[jk:13];W[im]LB[im:14];B[jh]LB[jh:15];LB[gj:5][gl:11][hj:4][hk:6][hl:7][ii:10][ij:8][il:12][im:14][jh:15][jj:9][jk:13])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Here 3 is odd: White will take the key point 4. (Right) A horrible result. Although Black remains connected, this shape has an empty triangle signalling inefficiency, and also a white stone sitting on a key eye shape point, generally called an angle point in relation to Black 5 (4.8, 4.9).",
+					"figures": [
+						{
+							"id": "c2s3-f9",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gk][hi]AW[gh][gi];B[ii]LB[ii:3];W[ik]LB[ik:4];LB[ii:3][ik:4])"
+						},
+						{
+							"id": "c2s3-f10",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gk][hi][ii]AW[gh][gi][ik];B[hj]LB[hj:5])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": [
+		{
+			"fromChapter": 2,
+			"fromSection": "2.3",
+			"fromAnchor": "c2s3",
+			"fromLessonAnchor": "c2s3",
+			"label": "1.1",
+			"href": "ch1.xhtml#c1s1",
+			"toChapter": 1,
+			"toSection": "1.1",
+			"toAnchor": "c1s1",
+			"toLesson": "1 - Table Shapes/lesson-14.json",
+			"context": "The table shape from 1.1 was given without much explanation. That is typical of unadorned comments ‘it’s good shape’. This section looks at two ways forward from there."
+		},
+		{
+			"fromChapter": 2,
+			"fromSection": "2.3",
+			"fromAnchor": "c2s3",
+			"fromLessonAnchor": "c2s3",
+			"label": "1.4",
+			"href": "ch1.xhtml#c1s4",
+			"toChapter": 1,
+			"toSection": "1.4",
+			"toAnchor": "c1s4",
+			"toLesson": "1 - Table Shapes/lesson-17.json",
+			"context": "However that’s not the whole story. The shape made with C turned out to be good shape when seen in 1.4 and 1.5. It occurs also in the problems, later. The shape made with A is in 3.5L, in a very particular pattern. The shape made with D is very important (for example in Chapter 8). Perhaps only the shape after B is really unusual, and relatively rare as a good shape; when it occurs later in this section it is too loose."
+		},
+		{
+			"fromChapter": 2,
+			"fromSection": "2.3",
+			"fromAnchor": "c2s3",
+			"fromLessonAnchor": "c2s3",
+			"label": "1.5",
+			"href": "ch1.xhtml#c1s5",
+			"toChapter": 1,
+			"toSection": "1.5",
+			"toAnchor": "c1s5",
+			"toLesson": "1 - Table Shapes/lesson-18.json",
+			"context": "However that’s not the whole story. The shape made with C turned out to be good shape when seen in 1.4 and 1.5. It occurs also in the problems, later. The shape made with A is in 3.5L, in a very particular pattern. The shape made with D is very important (for example in Chapter 8). Perhaps only the shape after B is really unusual, and relatively rare as a good shape; when it occurs later in this section it is too loose."
+		},
+		{
+			"fromChapter": 2,
+			"fromSection": "2.3",
+			"fromAnchor": "c2s3",
+			"fromLessonAnchor": "c2s3",
+			"label": "3.5L",
+			"href": "ch3.xhtml#c3s5L",
+			"toChapter": 3,
+			"toSection": "3.5",
+			"toAnchor": "c3s5L",
+			"toLesson": "3 - Close Range Play 1/lesson-29.json",
+			"context": "However that’s not the whole story. The shape made with C turned out to be good shape when seen in 1.4 and 1.5. It occurs also in the problems, later. The shape made with A is in 3.5L, in a very particular pattern. The shape made with D is very important (for example in Chapter 8). Perhaps only the shape after B is really unusual, and relatively rare as a good shape; when it occurs later in this section it is too loose."
+		},
+		{
+			"fromChapter": 2,
+			"fromSection": "2.3",
+			"fromAnchor": "c2s3",
+			"fromLessonAnchor": "c2s3",
+			"label": "Chapter 8",
+			"href": "ch8.xhtml",
+			"toChapter": 8,
+			"toSection": "",
+			"toAnchor": "",
+			"toLesson": "8 - Attach-Extend Mysteries/lesson-57.json",
+			"context": "However that’s not the whole story. The shape made with C turned out to be good shape when seen in 1.4 and 1.5. It occurs also in the problems, later. The shape made with A is in 3.5L, in a very particular pattern. The shape made with D is very important (for example in Chapter 8). Perhaps only the shape after B is really unusual, and relatively rare as a good shape; when it occurs later in this section it is too loose."
+		},
+		{
+			"fromChapter": 2,
+			"fromSection": "2.3",
+			"fromAnchor": "c2s3",
+			"fromLessonAnchor": "c2s3",
+			"label": "Chapter 5",
+			"href": "ch5.xhtml",
+			"toChapter": 5,
+			"toSection": "",
+			"toAnchor": "",
+			"toLesson": "5 - Close Range Play 2/lesson-39.json",
+			"context": "Now add some White stones, to reduce the level of abstraction, and bring in possible tactical variations. The development in the left-hand diagram is quite normal (more on this in Chapter 5). Black 5 makes a very solid shape (right), which is only confirmed when White plays 6 and Black answers at 7 for a bamboo joint."
+		},
+		{
+			"fromChapter": 2,
+			"fromSection": "2.3",
+			"fromAnchor": "c2s3",
+			"fromLessonAnchor": "c2s3",
+			"label": "4.8",
+			"href": "ch4.xhtml#c4s8",
+			"toChapter": 4,
+			"toSection": "4.8",
+			"toAnchor": "c4s8",
+			"toLesson": "4 - Starting from Hane/lesson-37.json",
+			"context": "Here 3 is odd: White will take the key point 4. (Right) A horrible result. Although Black remains connected, this shape has an empty triangle signalling inefficiency, and also a white stone sitting on a key eye shape point, generally called an angle point in relation to Black 5 (4.8, 4.9)."
+		},
+		{
+			"fromChapter": 2,
+			"fromSection": "2.3",
+			"fromAnchor": "c2s3",
+			"fromLessonAnchor": "c2s3",
+			"label": "4.9",
+			"href": "ch4.xhtml#c4s9",
+			"toChapter": 4,
+			"toSection": "4.9",
+			"toAnchor": "c4s9",
+			"toLesson": "4 - Starting from Hane/lesson-38.json",
+			"context": "Here 3 is odd: White will take the key point 4. (Right) A horrible result. Although Black remains connected, this shape has an empty triangle signalling inefficiency, and also a white stone sitting on a key eye shape point, generally called an angle point in relation to Black 5 (4.8, 4.9)."
+		}
+	]
+}

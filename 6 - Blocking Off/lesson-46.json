@@ -1,0 +1,311 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-46",
+	"title": "6.2 Moles and submarines",
+	"rank": "1k",
+	"level": null,
+	"description": "Unsupported plays on the second line, such as White 1, A, B or C in the left-hand diagram, have been called ‘submarine plays’ in English. They range from trick plays to proper invasion techniques. The Japanese say ‘mole’ or ‘hem’ plays, the latter for plays like Black 1 on the edge of the skirt (right). Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 46,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "ef8c6b4e-dadd-50ac-b0c6-81e33af1783e",
+			"type": "lesson",
+			"title": "Guided lesson: 6.2 Moles and submarines",
+			"file": "/api/lessonbuilder/lesson-46/sgf/ef8c6b4e-dadd-50ac-b0c6-81e33af1783e",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dp][fp]AW[cn]C[Shape Up! Chapter 6: Blocking Off\n\n6.2 Moles and submarines];C[Figure 1];W[gr]LB[dr:A][er:B][fr:C][gr:1];AE[fp][gr]AW[dp]C[Figure 2];B[dr]LB[dr:1];C[Unsupported plays on the second line, such as White 1, A, B or C in the left-hand diagram, have been called ‘submarine plays’ in English. They range from trick plays to proper invasion techniques. The Japanese say ‘mole’ or ‘hem’ plays, the latter for plays like Black 1 on the edge of the skirt (right).];C[Figure 3];W[dq]LB[dq:1];B[er]LB[er:2];W[cr]LB[cr:3];B[hq]LB[hq:4];LB[cr:3][dq:1][er:2][hq:4];AE[cr][dq][er][hq]C[Figure 4];W[fq]LB[fq:1];B[fr]LB[fr:2];W[gq]LB[gq:3];B[gr]LB[gr:4];W[hq]LB[hq:5];B[hr]LB[hr:6];W[ir]LB[ir:7];B[cq]LB[cq:8];LB[cq:8][fq:1][fr:2][gq:3][gr:4][hq:5][hr:6][ir:7];C[(Left) Playing from above builds strong shape, and keeps Black low. (Right) Running back with a knight’s move constructs influence, but costs territory.];AE[cq][fq][fr][gq][gr][hq][hr][ir]C[Figure 5];AW[eq]LB[eq:1];AB[er]LB[er:2];AW[fr]LB[fr:3];AB[fq]LB[fq:4];AW[gq]LB[gq:5];AB[fp]LB[fp:6];AW[hr]LB[hr:7];AB[cp]LB[cp:8];AW[cq]LB[cq:9];AB[bq]LB[bq:10];AW[bp]LB[bp:11];AB[co]LB[co:12];AW[do]LB[do:13];AB[bo]LB[bo:14];AW[dq]LB[dq:15];AB[cr]LB[cr:16];AW[dn]LB[dn:17];AE[bp]AB[ap]LB[ap:18];AW[bp]LB[ap:18][bo:14][bp:11][bq:10][co:12][cp:8][cq:9][cr:16][dn:17][do:13][dq:15][eq:1][er:2][fp:6][fq:4][fr:3][gq:5][hr:7];AE[ap][bo][bp][bq][co][cp][cq][cr][dn][do][dq][eq][er][fp][fq][fr][gq][hr]C[Figure 6];W[fr]LB[fr:1];B[eq]LB[eq:2];W[gp]LB[gp:3];B[cq]LB[cq:4];LB[cq:4][eq:2][fr:1][gp:3];C[The diagonal play (left) can lead to sharp tactics. Black could escape with 10 at 15, having only a false eye from capturing White 1; Black 10 here is a novel idea. Note the play 7, reaching further than a solid connection would. (Right) Confrontation with White 1 relies on 2 being a failure. When White 3 is a good idea Black presumably plays 2 at 4 immediately. (Cf. 4.9.)];AE[cn][cq][dr][eq][fr][gp]AW[dn][jp]C[Figure 7];B[er]LB[er:1];W[fq]LB[fq:2];B[fr]LB[fr:3];W[gq]LB[gq:4];B[cq]LB[cq:5];LB[cq:5][er:1][fq:2][fr:3][gq:4];AE[cq][fq][fr][gq]C[Figure 8];W[dq]LB[dq:1];B[hq]LB[hq:2];LB[dq:1][hq:2];C[With this other play aiming at the open skirt of a 4–4 point, Black has room for a comfortable life in the corner (left). White will usually defend it (right).];AE[dq][hq]C[Figure 9];W[dr]LB[dr:1];B[dq]LB[dq:2];W[cq]LB[cq:3];B[eq]LB[eq:4];W[cr]LB[cr:5];B[hq]LB[hq:6];LB[cq:3][cr:5][dq:2][dr:1][ep:A][eq:4][hq:6][jr:B];AE[cq][cr][dq][dr][eq][hq]C[Figure 10];W[eq]LB[eq:1];B[fq]LB[fq:2];W[dr]LB[dr:3];B[hq]LB[hq:4];W[jq]LB[jq:5];LB[dr:3][ep:D][eq:1][fq:2][gr:A][ho:C][hq:4][ir:B][jq:5];C[White can also play in contact. (Left) Black is close to life, next playing A or B. White has an option to play 3 at 4 in this line (cf.15.1). (Right) White tries to make Black heavy with the diagonal attachment at 1. Black’s proper move here is to play 2 at 3; taking the outside risks a heavy group. After 5 Black chooses between A, B and C. Atari at D is to be avoided, for the sake of possibilities in the corner.];AE[dn][dp][dr][eq][er][fq][hq][jp][jq]AB[og][ph][qg][rg]AW[de][dg][mh][pd][pf][qa][qf]C[Figure 11];B[fi]LB[fi:1]TR[mh];W[di]LB[di:2]TR[mh];B[jh]LB[jh:3]TR[mh];LB[ch:A][di:2][fi:1][jh:3]TR[mh];C[It is rare for the approach 1 in this diagram to be good; but in this context it seems to be right. After Black 1, Black at A in the corner would be efficient, so White 2 blocks the way. But then Black 3 combines attack and defence perfectly, putting the ○ stone’s safety in question.])"
+		},
+		{
+			"id": "28bad7d7-b9b2-5e21-b4ab-15dffe01ea77",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 6.2 Moles and submarines",
+			"file": "/api/lessonbuilder/lesson-46/sgf/28bad7d7-b9b2-5e21-b4ab-15dffe01ea77",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dp][fp]AW[cn]C[Unsupported plays on the second line, such as White 1, A, B or C in the left-hand diagram, have been called ‘submarine plays’ in English. They range from trick plays to proper invasion techniques. The Japanese say ‘mole’ or ‘hem’ plays, the latter for plays like Black 1 on the edge of the skirt (right).\n\nWhite to play. Find the next move.];W[gr]TE[1]LB[dr:A][er:B][fr:C][gr:1]C[Unsupported plays on the second line, such as White 1, A, B or C in the left-hand diagram, have been called ‘submarine plays’ in English. They range from trick plays to proper invasion techniques. The Japanese say ‘mole’ or ‘hem’ plays, the latter for plays like Black 1 on the edge of the skirt (right).])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-6",
+				"shape",
+				"connection",
+				"eye",
+				"invasion",
+				"territory",
+				"influence"
+			],
+			"conceptReferences": [
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/crawl"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/cap"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/knights_move_slide"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/extend_from_attatchment"
+				},
+				{
+					"type": "concept",
+					"id": "terms/eye"
+				},
+				{
+					"type": "concept",
+					"id": "terms/false-eye"
+				},
+				{
+					"type": "concept",
+					"id": "terms/connection"
+				},
+				{
+					"type": "concept",
+					"id": "terms/atari"
+				},
+				{
+					"type": "concept",
+					"id": "terms/territory"
+				},
+				{
+					"type": "concept",
+					"id": "terms/influence"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "6.2 Moles and submarines",
+		"rank": "1k",
+		"lessonNumber": 46,
+		"content": "Unsupported plays on the second line, such as White 1, A, B or C in the left-hand diagram, have been called ‘submarine plays’ in English. They range from trick plays to proper invasion techniques. The Japanese say ‘mole’ or ‘hem’ plays, the latter for plays like Black 1 on the edge of the skirt (right). Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-46",
+			"lessonNumber": 46,
+			"lessonTitle": "6.2 Moles and submarines",
+			"introSgf": "/api/lessonbuilder/lesson-46/sgf/ef8c6b4e-dadd-50ac-b0c6-81e33af1783e",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-46/sgf/28bad7d7-b9b2-5e21-b4ab-15dffe01ea77"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-46"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-6",
+		"shape",
+		"connection",
+		"eye",
+		"invasion",
+		"territory",
+		"influence"
+	],
+	"conceptReferences": [
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/crawl"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/cap"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/knights_move_slide"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/extend_from_attatchment"
+		},
+		{
+			"type": "concept",
+			"id": "terms/eye"
+		},
+		{
+			"type": "concept",
+			"id": "terms/false-eye"
+		},
+		{
+			"type": "concept",
+			"id": "terms/connection"
+		},
+		{
+			"type": "concept",
+			"id": "terms/atari"
+		},
+		{
+			"type": "concept",
+			"id": "terms/territory"
+		},
+		{
+			"type": "concept",
+			"id": "terms/influence"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 6,
+		"chapterTitle": "Blocking Off",
+		"section": "6.2",
+		"sectionTitle": "6.2 Moles and submarines",
+		"anchor": "c6s2",
+		"figures": [
+			"c6s2-f1",
+			"c6s2-f2",
+			"c6s2-f3",
+			"c6s2-f4",
+			"c6s2-f5",
+			"c6s2-f6",
+			"c6s2-f7",
+			"c6s2-f8",
+			"c6s2-f9",
+			"c6s2-f10",
+			"c6s2-f11"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "Unsupported plays on the second line, such as White 1, A, B or C in the left-hand diagram, have been called ‘submarine plays’ in English. They range from trick plays to proper invasion techniques. The Japanese say ‘mole’ or ‘hem’ plays, the latter for plays like Black 1 on the edge of the skirt (right).",
+					"figures": [
+						{
+							"id": "c6s2-f1",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dp][fp]AW[cn];W[gr]LB[dr:A][er:B][fr:C][gr:1])"
+						},
+						{
+							"id": "c6s2-f2",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AW[cn][dp];B[dr]LB[dr:1])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) Playing from above builds strong shape, and keeps Black low. (Right) Running back with a knight’s move constructs influence, but costs territory.",
+					"figures": [
+						{
+							"id": "c6s2-f3",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dr]AW[cn][dp];W[dq]LB[dq:1];B[er]LB[er:2];W[cr]LB[cr:3];B[hq]LB[hq:4];LB[cr:3][dq:1][er:2][hq:4])"
+						},
+						{
+							"id": "c6s2-f4",
+							"caption": "",
+							"moves": 8,
+							"steps": 9,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dr]AW[cn][dp];W[fq]LB[fq:1];B[fr]LB[fr:2];W[gq]LB[gq:3];B[gr]LB[gr:4];W[hq]LB[hq:5];B[hr]LB[hr:6];W[ir]LB[ir:7];B[cq]LB[cq:8];LB[cq:8][fq:1][fr:2][gq:3][gr:4][hq:5][hr:6][ir:7])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "The diagonal play (left) can lead to sharp tactics. Black could escape with 10 at 15, having only a false eye from capturing White 1; Black 10 here is a novel idea. Note the play 7, reaching further than a solid connection would. (Right) Confrontation with White 1 relies on 2 being a failure. When White 3 is a good idea Black presumably plays 2 at 4 immediately. (Cf. 4.9.)",
+					"figures": [
+						{
+							"id": "c6s2-f5",
+							"caption": "",
+							"moves": 0,
+							"steps": 19,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dr]AW[cn][dp];AW[eq]LB[eq:1];AB[er]LB[er:2];AW[fr]LB[fr:3];AB[fq]LB[fq:4];AW[gq]LB[gq:5];AB[fp]LB[fp:6];AW[hr]LB[hr:7];AB[cp]LB[cp:8];AW[cq]LB[cq:9];AB[bq]LB[bq:10];AW[bp]LB[bp:11];AB[co]LB[co:12];AW[do]LB[do:13];AB[bo]LB[bo:14];AW[dq]LB[dq:15];AB[cr]LB[cr:16];AW[dn]LB[dn:17];AE[bp]AB[ap]LB[ap:18];AW[bp]LB[ap:18][bo:14][bp:11][bq:10][co:12][cp:8][cq:9][cr:16][dn:17][do:13][dq:15][eq:1][er:2][fp:6][fq:4][fr:3][gq:5][hr:7])"
+						},
+						{
+							"id": "c6s2-f6",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dr]AW[cn][dp];W[fr]LB[fr:1];B[eq]LB[eq:2];W[gp]LB[gp:3];B[cq]LB[cq:4];LB[cq:4][eq:2][fr:1][gp:3])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "With this other play aiming at the open skirt of a 4–4 point, Black has room for a comfortable life in the corner (left). White will usually defend it (right).",
+					"figures": [
+						{
+							"id": "c6s2-f7",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AW[dn][dp][jp];B[er]LB[er:1];W[fq]LB[fq:2];B[fr]LB[fr:3];W[gq]LB[gq:4];B[cq]LB[cq:5];LB[cq:5][er:1][fq:2][fr:3][gq:4])"
+						},
+						{
+							"id": "c6s2-f8",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[er]AW[dn][dp][jp];W[dq]LB[dq:1];B[hq]LB[hq:2];LB[dq:1][hq:2])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "White can also play in contact. (Left) Black is close to life, next playing A or B. White has an option to play 3 at 4 in this line (cf.15.1). (Right) White tries to make Black heavy with the diagonal attachment at 1. Black’s proper move here is to play 2 at 3; taking the outside risks a heavy group. After 5 Black chooses between A, B and C. Atari at D is to be avoided, for the sake of possibilities in the corner.",
+					"figures": [
+						{
+							"id": "c6s2-f9",
+							"caption": "",
+							"moves": 6,
+							"steps": 7,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[er]AW[dn][dp][jp];W[dr]LB[dr:1];B[dq]LB[dq:2];W[cq]LB[cq:3];B[eq]LB[eq:4];W[cr]LB[cr:5];B[hq]LB[hq:6];LB[cq:3][cr:5][dq:2][dr:1][ep:A][eq:4][hq:6][jr:B])"
+						},
+						{
+							"id": "c6s2-f10",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[er]AW[dn][dp][jp];W[eq]LB[eq:1];B[fq]LB[fq:2];W[dr]LB[dr:3];B[hq]LB[hq:4];W[jq]LB[jq:5];LB[dr:3][ep:D][eq:1][fq:2][gr:A][ho:C][hq:4][ir:B][jq:5])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "It is rare for the approach 1 in this diagram to be good; but in this context it seems to be right. After Black 1, Black at A in the corner would be efficient, so White 2 blocks the way. But then Black 3 combines attack and defence perfectly, putting the ○ stone’s safety in question.",
+					"figures": [
+						{
+							"id": "c6s2-f11",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[og][ph][qg][rg]AW[de][dg][mh][pd][pf][qa][qf]TR[mh];B[fi]LB[fi:1]TR[mh];W[di]LB[di:2]TR[mh];B[jh]LB[jh:3]TR[mh];LB[ch:A][di:2][fi:1][jh:3]TR[mh])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": [
+		{
+			"fromChapter": 6,
+			"fromSection": "6.2",
+			"fromAnchor": "c6s2",
+			"fromLessonAnchor": "c6s2",
+			"label": "4.9",
+			"href": "ch4.xhtml#c4s9",
+			"toChapter": 4,
+			"toSection": "4.9",
+			"toAnchor": "c4s9",
+			"toLesson": "4 - Starting from Hane/lesson-38.json",
+			"context": "The diagonal play (left) can lead to sharp tactics. Black could escape with 10 at 15, having only a false eye from capturing White 1; Black 10 here is a novel idea. Note the play 7, reaching further than a solid connection would. (Right) Confrontation with White 1 relies on 2 being a failure. When White 3 is a good idea Black presumably plays 2 at 4 immediately. (Cf. 4.9.)"
+		}
+	]
+}

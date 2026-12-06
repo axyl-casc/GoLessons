@@ -1,0 +1,229 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-51",
+	"title": "7.3 Play lightly to counter influence",
+	"rank": "5k",
+	"level": null,
+	"description": "The apparent meaning of light play is often that you leave cutting points. White 6 is a suitable idea for high-handicap go. Connecting solidly would be heavy. (Right) White will give up one stone happily for good shape. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 51,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "88c0cf4a-89de-5cc4-bde2-da3f17913b95",
+			"type": "lesson",
+			"title": "Guided lesson: 7.3 Play lightly to counter influence",
+			"file": "/api/lessonbuilder/lesson-51/sgf/88c0cf4a-89de-5cc4-bde2-da3f17913b95",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[dj][dp][jj][jp]AW[cn]C[Shape Up! Chapter 7: Eight Faces of Cutting\n\n7.3 Play lightly to counter influence];C[Figure 1];B[dn]LB[dn:1];W[dm]LB[dm:2];B[co]LB[co:3];W[en]LB[en:4];B[do]LB[do:5];W[gm]LB[gm:6];LB[co:3][dm:2][dn:1][do:5][en:4][gm:6];C[Figure 2];AB[cm]LB[cm:1];AW[dl]LB[dl:2];AE[cn]AB[bn]LB[bn:3];AW[gk]LB[gk:4];AW[cn]LB[bn:3][cm:1][dl:2][gk:4];C[The apparent meaning of light play is often that you leave cutting points. White 6 is a suitable idea for high-handicap go. Connecting solidly would be heavy. (Right) White will give up one stone happily for good shape.];AE[bn][gk]C[Figure 3];B[gp]LB[gp:1];W[bn]LB[bn:2];B[bm]LB[bm:3];W[bl]LB[bl:4];B[bo]LB[bo:5];W[cl]LB[cl:6];B[an]LB[an:7];W[ci]LB[ci:8];AW[bn][cn]LB[an:7][bl:4][bm:3][bn:2][bo:5][ci:8][cl:6][gp:1];AE[an][bl][bm][bn][bo][ci][cl][gp]C[Figure 4];B[gp]LB[gp:1];W[bn]LB[bn:2];B[bl]LB[bl:3];W[cl]LB[cl:4];B[bm]LB[bm:5];W[bk]LB[bk:6];B[bo]LB[bo:7];W[cj]LB[cj:8];LB[bk:6][bl:3][bm:5][bn:2][bo:7][cj:8][cl:4][gp:1];C[If Black simply defends territory, White can sacrifice two stones (left), opening up the left side. (Right) This is the wrong occasion for Black 3.];AE[bk][bl][bm][bn][bo][cj][cl][cm][dl][gp]C[Figure 5];B[em]LB[em:1];W[el]LB[el:2];B[fm]LB[fm:3];W[fl]LB[fl:4];B[fn]LB[fn:5];W[dl]LB[dl:6];B[gl]LB[gl:7];W[hm]LB[hm:8];B[gk]LB[gk:9];W[ej]LB[ej:10];LB[dl:6][ej:10][el:2][em:1][fl:4][fm:3][fn:5][fo:A][gk:9][gl:7][hm:8];AE[dl][ej][el][em][fl][fm][fn][gk][gl][gm][hm]C[Figure 6];W[em]LB[em:1];B[fp]LB[fp:2];W[hn]LB[hn:3];B[hl]LB[hl:4];W[jn]LB[jn:5];B[gn]LB[gn:6];W[gm]LB[gm:7];B[hm]LB[hm:8];LB[em:1][fp:2][gm:7][gn:6][hl:4][hm:8][hn:3][jn:5];C[(Left) If Black cuts on the other side, White can fight back with 8 (aiming at A later on), and then 10 to move out. (Right) White 1 is heavy. Black 4 and 6 are a good way to attack White’s shape. After 8 White is in trouble.])"
+		},
+		{
+			"id": "9da38179-f4e9-5e3f-aab8-631fa94e7f1c",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 7.3 Play lightly to counter influence",
+			"file": "/api/lessonbuilder/lesson-51/sgf/9da38179-f4e9-5e3f-aab8-631fa94e7f1c",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[dj][dp][jj][jp]AW[cn]C[The apparent meaning of light play is often that you leave cutting points. White 6 is a suitable idea for high-handicap go. Connecting solidly would be heavy. (Right) White will give up one stone happily for good shape.\n\nBlack to play. Find the next move.];B[dn]TE[1]LB[dn:1]C[The apparent meaning of light play is often that you leave cutting points. White 6 is a suitable idea for high-handicap go. Connecting solidly would be heavy. (Right) White will give up one stone happily for good shape.];W[dm]LB[dm:2];B[co]LB[co:3];W[en]LB[en:4];B[do]LB[do:5];W[gm]LB[gm:6])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-7",
+				"shape",
+				"cut",
+				"opening",
+				"territory",
+				"influence"
+			],
+			"conceptReferences": [
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/crosscut"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/cap"
+				},
+				{
+					"type": "concept",
+					"id": "terms/connection"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/territory"
+				},
+				{
+					"type": "concept",
+					"id": "terms/influence"
+				},
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				},
+				{
+					"type": "concept",
+					"id": "terms/flexible"
+				},
+				{
+					"type": "concept",
+					"id": "terms/overconcentration"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "7.3 Play lightly to counter influence",
+		"rank": "5k",
+		"lessonNumber": 51,
+		"content": "The apparent meaning of light play is often that you leave cutting points. White 6 is a suitable idea for high-handicap go. Connecting solidly would be heavy. (Right) White will give up one stone happily for good shape. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-51",
+			"lessonNumber": 51,
+			"lessonTitle": "7.3 Play lightly to counter influence",
+			"introSgf": "/api/lessonbuilder/lesson-51/sgf/88c0cf4a-89de-5cc4-bde2-da3f17913b95",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-51/sgf/9da38179-f4e9-5e3f-aab8-631fa94e7f1c"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-51"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-7",
+		"shape",
+		"cut",
+		"opening",
+		"territory",
+		"influence"
+	],
+	"conceptReferences": [
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/crosscut"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/cap"
+		},
+		{
+			"type": "concept",
+			"id": "terms/connection"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/territory"
+		},
+		{
+			"type": "concept",
+			"id": "terms/influence"
+		},
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		},
+		{
+			"type": "concept",
+			"id": "terms/flexible"
+		},
+		{
+			"type": "concept",
+			"id": "terms/overconcentration"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 7,
+		"chapterTitle": "Eight Faces of Cutting",
+		"section": "7.3",
+		"sectionTitle": "7.3 Play lightly to counter influence",
+		"anchor": "c7s3",
+		"figures": [
+			"c7s3-f1",
+			"c7s3-f2",
+			"c7s3-f3",
+			"c7s3-f4",
+			"c7s3-f5",
+			"c7s3-f6"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "The apparent meaning of light play is often that you leave cutting points. White 6 is a suitable idea for high-handicap go. Connecting solidly would be heavy. (Right) White will give up one stone happily for good shape.",
+					"figures": [
+						{
+							"id": "c7s3-f1",
+							"caption": "",
+							"moves": 6,
+							"steps": 7,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[dj][dp][jj][jp]AW[cn];B[dn]LB[dn:1];W[dm]LB[dm:2];B[co]LB[co:3];W[en]LB[en:4];B[do]LB[do:5];W[gm]LB[gm:6];LB[co:3][dm:2][dn:1][do:5][en:4][gm:6])"
+						},
+						{
+							"id": "c7s3-f2",
+							"caption": "",
+							"moves": 0,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[co][dj][dn][do][dp][jj][jp]AW[cn][dm][en][gm];AB[cm]LB[cm:1];AW[dl]LB[dl:2];AE[cn]AB[bn]LB[bn:3];AW[gk]LB[gk:4];AW[cn]LB[bn:3][cm:1][dl:2][gk:4])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "If Black simply defends territory, White can sacrifice two stones (left), opening up the left side. (Right) This is the wrong occasion for Black 3.",
+					"figures": [
+						{
+							"id": "c7s3-f3",
+							"caption": "",
+							"moves": 8,
+							"steps": 9,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cm][co][dj][dn][do][dp][jj][jp]AW[cn][dl][dm][en][gm];B[gp]LB[gp:1];W[bn]LB[bn:2];B[bm]LB[bm:3];W[bl]LB[bl:4];B[bo]LB[bo:5];W[cl]LB[cl:6];B[an]LB[an:7];W[ci]LB[ci:8];AW[bn][cn]LB[an:7][bl:4][bm:3][bn:2][bo:5][ci:8][cl:6][gp:1])"
+						},
+						{
+							"id": "c7s3-f4",
+							"caption": "",
+							"moves": 8,
+							"steps": 9,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cm][co][dj][dn][do][dp][jj][jp]AW[cn][dl][dm][en][gm];B[gp]LB[gp:1];W[bn]LB[bn:2];B[bl]LB[bl:3];W[cl]LB[cl:4];B[bm]LB[bm:5];W[bk]LB[bk:6];B[bo]LB[bo:7];W[cj]LB[cj:8];LB[bk:6][bl:3][bm:5][bn:2][bo:7][cj:8][cl:4][gp:1])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) If Black cuts on the other side, White can fight back with 8 (aiming at A later on), and then 10 to move out. (Right) White 1 is heavy. Black 4 and 6 are a good way to attack White’s shape. After 8 White is in trouble.",
+					"figures": [
+						{
+							"id": "c7s3-f5",
+							"caption": "",
+							"moves": 10,
+							"steps": 11,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[co][dj][dn][do][dp][jj][jp]AW[cn][dm][en][gm];B[em]LB[em:1];W[el]LB[el:2];B[fm]LB[fm:3];W[fl]LB[fl:4];B[fn]LB[fn:5];W[dl]LB[dl:6];B[gl]LB[gl:7];W[hm]LB[hm:8];B[gk]LB[gk:9];W[ej]LB[ej:10];LB[dl:6][ej:10][el:2][em:1][fl:4][fm:3][fn:5][fo:A][gk:9][gl:7][hm:8])"
+						},
+						{
+							"id": "c7s3-f6",
+							"caption": "",
+							"moves": 8,
+							"steps": 9,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[co][dj][dn][do][dp][jj][jp]AW[cn][dm][en];W[em]LB[em:1];B[fp]LB[fp:2];W[hn]LB[hn:3];B[hl]LB[hl:4];W[jn]LB[jn:5];B[gn]LB[gn:6];W[gm]LB[gm:7];B[hm]LB[hm:8];LB[em:1][fp:2][gm:7][gn:6][hl:4][hm:8][hn:3][jn:5])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": []
+}

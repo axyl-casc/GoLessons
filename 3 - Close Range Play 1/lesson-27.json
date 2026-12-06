@@ -1,0 +1,297 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-27",
+	"title": "3.3 A study in direction of play",
+	"rank": "5k",
+	"level": null,
+	"description": "This example is in some ways similar to the one in 3.2, but this time we look at it in the broader context. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 27,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "8d9f6619-3bba-5fba-8432-ac3c2f67bef6",
+			"type": "lesson",
+			"title": "Guided lesson: 3.3 A study in direction of play",
+			"file": "/api/lessonbuilder/lesson-27/sgf/8d9f6619-3bba-5fba-8432-ac3c2f67bef6",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cc][cd]AW[dd][de]C[Shape Up! Chapter 3: Close Range Play 1\n\n3.3 A study in direction of play];C[This example is in some ways similar to the one in 3.2, but this time we look at it in the broader context.];C[Figure 1];B[dc]LB[dc:4];W[fd]LB[fd:5];B[ec]LB[ec:6];LB[dc:4][ec:6][fd:5][ff:A][fg:B][gf:C][he:D];C[It is reasonable to assume, when Black 4 is played, that White 5 and Black 6 (a bulge point if White plays there) will follow: proverbially my opponent’s vital point is my vital point. Now the ball is in White’s court. An efficient play such as one of A to D is called for, before White blocks Black on either side.];C[See 3.5G, 4.4 for more on the bulge.];C[Figure 2];W[ff]LB[ff:7];B[gc]LB[gc:8];W[ce]LB[ce:9];LB[ce:9][ff:7][gc:8];AE[ce][ff][gc]C[Figure 3];W[fg]LB[fg:7]TR[fd];B[gc]LB[gc:8]TR[fd];W[ce]LB[ce:9]TR[fd];LB[ce:9][fg:7][gc:8]TR[fd];C[White 7 forms the table shape A (left), which was discussed in Chapter 1. Here it seems slightly less efficient than B (right), if Black continues in just the same way. There 7 is apparently less solid, but is a one-line gain in enclosing the left side, made by treating the triangle stone lightly. Black has the choice of jumping out on the left side to prevent 9, too (shown below).];AE[ce][fg][gc]AW[qd]C[Figure 4];W[fg]LB[fg:7];B[ed]LB[ed:8];W[ee]LB[ee:9];B[cf]LB[cf:10];W[fc]LB[fc:11];B[dg]LB[dg:12];W[lc]LB[lc:13];B[fb]LB[fb:14];W[gb]LB[gb:15];B[eb]LB[eb:16];W[hc]LB[hc:17];LB[cf:10][dg:12][eb:16][ed:8][ee:9][fb:14][fc:11][fg:7][gb:15][hc:17][lc:13];C[We’ve seen that B is the interesting choice. Black 8 for White 9 tests White’s attachment to the two stones before playing 10 (see 13.6 for this concept). Later on White might instead sacrifice them. Black 12 is good shape on the left side, and the corner is large. Where to play 13 is tricky, taking into account the endgame play Black 14. This is an example of ‘living go’.];AE[dg][eb][fb][gb][hc][lc]C[Figure 5];B[oc]LB[oc:12]TR[fg];W[cg]LB[cg:13]TR[fg];B[bg]LB[bg:14]TR[fg];W[bh]LB[bh:15]TR[fg];LB[bg:14][bh:15][cg:13][oc:12]TR[fg];C[This is another lively variation, with Black 12 a challenge to White. With 13 and 15 White will be able to close off the left-hand side. The ○ stone in the centre makes this strong tactic possible for White.];AE[bg][bh][cf][cg][ed][ee][fc][fg][oc][qd]C[Figure 6];W[gf]LB[gf:7];B[ed]LB[ed:8];W[ee]LB[ee:9];B[fe]LB[fe:10];W[ge]LB[ge:11];B[ff]LB[ff:12];W[fg]LB[fg:13];LB[ed:8][ee:9][fe:10][ff:12][fg:13][ge:11][gf:7];AE[ed][ee][fe][ff][fg][ge][gf]C[Figure 7];W[he]LB[he:7];B[ed]LB[ed:8];W[ee]LB[ee:9];B[fe]LB[fe:10];W[ff]LB[ff:11];B[ge]LB[ge:12];W[gd]LB[gd:13];LB[ed:8][ee:9][fe:10][ff:11][gd:13][ge:12][he:7];C[The other choices, C and D, have in common that they protect against the cut by means of ladders, one short range and the other long. They look to block on one side or the other. The choice between them cannot be made on local considerations alone.])"
+		},
+		{
+			"id": "4af54529-ba64-5450-a502-fe501f5e8d0e",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 3.3 A study in direction of play",
+			"file": "/api/lessonbuilder/lesson-27/sgf/4af54529-ba64-5450-a502-fe501f5e8d0e",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cc][cd]AW[dd][de]C[This example is in some ways similar to the one in 3.2, but this time we look at it in the broader context.\n\nBlack to play. Find the next move.];B[dc]TE[1]LB[dc:4]C[It is reasonable to assume, when Black 4 is played, that White 5 and Black 6 (a bulge point if White plays there) will follow: proverbially my opponent’s vital point is my vital point. Now the ball is in White’s court. An efficient play such as one of A to D is called for, before White blocks Black on either side.\n\nSee 3.5G, 4.4 for more on the bulge.];W[fd]LB[fd:5];B[ec]LB[ec:6])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-3",
+				"shape",
+				"cut",
+				"jump",
+				"endgame"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/connection"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/high_table1"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/big_bulge"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/extend_from_attatchment"
+				},
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				},
+				{
+					"type": "concept",
+					"id": "terms/flexible"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "3.3 A study in direction of play",
+		"rank": "5k",
+		"lessonNumber": 27,
+		"content": "This example is in some ways similar to the one in 3.2, but this time we look at it in the broader context. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-27",
+			"lessonNumber": 27,
+			"lessonTitle": "3.3 A study in direction of play",
+			"introSgf": "/api/lessonbuilder/lesson-27/sgf/8d9f6619-3bba-5fba-8432-ac3c2f67bef6",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-27/sgf/4af54529-ba64-5450-a502-fe501f5e8d0e"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-27"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-3",
+		"shape",
+		"cut",
+		"jump",
+		"endgame"
+	],
+	"conceptReferences": [
+		{
+			"type": "concept",
+			"id": "terms/connection"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/high_table1"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/big_bulge"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/extend_from_attatchment"
+		},
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		},
+		{
+			"type": "concept",
+			"id": "terms/flexible"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 3,
+		"chapterTitle": "Close Range Play 1",
+		"section": "3.3",
+		"sectionTitle": "3.3 A study in direction of play",
+		"anchor": "c3s3",
+		"figures": [
+			"c3s3-f1",
+			"c3s3-f2",
+			"c3s3-f3",
+			"c3s3-f4",
+			"c3s3-f5",
+			"c3s3-f6",
+			"c3s3-f7"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "This example is in some ways similar to the one in 3.2, but this time we look at it in the broader context.",
+			"groups": [
+				{
+					"heading": "",
+					"text": "It is reasonable to assume, when Black 4 is played, that White 5 and Black 6 (a bulge point if White plays there) will follow: proverbially my opponent’s vital point is my vital point. Now the ball is in White’s court. An efficient play such as one of A to D is called for, before White blocks Black on either side.\n\nSee 3.5G, 4.4 for more on the bulge.",
+					"figures": [
+						{
+							"id": "c3s3-f1",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cc][cd]AW[dd][de];B[dc]LB[dc:4];W[fd]LB[fd:5];B[ec]LB[ec:6];LB[dc:4][ec:6][fd:5][ff:A][fg:B][gf:C][he:D])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "White 7 forms the table shape A (left), which was discussed in Chapter 1. Here it seems slightly less efficient than B (right), if Black continues in just the same way. There 7 is apparently less solid, but is a one-line gain in enclosing the left side, made by treating the triangle stone lightly. Black has the choice of jumping out on the left side to prevent 9, too (shown below).",
+					"figures": [
+						{
+							"id": "c3s3-f2",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cc][cd][dc][ec]AW[dd][de][fd];W[ff]LB[ff:7];B[gc]LB[gc:8];W[ce]LB[ce:9];LB[ce:9][ff:7][gc:8])"
+						},
+						{
+							"id": "c3s3-f3",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cc][cd][dc][ec]AW[dd][de][fd]TR[fd];W[fg]LB[fg:7]TR[fd];B[gc]LB[gc:8]TR[fd];W[ce]LB[ce:9]TR[fd];LB[ce:9][fg:7][gc:8]TR[fd])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "We’ve seen that B is the interesting choice. Black 8 for White 9 tests White’s attachment to the two stones before playing 10 (see 13.6 for this concept). Later on White might instead sacrifice them. Black 12 is good shape on the left side, and the corner is large. Where to play 13 is tricky, taking into account the endgame play Black 14. This is an example of ‘living go’.",
+					"figures": [
+						{
+							"id": "c3s3-f4",
+							"caption": "",
+							"moves": 11,
+							"steps": 12,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cc][cd][dc][ec]AW[dd][de][fd][qd];W[fg]LB[fg:7];B[ed]LB[ed:8];W[ee]LB[ee:9];B[cf]LB[cf:10];W[fc]LB[fc:11];B[dg]LB[dg:12];W[lc]LB[lc:13];B[fb]LB[fb:14];W[gb]LB[gb:15];B[eb]LB[eb:16];W[hc]LB[hc:17];LB[cf:10][dg:12][eb:16][ed:8][ee:9][fb:14][fc:11][fg:7][gb:15][hc:17][lc:13])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "This is another lively variation, with Black 12 a challenge to White. With 13 and 15 White will be able to close off the left-hand side. The ○ stone in the centre makes this strong tactic possible for White.",
+					"figures": [
+						{
+							"id": "c3s3-f5",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cc][cd][cf][dc][ec][ed]AW[dd][de][ee][fc][fd][fg][qd]TR[fg];B[oc]LB[oc:12]TR[fg];W[cg]LB[cg:13]TR[fg];B[bg]LB[bg:14]TR[fg];W[bh]LB[bh:15]TR[fg];LB[bg:14][bh:15][cg:13][oc:12]TR[fg])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "The other choices, C and D, have in common that they protect against the cut by means of ladders, one short range and the other long. They look to block on one side or the other. The choice between them cannot be made on local considerations alone.",
+					"figures": [
+						{
+							"id": "c3s3-f6",
+							"caption": "",
+							"moves": 7,
+							"steps": 8,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cc][cd][dc][ec]AW[dd][de][fd];W[gf]LB[gf:7];B[ed]LB[ed:8];W[ee]LB[ee:9];B[fe]LB[fe:10];W[ge]LB[ge:11];B[ff]LB[ff:12];W[fg]LB[fg:13];LB[ed:8][ee:9][fe:10][ff:12][fg:13][ge:11][gf:7])"
+						},
+						{
+							"id": "c3s3-f7",
+							"caption": "",
+							"moves": 7,
+							"steps": 8,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cc][cd][dc][ec]AW[dd][de][fd];W[he]LB[he:7];B[ed]LB[ed:8];W[ee]LB[ee:9];B[fe]LB[fe:10];W[ff]LB[ff:11];B[ge]LB[ge:12];W[gd]LB[gd:13];LB[ed:8][ee:9][fe:10][ff:11][gd:13][ge:12][he:7])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": [
+		{
+			"fromChapter": 3,
+			"fromSection": "3.3",
+			"fromAnchor": "c3s3",
+			"fromLessonAnchor": "c3s3",
+			"label": "3.2",
+			"href": "#c3s2",
+			"toChapter": 3,
+			"toSection": "3.2",
+			"toAnchor": "c3s2",
+			"toLesson": "3 - Close Range Play 1/lesson-26.json",
+			"context": "This example is in some ways similar to the one in 3.2, but this time we look at it in the broader context."
+		},
+		{
+			"fromChapter": 3,
+			"fromSection": "3.3",
+			"fromAnchor": "c3s3",
+			"fromLessonAnchor": "c3s3",
+			"label": "3.5G",
+			"href": "#c3s5G",
+			"toChapter": 3,
+			"toSection": "3.5",
+			"toAnchor": "c3s5G",
+			"toLesson": "3 - Close Range Play 1/lesson-29.json",
+			"context": "See 3.5G, 4.4 for more on the bulge."
+		},
+		{
+			"fromChapter": 3,
+			"fromSection": "3.3",
+			"fromAnchor": "c3s3",
+			"fromLessonAnchor": "c3s3",
+			"label": "4.4",
+			"href": "ch4.xhtml#c4s4",
+			"toChapter": 4,
+			"toSection": "4.4",
+			"toAnchor": "c4s4",
+			"toLesson": "4 - Starting from Hane/lesson-33.json",
+			"context": "See 3.5G, 4.4 for more on the bulge."
+		},
+		{
+			"fromChapter": 3,
+			"fromSection": "3.3",
+			"fromAnchor": "c3s3",
+			"fromLessonAnchor": "c3s3",
+			"label": "Chapter 1",
+			"href": "ch1.xhtml",
+			"toChapter": 1,
+			"toSection": "",
+			"toAnchor": "",
+			"toLesson": "1 - Table Shapes/lesson-14.json",
+			"context": "White 7 forms the table shape A (left), which was discussed in Chapter 1. Here it seems slightly less efficient than B (right), if Black continues in just the same way. There 7 is apparently less solid, but is a one-line gain in enclosing the left side, made by treating the triangle stone lightly. Black has the choice of jumping out on the left side to prevent 9, too (shown below)."
+		},
+		{
+			"fromChapter": 3,
+			"fromSection": "3.3",
+			"fromAnchor": "c3s3",
+			"fromLessonAnchor": "c3s3",
+			"label": "13.6",
+			"href": "ch13.xhtml#c13s6",
+			"toChapter": 13,
+			"toSection": "13.6",
+			"toAnchor": "c13s6",
+			"toLesson": "13 - Theory Applying to Effective Play/lesson-83.json",
+			"context": "We’ve seen that B is the interesting choice. Black 8 for White 9 tests White’s attachment to the two stones before playing 10 (see 13.6 for this concept). Later on White might instead sacrifice them. Black 12 is good shape on the left side, and the corner is large. Where to play 13 is tricky, taking into account the endgame play Black 14. This is an example of ‘living go’."
+		}
+	]
+}

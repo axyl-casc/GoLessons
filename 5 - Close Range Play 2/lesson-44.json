@@ -1,0 +1,233 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-44",
+	"title": "5.6 Ko lock",
+	"rank": "1k",
+	"level": null,
+	"description": "This is a new name, from China via South Africa, for an old idea. (Left) The basic pattern. White 2 double atari will usually leave Black little choice about capturing the White stone; and then White can block Black’s progress upwards. (Right) White 7 completes the pattern, shutting Black in. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 44,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "37b2fa99-1704-5061-874a-01b0e6cef838",
+			"type": "lesson",
+			"title": "Guided lesson: 5.6 Ko lock",
+			"file": "/api/lessonbuilder/lesson-44/sgf/37b2fa99-1704-5061-874a-01b0e6cef838",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ig][jh]AW[gh][ih][jg]C[Shape Up! Chapter 5: Close Range Play 2\n\n5.6 Ko lock];C[Figure 1];B[hh]LB[hh:1];W[hg]LB[hg:2];LB[hg:2][hh:1];AE[gh][hg][hh][ig][ih][jg][jh]AB[he][ic][ld]AW[fd][kc][kd][ke]C[Figure 2];W[hd]LB[hd:1];B[id]LB[id:2];W[ie]LB[ie:3];B[gd]LB[gd:4];W[ge]LB[ge:5];B[hc]LB[hc:6];W[hf]LB[hf:7];W[hd]LB[gd:4][ge:5][hc:6][hd:1][hf:7][id:2][ie:3];C[This is a new name, from China via South Africa, for an old idea. (Left) The basic pattern. White 2 double atari will usually leave Black little choice about capturing the White stone; and then White can block Black’s progress upwards. (Right) White 7 completes the pattern, shutting Black in.];AE[fd][hc][hf][ic][id][ie][kc][kd][ke][ld]AB[gc][he]AW[fe]C[Figure 3];W[jd]LB[jd:1];C[7: takes];B[id]LB[id:2];W[ie]LB[ie:3];B[hc]LB[hc:4];W[hf]LB[hf:5];B[je]LB[je:6];W[hd]LB[hd:7];B[ic]LB[ic:8];B[he]LB[hc:4][hf:5][ic:8][id:2][ie:3][je:6][jf:A][kd:C][ke:B][ld:D];C[What is effectively the same shape can arise with a different order of plays. White 1 is a tesuji for some cross-cut fights. White 7 takes in the ko. Black 8 leaves White pondering whether to: play for influence with A, Black B; to fight with C; or to repeat the idea with White D.];AE[fe][gc][gd][ge][hc][he][hf][ic][id][ie][jd][je]AB[dd][df]AW[fc]C[Figure 5];W[gg]LB[gg:1];B[ge]LB[ge:2];W[fe]LB[fe:3];B[ff]LB[ff:4];W[gf]LB[gf:5];B[fd]LB[fd:6];W[gd]LB[gd:7];B[ee]LB[ee:8];W[he]LB[he:9];W[fe]LB[ee:8][fd:6][fe:3][ff:4][gd:7][ge:2][gf:5][gg:1][he:9];AE[ee][fd][gd][gf][he]AB[ge]C[Figure 6];W[gf]LB[gf:5];B[he]LB[he:6];W[fd]LB[fd:7];B[ef]LB[ef:8];LB[ef:8][fd:7][gf:5][he:6];C[White 1 here is almost a trick play. With 6 Black falls for the ko lock (left). Black should instead cut resolutely and fight (right). (See also section 7.1, Windmills to pancakes.)])"
+		},
+		{
+			"id": "91382464-5e8b-5fc1-9868-7ebde98af091",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 5.6 Ko lock",
+			"file": "/api/lessonbuilder/lesson-44/sgf/91382464-5e8b-5fc1-9868-7ebde98af091",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ig][jh]AW[gh][ih][jg]C[This is a new name, from China via South Africa, for an old idea. (Left) The basic pattern. White 2 double atari will usually leave Black little choice about capturing the White stone; and then White can block Black’s progress upwards. (Right) White 7 completes the pattern, shutting Black in.\n\nBlack to play. Find the next move.];B[hh]TE[1]LB[hh:1]C[This is a new name, from China via South Africa, for an old idea. (Left) The basic pattern. White 2 double atari will usually leave Black little choice about capturing the White stone; and then White can block Black’s progress upwards. (Right) White 7 completes the pattern, shutting Black in.];W[hg]LB[hg:2])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-5",
+				"shape",
+				"cut",
+				"influence",
+				"tesuji"
+			],
+			"conceptReferences": [
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/ko_lock"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/crosscut"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/cap"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/atari"
+				},
+				{
+					"type": "concept",
+					"id": "terms/influence"
+				},
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				},
+				{
+					"type": "concept",
+					"id": "terms/tesuji"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "5.6 Ko lock",
+		"rank": "1k",
+		"lessonNumber": 44,
+		"content": "This is a new name, from China via South Africa, for an old idea. (Left) The basic pattern. White 2 double atari will usually leave Black little choice about capturing the White stone; and then White can block Black’s progress upwards. (Right) White 7 completes the pattern, shutting Black in. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-44",
+			"lessonNumber": 44,
+			"lessonTitle": "5.6 Ko lock",
+			"introSgf": "/api/lessonbuilder/lesson-44/sgf/37b2fa99-1704-5061-874a-01b0e6cef838",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-44/sgf/91382464-5e8b-5fc1-9868-7ebde98af091"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-44"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-5",
+		"shape",
+		"cut",
+		"influence",
+		"tesuji"
+	],
+	"conceptReferences": [
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/ko_lock"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/crosscut"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/cap"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/atari"
+		},
+		{
+			"type": "concept",
+			"id": "terms/influence"
+		},
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		},
+		{
+			"type": "concept",
+			"id": "terms/tesuji"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 5,
+		"chapterTitle": "Close Range Play 2",
+		"section": "5.6",
+		"sectionTitle": "5.6 Ko lock",
+		"anchor": "c5s6",
+		"figures": [
+			"c5s6-f1",
+			"c5s6-f2",
+			"c5s6-f3",
+			"c5s6-f4",
+			"c5s6-f5",
+			"c5s6-f6"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "This is a new name, from China via South Africa, for an old idea. (Left) The basic pattern. White 2 double atari will usually leave Black little choice about capturing the White stone; and then White can block Black’s progress upwards. (Right) White 7 completes the pattern, shutting Black in.",
+					"figures": [
+						{
+							"id": "c5s6-f1",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ig][jh]AW[gh][ih][jg];B[hh]LB[hh:1];W[hg]LB[hg:2];LB[hg:2][hh:1])"
+						},
+						{
+							"id": "c5s6-f2",
+							"caption": "",
+							"moves": 8,
+							"steps": 8,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[he][ic][ld]AW[fd][kc][kd][ke];W[hd]LB[hd:1];B[id]LB[id:2];W[ie]LB[ie:3];B[gd]LB[gd:4];W[ge]LB[ge:5];B[hc]LB[hc:6];W[hf]LB[hf:7];W[hd]LB[gd:4][ge:5][hc:6][hd:1][hf:7][id:2][ie:3])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "What is effectively the same shape can arise with a different order of plays. White 1 is a tesuji for some cross-cut fights. White 7 takes in the ko. Black 8 leaves White pondering whether to: play for influence with A, Black B; to fight with C; or to repeat the idea with White D.",
+					"figures": [
+						{
+							"id": "c5s6-f3",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[gc][gd][he]AW[fe][ge][hd];W[jd]LB[jd:1])"
+						},
+						{
+							"id": "c5s6-f4",
+							"caption": "7: takes",
+							"moves": 8,
+							"steps": 8,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gc][gd][he]AW[fe][ge][hd][jd]C[7: takes];B[id]LB[id:2];W[ie]LB[ie:3];B[hc]LB[hc:4];W[hf]LB[hf:5];B[je]LB[je:6];W[hd]LB[hd:7];B[ic]LB[ic:8];B[he]LB[hc:4][hf:5][ic:8][id:2][ie:3][je:6][jf:A][kd:C][ke:B][ld:D])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "White 1 here is almost a trick play. With 6 Black falls for the ko lock (left). Black should instead cut resolutely and fight (right). (See also section 7.1, Windmills to pancakes.)",
+					"figures": [
+						{
+							"id": "c5s6-f5",
+							"caption": "",
+							"moves": 10,
+							"steps": 10,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dd][df]AW[fc];W[gg]LB[gg:1];B[ge]LB[ge:2];W[fe]LB[fe:3];B[ff]LB[ff:4];W[gf]LB[gf:5];B[fd]LB[fd:6];W[gd]LB[gd:7];B[ee]LB[ee:8];W[he]LB[he:9];W[fe]LB[ee:8][fd:6][fe:3][ff:4][gd:7][ge:2][gf:5][gg:1][he:9])"
+						},
+						{
+							"id": "c5s6-f6",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dd][df][ff][ge]AW[fc][fe][gg];W[gf]LB[gf:5];B[he]LB[he:6];W[fd]LB[fd:7];B[ef]LB[ef:8];LB[ef:8][fd:7][gf:5][he:6])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": [
+		{
+			"fromChapter": 5,
+			"fromSection": "5.6",
+			"fromAnchor": "c5s6",
+			"fromLessonAnchor": "c5s6",
+			"label": "7.1, Windmills to pancakes",
+			"href": "ch7.xhtml#c7s1",
+			"toChapter": 7,
+			"toSection": "7.1",
+			"toAnchor": "c7s1",
+			"toLesson": "7 - Eight Faces of Cutting/lesson-49.json",
+			"context": "White 1 here is almost a trick play. With 6 Black falls for the ko lock (left). Black should instead cut resolutely and fight (right). (See also section 7.1, Windmills to pancakes.)"
+		}
+	]
+}

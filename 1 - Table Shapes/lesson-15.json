@@ -1,0 +1,333 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-15",
+	"title": "1.2 Building tables",
+	"rank": "10k",
+	"level": null,
+	"description": "Black builds a table shape. (Left) Black’s one-point jump emerges reinforced. (Right) Now White is likely to occupy the key point for eyes. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 15,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "809554b5-e52f-56a9-a8a3-58f925c761df",
+			"type": "lesson",
+			"title": "Guided lesson: 1.2 Building tables",
+			"file": "/api/lessonbuilder/lesson-15/sgf/809554b5-e52f-56a9-a8a3-58f925c761df",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jo][jq]AW[gq][lq]C[Shape Up! Chapter 1: Table Shapes\n\n1.2 Building tables];C[Figure 1];B[lp]LB[lp:1];W[mp]LB[mp:2];B[lo]LB[lo:3];LB[lo:3][lp:1][mp:2];C[Figure 2];W[kq]LB[kq:4];C[Black builds a table shape. (Left) Black’s one-point jump emerges reinforced. (Right) Now White is likely to occupy the key point for eyes.];C[Figure 3];B[jp]LB[jp:5];AE[gq][jp]C[Figure 4];B[kp]LB[kp:5];W[jr]LB[jr:6];B[iq]LB[iq:7];W[ir]LB[ir:8];B[hq]LB[hq:9];LB[hq:9][iq:7][ir:8][jr:6][kn:B][kp:5][mq:A];C[(Left) Black plays the firm bamboo joint shape with 5, to prevent White connecting along the edge. (Right) Without the White stone on the side, Black might instead play this way. The cutting point at A remains, Black 5 works to take one liberty off White’s two-stone chain, and Black has the chance of making an eye with a play at B.];C[Figure 5];B[mq]LB[mq:1];W[nq]LB[nq:2];B[mr]LB[mr:3];W[lr]LB[lr:4];B[ls]LB[ls:5];W[kr]LB[kr:6];B[nr]LB[nr:7];LB[kr:6][lr:4][ls:5][mq:1][mr:3][nq:2][nr:7];AE[hq][iq][ir][jo][jq][jr][kp][kq][kr][lo][lp][lq][lr][ls][mp][mq][mr][nq][nr]AB[do][dq][ep][fo][fp]AW[dr][eq][fq][gp]C[Figure 6];B[cr]LB[cr:1];W[cq]LB[cq:2];B[cp]LB[cp:3];LB[cp:3][cq:2][cr:1];C[(Left) Because White has bad shape Black 1 here is hard to answer. White cannot prosper in this fight. Therefore the cutting point needs immediate defence. (Right) In some cases Black can even set up an obstinate ko.];AE[cp][cq][cr][do][dq][dr][ep][eq][fo][fp][fq][gp]AB[ho][hq]AW[jq]C[Figure 7];B[jp]LB[jp:1];W[kp]LB[kp:2];B[ip]LB[ip:3];LB[ip:3][jp:1][kp:2];TR[ho]C[Figure 8];W[ko]LB[ko:4]TR[ho];B[kq]LB[kq:5]TR[ho];W[lq]LB[lq:6]TR[ho];B[kr]LB[kr:7]TR[ho];W[mp]LB[mp:8]TR[ho];B[jr]LB[jr:9]TR[ho];LB[jr:9][ko:4][kq:5][kr:7][lq:6][mp:8]TR[ho];C[In contrast consider what may happen if Black plays 3 as here. If White continues by sacrificing one stone (right), Black’s result is a failure from the point of view of shape – the ● stone is doing little work, it is much too close to a Black group that is now strong. Efficiency is a major factor in go.];AE[ip][jp][jr][ko][kp][kq][kr][lq][mp]AB[hp]AW[fn][gp]C[Figure 9];B[jp]LB[jp:1];W[kp]LB[kp:2];B[ko]LB[ko:3];LB[jp:1][ko:3][kp:2];TR[gp][hp]C[8: connects];AW[jo]LB[jo:4]TR[gp][hp];AB[jn]LB[jn:5]TR[gp][hp];AE[jp]AW[ip]LB[ip:6]TR[gp][hp];AB[io]LB[io:7]TR[gp][hp];AW[jp]LB[jp:8]TR[gp][hp];AB[im]LB[im:9]TR[gp][hp];AB[jp]LB[im:9][io:7][ip:6][jn:5][jo:4]TR[gp][hp];C[In other circumstances Black may choose a different plan (left). The intention is to sacrifice one stone (right). In that diagram White 8 connects below 4. After Black 9 the Black group has developed good shape in the centre; and the earlier exchange of the two marked stones clearly favours Black. The single stone capture with 4 and 6 is a famous shape (see box below).];C[The ponnuki];AE[fn][gp][ho][hq][im][ip][jn]AB[jo][jq][kp][lp]AW[io][jp][ko]C[Figure 11];W[jn]LB[jn:1];C[This strong shape, resulting from the capture of a single stone in the centre of the board, is called ponnuki. There is a proverb saying ponnuki is worth thirty points.];C[Roughly speaking, that means the three White plays (net – Black has had a stone captured) making up the shape each have value ten points. This is normal for plays in the middle of the game. But if the ponnuki is confined, as in the example shown immediately above, its influence is less, and its value also.\n\nWhen it occurs in the centre of the board, a ponnuki may have considerable influence.];AE[hp][io][jn][jp][jq][ko][kp][lp]AB[ce][eb][ed][fc][fd][gd][hd][ie]AW[dc][ec][fb][gb][gc][hc][id][je]C[Figure 12];AB[cc]LB[cc:1];AW[if]LB[if:2];AB[db]LB[db:3];AE[ie]AW[he]LB[he:4];AB[ie]LB[cc:1][db:3][he:4][if:2];C[This is a common position in which it may be a good exchange for White to make a ponnuki, at the cost of many points in the corner. The full value of White 2 and 4 will be seen in the middlegame fighting.];AE[ce][db][fd][gb][gc][gd][hc][hd][he][id][ie][if][je]AB[cd][dd][ec][fb]AW[cc][eb][fc]C[Figure 13];AW[gb]LB[gb:1];AB[db]LB[db:2];AE[fb]AW[fa]LB[fa:3];AB[cb]LB[cb:4];AB[fb]LB[cb:4][db:2][fa:3][gb:1];AE[cb][db][fa][gb]C[Figure 14];AW[db]LB[db:1];AB[gc]LB[gc:2];AW[bd]LB[bd:3];AB[be]LB[be:4];AW[bc]LB[bc:5];AE[fc]AB[fd]LB[fd:6];AW[fc]LB[bc:5][bd:3][be:4][db:1][fd:6][gc:2];C[Here, after a 3–3 invasion, it should be better for White to make the capture of the single stone in the left-hand diagram, even though Black then recaptures the corner. The White group formed by the ponnuki is quite robust: it has good eye shape already, and White probably doesn’t need to add a stone to it immediately.];C[In the right-hand diagram White takes the corner, but Black has good outside influence. When Black captures with 6 it is a matter of taking off a stone caught in a ladder, before a ladder-breaker is played. It also forms a ponnuki shape. Black has a cutting point, but otherwise thick shape useful in fighting.\n\nThe value of 30 points put on a ponnuki by the proverb must be qualified, as we have seen, when it is prevented from exerting full influence; but also when too close to other influence.])"
+		},
+		{
+			"id": "077b203b-8610-5b65-9f5b-21e8a029c65e",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 1.2 Building tables",
+			"file": "/api/lessonbuilder/lesson-15/sgf/077b203b-8610-5b65-9f5b-21e8a029c65e",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jo][jq]AW[gq][lq]C[Black builds a table shape. (Left) Black’s one-point jump emerges reinforced. (Right) Now White is likely to occupy the key point for eyes.\n\nBlack to play. Find the next move.];B[lp]TE[1]LB[lp:1]C[Black builds a table shape. (Left) Black’s one-point jump emerges reinforced. (Right) Now White is likely to occupy the key point for eyes.];W[mp]LB[mp:2];B[lo]LB[lo:3])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-1",
+				"shape",
+				"cut",
+				"eye",
+				"jump",
+				"invasion",
+				"influence"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/high_table1"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/bamboo_joint"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/ponnuki"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/one_space_jump"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/cap"
+				},
+				{
+					"type": "concept",
+					"id": "terms/eye"
+				},
+				{
+					"type": "concept",
+					"id": "terms/false-eye"
+				},
+				{
+					"type": "concept",
+					"id": "terms/liberties"
+				},
+				{
+					"type": "concept",
+					"id": "terms/connection"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "1.2 Building tables",
+		"rank": "10k",
+		"lessonNumber": 15,
+		"content": "Black builds a table shape. (Left) Black’s one-point jump emerges reinforced. (Right) Now White is likely to occupy the key point for eyes. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-15",
+			"lessonNumber": 15,
+			"lessonTitle": "1.2 Building tables",
+			"introSgf": "/api/lessonbuilder/lesson-15/sgf/809554b5-e52f-56a9-a8a3-58f925c761df",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-15/sgf/077b203b-8610-5b65-9f5b-21e8a029c65e"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-15"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-1",
+		"shape",
+		"cut",
+		"eye",
+		"jump",
+		"invasion",
+		"influence"
+	],
+	"conceptReferences": [
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/high_table1"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/bamboo_joint"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/ponnuki"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/one_space_jump"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/cap"
+		},
+		{
+			"type": "concept",
+			"id": "terms/eye"
+		},
+		{
+			"type": "concept",
+			"id": "terms/false-eye"
+		},
+		{
+			"type": "concept",
+			"id": "terms/liberties"
+		},
+		{
+			"type": "concept",
+			"id": "terms/connection"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 1,
+		"chapterTitle": "Table Shapes",
+		"section": "1.2",
+		"sectionTitle": "1.2 Building tables",
+		"anchor": "c1s2",
+		"figures": [
+			"c1s2-f1",
+			"c1s2-f2",
+			"c1s2-f3",
+			"c1s2-f4",
+			"c1s2-f5",
+			"c1s2-f6",
+			"c1s2-f7",
+			"c1s2-f8",
+			"c1s2-f9",
+			"c1s2-f10",
+			"c1s2-f11",
+			"c1s2-f12",
+			"c1s2-f13",
+			"c1s2-f14"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "Black builds a table shape. (Left) Black’s one-point jump emerges reinforced. (Right) Now White is likely to occupy the key point for eyes.",
+					"figures": [
+						{
+							"id": "c1s2-f1",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jo][jq]AW[gq][lq];B[lp]LB[lp:1];W[mp]LB[mp:2];B[lo]LB[lo:3];LB[lo:3][lp:1][mp:2])"
+						},
+						{
+							"id": "c1s2-f2",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[jo][jq][lo][lp]AW[gq][lq][mp];W[kq]LB[kq:4])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) Black plays the firm bamboo joint shape with 5, to prevent White connecting along the edge. (Right) Without the White stone on the side, Black might instead play this way. The cutting point at A remains, Black 5 works to take one liberty off White’s two-stone chain, and Black has the chance of making an eye with a play at B.",
+					"figures": [
+						{
+							"id": "c1s2-f3",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jo][jq][lo][lp]AW[gq][kq][lq][mp];B[jp]LB[jp:5])"
+						},
+						{
+							"id": "c1s2-f4",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jo][jq][lo][lp]AW[kq][lq][mp];B[kp]LB[kp:5];W[jr]LB[jr:6];B[iq]LB[iq:7];W[ir]LB[ir:8];B[hq]LB[hq:9];LB[hq:9][iq:7][ir:8][jr:6][kn:B][kp:5][mq:A])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) Because White has bad shape Black 1 here is hard to answer. White cannot prosper in this fight. Therefore the cutting point needs immediate defence. (Right) In some cases Black can even set up an obstinate ko.",
+					"figures": [
+						{
+							"id": "c1s2-f5",
+							"caption": "",
+							"moves": 7,
+							"steps": 8,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[hq][iq][jo][jq][kp][lo][lp]AW[ir][jr][kq][lq][mp];B[mq]LB[mq:1];W[nq]LB[nq:2];B[mr]LB[mr:3];W[lr]LB[lr:4];B[ls]LB[ls:5];W[kr]LB[kr:6];B[nr]LB[nr:7];LB[kr:6][lr:4][ls:5][mq:1][mr:3][nq:2][nr:7])"
+						},
+						{
+							"id": "c1s2-f6",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[do][dq][ep][fo][fp]AW[dr][eq][fq][gp];B[cr]LB[cr:1];W[cq]LB[cq:2];B[cp]LB[cp:3];LB[cp:3][cq:2][cr:1])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "In contrast consider what may happen if Black plays 3 as here. If White continues by sacrificing one stone (right), Black’s result is a failure from the point of view of shape – the ● stone is doing little work, it is much too close to a Black group that is now strong. Efficiency is a major factor in go.",
+					"figures": [
+						{
+							"id": "c1s2-f7",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ho][hq]AW[jq];B[jp]LB[jp:1];W[kp]LB[kp:2];B[ip]LB[ip:3];LB[ip:3][jp:1][kp:2])"
+						},
+						{
+							"id": "c1s2-f8",
+							"caption": "",
+							"moves": 6,
+							"steps": 7,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ho][hq][ip][jp]AW[jq][kp]TR[ho];W[ko]LB[ko:4]TR[ho];B[kq]LB[kq:5]TR[ho];W[lq]LB[lq:6]TR[ho];B[kr]LB[kr:7]TR[ho];W[mp]LB[mp:8]TR[ho];B[jr]LB[jr:9]TR[ho];LB[jr:9][ko:4][kq:5][kr:7][lq:6][mp:8]TR[ho])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "In other circumstances Black may choose a different plan (left). The intention is to sacrifice one stone (right). In that diagram White 8 connects below 4. After Black 9 the Black group has developed good shape in the centre; and the earlier exchange of the two marked stones clearly favours Black. The single stone capture with 4 and 6 is a famous shape (see box below).",
+					"figures": [
+						{
+							"id": "c1s2-f9",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ho][hp][hq]AW[fn][gp][jq];B[jp]LB[jp:1];W[kp]LB[kp:2];B[ko]LB[ko:3];LB[jp:1][ko:3][kp:2])"
+						},
+						{
+							"id": "c1s2-f10",
+							"caption": "8: connects",
+							"moves": 0,
+							"steps": 7,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ho][hp][hq][jp][ko]AW[fn][gp][jq][kp]TR[gp][hp]C[8: connects];AW[jo]LB[jo:4]TR[gp][hp];AB[jn]LB[jn:5]TR[gp][hp];AE[jp]AW[ip]LB[ip:6]TR[gp][hp];AB[io]LB[io:7]TR[gp][hp];AW[jp]LB[jp:8]TR[gp][hp];AB[im]LB[im:9]TR[gp][hp];AB[jp]LB[im:9][io:7][ip:6][jn:5][jo:4]TR[gp][hp])"
+						}
+					]
+				},
+				{
+					"heading": "The ponnuki",
+					"text": "This strong shape, resulting from the capture of a single stone in the centre of the board, is called ponnuki. There is a proverb saying ponnuki is worth thirty points.\n\nRoughly speaking, that means the three White plays (net – Black has had a stone captured) making up the shape each have value ten points. This is normal for plays in the middle of the game. But if the ponnuki is confined, as in the example shown immediately above, its influence is less, and its value also.\n\nWhen it occurs in the centre of the board, a ponnuki may have considerable influence.",
+					"figures": [
+						{
+							"id": "c1s2-f11",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[hp][jo][jq][kp][lp]AW[io][jp][ko];W[jn]LB[jn:1])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "This is a common position in which it may be a good exchange for White to make a ponnuki, at the cost of many points in the corner. The full value of White 2 and 4 will be seen in the middlegame fighting.",
+					"figures": [
+						{
+							"id": "c1s2-f12",
+							"caption": "",
+							"moves": 0,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ce][eb][ed][fc][fd][gd][hd][ie]AW[dc][ec][fb][gb][gc][hc][id][je];AB[cc]LB[cc:1];AW[if]LB[if:2];AB[db]LB[db:3];AE[ie]AW[he]LB[he:4];AB[ie]LB[cc:1][db:3][he:4][if:2])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Here, after a 3–3 invasion, it should be better for White to make the capture of the single stone in the left-hand diagram, even though Black then recaptures the corner. The White group formed by the ponnuki is quite robust: it has good eye shape already, and White probably doesn’t need to add a stone to it immediately.\n\nIn the right-hand diagram White takes the corner, but Black has good outside influence. When Black captures with 6 it is a matter of taking off a stone caught in a ladder, before a ladder-breaker is played. It also forms a ponnuki shape. Black has a cutting point, but otherwise thick shape useful in fighting.\n\nThe value of 30 points put on a ponnuki by the proverb must be qualified, as we have seen, when it is prevented from exerting full influence; but also when too close to other influence.",
+					"figures": [
+						{
+							"id": "c1s2-f13",
+							"caption": "",
+							"moves": 0,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cd][dd][ec][ed][fb]AW[cc][dc][eb][fc];AW[gb]LB[gb:1];AB[db]LB[db:2];AE[fb]AW[fa]LB[fa:3];AB[cb]LB[cb:4];AB[fb]LB[cb:4][db:2][fa:3][gb:1])"
+						},
+						{
+							"id": "c1s2-f14",
+							"caption": "",
+							"moves": 0,
+							"steps": 7,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cd][dd][ec][ed][fb]AW[cc][dc][eb][fc];AW[db]LB[db:1];AB[gc]LB[gc:2];AW[bd]LB[bd:3];AB[be]LB[be:4];AW[bc]LB[bc:5];AE[fc]AB[fd]LB[fd:6];AW[fc]LB[bc:5][bd:3][be:4][db:1][fd:6][gc:2])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": []
+}

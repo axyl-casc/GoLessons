@@ -1,0 +1,444 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-49",
+	"title": "7.1 Windmills to pancakes",
+	"rank": "10k",
+	"level": null,
+	"description": "There are a number of fundamental patterns in cross-cut fights. The first is the plain extension Black 1 here. Proverbially, it is better from Black than any of the four ways to play atari: Cross-cut? Extend!. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 49,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "ac06995f-a884-57ca-82cb-27a75e8df578",
+			"type": "lesson",
+			"title": "Guided lesson: 7.1 Windmills to pancakes",
+			"file": "/api/lessonbuilder/lesson-49/sgf/ac06995f-a884-57ca-82cb-27a75e8df578",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[hi][ij]AW[hj][ii]C[Shape Up! Chapter 7: Eight Faces of Cutting\n\n7.1 Windmills to pancakes];C[Figure 1];C[Figure 2];B[jj]LB[jj:1];C[There are a number of fundamental patterns in cross-cut fights. The first is the plain extension Black 1 here. Proverbially, it is better from Black than any of the four ways to play atari: Cross-cut? Extend!];AE[jj]C[Figure 3];B[ji]LB[ji:1];W[ih]LB[ih:2];B[jj]LB[jj:3];W[gi]LB[gi:4];LB[gi:4][ih:2][ji:1][jj:3];AE[gi][ih][ji]C[Figure 4];W[ih]LB[ih:2];B[gi]LB[gi:3];W[hk]LB[hk:4];LB[gi:3][hk:4][ih:2];C[The point is that Black 1 in the left-hand diagram turns out badly, if Black needs 3 also, and White can capture in a ladder. (Right) The windmill.];AE[gi][hi][hj][hk][ih][ii][ij][jj]AB[cp]AW[eq]C[Figure 5];W[do]LB[do:1];B[dp]LB[dp:2];W[ep]LB[ep:3];B[eo]LB[eo:4];W[dn]LB[dn:5];B[fo]LB[fo:6];LB[dn:5][do:1][dp:2][eo:4][ep:3][fo:6];AE[dn][do][dp][eo][ep][fo]C[Figure 6];W[do]LB[do:1];B[dp]LB[dp:2];W[ep]LB[ep:3];B[eo]LB[eo:4];W[dn]LB[dn:5];B[fo]LB[fo:6];W[bo]LB[bo:7];B[co]LB[co:8];W[cn]LB[cn:9];B[bp]LB[bp:10];W[bn]LB[bn:11];B[dq]LB[dq:12];W[er]LB[er:13];B[dr]LB[dr:14];W[hq]LB[hq:15];B[fm]LB[fm:16];W[dk]LB[dk:17];LB[bn:11][bo:7][bp:10][br:A][cn:9][co:8][dk:17][dn:5][do:1][dp:2][dq:12][dr:14][eo:4][ep:3][er:13][fm:16][fo:6][hq:15];C[(Left) Black 2 is an overplay, unless Black is already strong locally. Black 6 completes the windmill shape, which gives each of the struggling groups four liberties. (Right) White gains the advantage simply by developing on each side. Black 14 leaves the Black corner small and vulnerable (White at A is ko), while Black also has a weak group in the centre to worry about.];AE[bn][bo][bp][cn][co][dk][dn][do][dp][dq][dr][eo][eq][er][fm][fo][hq]C[Figure 7];W[dn]LB[dn:1];B[eo]LB[eo:2];W[do]LB[do:3];B[dp]LB[dp:4];W[eq]LB[eq:5];B[fo]LB[fo:6];LB[dn:1][do:3][dp:4][eo:2][eq:5][fo:6];AE[dn][do][dp][eo][eq][fo]AB[hp]C[Figure 8];AW[dn]LB[dn:1]TR[hp];AB[eo]LB[eo:2]TR[hp];AW[do]LB[do:3]TR[hp];AB[dp]LB[dp:4]TR[hp];AW[fo]LB[fo:5]TR[hp];AB[eq]LB[eq:6]TR[hp];AE[eo]AW[en]LB[en:7]TR[hp];AB[fq]LB[fq:8]TR[hp];AB[eo]LB[dn:1][do:3][dp:4][en:7][eo:2][eq:6][fo:5][fq:8]TR[hp];C[(Left) Black 2 here is also normally an overplay. (Right) With the ● pincer stone in place, though, White 1 is questionable. The ponnuki plus one stone isn’t efficient. If White played 5 at 6, and Black played 6 at 5, the windmill development would be assessed in Black’s favour (the lower White group has to work hard for life, the central Black group is relatively strong).];AE[cp][dn][do][dp][en][eo][ep][eq][fo][fq][hp]AB[hj][ik]AW[hk][ij]C[Figure 9];B[gj]LB[gj:1];W[hl]LB[hl:2];B[il]LB[il:3];W[jj]LB[jj:4];LB[gj:1][hl:2][il:3][jj:4];AE[jj]C[Figure 10];W[ii]LB[ii:4];C[This T-shape (left) and asymmetric shape (right) also come up, in close fighting. Naturally Black 3 creates a shortage of liberties, for both sides.];AE[gj][hj][hk][hl][ii][ij][ik][il]AB[fo][go][hp][hq]AW[dq][gp][gq][ho]C[Figure 11];W[hr]LB[hr:1];B[ir]LB[ir:2];W[gr]LB[gr:3];LB[gr:3][hr:1][iq:C][ir:2][jp:A][jq:B];C[Figure 12];AB[jp]LB[jp:1];AW[iq]LB[iq:2];AB[ip]LB[ip:3];AW[jq]LB[jq:4];AB[kq]LB[kq:5];AW[jr]LB[jr:6];AB[kr]LB[kr:7];AE[ir]AW[is]LB[is:8];AB[ko]LB[ko:9];AW[hn]LB[hn:10];AB[fm]LB[fm:11];AB[ir]LB[fm:11][hn:10][ip:3][iq:2][is:8][jp:1][jq:4][jr:6][ko:9][kq:5][kr:7];C[Here (left) White 1 is clearly better than allowing Black to play at 3. Next should Black play A, B, or C? (Right) The idea of Black at A: sacrifice one stone and attack in the centre. White 2 is bad when White is already alive.];AE[fm][hn][ip][iq][is][jp][jq][jr][ko][kq][kr]C[Figure 13];B[jq]LB[jq:1];W[io]LB[io:2];B[jp]LB[jp:3];LB[io:2][jp:3][jq:1];AE[jp]C[Figure 14];B[fm]LB[fm:1];W[jp]LB[jp:2];B[iq]LB[iq:3];W[lq]LB[lq:4];B[kp]LB[kp:5];W[ko]LB[ko:6];LB[fm:1][iq:3][jp:2][ko:6][kp:5][lq:4];C[The problem with the hanging connection at B is that Black may need also to play at A, anyway (left). If Black omits 3 in the left-hand diagram, White 2 and 4 (right) are powerful. (See 9.1 for more on this pattern.)];AE[fm][io][iq][jp][jq][ko][kp][lq]C[Figure 15];B[iq]LB[iq:1];W[hn]LB[hn:2];LB[hn:2][iq:1];AE[dq][fo][go][gp][gq][gr][hn][ho][hp][hq][hr][iq][ir]AB[hh][ih][ji][ki]AW[hi][ii][jh][kh]C[Figure 16];C[Therefore in some cases (though not this particular one, where White is strong already on the edge), the solid connection C (left) may be best. It keeps White weak on both sides, even though it is not intrinsically good shape. (Right) We call this extreme example of shortage of liberties a pancake. The diagrams that follow show some cases leading towards it. Naturally enough the fighting can become most difficult.];AE[hh][hi][ih][ii][jh][ji][kh][ki]AB[dd][df][ff][ge]AW[fc][fe][gf][gg]C[Figure 17];B[gd]LB[gd:1];W[fd]LB[fd:2];B[fg]LB[fg:3];LB[fd:2][fg:3][gd:1];C[Figure 18];W[gc]LB[gc:4];B[ie]LB[ie:5];W[gh]LB[gh:6];B[hc]LB[hc:7];W[hb]LB[hb:8];B[ic]LB[ic:9];W[ib]LB[ib:10];B[jc]LB[jc:11];W[db]LB[db:12];LB[db:12][gc:4][gh:6][hb:8][hc:7][ib:10][ic:9][ie:5][jc:11];C[This might happen in the example from 5.6. However White finds it easy to exploit Black’s lack of liberties, so Black 1 is the wrong way to fight.];AE[db][dd][df][fc][fd][fe][ff][fg][gc][gd][ge][gf][gg][gh][hb][hc][ib][ic][ie][jc]AB[fq][kq]AW[io][iq]C[Figure 19];W[lp]LB[lp:1];B[kp]LB[kp:2];W[ko]LB[ko:3];B[lo]LB[lo:4];W[mo]LB[mo:5];B[ln]LB[ln:6];W[kn]LB[kn:7];LB[fp:x][gp:x][gq:x][kn:7][ko:3][kp:2][ln:6][lo:4][lp:1][mo:5];C[Figure 20];B[mp]LB[mp:8];W[lq]LB[lq:9];B[mq]LB[mq:10];W[lr]LB[lr:11];B[kr]LB[kr:12];W[mr]LB[mr:13];B[nr]LB[nr:14];W[nq]LB[nq:15];B[np]LB[np:16];W[lm]LB[lm:17];LB[kr:12][lm:17][lq:9][lr:11][mp:8][mq:10][mr:13][no:A][np:16][nq:15][nr:14];C[Fighting along these lines can break out in several different openings, leading to pancake-like continuations. To play the cut at 2, Black really needs a stone in support as shown, or on one of the ‘x’ points, and also a favourable ladder. White’s plan with 5 and 7, up to 17 (and relying on A) must fail. If Black has to play 8 at 9 to move out, no good can come of it.];AE[kn][kr][lm][ln][lo][lq][lr][mo][mp][mq][mr][np][nq][nr]C[Figure 21];B[lo]LB[lo:4];W[lq]LB[lq:5];B[lr]LB[lr:6];W[kr]LB[kr:7];B[jr]LB[jr:8];W[jq]LB[jq:9];B[ks]LB[ks:10];W[jp]LB[jp:11];W[kr]LB[jp:11][jq:9][jr:8][kr:7][ks:10][lo:4][lq:5][lr:6];AE[kr]AB[kp][kq]C[Figure 22];B[kr]LB[kr:12]TR[fq];W[nq]LB[nq:13]TR[fq];B[kn]LB[kn:14]TR[fq];W[jo]LB[jo:15]TR[fq];B[mr]LB[mr:16]TR[fq];W[np]LB[np:17]TR[fq];B[ir]LB[ir:18]TR[fq];LB[ir:18][jo:15][kn:14][kr:12][mr:16][np:17][nq:13]TR[fq];C[When White plays 5 in this way, it has the intention of forcing Black into a low position. The ● stone ends up on a good point after 18; if it had been on the fourth line instead, this variation would be questionable for Black. This is an example of a fight highly dependent on context, with a ladder running north-east and stones to the west mattering greatly.])"
+		},
+		{
+			"id": "d3bef4ad-75b2-5edd-a85e-193754871623",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 7.1 Windmills to pancakes",
+			"file": "/api/lessonbuilder/lesson-49/sgf/d3bef4ad-75b2-5edd-a85e-193754871623",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[hi][ij]AW[hj][ii]C[There are a number of fundamental patterns in cross-cut fights. The first is the plain extension Black 1 here. Proverbially, it is better from Black than any of the four ways to play atari: Cross-cut? Extend!\n\nBlack to play. Find the next move.];B[jj]TE[1]LB[jj:1]C[There are a number of fundamental patterns in cross-cut fights. The first is the plain extension Black 1 here. Proverbially, it is better from Black than any of the four ways to play atari: Cross-cut? Extend!])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-7",
+				"shape",
+				"connection",
+				"cut",
+				"liberties",
+				"pincer",
+				"opening",
+				"forcing"
+			],
+			"conceptReferences": [
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/crosscut"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/ponnuki"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/cap"
+				},
+				{
+					"type": "concept",
+					"id": "terms/liberties"
+				},
+				{
+					"type": "concept",
+					"id": "terms/connection"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/atari"
+				},
+				{
+					"type": "concept",
+					"id": "terms/kikashi"
+				},
+				{
+					"type": "concept",
+					"id": "terms/pincer"
+				},
+				{
+					"type": "concept",
+					"id": "terms/extend"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "7.1 Windmills to pancakes",
+		"rank": "10k",
+		"lessonNumber": 49,
+		"content": "There are a number of fundamental patterns in cross-cut fights. The first is the plain extension Black 1 here. Proverbially, it is better from Black than any of the four ways to play atari: Cross-cut? Extend!. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-49",
+			"lessonNumber": 49,
+			"lessonTitle": "7.1 Windmills to pancakes",
+			"introSgf": "/api/lessonbuilder/lesson-49/sgf/ac06995f-a884-57ca-82cb-27a75e8df578",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-49/sgf/d3bef4ad-75b2-5edd-a85e-193754871623"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-49"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-7",
+		"shape",
+		"connection",
+		"cut",
+		"liberties",
+		"pincer",
+		"opening",
+		"forcing"
+	],
+	"conceptReferences": [
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/crosscut"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/ponnuki"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/cap"
+		},
+		{
+			"type": "concept",
+			"id": "terms/liberties"
+		},
+		{
+			"type": "concept",
+			"id": "terms/connection"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/atari"
+		},
+		{
+			"type": "concept",
+			"id": "terms/kikashi"
+		},
+		{
+			"type": "concept",
+			"id": "terms/pincer"
+		},
+		{
+			"type": "concept",
+			"id": "terms/extend"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 7,
+		"chapterTitle": "Eight Faces of Cutting",
+		"section": "7.1",
+		"sectionTitle": "7.1 Windmills to pancakes",
+		"anchor": "c7s1",
+		"figures": [
+			"c7s1-f1",
+			"c7s1-f2",
+			"c7s1-f3",
+			"c7s1-f4",
+			"c7s1-f5",
+			"c7s1-f6",
+			"c7s1-f7",
+			"c7s1-f8",
+			"c7s1-f9",
+			"c7s1-f10",
+			"c7s1-f11",
+			"c7s1-f12",
+			"c7s1-f13",
+			"c7s1-f14",
+			"c7s1-f15",
+			"c7s1-f16",
+			"c7s1-f17",
+			"c7s1-f18",
+			"c7s1-f19",
+			"c7s1-f20",
+			"c7s1-f21",
+			"c7s1-f22"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "There are a number of fundamental patterns in cross-cut fights. The first is the plain extension Black 1 here. Proverbially, it is better from Black than any of the four ways to play atari: Cross-cut? Extend!",
+					"figures": [
+						{
+							"id": "c7s1-f1",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[hi][ij]AW[hj][ii])"
+						},
+						{
+							"id": "c7s1-f2",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[hi][ij]AW[hj][ii];B[jj]LB[jj:1])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "The point is that Black 1 in the left-hand diagram turns out badly, if Black needs 3 also, and White can capture in a ladder. (Right) The windmill.",
+					"figures": [
+						{
+							"id": "c7s1-f3",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[hi][ij]AW[hj][ii];B[ji]LB[ji:1];W[ih]LB[ih:2];B[jj]LB[jj:3];W[gi]LB[gi:4];LB[gi:4][ih:2][ji:1][jj:3])"
+						},
+						{
+							"id": "c7s1-f4",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[hi][ij][jj]AW[hj][ii];W[ih]LB[ih:2];B[gi]LB[gi:3];W[hk]LB[hk:4];LB[gi:3][hk:4][ih:2])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) Black 2 is an overplay, unless Black is already strong locally. Black 6 completes the windmill shape, which gives each of the struggling groups four liberties. (Right) White gains the advantage simply by developing on each side. Black 14 leaves the Black corner small and vulnerable (White at A is ko), while Black also has a weak group in the centre to worry about.",
+					"figures": [
+						{
+							"id": "c7s1-f5",
+							"caption": "",
+							"moves": 6,
+							"steps": 7,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cp]AW[eq];W[do]LB[do:1];B[dp]LB[dp:2];W[ep]LB[ep:3];B[eo]LB[eo:4];W[dn]LB[dn:5];B[fo]LB[fo:6];LB[dn:5][do:1][dp:2][eo:4][ep:3][fo:6])"
+						},
+						{
+							"id": "c7s1-f6",
+							"caption": "",
+							"moves": 17,
+							"steps": 18,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cp]AW[eq];W[do]LB[do:1];B[dp]LB[dp:2];W[ep]LB[ep:3];B[eo]LB[eo:4];W[dn]LB[dn:5];B[fo]LB[fo:6];W[bo]LB[bo:7];B[co]LB[co:8];W[cn]LB[cn:9];B[bp]LB[bp:10];W[bn]LB[bn:11];B[dq]LB[dq:12];W[er]LB[er:13];B[dr]LB[dr:14];W[hq]LB[hq:15];B[fm]LB[fm:16];W[dk]LB[dk:17];LB[bn:11][bo:7][bp:10][br:A][cn:9][co:8][dk:17][dn:5][do:1][dp:2][dq:12][dr:14][eo:4][ep:3][er:13][fm:16][fo:6][hq:15])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) Black 2 here is also normally an overplay. (Right) With the ● pincer stone in place, though, White 1 is questionable. The ponnuki plus one stone isn’t efficient. If White played 5 at 6, and Black played 6 at 5, the windmill development would be assessed in Black’s favour (the lower White group has to work hard for life, the central Black group is relatively strong).",
+					"figures": [
+						{
+							"id": "c7s1-f7",
+							"caption": "",
+							"moves": 6,
+							"steps": 7,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cp]AW[ep];W[dn]LB[dn:1];B[eo]LB[eo:2];W[do]LB[do:3];B[dp]LB[dp:4];W[eq]LB[eq:5];B[fo]LB[fo:6];LB[dn:1][do:3][dp:4][eo:2][eq:5][fo:6])"
+						},
+						{
+							"id": "c7s1-f8",
+							"caption": "",
+							"moves": 0,
+							"steps": 9,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cp][hp]AW[ep]TR[hp];AW[dn]LB[dn:1]TR[hp];AB[eo]LB[eo:2]TR[hp];AW[do]LB[do:3]TR[hp];AB[dp]LB[dp:4]TR[hp];AW[fo]LB[fo:5]TR[hp];AB[eq]LB[eq:6]TR[hp];AE[eo]AW[en]LB[en:7]TR[hp];AB[fq]LB[fq:8]TR[hp];AB[eo]LB[dn:1][do:3][dp:4][en:7][eo:2][eq:6][fo:5][fq:8]TR[hp])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "This T-shape (left) and asymmetric shape (right) also come up, in close fighting. Naturally Black 3 creates a shortage of liberties, for both sides.",
+					"figures": [
+						{
+							"id": "c7s1-f9",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[hj][ik]AW[hk][ij];B[gj]LB[gj:1];W[hl]LB[hl:2];B[il]LB[il:3];W[jj]LB[jj:4];LB[gj:1][hl:2][il:3][jj:4])"
+						},
+						{
+							"id": "c7s1-f10",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[gj][hj][ik][il]AW[hk][hl][ij];W[ii]LB[ii:4])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Here (left) White 1 is clearly better than allowing Black to play at 3. Next should Black play A, B, or C? (Right) The idea of Black at A: sacrifice one stone and attack in the centre. White 2 is bad when White is already alive.",
+					"figures": [
+						{
+							"id": "c7s1-f11",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[fo][go][hp][hq]AW[dq][gp][gq][ho];W[hr]LB[hr:1];B[ir]LB[ir:2];W[gr]LB[gr:3];LB[gr:3][hr:1][iq:C][ir:2][jp:A][jq:B])"
+						},
+						{
+							"id": "c7s1-f12",
+							"caption": "",
+							"moves": 0,
+							"steps": 12,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[fo][go][hp][hq][ir]AW[dq][gp][gq][gr][ho][hr];AB[jp]LB[jp:1];AW[iq]LB[iq:2];AB[ip]LB[ip:3];AW[jq]LB[jq:4];AB[kq]LB[kq:5];AW[jr]LB[jr:6];AB[kr]LB[kr:7];AE[ir]AW[is]LB[is:8];AB[ko]LB[ko:9];AW[hn]LB[hn:10];AB[fm]LB[fm:11];AB[ir]LB[fm:11][hn:10][ip:3][iq:2][is:8][jp:1][jq:4][jr:6][ko:9][kq:5][kr:7])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "The problem with the hanging connection at B is that Black may need also to play at A, anyway (left). If Black omits 3 in the left-hand diagram, White 2 and 4 (right) are powerful. (See 9.1 for more on this pattern.)",
+					"figures": [
+						{
+							"id": "c7s1-f13",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[fo][go][hp][hq][ir]AW[dq][gp][gq][gr][ho][hr];B[jq]LB[jq:1];W[io]LB[io:2];B[jp]LB[jp:3];LB[io:2][jp:3][jq:1])"
+						},
+						{
+							"id": "c7s1-f14",
+							"caption": "",
+							"moves": 6,
+							"steps": 7,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[fo][go][hp][hq][ir][jq]AW[dq][gp][gq][gr][ho][hr][io];B[fm]LB[fm:1];W[jp]LB[jp:2];B[iq]LB[iq:3];W[lq]LB[lq:4];B[kp]LB[kp:5];W[ko]LB[ko:6];LB[fm:1][iq:3][jp:2][ko:6][kp:5][lq:4])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Therefore in some cases (though not this particular one, where White is strong already on the edge), the solid connection C (left) may be best. It keeps White weak on both sides, even though it is not intrinsically good shape. (Right) We call this extreme example of shortage of liberties a pancake. The diagrams that follow show some cases leading towards it. Naturally enough the fighting can become most difficult.",
+					"figures": [
+						{
+							"id": "c7s1-f15",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[fo][go][hp][hq][ir]AW[dq][gp][gq][gr][ho][hr];B[iq]LB[iq:1];W[hn]LB[hn:2];LB[hn:2][iq:1])"
+						},
+						{
+							"id": "c7s1-f16",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[hh][ih][ji][ki]AW[hi][ii][jh][kh])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "This might happen in the example from 5.6. However White finds it easy to exploit Black’s lack of liberties, so Black 1 is the wrong way to fight.",
+					"figures": [
+						{
+							"id": "c7s1-f17",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[dd][df][ff][ge]AW[fc][fe][gf][gg];B[gd]LB[gd:1];W[fd]LB[fd:2];B[fg]LB[fg:3];LB[fd:2][fg:3][gd:1])"
+						},
+						{
+							"id": "c7s1-f18",
+							"caption": "",
+							"moves": 9,
+							"steps": 10,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dd][df][ff][fg][gd][ge]AW[fc][fd][fe][gf][gg];W[gc]LB[gc:4];B[ie]LB[ie:5];W[gh]LB[gh:6];B[hc]LB[hc:7];W[hb]LB[hb:8];B[ic]LB[ic:9];W[ib]LB[ib:10];B[jc]LB[jc:11];W[db]LB[db:12];LB[db:12][gc:4][gh:6][hb:8][hc:7][ib:10][ic:9][ie:5][jc:11])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Fighting along these lines can break out in several different openings, leading to pancake-like continuations. To play the cut at 2, Black really needs a stone in support as shown, or on one of the ‘x’ points, and also a favourable ladder. White’s plan with 5 and 7, up to 17 (and relying on A) must fail. If Black has to play 8 at 9 to move out, no good can come of it.",
+					"figures": [
+						{
+							"id": "c7s1-f19",
+							"caption": "",
+							"moves": 7,
+							"steps": 8,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[fq][kq]AW[io][iq];W[lp]LB[lp:1];B[kp]LB[kp:2];W[ko]LB[ko:3];B[lo]LB[lo:4];W[mo]LB[mo:5];B[ln]LB[ln:6];W[kn]LB[kn:7];LB[fp:x][gp:x][gq:x][kn:7][ko:3][kp:2][ln:6][lo:4][lp:1][mo:5])"
+						},
+						{
+							"id": "c7s1-f20",
+							"caption": "",
+							"moves": 10,
+							"steps": 11,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[fq][kp][kq][ln][lo]AW[io][iq][kn][ko][lp][mo];B[mp]LB[mp:8];W[lq]LB[lq:9];B[mq]LB[mq:10];W[lr]LB[lr:11];B[kr]LB[kr:12];W[mr]LB[mr:13];B[nr]LB[nr:14];W[nq]LB[nq:15];B[np]LB[np:16];W[lm]LB[lm:17];LB[kr:12][lm:17][lq:9][lr:11][mp:8][mq:10][mr:13][no:A][np:16][nq:15][nr:14])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "When White plays 5 in this way, it has the intention of forcing Black into a low position. The ● stone ends up on a good point after 18; if it had been on the fourth line instead, this variation would be questionable for Black. This is an example of a fight highly dependent on context, with a ladder running north-east and stones to the west mattering greatly.",
+					"figures": [
+						{
+							"id": "c7s1-f21",
+							"caption": "",
+							"moves": 9,
+							"steps": 9,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[fq][kp][kq]AW[io][iq][ko][lp];B[lo]LB[lo:4];W[lq]LB[lq:5];B[lr]LB[lr:6];W[kr]LB[kr:7];B[jr]LB[jr:8];W[jq]LB[jq:9];B[ks]LB[ks:10];W[jp]LB[jp:11];W[kr]LB[jp:11][jq:9][jr:8][kr:7][ks:10][lo:4][lq:5][lr:6])"
+						},
+						{
+							"id": "c7s1-f22",
+							"caption": "",
+							"moves": 7,
+							"steps": 8,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[fq][jr][kp][kq][ks][lo][lr]AW[io][iq][jp][jq][ko][lp][lq]TR[fq];B[kr]LB[kr:12]TR[fq];W[nq]LB[nq:13]TR[fq];B[kn]LB[kn:14]TR[fq];W[jo]LB[jo:15]TR[fq];B[mr]LB[mr:16]TR[fq];W[np]LB[np:17]TR[fq];B[ir]LB[ir:18]TR[fq];LB[ir:18][jo:15][kn:14][kr:12][mr:16][np:17][nq:13]TR[fq])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": [
+		{
+			"fromChapter": 7,
+			"fromSection": "7.1",
+			"fromAnchor": "c7s1",
+			"fromLessonAnchor": "c7s1",
+			"label": "9.1",
+			"href": "ch9.xhtml#c9s1",
+			"toChapter": 9,
+			"toSection": "9.1",
+			"toAnchor": "c9s1",
+			"toLesson": "9 - Escapology/lesson-62.json",
+			"context": "The problem with the hanging connection at B is that Black may need also to play at A, anyway (left). If Black omits 3 in the left-hand diagram, White 2 and 4 (right) are powerful. (See 9.1 for more on this pattern.)"
+		},
+		{
+			"fromChapter": 7,
+			"fromSection": "7.1",
+			"fromAnchor": "c7s1",
+			"fromLessonAnchor": "c7s1",
+			"label": "5.6",
+			"href": "ch5.xhtml#c5s6",
+			"toChapter": 5,
+			"toSection": "5.6",
+			"toAnchor": "c5s6",
+			"toLesson": "5 - Close Range Play 2/lesson-44.json",
+			"context": "This might happen in the example from 5.6. However White finds it easy to exploit Black’s lack of liberties, so Black 1 is the wrong way to fight."
+		}
+	]
+}

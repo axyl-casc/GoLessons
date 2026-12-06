@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns1="https://gobooks.com" xmlns:ns2="http://www.w3.org/1999/xlink" version="1.1" viewBox="0 0 168 168" width="168" height="168">
+	<ns0:style type="text/css">
+.wt { font-size: 18px; font-family: Helvetica; font-weight: 500; fill: white; text-anchor: middle; alignment-baseline: central; letter-spacing: -0.05em; }</ns0:style>
+	<ns0:path d="M12,0V168M36,0V168M60,0V168M84,0V168M108,0V168M132,0V168M156,0V168M0,12H168M0,36H168M0,60H168M0,84H168M0,108H168M0,132H168M0,156H168" stroke="black" stroke-width="1.0">
+	</ns0:path>
+	<ns0:g ns1:v="1" visibility="visible">
+		<ns0:use x="84" y="84" ns2:href="#b">
+		</ns0:use>
+	</ns0:g>
+	<ns0:g ns1:v="1" visibility="visible">
+		<ns0:text x="84" y="84" class="wt">1</ns0:text>
+	</ns0:g>
+	<ns0:use x="108" y="84" ns2:href="#b">
+	</ns0:use>
+	<ns0:use x="84" y="108" ns2:href="#w">
+	</ns0:use>
+	<ns0:use x="108" y="108" ns2:href="#b">
+	</ns0:use>
+	<ns0:use x="84" y="132" ns2:href="#w">
+	</ns0:use>
+	<ns0:rect x="0" y="0" width="168" height="168" fill="none">
+	</ns0:rect>
+</ns0:svg>

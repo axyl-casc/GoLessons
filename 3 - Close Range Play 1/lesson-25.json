@@ -1,0 +1,339 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-25",
+	"title": "3.1 Tactical aspects of connections",
+	"rank": "10k",
+	"level": null,
+	"description": "Imagine you move to a large city. To begin with, you go everywhere by car or on foot. After a while you discover how to use public transport, and your life becomes a little easier if less individualistic. It is part of the experience of coming to belong, in your urban environment. This chapter and the two that follow it are at the heart of our conception of shape. After that, in Chapters 6 to 12, we look at special t. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 25,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "8f4d5147-1b68-5d54-b5c1-ee7d5d18bcde",
+			"type": "lesson",
+			"title": "Guided lesson: 3.1 Tactical aspects of connections",
+			"file": "/api/lessonbuilder/lesson-25/sgf/8f4d5147-1b68-5d54-b5c1-ee7d5d18bcde",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[hf][ih][je]C[Shape Up! Chapter 3: Close Range Play 1\n\n3.1 Tactical aspects of connections];C[Imagine you move to a large city. To begin with, you go everywhere by car or on foot. After a while you discover how to use public transport, and your life becomes a little easier if less individualistic. It is part of the experience of coming to belong, in your urban environment.\n\nThis chapter and the two that follow it are at the heart of our conception of shape. After that, in Chapters 6 to 12, we look at special topics that relate to particular kinds of fight. But first we try to lay down the basic principles of close range play. In order to feel ‘at home’ as a go player, one has to learn gradually the underlying map of the way stones interact. As our metaphor suggests, this may be a slow process depending on changing some habits and conforming more to the usual patterns.\n\nThe idea of fighting used in Chapter 2 needs expansion to show how shape really works. In this chapter we concentrate on monochrome (same colour) aspects of development of stones. These are of two kinds:\n\nIn Chapter 4 the emphasis is on plays at key points of the opponent’s shape (hane plays, the centre of three stones, angle plays as spoilers of eye shape). If you consistently occupy these points, or rather if your opponent allows you to have them, you will gain great advantage in local fighting without having to capture, or even cut. Unless the two players’ knowledge of these vital points is comparable, the game may quickly look like a mismatch with one player’s formations bent back on themselves, and short of liberties and eyes; in short, like a handicap game.\n\nChapter 5 picks up on shapes after the main types of contact plays. It is normal for contact fights to settle matters quickly, but there are many ways. We emphasise getting off to a good start in such fights.\n\nThis chapter goes into problems of developing your stones, taking into account short range effects. When it comes to ladders, loose ladders or nets, ‘close range’ has to be taken with a pinch of salt.];C[Figure 1];W[ig]LB[ig:1];B[hg]LB[hg:2];W[hh]LB[hh:3];B[jg]LB[jg:4];LB[hg:2][hh:3][ig:1][jg:4];AE[hf][hh][ig][ih][je][jg]AB[ii][jf]C[Figure 2];W[hh]LB[hh:1];B[ih]LB[ih:2];W[ig]LB[ig:3];B[if]LB[if:4];W[jg]LB[jg:5];B[kg]LB[kg:6];W[jh]LB[jh:7];B[ki]LB[ki:8];LB[hh:1][if:4][ig:3][ih:2][jg:5][jh:7][kg:6][ki:8];C[In these simple cases, attempted cutting plays fail to basic tactics.];AE[hg][hh][if][ig][ih][jf][jg][jh][kg][ki]AB[jk][kh]C[Figure 3];C[If you look, this shape is made up of two pairs of stones a knight’s move apart. A single knight’s move may be cut, depending on a ladder. The examples above show that the third stone in the formation is well placed for these ladders (which become a very short ladder, and a net). There are further cuts to try, of course.];AE[ii][jk][kh]AB[bq][co][cp][dp][eq][er][go]AW[cn][cq][dn][do][dq][ep][fp][fq]C[Figure 4];B[eo]LB[eo:1];W[fo]LB[fo:2];LB[eo:1][fo:2];C[Figure 5];B[en]LB[en:3];W[fm]LB[fm:4];B[em]LB[em:5];W[el]LB[el:6];B[dm]LB[dm:7];W[bn]LB[bn:8];B[bo]LB[bo:9];W[an]LB[an:10];B[cr]LB[cr:11];W[dl]LB[dl:12];B[cm]LB[cm:13];W[bl]LB[bl:14];B[fn]LB[fn:15];W[gn]LB[gn:16];B[gm]LB[gm:17];LB[an:10][bl:14][bm:B][bn:8][bo:9][bp:A][cm:13][cr:11][dl:12][dm:7][el:6][em:5][en:3][fm:4][fn:15][gm:17][gn:16];C[Sometimes much deeper reading is required. In this example, does Black 1 work? (Right) There are two important variations to take into account. Black must answer White 8 at 9, not A or else White can capture in a loose ladder with 12 and B. White 10 requires a response since it threatens White A. In the end Black survives and White is indeed cut.];AE[an][bl][bn][bo][bq][cm][cn][co][cp][cq][cr][dl][dm][dn][do][dp][dq][el][em][en][eo][ep][eq][er][fm][fn][fo][fp][fq][gm][gn][go]AB[cc][cd][eb]AW[dd][de]C[Figure 6];W[ch]LB[ch:1];AE[ch]C[Figure 7];W[ch]LB[ch:1];B[bf]LB[bf:2];W[cf]LB[cf:3];B[bg]LB[bg:4];W[fh]LB[fh:5];LB[bf:2][bg:4][cf:3][ch:1][fh:5];C[An example of the sort of idea professionals use to ‘work their stones harder’, to push for efficiency. This is another possible 3–3 variation, building in a different direction from sequences shown in the Introduction (White 1 jumps the other way, along the top side, in the main variation). White here has central influence and a chance to control the left-hand side. But how sound a play is 5?];C[Figure 8];B[cg]LB[cg:1];W[dg]LB[dg:2];B[dh]LB[dh:3];W[di]LB[di:4];B[eh]LB[eh:5];W[eg]LB[eg:6];LB[cg:1][dg:2][dh:3][di:4][eg:6][eh:5];AE[cg][dg][dh][di][eg][eh]C[Figure 9];B[cg]LB[cg:1];W[dg]LB[dg:2];B[dh]LB[dh:3];W[di]LB[di:4];B[eh]LB[eh:5];W[ei]LB[ei:6];B[eg]LB[eg:7];W[fg]LB[fg:8];B[ef]LB[ef:9];W[ff]LB[ff:10];B[ee]LB[ee:11];W[fe]LB[fe:12];B[ed]LB[ed:13];W[fc]LB[fc:14];B[fd]LB[fd:15];W[gd]LB[gd:16];B[ec]LB[ec:17];W[gj]LB[gj:18];LB[cg:1][dg:2][dh:3][di:4][ec:17][ed:13][ee:11][ef:9][eg:7][eh:5][ei:6][fc:14][fd:15][fe:12][ff:10][fg:8][gd:16][gj:18];C[There is a ladder (left) that White might use if Black tries to cut. White’s play, however, doesn’t strictly depend on any ladder. If Black cuts White has in mind the possible sacrifice sequence (right), if the ladder is bad. So much central strength for White would completely change the middlegame. This is a one-way street; it is natural for Black to push out with 15 to leave cutting points for later. Of course Black 17 can’t be omitted, and then White makes good shape with 18.];C[Being able to see such sequences makes for much more flexibility; for example White needn’t worry so much about a ladder-breaker. They may involve ladders, loose ladders, nets and netting plays that turn into squeezes. In that sense fundamental capture tactics interlock with the fundamental shape question of 2.5, “how do I connect?”\n\nThe next section looks at a complex example of this kind.])"
+		},
+		{
+			"id": "8fc1bfe3-18b6-54fa-86f6-b8423bb543df",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 3.1 Tactical aspects of connections",
+			"file": "/api/lessonbuilder/lesson-25/sgf/8fc1bfe3-18b6-54fa-86f6-b8423bb543df",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[hf][ih][je]C[Imagine you move to a large city. To begin with, you go everywhere by car or on foot. After a while you discover how to use public transport, and your life becomes a little easier if less individualistic. It is part of the experience of coming to belong, in your urban environment.\n\nThis chapter and the two that follow it are at the heart of our conception of shape. After that, in Chapters 6 to 12, we look at special topics that relate to particular kinds of fight. But first we try to lay down the basic principles of close range play. In order to feel ‘at home’ as a go player, one has to learn gradually the underlying map of the way stones interact. As our metaphor suggests, this may be a slow process depending on changing some habits and conforming more to the usual patterns.\n\nThe idea of fighting used in Chapter 2 needs expansion to show how shape really works. In this chapter we concentrate on monochrome (same colour) aspects of development of stones. These are of two kinds:\n\nIn Chapter 4 the emphasis is on plays at key points of the opponent’s shape (hane plays, the centre of three stones, angle plays as spoilers of eye shape). If you consistently occupy these points, or rather if your opponent allows you to have them, you will gain great advantage in local fighting without having to capture, or even cut. Unless the two players’ knowledge of these vital points is comparable, the game may quickly look like a mismatch with one player’s formations bent back on themselves, and short of liberties and eyes; in short, like a handicap game.\n\nChapter 5 picks up on shapes after the main types of contact plays. It is normal for contact fights to settle matters quickly, but there are many ways. We emphasise getting off to a good start in such fights.\n\nThis chapter goes into problems of developing your stones, taking into account short range effects. When it comes to ladders, loose ladders or nets, ‘close range’ has to be taken with a pinch of salt.\n\nWhite to play. Find the next move.];W[ig]TE[1]LB[ig:1]C[In these simple cases, attempted cutting plays fail to basic tactics.];B[hg]LB[hg:2];W[hh]LB[hh:3];B[jg]LB[jg:4])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-3",
+				"shape",
+				"connection",
+				"cut",
+				"eye",
+				"liberties",
+				"hane",
+				"jump",
+				"influence"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/connection"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/cap"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/knights_move_slide"
+				},
+				{
+					"type": "concept",
+					"id": "terms/eye"
+				},
+				{
+					"type": "concept",
+					"id": "terms/false-eye"
+				},
+				{
+					"type": "concept",
+					"id": "terms/liberties"
+				},
+				{
+					"type": "concept",
+					"id": "terms/influence"
+				},
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "3.1 Tactical aspects of connections",
+		"rank": "10k",
+		"lessonNumber": 25,
+		"content": "Imagine you move to a large city. To begin with, you go everywhere by car or on foot. After a while you discover how to use public transport, and your life becomes a little easier if less individualistic. It is part of the experience of coming to belong, in your urban environment. This chapter and the two that follow it are at the heart of our conception of shape. After that, in Chapters 6 to 12, we look at special t. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-25",
+			"lessonNumber": 25,
+			"lessonTitle": "3.1 Tactical aspects of connections",
+			"introSgf": "/api/lessonbuilder/lesson-25/sgf/8f4d5147-1b68-5d54-b5c1-ee7d5d18bcde",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-25/sgf/8fc1bfe3-18b6-54fa-86f6-b8423bb543df"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-25"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-3",
+		"shape",
+		"connection",
+		"cut",
+		"eye",
+		"liberties",
+		"hane",
+		"jump",
+		"influence"
+	],
+	"conceptReferences": [
+		{
+			"type": "concept",
+			"id": "terms/connection"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/cap"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/knights_move_slide"
+		},
+		{
+			"type": "concept",
+			"id": "terms/eye"
+		},
+		{
+			"type": "concept",
+			"id": "terms/false-eye"
+		},
+		{
+			"type": "concept",
+			"id": "terms/liberties"
+		},
+		{
+			"type": "concept",
+			"id": "terms/influence"
+		},
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 3,
+		"chapterTitle": "Close Range Play 1",
+		"section": "3.1",
+		"sectionTitle": "3.1 Tactical aspects of connections",
+		"anchor": "c3s1",
+		"figures": [
+			"c3s1-f1",
+			"c3s1-f2",
+			"c3s1-f3",
+			"c3s1-f4",
+			"c3s1-f5",
+			"c3s1-f6",
+			"c3s1-f7",
+			"c3s1-f8",
+			"c3s1-f9"
+		],
+		"boxes": [
+			"box"
+		],
+		"guide": {
+			"intro": "Imagine you move to a large city. To begin with, you go everywhere by car or on foot. After a while you discover how to use public transport, and your life becomes a little easier if less individualistic. It is part of the experience of coming to belong, in your urban environment.\n\nThis chapter and the two that follow it are at the heart of our conception of shape. After that, in Chapters 6 to 12, we look at special topics that relate to particular kinds of fight. But first we try to lay down the basic principles of close range play. In order to feel ‘at home’ as a go player, one has to learn gradually the underlying map of the way stones interact. As our metaphor suggests, this may be a slow process depending on changing some habits and conforming more to the usual patterns.\n\nThe idea of fighting used in Chapter 2 needs expansion to show how shape really works. In this chapter we concentrate on monochrome (same colour) aspects of development of stones. These are of two kinds:\n\nIn Chapter 4 the emphasis is on plays at key points of the opponent’s shape (hane plays, the centre of three stones, angle plays as spoilers of eye shape). If you consistently occupy these points, or rather if your opponent allows you to have them, you will gain great advantage in local fighting without having to capture, or even cut. Unless the two players’ knowledge of these vital points is comparable, the game may quickly look like a mismatch with one player’s formations bent back on themselves, and short of liberties and eyes; in short, like a handicap game.\n\nChapter 5 picks up on shapes after the main types of contact plays. It is normal for contact fights to settle matters quickly, but there are many ways. We emphasise getting off to a good start in such fights.\n\nThis chapter goes into problems of developing your stones, taking into account short range effects. When it comes to ladders, loose ladders or nets, ‘close range’ has to be taken with a pinch of salt.",
+			"groups": [
+				{
+					"heading": "",
+					"text": "In these simple cases, attempted cutting plays fail to basic tactics.",
+					"figures": [
+						{
+							"id": "c3s1-f1",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[hf][ih][je];W[ig]LB[ig:1];B[hg]LB[hg:2];W[hh]LB[hh:3];B[jg]LB[jg:4];LB[hg:2][hh:3][ig:1][jg:4])"
+						},
+						{
+							"id": "c3s1-f2",
+							"caption": "",
+							"moves": 8,
+							"steps": 9,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[hg][ii][jf];W[hh]LB[hh:1];B[ih]LB[ih:2];W[ig]LB[ig:3];B[if]LB[if:4];W[jg]LB[jg:5];B[kg]LB[kg:6];W[jh]LB[jh:7];B[ki]LB[ki:8];LB[hh:1][if:4][ig:3][ih:2][jg:5][jh:7][kg:6][ki:8])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "If you look, this shape is made up of two pairs of stones a knight’s move apart. A single knight’s move may be cut, depending on a ladder. The examples above show that the third stone in the formation is well placed for these ladders (which become a very short ladder, and a net). There are further cuts to try, of course.",
+					"figures": [
+						{
+							"id": "c3s1-f3",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ii][jk][kh])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Sometimes much deeper reading is required. In this example, does Black 1 work? (Right) There are two important variations to take into account. Black must answer White 8 at 9, not A or else White can capture in a loose ladder with 12 and B. White 10 requires a response since it threatens White A. In the end Black survives and White is indeed cut.",
+					"figures": [
+						{
+							"id": "c3s1-f4",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[bq][co][cp][dp][eq][er][go]AW[cn][cq][dn][do][dq][ep][fp][fq];B[eo]LB[eo:1];W[fo]LB[fo:2];LB[eo:1][fo:2])"
+						},
+						{
+							"id": "c3s1-f5",
+							"caption": "",
+							"moves": 15,
+							"steps": 16,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[bq][co][cp][dp][eo][eq][er][go]AW[cn][cq][dn][do][dq][ep][fo][fp][fq];B[en]LB[en:3];W[fm]LB[fm:4];B[em]LB[em:5];W[el]LB[el:6];B[dm]LB[dm:7];W[bn]LB[bn:8];B[bo]LB[bo:9];W[an]LB[an:10];B[cr]LB[cr:11];W[dl]LB[dl:12];B[cm]LB[cm:13];W[bl]LB[bl:14];B[fn]LB[fn:15];W[gn]LB[gn:16];B[gm]LB[gm:17];LB[an:10][bl:14][bm:B][bn:8][bo:9][bp:A][cm:13][cr:11][dl:12][dm:7][el:6][em:5][en:3][fm:4][fn:15][gm:17][gn:16])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "An example of the sort of idea professionals use to ‘work their stones harder’, to push for efficiency. This is another possible 3–3 variation, building in a different direction from sequences shown in the Introduction (White 1 jumps the other way, along the top side, in the main variation). White here has central influence and a chance to control the left-hand side. But how sound a play is 5?",
+					"figures": [
+						{
+							"id": "c3s1-f6",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cc][cd][eb]AW[dd][de];W[ch]LB[ch:1])"
+						},
+						{
+							"id": "c3s1-f7",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cc][cd][eb]AW[dd][de];W[ch]LB[ch:1];B[bf]LB[bf:2];W[cf]LB[cf:3];B[bg]LB[bg:4];W[fh]LB[fh:5];LB[bf:2][bg:4][cf:3][ch:1][fh:5])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "There is a ladder (left) that White might use if Black tries to cut. White’s play, however, doesn’t strictly depend on any ladder. If Black cuts White has in mind the possible sacrifice sequence (right), if the ladder is bad. So much central strength for White would completely change the middlegame. This is a one-way street; it is natural for Black to push out with 15 to leave cutting points for later. Of course Black 17 can’t be omitted, and then White makes good shape with 18.\n\nBeing able to see such sequences makes for much more flexibility; for example White needn’t worry so much about a ladder-breaker. They may involve ladders, loose ladders, nets and netting plays that turn into squeezes. In that sense fundamental capture tactics interlock with the fundamental shape question of 2.5, “how do I connect?”\n\nThe next section looks at a complex example of this kind.",
+					"figures": [
+						{
+							"id": "c3s1-f8",
+							"caption": "",
+							"moves": 6,
+							"steps": 7,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[bf][bg][cc][cd][eb]AW[cf][ch][dd][de][fh];B[cg]LB[cg:1];W[dg]LB[dg:2];B[dh]LB[dh:3];W[di]LB[di:4];B[eh]LB[eh:5];W[eg]LB[eg:6];LB[cg:1][dg:2][dh:3][di:4][eg:6][eh:5])"
+						},
+						{
+							"id": "c3s1-f9",
+							"caption": "",
+							"moves": 18,
+							"steps": 19,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[bf][bg][cc][cd][eb]AW[cf][ch][dd][de][fh];B[cg]LB[cg:1];W[dg]LB[dg:2];B[dh]LB[dh:3];W[di]LB[di:4];B[eh]LB[eh:5];W[ei]LB[ei:6];B[eg]LB[eg:7];W[fg]LB[fg:8];B[ef]LB[ef:9];W[ff]LB[ff:10];B[ee]LB[ee:11];W[fe]LB[fe:12];B[ed]LB[ed:13];W[fc]LB[fc:14];B[fd]LB[fd:15];W[gd]LB[gd:16];B[ec]LB[ec:17];W[gj]LB[gj:18];LB[cg:1][dg:2][dh:3][di:4][ec:17][ed:13][ee:11][ef:9][eg:7][eh:5][ei:6][fc:14][fd:15][fe:12][ff:10][fg:8][gd:16][gj:18])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": [
+		{
+			"fromChapter": 3,
+			"fromSection": "3.1",
+			"fromAnchor": "c3s1",
+			"fromLessonAnchor": "c3s1",
+			"label": "Chapters 6",
+			"href": "ch6.xhtml",
+			"toChapter": 6,
+			"toSection": "",
+			"toAnchor": "",
+			"toLesson": "6 - Blocking Off/lesson-45.json",
+			"context": "This chapter and the two that follow it are at the heart of our conception of shape. After that, in Chapters 6 to 12, we look at special topics that relate to particular kinds of fight. But first we try to lay down the basic principles of close range play. In order to feel ‘at home’ as a go player, one has to learn gradually the underlying map of the way stones interact. As our metaphor suggests, this may be a slow process depending on changing some habits and conforming more to the usual patterns."
+		},
+		{
+			"fromChapter": 3,
+			"fromSection": "3.1",
+			"fromAnchor": "c3s1",
+			"fromLessonAnchor": "c3s1",
+			"label": "Chapter 2",
+			"href": "ch2.xhtml",
+			"toChapter": 2,
+			"toSection": "",
+			"toAnchor": "",
+			"toLesson": "2 - Shape Basics/lesson-19.json",
+			"context": "The idea of fighting used in Chapter 2 needs expansion to show how shape really works. In this chapter we concentrate on monochrome (same colour) aspects of development of stones. These are of two kinds:"
+		},
+		{
+			"fromChapter": 3,
+			"fromSection": "3.1",
+			"fromAnchor": "c3s1",
+			"fromLessonAnchor": "c3s1",
+			"label": "Chapter 4",
+			"href": "ch4.xhtml",
+			"toChapter": 4,
+			"toSection": "",
+			"toAnchor": "",
+			"toLesson": "4 - Starting from Hane/lesson-30.json",
+			"context": "In Chapter 4 the emphasis is on plays at key points of the opponent’s shape (hane plays, the centre of three stones, angle plays as spoilers of eye shape). If you consistently occupy these points, or rather if your opponent allows you to have them, you will gain great advantage in local fighting without having to capture, or even cut. Unless the two players’ knowledge of these vital points is comparable, the game may quickly look like a mismatch with one player’s formations bent back on themselves, and short of liberties and eyes; in short, like a handicap game."
+		},
+		{
+			"fromChapter": 3,
+			"fromSection": "3.1",
+			"fromAnchor": "c3s1",
+			"fromLessonAnchor": "c3s1",
+			"label": "Chapter 5",
+			"href": "ch5.xhtml",
+			"toChapter": 5,
+			"toSection": "",
+			"toAnchor": "",
+			"toLesson": "5 - Close Range Play 2/lesson-39.json",
+			"context": "Chapter 5 picks up on shapes after the main types of contact plays. It is normal for contact fights to settle matters quickly, but there are many ways. We emphasise getting off to a good start in such fights."
+		},
+		{
+			"fromChapter": 3,
+			"fromSection": "3.1",
+			"fromAnchor": "c3s1",
+			"fromLessonAnchor": "c3s1",
+			"label": "2.5",
+			"href": "ch2.xhtml#c2s5",
+			"toChapter": 2,
+			"toSection": "2.5",
+			"toAnchor": "c2s5",
+			"toLesson": "2 - Shape Basics/lesson-23.json",
+			"context": "Being able to see such sequences makes for much more flexibility; for example White needn’t worry so much about a ladder-breaker. They may involve ladders, loose ladders, nets and netting plays that turn into squeezes. In that sense fundamental capture tactics interlock with the fundamental shape question of 2.5, “how do I connect ”"
+		}
+	]
+}

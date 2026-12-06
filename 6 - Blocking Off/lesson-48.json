@@ -1,0 +1,227 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-48",
+	"title": "6.4 Using the fourth line",
+	"rank": "1k",
+	"level": null,
+	"description": "This sequence has occurred often in professional play. What is the meaning of White 3? The normal idea here is to play at A, to secure a definite base for the White group; and this is also common. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 48,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "25855c3a-5abe-5ce6-97e6-8db051062845",
+			"type": "lesson",
+			"title": "Guided lesson: 6.4 Using the fourth line",
+			"file": "/api/lessonbuilder/lesson-48/sgf/25855c3a-5abe-5ce6-97e6-8db051062845",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cg][da][pg]C[Shape Up! Chapter 6: Blocking Off\n\n6.4 Using the fourth line];C[Figure 1];W[fh]LB[fh:1];B[dh]LB[dh:2];W[jg]LB[jg:3];LB[dh:2][fh:1][ih:A][jg:3];C[This sequence has occurred often in professional play. What is the meaning of White 3? The normal idea here is to play at A, to secure a definite base for the White group; and this is also common.];TR[da]C[Figure 2];B[lh]LB[lh:1]TR[da];W[ff]LB[ff:2]TR[da];LB[be:B][de:A][ff:2][lh:1]TR[da];C[The idea is to jump at 2 in answer to Black 1. Then White at A is a half-blocking play, which Black will almost certainly answer at B. That exchange would do much to neutralise the influence of the ● stone. Black normally defends the left side, and White takes the initiative. In any case, White isn’t here so concerned about points on the lower edge.];AE[da][dh][ff][fh][jg][lh]AB[ig][pf][ph][qf][qi][re][ri]AW[kh][ni][oh][oj][pi][qg][qh][rf]C[Figure 3];B[ji]LB[ji:1];W[ki]LB[ki:2];B[de]LB[de:3];LB[de:3][eg:A][ji:1][ki:2];C[The logic of playing on the fourth line includes the use of the footsweep of 5.4, like Black 1 here, to seal the edge, before playing for a framework with 3. As soon as White invades at A, the difference will be noticeable.];AE[cg][de][ig][ji][kh][ki][ni][oh][oj][pg][ph][pi][qf][qg][qh][qi][re][rf][ri]AB[df][jg][qa]AW[da]C[Figure 4];W[eh]LB[eh:1];B[ch]LB[ch:2];W[hh]LB[hh:3];B[cc]LB[cc:4];W[ji]LB[ji:5];LB[cc:4][ch:2][eh:1][hh:3][ji:5][ki:A];C[White plays 1 to live inside Black’s framework. After White 3 Black extends to 4 for good shape, but this loses an opportunity. White 5 calmly devalues Black’s position, though a chance for Black to play at A remains.];AE[cc][ji]C[Figure 5];B[ii]LB[ii:1];W[cd]LB[cd:2];B[hf]LB[hf:3];LB[cd:2][cg:A][hf:3][ii:1][jh:B];C[Black could have played the footsweep 1 here. If White resists with 2, Black 3 puts White in trouble. There are tactical chances for White at A and B; but White can’t expect a good result with such weak stones appearing at an early stage of the game.];AE[cd][ch][da][eh][hf][hh][ii][jg][qa]AB[jf][lg][md][ng][nh][og][pa][pd][qd][qe]AW[ke][me][ne][oh][pe][pf][ph][qg]C[Figure 6];W[eh]LB[eh:1];B[ch]LB[ch:2];W[ih]LB[ih:3];B[gh]LB[gh:4];W[kf]LB[kf:5];B[jg]LB[jg:6];W[kg]LB[kg:7];B[jh]LB[jh:8];W[kh]LB[kh:9];B[ki]LB[ki:10];W[li]LB[li:11];B[ji]LB[ji:12];W[lh]LB[lh:13];LB[ch:2][eh:1][gh:4][ih:3][jg:6][jh:8][ji:12][kf:5][kg:7][kh:9][ki:10][lh:13][li:11];C[A story about the previous position, from the 1997 match Macfadyen-Matthews. Matthews had seen White 1 in a game Macfadyen-Janssen, commended by Miyamoto Naoki 9 dan. This variation is given by him as good for White (so Black’s immediate invasion 4 isn’t sensible). Noting novel shape ideas is one way to prepare against strong players.])"
+		},
+		{
+			"id": "5739678f-0b15-5a00-a832-13244224df45",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 6.4 Using the fourth line",
+			"file": "/api/lessonbuilder/lesson-48/sgf/5739678f-0b15-5a00-a832-13244224df45",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cg][da][pg]C[This sequence has occurred often in professional play. What is the meaning of White 3? The normal idea here is to play at A, to secure a definite base for the White group; and this is also common.\n\nWhite to play. Find the next move.];W[fh]TE[1]LB[fh:1]C[This sequence has occurred often in professional play. What is the meaning of White 3? The normal idea here is to play at A, to secure a definite base for the White group; and this is also common.];B[dh]LB[dh:2];W[jg]LB[jg:3])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-6",
+				"shape",
+				"jump",
+				"invasion",
+				"influence"
+			],
+			"conceptReferences": [
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/crawl"
+				},
+				{
+					"type": "concept",
+					"id": "terms/influence"
+				},
+				{
+					"type": "concept",
+					"id": "terms/invasion"
+				},
+				{
+					"type": "concept",
+					"id": "terms/fourth-line"
+				},
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "6.4 Using the fourth line",
+		"rank": "1k",
+		"lessonNumber": 48,
+		"content": "This sequence has occurred often in professional play. What is the meaning of White 3? The normal idea here is to play at A, to secure a definite base for the White group; and this is also common. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-48",
+			"lessonNumber": 48,
+			"lessonTitle": "6.4 Using the fourth line",
+			"introSgf": "/api/lessonbuilder/lesson-48/sgf/25855c3a-5abe-5ce6-97e6-8db051062845",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-48/sgf/5739678f-0b15-5a00-a832-13244224df45"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-48"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-6",
+		"shape",
+		"jump",
+		"invasion",
+		"influence"
+	],
+	"conceptReferences": [
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/crawl"
+		},
+		{
+			"type": "concept",
+			"id": "terms/influence"
+		},
+		{
+			"type": "concept",
+			"id": "terms/invasion"
+		},
+		{
+			"type": "concept",
+			"id": "terms/fourth-line"
+		},
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 6,
+		"chapterTitle": "Blocking Off",
+		"section": "6.4",
+		"sectionTitle": "6.4 Using the fourth line",
+		"anchor": "c6s4",
+		"figures": [
+			"c6s4-f1",
+			"c6s4-f2",
+			"c6s4-f3",
+			"c6s4-f4",
+			"c6s4-f5",
+			"c6s4-f6"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "This sequence has occurred often in professional play. What is the meaning of White 3? The normal idea here is to play at A, to secure a definite base for the White group; and this is also common.",
+					"figures": [
+						{
+							"id": "c6s4-f1",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cg][da][pg];W[fh]LB[fh:1];B[dh]LB[dh:2];W[jg]LB[jg:3];LB[dh:2][fh:1][ih:A][jg:3])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "The idea is to jump at 2 in answer to Black 1. Then White at A is a half-blocking play, which Black will almost certainly answer at B. That exchange would do much to neutralise the influence of the ● stone. Black normally defends the left side, and White takes the initiative. In any case, White isn’t here so concerned about points on the lower edge.",
+					"figures": [
+						{
+							"id": "c6s4-f2",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cg][da][dh][pg]AW[fh][jg]TR[da];B[lh]LB[lh:1]TR[da];W[ff]LB[ff:2]TR[da];LB[be:B][de:A][ff:2][lh:1]TR[da])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "The logic of playing on the fourth line includes the use of the footsweep of 5.4, like Black 1 here, to seal the edge, before playing for a framework with 3. As soon as White invades at A, the difference will be noticeable.",
+					"figures": [
+						{
+							"id": "c6s4-f3",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cg][ig][pf][pg][ph][qf][qi][re][ri]AW[kh][ni][oh][oj][pi][qg][qh][rf];B[ji]LB[ji:1];W[ki]LB[ki:2];B[de]LB[de:3];LB[de:3][eg:A][ji:1][ki:2])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "White plays 1 to live inside Black’s framework. After White 3 Black extends to 4 for good shape, but this loses an opportunity. White 5 calmly devalues Black’s position, though a chance for Black to play at A remains.",
+					"figures": [
+						{
+							"id": "c6s4-f4",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[df][jg][pf][qa]AW[da];W[eh]LB[eh:1];B[ch]LB[ch:2];W[hh]LB[hh:3];B[cc]LB[cc:4];W[ji]LB[ji:5];LB[cc:4][ch:2][eh:1][hh:3][ji:5][ki:A])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Black could have played the footsweep 1 here. If White resists with 2, Black 3 puts White in trouble. There are tactical chances for White at A and B; but White can’t expect a good result with such weak stones appearing at an early stage of the game.",
+					"figures": [
+						{
+							"id": "c6s4-f5",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ch][df][jg][pf][qa]AW[da][eh][hh];B[ii]LB[ii:1];W[cd]LB[cd:2];B[hf]LB[hf:3];LB[cd:2][cg:A][hf:3][ii:1][jh:B])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "A story about the previous position, from the 1997 match Macfadyen-Matthews. Matthews had seen White 1 in a game Macfadyen-Janssen, commended by Miyamoto Naoki 9 dan. This variation is given by him as good for White (so Black’s immediate invasion 4 isn’t sensible). Noting novel shape ideas is one way to prepare against strong players.",
+					"figures": [
+						{
+							"id": "c6s4-f6",
+							"caption": "",
+							"moves": 13,
+							"steps": 14,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[df][jf][lg][md][ng][nh][og][pa][pd][qd][qe]AW[ke][me][ne][oh][pe][pf][ph][qg];W[eh]LB[eh:1];B[ch]LB[ch:2];W[ih]LB[ih:3];B[gh]LB[gh:4];W[kf]LB[kf:5];B[jg]LB[jg:6];W[kg]LB[kg:7];B[jh]LB[jh:8];W[kh]LB[kh:9];B[ki]LB[ki:10];W[li]LB[li:11];B[ji]LB[ji:12];W[lh]LB[lh:13];LB[ch:2][eh:1][gh:4][ih:3][jg:6][jh:8][ji:12][kf:5][kg:7][kh:9][ki:10][lh:13][li:11])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": [
+		{
+			"fromChapter": 6,
+			"fromSection": "6.4",
+			"fromAnchor": "c6s4",
+			"fromLessonAnchor": "c6s4",
+			"label": "5.4",
+			"href": "ch5.xhtml#c5s4",
+			"toChapter": 5,
+			"toSection": "5.4",
+			"toAnchor": "c5s4",
+			"toLesson": "5 - Close Range Play 2/lesson-42.json",
+			"context": "The logic of playing on the fourth line includes the use of the footsweep of 5.4, like Black 1 here, to seal the edge, before playing for a framework with 3. As soon as White invades at A, the difference will be noticeable."
+		}
+	]
+}

@@ -1,0 +1,269 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-57",
+	"title": "8.1 The common cutting points",
+	"rank": "5k",
+	"level": null,
+	"description": "This attach-extend pattern is played by Black to become solid, and move across the gain line. But in fact it leaves a number of cutting points (A for White, D after White B, Black C, and E for Black). Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 57,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "652afd24-e9e0-5058-8d77-bb97da78eb56",
+			"type": "lesson",
+			"title": "Guided lesson: 8.1 The common cutting points",
+			"file": "/api/lessonbuilder/lesson-57/sgf/652afd24-e9e0-5058-8d77-bb97da78eb56",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[dd]AW[fc]C[Shape Up! Chapter 8: Attach-Extend Mysteries\n\n8.1 The common cutting points];C[Figure 1];B[fd]LB[fd:1];W[gd]LB[gd:2];B[fe]LB[fe:3];W[ec]LB[ec:4];B[dc]LB[dc:5];W[ge]LB[ge:6];B[gf]LB[gf:7];LB[dc:5][de:D][ec:4][ed:B][ee:C][fd:1][fe:3][ff:E][gc:A][gd:2][ge:6][gf:7];C[This attach-extend pattern is played by Black to become solid, and move across the gain line. But in fact it leaves a number of cutting points (A for White, D after White B, Black C, and E for Black).];AE[ge][gf]C[Figure 2];W[ed]LB[ed:1];B[ee]LB[ee:2];W[de]LB[de:3];B[db]LB[db:4];W[eb]LB[eb:5];B[gc]LB[gc:6];W[gb]LB[gb:7];B[hc]LB[hc:8];W[hb]LB[hb:9];B[df]LB[df:10];W[ce]LB[ce:11];B[cf]LB[cf:12];W[bd]LB[bd:13];B[bf]LB[bf:14];W[bb]LB[bb:15];B[bc]LB[bc:16];W[cc]LB[cc:17];B[cd]LB[cd:18];W[be]LB[be:19];B[cb]LB[cb:20];W[ac]LB[ac:21];B[ae]LB[ae:22];W[cc]LB[ac:21][ae:22][bb:15][bc:16][bd:13][be:19][bf:14][cb:20][cc:17][cd:18][ce:11][cf:12][db:4][de:3][df:10][ea:A][eb:5][ed:1][ee:2][gb:7][gc:6][hb:9][hc:8];AE[ac][ae][bb][bd][be][bf][cb][cc][cd][ce][cf][db][de][df][eb][ed][ee][gb][gc][hb][hc]C[Figure 3];AW[db]LB[db:1];AB[cb]LB[cb:2];AW[ed]LB[ed:3];AB[ee]LB[ee:4];AW[de]LB[de:5];AB[gc]LB[gc:6];AW[gb]LB[gb:7];AB[hc]LB[hc:8];AW[hb]LB[hb:9];AB[eb]LB[eb:10];AW[fb]LB[fb:11];AE[db]AB[da]LB[da:12];AW[ic]LB[ic:13];AB[df]LB[df:14];AW[db]LB[cb:2][da:12][db:1][de:5][df:14][eb:10][ed:3][ee:4][fb:11][gb:7][gc:6][hb:9][hc:8][ic:13];C[Trick plays (White’s cutting point matters greatly). (Left) A ko fight, and Black has a threat at A. (Right) After Black 14, White is in trouble here.];AE[cb][da][db][de][df][eb][ed][ee][fb][gb][gc][hb][hc][ic]C[Figure 4];B[ge]LB[ge:1];W[hd]LB[hd:2];LB[ge:1][hd:2][id:x][jd:x];AE[ge][hd]C[2: elsewhere];B[gf]LB[gf:1];B[gc]LB[gc:3];W[hc]LB[hc:4];B[gb]LB[gb:5];W[hd]LB[hd:6];B[hb]LB[hb:7];W[ib]LB[ib:8];B[ed]LB[ed:9];LB[ed:9][gb:5][gc:3][gf:1][hb:7][hc:4][hd:6][ib:8];C[Bluntly pushing along (left) is usually bad for Black (unless White suffers hane-related bad shape from a Black stone at an ‘x’ point). (Right) The more subtle and normally better diagonal play 1 here threatens to cut at 3.];AE[ed][gb][hb][hd][ib]C[Figure 6];B[gb]LB[gb:5];W[hb]LB[hb:6];B[hd]LB[hd:7];W[ga]LB[ga:8];LB[ga:8][gb:5][hb:6][hd:7];AE[ga][gb][gc][gf][hb][hc][hd]AW[jc]C[Figure 7];B[gc]LB[gc:1]TR[jc];W[gb]LB[gb:2]TR[jc];B[hc]LB[hc:3]TR[jc];W[hb]LB[hb:4]TR[jc];B[ic]LB[ic:5]TR[jc];W[ib]LB[ib:6]TR[jc];B[he]LB[he:7]TR[jc];LB[gb:2][gc:1][hb:4][hc:3][he:7][ib:6][ic:5][ie:A][jd:B]TR[jc];C[(Left) A tactical trick for White in this shape. (Right) When White has the extension with the ○ stone in place, White should play 2 rather than 3 when cut at 1 to avoid overconcentration, and give Black bad shape. White now has forcing plays at A or B.];AE[gb][gc][hb][hc][he][ib][ic][jc]C[Figure 8];W[ge]LB[ge:1];B[gf]LB[gf:2];W[ff]LB[ff:3];B[df]LB[df:4];W[fg]LB[fg:5];B[hf]LB[hf:6];W[dg]LB[dg:7];B[cg]LB[cg:8];W[cf]LB[cf:9];LB[cf:9][cg:8][de:A][df:4][dg:7][ef:B][ff:3][fg:5][ge:1][gf:2][hf:6];AE[cf][cg][df][dg][ff][fg][ge][gf][hf]C[Figure 9];W[ge]LB[ge:1];B[gf]LB[gf:2];W[ff]LB[ff:3];B[df]LB[df:4];W[fh]LB[fh:5];B[hf]LB[hf:6];W[ef]LB[ef:7];B[de]LB[de:8];W[dg]LB[dg:9];B[cg]LB[cg:10];W[dh]LB[dh:11];LB[cg:10][de:8][df:4][dg:9][dh:11][ef:7][ff:3][fh:5][ge:1][gf:2][hf:6];C[If White pushes up into the centre, Black must play 2 as a point of pride. Now White cuts with 3, and Black defends in good shape with 4. (Left) White 9 is a possible idea, aiming at A and B. (Right) White 5 sets up a ko lock tactic (5.6), but Black avoids it. Black now must attack forcefully on the top side, since White has made fine shape on the left.])"
+		},
+		{
+			"id": "4fd58996-5cc4-5587-8bc0-490a8a686e9a",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 8.1 The common cutting points",
+			"file": "/api/lessonbuilder/lesson-57/sgf/4fd58996-5cc4-5587-8bc0-490a8a686e9a",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[dd]AW[fc]C[This attach-extend pattern is played by Black to become solid, and move across the gain line. But in fact it leaves a number of cutting points (A for White, D after White B, Black C, and E for Black).\n\nBlack to play. Find the next move.];B[fd]TE[1]LB[fd:1]C[This attach-extend pattern is played by Black to become solid, and move across the gain line. But in fact it leaves a number of cutting points (A for White, D after White B, Black C, and E for Black).];W[gd]LB[gd:2];B[fe]LB[fe:3];W[ec]LB[ec:4];B[dc]LB[dc:5];W[ge]LB[ge:6];B[gf]LB[gf:7])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-8",
+				"shape",
+				"cut",
+				"hane",
+				"forcing"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/pincer"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/keima_cut"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/ko_lock"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/extend_from_attatchment"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/kikashi"
+				},
+				{
+					"type": "concept",
+					"id": "terms/extend"
+				},
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "8.1 The common cutting points",
+		"rank": "5k",
+		"lessonNumber": 57,
+		"content": "This attach-extend pattern is played by Black to become solid, and move across the gain line. But in fact it leaves a number of cutting points (A for White, D after White B, Black C, and E for Black). Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-57",
+			"lessonNumber": 57,
+			"lessonTitle": "8.1 The common cutting points",
+			"introSgf": "/api/lessonbuilder/lesson-57/sgf/652afd24-e9e0-5058-8d77-bb97da78eb56",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-57/sgf/4fd58996-5cc4-5587-8bc0-490a8a686e9a"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-57"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-8",
+		"shape",
+		"cut",
+		"hane",
+		"forcing"
+	],
+	"conceptReferences": [
+		{
+			"type": "concept",
+			"id": "terms/pincer"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/keima_cut"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/ko_lock"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/extend_from_attatchment"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/kikashi"
+		},
+		{
+			"type": "concept",
+			"id": "terms/extend"
+		},
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 8,
+		"chapterTitle": "Attach-Extend Mysteries",
+		"section": "8.1",
+		"sectionTitle": "8.1 The common cutting points",
+		"anchor": "c8s1",
+		"figures": [
+			"c8s1-f1",
+			"c8s1-f2",
+			"c8s1-f3",
+			"c8s1-f4",
+			"c8s1-f5",
+			"c8s1-f6",
+			"c8s1-f7",
+			"c8s1-f8",
+			"c8s1-f9"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "This attach-extend pattern is played by Black to become solid, and move across the gain line. But in fact it leaves a number of cutting points (A for White, D after White B, Black C, and E for Black).",
+					"figures": [
+						{
+							"id": "c8s1-f1",
+							"caption": "",
+							"moves": 7,
+							"steps": 8,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[dd]AW[fc];B[fd]LB[fd:1];W[gd]LB[gd:2];B[fe]LB[fe:3];W[ec]LB[ec:4];B[dc]LB[dc:5];W[ge]LB[ge:6];B[gf]LB[gf:7];LB[dc:5][de:D][ec:4][ed:B][ee:C][fd:1][fe:3][ff:E][gc:A][gd:2][ge:6][gf:7])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Trick plays (White’s cutting point matters greatly). (Left) A ko fight, and Black has a threat at A. (Right) After Black 14, White is in trouble here.",
+					"figures": [
+						{
+							"id": "c8s1-f2",
+							"caption": "",
+							"moves": 23,
+							"steps": 23,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dc][dd][fd][fe]AW[ec][fc][gd];W[ed]LB[ed:1];B[ee]LB[ee:2];W[de]LB[de:3];B[db]LB[db:4];W[eb]LB[eb:5];B[gc]LB[gc:6];W[gb]LB[gb:7];B[hc]LB[hc:8];W[hb]LB[hb:9];B[df]LB[df:10];W[ce]LB[ce:11];B[cf]LB[cf:12];W[bd]LB[bd:13];B[bf]LB[bf:14];W[bb]LB[bb:15];B[bc]LB[bc:16];W[cc]LB[cc:17];B[cd]LB[cd:18];W[be]LB[be:19];B[cb]LB[cb:20];W[ac]LB[ac:21];B[ae]LB[ae:22];W[cc]LB[ac:21][ae:22][bb:15][bc:16][bd:13][be:19][bf:14][cb:20][cc:17][cd:18][ce:11][cf:12][db:4][de:3][df:10][ea:A][eb:5][ed:1][ee:2][gb:7][gc:6][hb:9][hc:8])"
+						},
+						{
+							"id": "c8s1-f3",
+							"caption": "",
+							"moves": 0,
+							"steps": 15,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dc][dd][fd][fe]AW[ec][fc][gd];AW[db]LB[db:1];AB[cb]LB[cb:2];AW[ed]LB[ed:3];AB[ee]LB[ee:4];AW[de]LB[de:5];AB[gc]LB[gc:6];AW[gb]LB[gb:7];AB[hc]LB[hc:8];AW[hb]LB[hb:9];AB[eb]LB[eb:10];AW[fb]LB[fb:11];AE[db]AB[da]LB[da:12];AW[ic]LB[ic:13];AB[df]LB[df:14];AW[db]LB[cb:2][da:12][db:1][de:5][df:14][eb:10][ed:3][ee:4][fb:11][gb:7][gc:6][hb:9][hc:8][ic:13])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Bluntly pushing along (left) is usually bad for Black (unless White suffers hane-related bad shape from a Black stone at an ‘x’ point). (Right) The more subtle and normally better diagonal play 1 here threatens to cut at 3.",
+					"figures": [
+						{
+							"id": "c8s1-f4",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[dc][dd][fd][fe]AW[ec][fc][gd];B[ge]LB[ge:1];W[hd]LB[hd:2];LB[ge:1][hd:2][id:x][jd:x])"
+						},
+						{
+							"id": "c8s1-f5",
+							"caption": "2: elsewhere",
+							"moves": 8,
+							"steps": 9,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[dc][dd][fd][fe]AW[ec][fc][gd]C[2: elsewhere];B[gf]LB[gf:1];B[gc]LB[gc:3];W[hc]LB[hc:4];B[gb]LB[gb:5];W[hd]LB[hd:6];B[hb]LB[hb:7];W[ib]LB[ib:8];B[ed]LB[ed:9];LB[ed:9][gb:5][gc:3][gf:1][hb:7][hc:4][hd:6][ib:8])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) A tactical trick for White in this shape. (Right) When White has the extension with the ○ stone in place, White should play 2 rather than 3 when cut at 1 to avoid overconcentration, and give Black bad shape. White now has forcing plays at A or B.",
+					"figures": [
+						{
+							"id": "c8s1-f6",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[dc][dd][fd][fe][gc][gf]AW[ec][fc][gd][hc];B[gb]LB[gb:5];W[hb]LB[hb:6];B[hd]LB[hd:7];W[ga]LB[ga:8];LB[ga:8][gb:5][hb:6][hd:7])"
+						},
+						{
+							"id": "c8s1-f7",
+							"caption": "",
+							"moves": 7,
+							"steps": 8,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[dc][dd][fd][fe]AW[ec][fc][gd][jc]TR[jc];B[gc]LB[gc:1]TR[jc];W[gb]LB[gb:2]TR[jc];B[hc]LB[hc:3]TR[jc];W[hb]LB[hb:4]TR[jc];B[ic]LB[ic:5]TR[jc];W[ib]LB[ib:6]TR[jc];B[he]LB[he:7]TR[jc];LB[gb:2][gc:1][hb:4][hc:3][he:7][ib:6][ic:5][ie:A][jd:B]TR[jc])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "If White pushes up into the centre, Black must play 2 as a point of pride. Now White cuts with 3, and Black defends in good shape with 4. (Left) White 9 is a possible idea, aiming at A and B. (Right) White 5 sets up a ko lock tactic (5.6), but Black avoids it. Black now must attack forcefully on the top side, since White has made fine shape on the left.",
+					"figures": [
+						{
+							"id": "c8s1-f8",
+							"caption": "",
+							"moves": 9,
+							"steps": 10,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dc][dd][fd][fe]AW[ec][fc][gd];W[ge]LB[ge:1];B[gf]LB[gf:2];W[ff]LB[ff:3];B[df]LB[df:4];W[fg]LB[fg:5];B[hf]LB[hf:6];W[dg]LB[dg:7];B[cg]LB[cg:8];W[cf]LB[cf:9];LB[cf:9][cg:8][de:A][df:4][dg:7][ef:B][ff:3][fg:5][ge:1][gf:2][hf:6])"
+						},
+						{
+							"id": "c8s1-f9",
+							"caption": "",
+							"moves": 11,
+							"steps": 12,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dc][dd][fd][fe]AW[ec][fc][gd];W[ge]LB[ge:1];B[gf]LB[gf:2];W[ff]LB[ff:3];B[df]LB[df:4];W[fh]LB[fh:5];B[hf]LB[hf:6];W[ef]LB[ef:7];B[de]LB[de:8];W[dg]LB[dg:9];B[cg]LB[cg:10];W[dh]LB[dh:11];LB[cg:10][de:8][df:4][dg:9][dh:11][ef:7][ff:3][fh:5][ge:1][gf:2][hf:6])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": [
+		{
+			"fromChapter": 8,
+			"fromSection": "8.1",
+			"fromAnchor": "c8s1",
+			"fromLessonAnchor": "c8s1",
+			"label": "5.6",
+			"href": "ch5.xhtml#c5s6",
+			"toChapter": 5,
+			"toSection": "5.6",
+			"toAnchor": "c5s6",
+			"toLesson": "5 - Close Range Play 2/lesson-44.json",
+			"context": "If White pushes up into the centre, Black must play 2 as a point of pride. Now White cuts with 3, and Black defends in good shape with 4. (Left) White 9 is a possible idea, aiming at A and B. (Right) White 5 sets up a ko lock tactic (5.6), but Black avoids it. Black now must attack forcefully on the top side, since White has made fine shape on the left."
+		}
+	]
+}

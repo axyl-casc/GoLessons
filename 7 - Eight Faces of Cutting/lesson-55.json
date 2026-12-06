@@ -1,0 +1,183 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-55",
+	"title": "7.7 Peeping directly and diagonally",
+	"rank": "5k",
+	"level": null,
+	"description": "In the normal course of fighting, peeps should be played directly against the cutting point. (Left) White 1 is correct, and then 3 rather than the heavier A. (Right) It is a loss to allow Black the point 2 here. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 55,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "85f0b7e3-661f-545f-8b4e-8a123f06a1aa",
+			"type": "lesson",
+			"title": "Guided lesson: 7.7 Peeping directly and diagonally",
+			"file": "/api/lessonbuilder/lesson-55/sgf/85f0b7e3-661f-545f-8b4e-8a123f06a1aa",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[gf][gg][gh][hi][hj][hk]AW[ei][fh][gi][gj][gk][gl]C[Shape Up! Chapter 7: Eight Faces of Cutting\n\n7.7 Peeping directly and diagonally];C[Figure 1];W[ih]LB[ih:1];B[hh]LB[hh:2];W[if]LB[if:3];LB[hh:2][if:3][ig:A][ih:1];AE[hh][if][ih]C[Figure 2];W[ig]LB[ig:1];B[ih]LB[ih:2];LB[ig:1][ih:2];C[In the normal course of fighting, peeps should be played directly against the cutting point. (Left) White 1 is correct, and then 3 rather than the heavier A. (Right) It is a loss to allow Black the point 2 here.];AE[ei][fh][gf][gg][gh][gi][gj][gk][gl][hi][hj][hk][ig][ih]AB[cc][ce][dd][de][df][ef][eg][jd]AW[bd][be][bg][cd][cf][dg][dh]C[Figure 3];W[eb]LB[eb:1];B[dc]LB[dc:2];W[hc]LB[hc:3];LB[db:A][dc:2][eb:1][ec:B][hc:3];AE[dc][eb][hc]C[Figure 4];W[ec]LB[ec:1];B[dc]LB[dc:2];W[hc]LB[hc:3];B[eb]LB[eb:4];LB[dc:2][eb:4][ec:1][hc:3];C[A cutting point on the third line is exceptional. (Left) White 1 here is good; if Black 2 is at A, White plays B, and vice versa. (Right) If White peeps this way, Black plays one out of 3 and 4. This is clearly worse for White.];AE[bd][be][bg][cc][cd][ce][cf][dc][dd][de][df][dg][dh][eb][ec][ef][eg][hc][jd]AB[fi][gi][hi][ij][ik][jh]AW[ej][fj][ge][gg][gj][hj][mj]C[Figure 5];W[kj]LB[kj:1];B[ki]LB[ki:2];LB[ki:2][kj:1];AE[ej][fi][fj][ge][gg][gi][gj][hi][hj][ij][ik][jh][ki][kj][mj]AB[jc][je][ke][kh][mg][nf][pd][pe][pf][qc][qf][qi][ri]AW[jf][kc][ld][le][lf][nc][ni][oh][pb][pi][qb][qe][qh][rf][rh]C[Figure 6];B[og]LB[og:1][qg:A];C[(Left) White 1 is the right way to threaten to cut Black, and Black 2 the correct shape in answer. (Right) In this fight Black 1 is good bulging shape. It sets up the play at A, which gives Black a ko to cut White, and also a follow-up on the right edge.])"
+		},
+		{
+			"id": "08cc2881-10ec-563f-ae21-c49bc2847878",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 7.7 Peeping directly and diagonally",
+			"file": "/api/lessonbuilder/lesson-55/sgf/08cc2881-10ec-563f-ae21-c49bc2847878",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[gf][gg][gh][hi][hj][hk]AW[ei][fh][gi][gj][gk][gl]C[In the normal course of fighting, peeps should be played directly against the cutting point. (Left) White 1 is correct, and then 3 rather than the heavier A. (Right) It is a loss to allow Black the point 2 here.\n\nWhite to play. Find the next move.];W[ih]TE[1]LB[ih:1]C[In the normal course of fighting, peeps should be played directly against the cutting point. (Left) White 1 is correct, and then 3 rather than the heavier A. (Right) It is a loss to allow Black the point 2 here.];B[hh]LB[hh:2];W[if]LB[if:3])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-7",
+				"shape",
+				"cut"
+			],
+			"conceptReferences": [
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/crosscut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/third-line"
+				},
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "7.7 Peeping directly and diagonally",
+		"rank": "5k",
+		"lessonNumber": 55,
+		"content": "In the normal course of fighting, peeps should be played directly against the cutting point. (Left) White 1 is correct, and then 3 rather than the heavier A. (Right) It is a loss to allow Black the point 2 here. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-55",
+			"lessonNumber": 55,
+			"lessonTitle": "7.7 Peeping directly and diagonally",
+			"introSgf": "/api/lessonbuilder/lesson-55/sgf/85f0b7e3-661f-545f-8b4e-8a123f06a1aa",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-55/sgf/08cc2881-10ec-563f-ae21-c49bc2847878"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-55"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-7",
+		"shape",
+		"cut"
+	],
+	"conceptReferences": [
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/crosscut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/third-line"
+		},
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 7,
+		"chapterTitle": "Eight Faces of Cutting",
+		"section": "7.7",
+		"sectionTitle": "7.7 Peeping directly and diagonally",
+		"anchor": "c7s7",
+		"figures": [
+			"c7s7-f1",
+			"c7s7-f2",
+			"c7s7-f3",
+			"c7s7-f4",
+			"c7s7-f5",
+			"c7s7-f6"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "In the normal course of fighting, peeps should be played directly against the cutting point. (Left) White 1 is correct, and then 3 rather than the heavier A. (Right) It is a loss to allow Black the point 2 here.",
+					"figures": [
+						{
+							"id": "c7s7-f1",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[gf][gg][gh][hi][hj][hk]AW[ei][fh][gi][gj][gk][gl];W[ih]LB[ih:1];B[hh]LB[hh:2];W[if]LB[if:3];LB[hh:2][if:3][ig:A][ih:1])"
+						},
+						{
+							"id": "c7s7-f2",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[gf][gg][gh][hi][hj][hk]AW[ei][fh][gi][gj][gk][gl];W[ig]LB[ig:1];B[ih]LB[ih:2];LB[ig:1][ih:2])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "A cutting point on the third line is exceptional. (Left) White 1 here is good; if Black 2 is at A, White plays B, and vice versa. (Right) If White peeps this way, Black plays one out of 3 and 4. This is clearly worse for White.",
+					"figures": [
+						{
+							"id": "c7s7-f3",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cc][ce][dd][de][df][ef][eg][jd]AW[bd][be][bg][cd][cf][dg][dh];W[eb]LB[eb:1];B[dc]LB[dc:2];W[hc]LB[hc:3];LB[db:A][dc:2][eb:1][ec:B][hc:3])"
+						},
+						{
+							"id": "c7s7-f4",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cc][ce][dd][de][df][ef][eg][jd]AW[bd][be][bg][cd][cf][dg][dh];W[ec]LB[ec:1];B[dc]LB[dc:2];W[hc]LB[hc:3];B[eb]LB[eb:4];LB[dc:2][eb:4][ec:1][hc:3])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) White 1 is the right way to threaten to cut Black, and Black 2 the correct shape in answer. (Right) In this fight Black 1 is good bulging shape. It sets up the play at A, which gives Black a ko to cut White, and also a follow-up on the right edge.",
+					"figures": [
+						{
+							"id": "c7s7-f5",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[fi][gi][hi][ij][ik][jh]AW[ej][fj][ge][gg][gj][hj][mj];W[kj]LB[kj:1];B[ki]LB[ki:2];LB[ki:2][kj:1])"
+						},
+						{
+							"id": "c7s7-f6",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jc][je][ke][kh][mg][nf][pd][pe][pf][qc][qf][qi][ri]AW[jf][kc][ld][le][lf][nc][ni][oh][pb][pi][qb][qe][qh][rf][rh];B[og]LB[og:1][qg:A])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": []
+}

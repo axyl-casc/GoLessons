@@ -1,0 +1,326 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-66",
+	"title": "10.3 On the third and fourth lines",
+	"rank": "1k",
+	"level": null,
+	"description": "In strategic terms (left), Black 3 has the meaning of making the plays at the ‘x’ points less important. That is, it works against central strategy. Considered in isolation, the shape has an invasion point at A. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 66,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "78e52b2a-45d6-59a2-992b-7be319687fd9",
+			"type": "lesson",
+			"title": "Guided lesson: 10.3 On the third and fourth lines",
+			"file": "/api/lessonbuilder/lesson-66/sgf/78e52b2a-45d6-59a2-992b-7be319687fd9",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AW[dd]C[Shape Up! Chapter 10: Extensions and Invasion Points\n\n10.3 On the third and fourth lines];C[Figure 1];B[fc]LB[fc:1];W[df]LB[df:2];B[id]LB[id:3];LB[df:2][fc:1][fe:x][ff:x][ge:x][gf:x][hf:x][id:3];AE[dd][df][fc][id]AB[gc][jd]C[Figure 2];C[In strategic terms (left), Black 3 has the meaning of making the plays at the ‘x’ points less important. That is, it works against central strategy. Considered in isolation, the shape has an invasion point at A.];AW[ec]C[Figure 3];W[ic]LB[ic:1]TR[ec];C[Figure 4];B[id]LB[id:2];W[hc]LB[hc:3];B[hd]LB[hd:4];W[gb]LB[gb:5];LB[gb:5][hc:3][hd:4][id:2];C[When the ○ stone is present, it is normally possible to invade. The tactics can be difficult. (Right) This way is simple, but Black loses territory with little in return.];AE[gb][hc][hd]C[Figure 5];W[hc]LB[hc:3];B[gd]LB[gd:4];W[hd]LB[hd:5];B[he]LB[he:6];W[gb]LB[gb:7];B[fb]LB[fb:8];W[hb]LB[hb:9];B[fc]LB[fc:10];LB[fb:8][fc:10][gb:7][gd:4][ge:C][hb:9][hc:3][hd:5][he:6][ie:D][kb:B];AE[fb][fc][gb][gd][hb][hc][hd][he][ic][id]C[Figure 6];W[ic]LB[ic:1];B[jc]LB[jc:2];W[hc]LB[hc:3];B[gd]LB[gd:4];W[gb]LB[gb:5];B[fb]LB[fb:6];W[ie]LB[ie:7];LB[fb:6][gb:5][gd:4][hc:3][ic:1][ie:7][jc:2];C[(Left) If Black resists at 4, the fight becomes complex, with White having to take into account eye space (play at B) and the cuts C and D. (Right) Black may also try 2 and 4. White can escape with 5 and 7, but must worry about the timing.];AE[ec][fb][gb][gc][gd][hc][ic][ie][jc][jd]AW[dd]C[Figure 7];B[fc]LB[fc:1];W[df]LB[df:2];B[jd]LB[jd:3];LB[df:2][fc:1][fe:A][ge:B][jd:3];AE[dd][df]C[Figure 8];C[In contrast, Black 3 here leaves Black a good play at A, and White one at B. In a game of large-scale frameworks both players would be keen to play in this focal area. (Right) White can invade at C, or play contact at D.];C[Figure 9];W[hc]LB[hc:1];B[hd]LB[hd:2];W[id]LB[id:3];B[ic]LB[ic:4];W[ie]LB[ie:5];B[jc]LB[jc:6];W[gd]LB[gd:7];LB[gd:7][hc:1][hd:2][ic:4][id:3][ie:5][jc:6];AE[gd][ie][jc]C[Figure 10];AW[ie]LB[ie:5];AB[hb]LB[hb:6];AW[jc]LB[jc:7];AE[hc]AB[gc]LB[gc:8];AW[kd]LB[kd:9];AW[hc]LB[gc:8][hb:6][ie:5][jc:7][kd:9];C[White can get a good result invading on the third line, if both these ladders are favourable. As in 5.3, if Black 4 is at 5 White gets good shape. When White starts at 3, Black 4, White 1, we can have the same results.];AE[gc][hb][hc][hd][ic][id][ie][jc][kd]AB[pd]AW[dd][df][ge]C[Figure 11];W[hd]LB[hc:A][hd:1];C[An example of shape-based thinking in a large-scale position. Black has ignored a focal play by White. White 1 here prevents Black’s connection at A (cf. 2.1). Black can make a 3–3 invasion in the top left corner, to handle that local situation. However White will develop a very solid position, and Black’s influence over the top side will be much diminished. White can have confidence in future fighting.])"
+		},
+		{
+			"id": "4dd46bb1-b4ca-50f6-954a-7f57d024b13a",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 10.3 On the third and fourth lines",
+			"file": "/api/lessonbuilder/lesson-66/sgf/4dd46bb1-b4ca-50f6-954a-7f57d024b13a",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AW[dd]C[In strategic terms (left), Black 3 has the meaning of making the plays at the ‘x’ points less important. That is, it works against central strategy. Considered in isolation, the shape has an invasion point at A.\n\nBlack to play. Find the next move.];B[fc]TE[1]LB[fc:1]C[In strategic terms (left), Black 3 has the meaning of making the plays at the ‘x’ points less important. That is, it works against central strategy. Considered in isolation, the shape has an invasion point at A.];W[df]LB[df:2];B[id]LB[id:3])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-10",
+				"shape",
+				"connection",
+				"cut",
+				"eye",
+				"invasion",
+				"territory",
+				"influence"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/extend"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/33-invasion"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/cap"
+				},
+				{
+					"type": "concept",
+					"id": "terms/eye"
+				},
+				{
+					"type": "concept",
+					"id": "terms/false-eye"
+				},
+				{
+					"type": "concept",
+					"id": "terms/connection"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/territory"
+				},
+				{
+					"type": "concept",
+					"id": "terms/influence"
+				},
+				{
+					"type": "concept",
+					"id": "terms/invasion"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "10.3 On the third and fourth lines",
+		"rank": "1k",
+		"lessonNumber": 66,
+		"content": "In strategic terms (left), Black 3 has the meaning of making the plays at the ‘x’ points less important. That is, it works against central strategy. Considered in isolation, the shape has an invasion point at A. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-66",
+			"lessonNumber": 66,
+			"lessonTitle": "10.3 On the third and fourth lines",
+			"introSgf": "/api/lessonbuilder/lesson-66/sgf/78e52b2a-45d6-59a2-992b-7be319687fd9",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-66/sgf/4dd46bb1-b4ca-50f6-954a-7f57d024b13a"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-66"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-10",
+		"shape",
+		"connection",
+		"cut",
+		"eye",
+		"invasion",
+		"territory",
+		"influence"
+	],
+	"conceptReferences": [
+		{
+			"type": "concept",
+			"id": "terms/extend"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/33-invasion"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/cap"
+		},
+		{
+			"type": "concept",
+			"id": "terms/eye"
+		},
+		{
+			"type": "concept",
+			"id": "terms/false-eye"
+		},
+		{
+			"type": "concept",
+			"id": "terms/connection"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/territory"
+		},
+		{
+			"type": "concept",
+			"id": "terms/influence"
+		},
+		{
+			"type": "concept",
+			"id": "terms/invasion"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 10,
+		"chapterTitle": "Extensions and Invasion Points",
+		"section": "10.3",
+		"sectionTitle": "10.3 On the third and fourth lines",
+		"anchor": "c10s3",
+		"figures": [
+			"c10s3-f1",
+			"c10s3-f2",
+			"c10s3-f3",
+			"c10s3-f4",
+			"c10s3-f5",
+			"c10s3-f6",
+			"c10s3-f7",
+			"c10s3-f8",
+			"c10s3-f9",
+			"c10s3-f10",
+			"c10s3-f11"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "In strategic terms (left), Black 3 has the meaning of making the plays at the ‘x’ points less important. That is, it works against central strategy. Considered in isolation, the shape has an invasion point at A.",
+					"figures": [
+						{
+							"id": "c10s3-f1",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AW[dd];B[fc]LB[fc:1];W[df]LB[df:2];B[id]LB[id:3];LB[df:2][fc:1][fe:x][ff:x][ge:x][gf:x][hf:x][id:3])"
+						},
+						{
+							"id": "c10s3-f2",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gc][jd]LB[ic:A])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "When the ○ stone is present, it is normally possible to invade. The tactics can be difficult. (Right) This way is simple, but Black loses territory with little in return.",
+					"figures": [
+						{
+							"id": "c10s3-f3",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[gc][jd]AW[ec]TR[ec];W[ic]LB[ic:1]TR[ec])"
+						},
+						{
+							"id": "c10s3-f4",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gc][jd]AW[ec][ic];B[id]LB[id:2];W[hc]LB[hc:3];B[hd]LB[hd:4];W[gb]LB[gb:5];LB[gb:5][hc:3][hd:4][id:2])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) If Black resists at 4, the fight becomes complex, with White having to take into account eye space (play at B) and the cuts C and D. (Right) Black may also try 2 and 4. White can escape with 5 and 7, but must worry about the timing.",
+					"figures": [
+						{
+							"id": "c10s3-f5",
+							"caption": "",
+							"moves": 8,
+							"steps": 9,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[gc][id][jd]AW[ec][ic];W[hc]LB[hc:3];B[gd]LB[gd:4];W[hd]LB[hd:5];B[he]LB[he:6];W[gb]LB[gb:7];B[fb]LB[fb:8];W[hb]LB[hb:9];B[fc]LB[fc:10];LB[fb:8][fc:10][gb:7][gd:4][ge:C][hb:9][hc:3][hd:5][he:6][ie:D][kb:B])"
+						},
+						{
+							"id": "c10s3-f6",
+							"caption": "",
+							"moves": 7,
+							"steps": 8,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[gc][jd]AW[ec];W[ic]LB[ic:1];B[jc]LB[jc:2];W[hc]LB[hc:3];B[gd]LB[gd:4];W[gb]LB[gb:5];B[fb]LB[fb:6];W[ie]LB[ie:7];LB[fb:6][gb:5][gd:4][hc:3][ic:1][ie:7][jc:2])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "In contrast, Black 3 here leaves Black a good play at A, and White one at B. In a game of large-scale frameworks both players would be keen to play in this focal area. (Right) White can invade at C, or play contact at D.",
+					"figures": [
+						{
+							"id": "c10s3-f7",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AW[dd];B[fc]LB[fc:1];W[df]LB[df:2];B[jd]LB[jd:3];LB[df:2][fc:1][fe:A][ge:B][jd:3])"
+						},
+						{
+							"id": "c10s3-f8",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[fc][jd]LB[hc:C][id:D])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "White can get a good result invading on the third line, if both these ladders are favourable. As in 5.3, if Black 4 is at 5 White gets good shape. When White starts at 3, Black 4, White 1, we can have the same results.",
+					"figures": [
+						{
+							"id": "c10s3-f9",
+							"caption": "",
+							"moves": 7,
+							"steps": 8,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[fc][jd];W[hc]LB[hc:1];B[hd]LB[hd:2];W[id]LB[id:3];B[ic]LB[ic:4];W[ie]LB[ie:5];B[jc]LB[jc:6];W[gd]LB[gd:7];LB[gd:7][hc:1][hd:2][ic:4][id:3][ie:5][jc:6])"
+						},
+						{
+							"id": "c10s3-f10",
+							"caption": "",
+							"moves": 0,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[fc][hd][ic][jd]AW[hc][id];AW[ie]LB[ie:5];AB[hb]LB[hb:6];AW[jc]LB[jc:7];AE[hc]AB[gc]LB[gc:8];AW[kd]LB[kd:9];AW[hc]LB[gc:8][hb:6][ie:5][jc:7][kd:9])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "An example of shape-based thinking in a large-scale position. Black has ignored a focal play by White. White 1 here prevents Black’s connection at A (cf. 2.1). Black can make a 3–3 invasion in the top left corner, to handle that local situation. However White will develop a very solid position, and Black’s influence over the top side will be much diminished. White can have confidence in future fighting.",
+					"figures": [
+						{
+							"id": "c10s3-f11",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[fc][jd][pd]AW[dd][df][ge];W[hd]LB[hc:A][hd:1])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": [
+		{
+			"fromChapter": 10,
+			"fromSection": "10.3",
+			"fromAnchor": "c10s3",
+			"fromLessonAnchor": "c10s3",
+			"label": "5.3",
+			"href": "ch5.xhtml#c5s3",
+			"toChapter": 5,
+			"toSection": "5.3",
+			"toAnchor": "c5s3",
+			"toLesson": "5 - Close Range Play 2/lesson-41.json",
+			"context": "White can get a good result invading on the third line, if both these ladders are favourable. As in 5.3, if Black 4 is at 5 White gets good shape. When White starts at 3, Black 4, White 1, we can have the same results."
+		},
+		{
+			"fromChapter": 10,
+			"fromSection": "10.3",
+			"fromAnchor": "c10s3",
+			"fromLessonAnchor": "c10s3",
+			"label": "2.1",
+			"href": "ch2.xhtml#c2s1",
+			"toChapter": 2,
+			"toSection": "2.1",
+			"toAnchor": "c2s1",
+			"toLesson": "2 - Shape Basics/lesson-19.json",
+			"context": "An example of shape-based thinking in a large-scale position. Black has ignored a focal play by White. White 1 here prevents Black’s connection at A (cf. 2.1). Black can make a 3–3 invasion in the top left corner, to handle that local situation. However White will develop a very solid position, and Black’s influence over the top side will be much diminished. White can have confidence in future fighting."
+		}
+	]
+}

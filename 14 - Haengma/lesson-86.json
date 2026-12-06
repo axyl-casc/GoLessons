@@ -1,0 +1,239 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-86",
+	"title": "14.4 The two-point jump",
+	"rank": "1k",
+	"level": null,
+	"description": "The two-point jump may be cut in quite a number of ways. (Left) This ends up like a cross-cut fight. (Right) White occupies an ear point (others marked ‘x’); this is a good preliminary to cutting (cf. final diagrams in 1.4). Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 86,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "29ab6f8f-5cea-516c-9460-4c8af9b729d7",
+			"type": "lesson",
+			"title": "Guided lesson: 14.4 The two-point jump",
+			"file": "/api/lessonbuilder/lesson-86/sgf/29ab6f8f-5cea-516c-9460-4c8af9b729d7",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ff][fi]C[Shape Up! Chapter 14: Haengma\n\n14.4 The two-point jump];C[Figure 1];W[fh]LB[fh:1];B[eh]LB[eh:2];W[eg]LB[eg:3];B[fg]LB[fg:4];W[gh]LB[gh:5];LB[eg:3][eh:2][fg:4][fh:1][gh:5];AE[eg][eh][fg][fh][gh]C[Figure 2];W[hf]LB[df:x][di:x][hf:1][hi:x];C[The two-point jump may be cut in quite a number of ways. (Left) This ends up like a cross-cut fight. (Right) White occupies an ear point (others marked ‘x’); this is a good preliminary to cutting (cf. final diagrams in 1.4).];C[Figure 3];W[fh]LB[fh:1];B[eh]LB[eh:2];W[fg]LB[fg:3];B[eg]LB[eg:4];W[hh]LB[hh:5];LB[ef:A][eg:4][eh:2][ei:B][fg:3][fh:1][hh:5];AE[eg][eh][fg][fh][hh]C[Figure 4];W[fg]LB[fg:1];B[gg]LB[gg:2];W[gf]LB[gf:3];B[eg]LB[eg:4];W[fh]LB[fh:5];B[eh]LB[eh:6];W[gh]LB[gh:7];B[ei]LB[ei:8];LB[eg:4][eh:6][ei:8][fg:1][fh:5][gf:3][gg:2][gh:7][gi:C][hh:D];C[(Left) This is generally the way for White to cut in good shape, taking A or B next. (Right) With the wrong order, Black may be able to resist at 2 (later there is the possibility of Black C, White D).];AE[eg][eh][ei][ff][fg][fh][fi][gf][gg][gh][hf]AB[ep]AW[cp][hp]C[Figure 5];B[em]LB[bq:B][br:C][cq:A][em:1];AE[em]C[Figure 6];B[em]LB[em:1];W[cn]LB[cn:2];B[dl]LB[dl:3];LB[cn:2][dl:3][em:1];C[This use of the two-point jump may seem loose. However while Black A, White B, Black C remains in the corner it isn’t very dangerous for Black. (Right) This continuation is good shape for both. Now White has to consider carefully before cutting across the jump, looking at the pincer stone.];C[Figure 7];W[en]LB[en:4];B[fn]LB[fn:5];W[dn]LB[dn:6];B[gp]LB[gp:7];W[fm]LB[fm:8];B[gn]LB[gn:9];W[fl]LB[fl:10];B[dj]LB[dj:11];LB[dj:11][dn:6][en:4][fl:10][fm:8][fn:5][gn:9][gp:7];AE[dj][dn][fl][fm][gn][gp]C[Figure 8];W[eo]LB[eo:6]TR[hp];B[fo]LB[fo:7]TR[hp];W[fp]LB[fp:8]TR[hp];B[gp]LB[gp:9]TR[hp];W[fq]LB[fq:10]TR[hp];B[gq]LB[gq:11]TR[hp];W[er]LB[er:12]TR[hp];B[fr]LB[fr:13]TR[hp];W[eq]LB[eq:14]TR[hp];B[ho]LB[ho:15]TR[hp];LB[eo:6][eq:14][er:12][fo:7][fp:8][fq:10][fr:13][gp:9][gq:11][ho:15]TR[hp];C[If White wants to cut immediately, 4 and 6 in the left-hand diagram are correct. (Right) This way of playing 6 damages the ○ pincer stone.])"
+		},
+		{
+			"id": "925709f4-f5a3-575c-9199-684dcb390ebb",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 14.4 The two-point jump",
+			"file": "/api/lessonbuilder/lesson-86/sgf/925709f4-f5a3-575c-9199-684dcb390ebb",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ff][fi]C[The two-point jump may be cut in quite a number of ways. (Left) This ends up like a cross-cut fight. (Right) White occupies an ear point (others marked ‘x’); this is a good preliminary to cutting (cf. final diagrams in 1.4).\n\nWhite to play. Find the next move.];W[fh]TE[1]LB[fh:1]C[The two-point jump may be cut in quite a number of ways. (Left) This ends up like a cross-cut fight. (Right) White occupies an ear point (others marked ‘x’); this is a good preliminary to cutting (cf. final diagrams in 1.4).];B[eh]LB[eh:2];W[eg]LB[eg:3];B[fg]LB[fg:4];W[gh]LB[gh:5])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-14",
+				"shape",
+				"cut",
+				"jump",
+				"pincer"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/keima"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/two_space_jump"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/crosscut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/pincer"
+				},
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "14.4 The two-point jump",
+		"rank": "1k",
+		"lessonNumber": 86,
+		"content": "The two-point jump may be cut in quite a number of ways. (Left) This ends up like a cross-cut fight. (Right) White occupies an ear point (others marked ‘x’); this is a good preliminary to cutting (cf. final diagrams in 1.4). Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-86",
+			"lessonNumber": 86,
+			"lessonTitle": "14.4 The two-point jump",
+			"introSgf": "/api/lessonbuilder/lesson-86/sgf/29ab6f8f-5cea-516c-9460-4c8af9b729d7",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-86/sgf/925709f4-f5a3-575c-9199-684dcb390ebb"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-86"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-14",
+		"shape",
+		"cut",
+		"jump",
+		"pincer"
+	],
+	"conceptReferences": [
+		{
+			"type": "concept",
+			"id": "terms/keima"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/two_space_jump"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/crosscut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/pincer"
+		},
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 14,
+		"chapterTitle": "Haengma",
+		"section": "14.4",
+		"sectionTitle": "14.4 The two-point jump",
+		"anchor": "c14s4",
+		"figures": [
+			"c14s4-f1",
+			"c14s4-f2",
+			"c14s4-f3",
+			"c14s4-f4",
+			"c14s4-f5",
+			"c14s4-f6",
+			"c14s4-f7",
+			"c14s4-f8"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "The two-point jump may be cut in quite a number of ways. (Left) This ends up like a cross-cut fight. (Right) White occupies an ear point (others marked ‘x’); this is a good preliminary to cutting (cf. final diagrams in 1.4).",
+					"figures": [
+						{
+							"id": "c14s4-f1",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ff][fi];W[fh]LB[fh:1];B[eh]LB[eh:2];W[eg]LB[eg:3];B[fg]LB[fg:4];W[gh]LB[gh:5];LB[eg:3][eh:2][fg:4][fh:1][gh:5])"
+						},
+						{
+							"id": "c14s4-f2",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ff][fi];W[hf]LB[df:x][di:x][hf:1][hi:x])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) This is generally the way for White to cut in good shape, taking A or B next. (Right) With the wrong order, Black may be able to resist at 2 (later there is the possibility of Black C, White D).",
+					"figures": [
+						{
+							"id": "c14s4-f3",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ff][fi]AW[hf];W[fh]LB[fh:1];B[eh]LB[eh:2];W[fg]LB[fg:3];B[eg]LB[eg:4];W[hh]LB[hh:5];LB[ef:A][eg:4][eh:2][ei:B][fg:3][fh:1][hh:5])"
+						},
+						{
+							"id": "c14s4-f4",
+							"caption": "",
+							"moves": 8,
+							"steps": 9,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ff][fi]AW[hf];W[fg]LB[fg:1];B[gg]LB[gg:2];W[gf]LB[gf:3];B[eg]LB[eg:4];W[fh]LB[fh:5];B[eh]LB[eh:6];W[gh]LB[gh:7];B[ei]LB[ei:8];LB[eg:4][eh:6][ei:8][fg:1][fh:5][gf:3][gg:2][gh:7][gi:C][hh:D])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "This use of the two-point jump may seem loose. However while Black A, White B, Black C remains in the corner it isn’t very dangerous for Black. (Right) This continuation is good shape for both. Now White has to consider carefully before cutting across the jump, looking at the pincer stone.",
+					"figures": [
+						{
+							"id": "c14s4-f5",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ep]AW[cp][hp];B[em]LB[bq:B][br:C][cq:A][em:1])"
+						},
+						{
+							"id": "c14s4-f6",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ep]AW[cp][hp];B[em]LB[em:1];W[cn]LB[cn:2];B[dl]LB[dl:3];LB[cn:2][dl:3][em:1])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "If White wants to cut immediately, 4 and 6 in the left-hand diagram are correct. (Right) This way of playing 6 damages the ○ pincer stone.",
+					"figures": [
+						{
+							"id": "c14s4-f7",
+							"caption": "",
+							"moves": 8,
+							"steps": 9,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dl][em][ep]AW[cn][cp][hp];W[en]LB[en:4];B[fn]LB[fn:5];W[dn]LB[dn:6];B[gp]LB[gp:7];W[fm]LB[fm:8];B[gn]LB[gn:9];W[fl]LB[fl:10];B[dj]LB[dj:11];LB[dj:11][dn:6][en:4][fl:10][fm:8][fn:5][gn:9][gp:7])"
+						},
+						{
+							"id": "c14s4-f8",
+							"caption": "",
+							"moves": 10,
+							"steps": 11,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dl][em][ep][fn]AW[cn][cp][en][hp]TR[hp];W[eo]LB[eo:6]TR[hp];B[fo]LB[fo:7]TR[hp];W[fp]LB[fp:8]TR[hp];B[gp]LB[gp:9]TR[hp];W[fq]LB[fq:10]TR[hp];B[gq]LB[gq:11]TR[hp];W[er]LB[er:12]TR[hp];B[fr]LB[fr:13]TR[hp];W[eq]LB[eq:14]TR[hp];B[ho]LB[ho:15]TR[hp];LB[eo:6][eq:14][er:12][fo:7][fp:8][fq:10][fr:13][gp:9][gq:11][ho:15]TR[hp])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": [
+		{
+			"fromChapter": 14,
+			"fromSection": "14.4",
+			"fromAnchor": "c14s4",
+			"fromLessonAnchor": "c14s4",
+			"label": "1.4",
+			"href": "ch1.xhtml#c1s4",
+			"toChapter": 1,
+			"toSection": "1.4",
+			"toAnchor": "c1s4",
+			"toLesson": "1 - Table Shapes/lesson-17.json",
+			"context": "The two-point jump may be cut in quite a number of ways. (Left) This ends up like a cross-cut fight. (Right) White occupies an ear point (others marked ‘x’); this is a good preliminary to cutting (cf. final diagrams in 1.4)."
+		}
+	]
+}

@@ -1,0 +1,251 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-32",
+	"title": "4.3 Nose plays and adding liberties",
+	"rank": "5k",
+	"level": null,
+	"description": "‘Be wise; generalise’ they say, but there is no proverb ‘play hane at the head of four stones’. One can see that this is related to the idea ‘five liberties on a chain is enough for tactical viability’, together with the nose play concept. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 32,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "71edb869-1db6-5297-8b5c-d23866625283",
+			"type": "lesson",
+			"title": "Guided lesson: 4.3 Nose plays and adding liberties",
+			"file": "/api/lessonbuilder/lesson-32/sgf/71edb869-1db6-5297-8b5c-d23866625283",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[jc][kc][ld][le][mh][of][og][pd][pg][qd][qf][qg][rd][re]AW[kd][lc][md][nf][oe][pe][pf][ph][qe][qh][rf][rg]C[Shape Up! Chapter 4: Starting from Hane\n\n4.3 Nose plays and adding liberties];C[Figure 1];W[lf]LB[lf:1];B[me]LB[me:2];W[ne]LB[ne:3];LB[ke:A][lf:1][me:2][ne:3][nh:B];AE[me][ne]C[Figure 2];B[ke]LB[ke:2];W[me]LB[me:3];LB[ke:2][me:3];C[Here 1 is a key nose play in some wild fighting. If Black resists by playing 2 (left), White will capture at A or B. (Right) White connects out.];C[There is a good reason why beginners often try nose plays; but you have to be quite strong to employ them properly. There is a worthwhile general idea here.];AE[jc][kc][kd][ke][lc][ld][le][lf][md][me][mh][nf][oe][of][og][pd][pe][pf][pg][ph][qd][qe][qf][qg][qh][rd][re][rf][rg]AB[ce][dd][de][df]AW[cf][cg][dg][ef][eg]C[Figure 3];C[The two liberties marked N (for nose) of Black’s chain have a special role. A black play at either of them increases the number of liberties to seven, from the current number five. If Black adds a stone on the other liberties, the chain will end up with six or only five liberties. The points N are the directions in which liberties grow fastest.];AE[dd]AB[cd]C[Figure 4];C[Another example, in which the point N is the unique ‘nose’: only by playing there can Black build up seven liberties on this chain.];C[Clearly enough it is a simple matter of counting to find the nose points. It is, however, a matter of considerable skill to attack successfully at them. The hane proverbs help here.\n\nA computer would be able to identify nose plays much faster than a human could. Human go players have the advantages of looking further, at the overall fighting context, and of great selectivity in the kinds of patterns and heuristics they apply. This does seem to matter more.];AE[cd][ce][cf][cg][de][df][dg][ef][eg]AB[hf][hg][ih]AW[hh][ig][jg]C[Figure 5];C[Figure 6];B[kg]LB[kg:1];W[jh]LB[jh:2];B[ii]LB[ii:3];W[kh]LB[kh:4];LB[ii:3][jh:2][kg:1][kh:4];C[Here in a cross-cut fight White’s chain has a nose point at N. It is a novice’s mistake, in general, for Black to attack there immediately. After Black 1 White 2 is a very good play. Now Black suddenly has an extra (third) group to handle. At 4 White may play as shown, if Black has no ladder to capture the single white stone. In any case White will get a good result.];C[‘Be wise; generalise’ they say, but there is no proverb ‘play hane at the head of four stones’. One can see that this is related to the idea ‘five liberties on a chain is enough for tactical viability’, together with the nose play concept.\n\nWe may assess the power of hane at the head of four stones by simple counting.];AE[hh][ih][ii][jg][jh][kg][kh]AB[ff][gf][if]AW[fg][gg][hg]C[Figure 7];W[jg]LB[eg:x][fh:x][gh:x][hh:x][ih:x][jf:x][jg:1][jh:x][kg:x];AE[jg]C[Figure 8];B[jg]LB[jg:1];C[(Left) Note that White 1 makes eight liberties. The white chain will undoubtedly then be safe from shortage of liberties.];C[(Right) The black hane play here reduces White from six liberties to five.\n\nProbably White will answer Black 1, but for the sake of territory and influence. Against chains with five liberties one doesn’t expect sharp tactics; it is hard enough to find those against chains with four liberties, as the example above illustrates. Reducing a chain from six liberties to five isn’t always quick enough.])"
+		},
+		{
+			"id": "31b59d9e-5e3b-5136-93b9-51f88838deb8",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 4.3 Nose plays and adding liberties",
+			"file": "/api/lessonbuilder/lesson-32/sgf/31b59d9e-5e3b-5136-93b9-51f88838deb8",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[jc][kc][ld][le][mh][of][og][pd][pg][qd][qf][qg][rd][re]AW[kd][lc][md][nf][oe][pe][pf][ph][qe][qh][rf][rg]C[‘Be wise; generalise’ they say, but there is no proverb ‘play hane at the head of four stones’. One can see that this is related to the idea ‘five liberties on a chain is enough for tactical viability’, together with the nose play concept.\n\nWhite to play. Find the next move.];W[lf]TE[1]LB[lf:1]C[Here 1 is a key nose play in some wild fighting. If Black resists by playing 2 (left), White will capture at A or B. (Right) White connects out.\n\nThere is a good reason why beginners often try nose plays; but you have to be quite strong to employ them properly. There is a worthwhile general idea here.];B[me]LB[me:2];W[ne]LB[ne:3])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-4",
+				"cut",
+				"liberties",
+				"hane",
+				"territory",
+				"influence"
+			],
+			"conceptReferences": [
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/hane_at_headof2"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/crosscut"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/cap"
+				},
+				{
+					"type": "concept",
+					"id": "terms/liberties"
+				},
+				{
+					"type": "concept",
+					"id": "terms/connection"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/territory"
+				},
+				{
+					"type": "concept",
+					"id": "terms/influence"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "4.3 Nose plays and adding liberties",
+		"rank": "5k",
+		"lessonNumber": 32,
+		"content": "‘Be wise; generalise’ they say, but there is no proverb ‘play hane at the head of four stones’. One can see that this is related to the idea ‘five liberties on a chain is enough for tactical viability’, together with the nose play concept. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-32",
+			"lessonNumber": 32,
+			"lessonTitle": "4.3 Nose plays and adding liberties",
+			"introSgf": "/api/lessonbuilder/lesson-32/sgf/71edb869-1db6-5297-8b5c-d23866625283",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-32/sgf/31b59d9e-5e3b-5136-93b9-51f88838deb8"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-32"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-4",
+		"cut",
+		"liberties",
+		"hane",
+		"territory",
+		"influence"
+	],
+	"conceptReferences": [
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/hane_at_headof2"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/crosscut"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/cap"
+		},
+		{
+			"type": "concept",
+			"id": "terms/liberties"
+		},
+		{
+			"type": "concept",
+			"id": "terms/connection"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/territory"
+		},
+		{
+			"type": "concept",
+			"id": "terms/influence"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 4,
+		"chapterTitle": "Starting from Hane",
+		"section": "4.3",
+		"sectionTitle": "4.3 Nose plays and adding liberties",
+		"anchor": "c4s3",
+		"figures": [
+			"c4s3-f1",
+			"c4s3-f2",
+			"c4s3-f3",
+			"c4s3-f4",
+			"c4s3-f5",
+			"c4s3-f6",
+			"c4s3-f7",
+			"c4s3-f8"
+		],
+		"boxes": [
+			"box"
+		],
+		"guide": {
+			"intro": "‘Be wise; generalise’ they say, but there is no proverb ‘play hane at the head of four stones’. One can see that this is related to the idea ‘five liberties on a chain is enough for tactical viability’, together with the nose play concept.",
+			"groups": [
+				{
+					"heading": "",
+					"text": "Here 1 is a key nose play in some wild fighting. If Black resists by playing 2 (left), White will capture at A or B. (Right) White connects out.\n\nThere is a good reason why beginners often try nose plays; but you have to be quite strong to employ them properly. There is a worthwhile general idea here.",
+					"figures": [
+						{
+							"id": "c4s3-f1",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[jc][kc][ld][le][mh][of][og][pd][pg][qd][qf][qg][rd][re]AW[kd][lc][md][nf][oe][pe][pf][ph][qe][qh][rf][rg];W[lf]LB[lf:1];B[me]LB[me:2];W[ne]LB[ne:3];LB[ke:A][lf:1][me:2][ne:3][nh:B])"
+						},
+						{
+							"id": "c4s3-f2",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jc][kc][ld][le][mh][of][og][pd][pg][qd][qf][qg][rd][re]AW[kd][lc][lf][md][nf][oe][pe][pf][ph][qe][qh][rf][rg];B[ke]LB[ke:2];W[me]LB[me:3];LB[ke:2][me:3])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "The two liberties marked N (for nose) of Black’s chain have a special role. A black play at either of them increases the number of liberties to seven, from the current number five. If Black adds a stone on the other liberties, the chain will end up with six or only five liberties. The points N are the directions in which liberties grow fastest.",
+					"figures": [
+						{
+							"id": "c4s3-f3",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ce][dd][de][df]AW[cf][cg][dg][ef][eg]LB[be:N][dc:N])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Another example, in which the point N is the unique ‘nose’: only by playing there can Black build up seven liberties on this chain.\n\nClearly enough it is a simple matter of counting to find the nose points. It is, however, a matter of considerable skill to attack successfully at them. The hane proverbs help here.\n\nA computer would be able to identify nose plays much faster than a human could. Human go players have the advantages of looking further, at the overall fighting context, and of great selectivity in the kinds of patterns and heuristics they apply. This does seem to matter more.",
+					"figures": [
+						{
+							"id": "c4s3-f4",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cd][ce][de][df]AW[cf][cg][dg][ef][eg]LB[cc:N])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Here in a cross-cut fight White’s chain has a nose point at N. It is a novice’s mistake, in general, for Black to attack there immediately. After Black 1 White 2 is a very good play. Now Black suddenly has an extra (third) group to handle. At 4 White may play as shown, if Black has no ladder to capture the single white stone. In any case White will get a good result.\n\n‘Be wise; generalise’ they say, but there is no proverb ‘play hane at the head of four stones’. One can see that this is related to the idea ‘five liberties on a chain is enough for tactical viability’, together with the nose play concept.\n\nWe may assess the power of hane at the head of four stones by simple counting.",
+					"figures": [
+						{
+							"id": "c4s3-f5",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[hf][hg][ih]AW[hh][ig][jg]LB[kg:N])"
+						},
+						{
+							"id": "c4s3-f6",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[hf][hg][ih]AW[hh][ig][jg];B[kg]LB[kg:1];W[jh]LB[jh:2];B[ii]LB[ii:3];W[kh]LB[kh:4];LB[ii:3][jh:2][kg:1][kh:4])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) Note that White 1 makes eight liberties. The white chain will undoubtedly then be safe from shortage of liberties.\n\n(Right) The black hane play here reduces White from six liberties to five.\n\nProbably White will answer Black 1, but for the sake of territory and influence. Against chains with five liberties one doesn’t expect sharp tactics; it is hard enough to find those against chains with four liberties, as the example above illustrates. Reducing a chain from six liberties to five isn’t always quick enough.",
+					"figures": [
+						{
+							"id": "c4s3-f7",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ff][gf][hf][if]AW[fg][gg][hg][ig];W[jg]LB[eg:x][fh:x][gh:x][hh:x][ih:x][jf:x][jg:1][jh:x][kg:x])"
+						},
+						{
+							"id": "c4s3-f8",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ff][gf][hf][if]AW[fg][gg][hg][ig];B[jg]LB[jg:1])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": []
+}

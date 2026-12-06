@@ -1,0 +1,348 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-24",
+	"title": "2.6 Fighting: eye shape",
+	"rank": "5k",
+	"level": null,
+	"description": "There are examples such as these ones on individual eyes. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 24,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "c587d719-f0fb-5852-b5a1-2d0b593b1a23",
+			"type": "lesson",
+			"title": "Guided lesson: 2.6 Fighting: eye shape",
+			"file": "/api/lessonbuilder/lesson-24/sgf/c587d719-f0fb-5852-b5a1-2d0b593b1a23",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[fq][go][gp][gq][hr]AW[dq][ep][eq][fp][hp][hq][ir][jq]C[Shape Up! Chapter 2: Shape Basics\n\n2.6 Fighting: eye shape];C[There are examples such as these ones on individual eyes.\n\nSingle eyes on the edge];C[Figure 1];B[er]LB[er:1];W[dr]LB[dr:2];B[fs]LB[fs:3];LB[dr:2][er:1][fs:3];C[Figure 2];W[gr]LB[gr:1];B[hs]LB[hs:2];LB[gr:1][hs:2];C[The recognition of half eyes is not as easy as you might think. Black 3 completes an eye. (Right) White fails.];AE[fs][gr][hr][hs][ir]AW[jp][lp][lr]C[Figure 3];B[fs]LB[fs:1][gr:A][hr:B][hs:C][ir:D];AE[fs]C[Figure 4];AB[hr]LB[hr:1];AW[fr]LB[fr:2];AB[gr]LB[gr:3];AE[er]AW[es]LB[es:4];AB[ir]LB[ir:5];AW[jr]LB[jr:6];AB[er]LB[es:4][fr:2][gr:3][gs:E][hr:1][ir:5][is:F][jr:6];C[(Left) Black 1 makes the eye: now White A is met by Black B, and after White C next, Black D is good enough. (Right) Black 1 here fails; Black needs both E and F to make the eye.];C[Life-and-death illustrates the old principle hard cases make bad law.\n\nAttacking eye shape];AE[dq][dr][ep][eq][er][es][fp][fq][fr][go][gp][gq][gr][hp][hq][hr][ir][jp][jq][jr][lp][lr]AB[hh][hi][ih][ij][ji][jj]AW[hj][hk][kh][ki][kj]C[Figure 5];W[jh]LB[jh:1]TR[hj];AE[jj][kh][ki]AB[jh]C[Figure 6];W[jj]LB[jj:1]TR[hj];C[Only in the centre of the board does eye shape follow relatively simple rules. Fundamental shapes for the attacker are the eye-stealing play (left) and clamp (right), in relation with the ○ stones.];C[Enthusiasm for destroying eyes or making them can go too far, as we shall see. These plays are one kind of suji (style of playing, basic tactic or technique). The play in the left-hand diagram is often described as the eye-stealing tesuji, when played in sparser positions in which the potential eye is as yet unformed.\n\nDefending eye shape, versus running out\n\nIt is wrong to assume that the first task in defending a weak group is to build eye shape. If stones are worth saving, one’s duty may be first to run out with them, making it easier to connect to another group, and also adding liberties in case of an ultimate capturing race.];AE[hi][hj][hk][ih][ij][jh][ji][jj][kj]AB[df][dh][ff][fg][gh][ig][ii][jf][jg]AW[fh][fi][ge][gf][gg][hg][if]C[Figure 7];W[ie]LB[ie:1];AE[ie]C[6: connects];AW[id]LB[id:1];AB[ie]LB[ie:2];AW[je]LB[je:3];AE[if]AB[hf]LB[hf:4];AW[he]LB[he:5];AB[if]LB[if:6];AW[hc]LB[hc:7];AW[if]LB[hc:7][he:5][hf:4][id:1][ie:2][je:3];C[The defender has to decide how much relative weight should be given to constructing eyes, and how much to running out. (Left) White makes a definite eye. This play might look heavy on some occasions (see box below). (Right) White can develop more rapidly by allowing the eye to be destroyed. If Black plays 2, White sacrifices one stone (Black 6 connects). This is generally better play.];C[Light and heavy\n\nTwo of the most important ways in which shape may be qualified are as light or heavy.\n\nTo make light shape is to consider future convenience and flexibility over short-term solidity and the safety of each stone.];AE[df][dh][ff][fg][fh][fi][ge][gf][gg][gh][hc][he][hf][hg][hh][ig][ii][jf][jg]AB[if]C[Figure 9];W[kc]LB[jc:A][jd:B][kc:1][kd:C];C[Light shape is usually to be recognised by its mobility and avoidance of solid connections. Flexibility is gained by the willingness to sacrifice stones. White 1 here “solves” the connection problem, by being prepared to sacrifice one stone if Black cuts at B, forcing with A or C.];C[Heavy shape on the other hand emphasises current profit and connection, over longer-term worries about defence and the possible requirement to sacrifice some of one’s stones later. White’s connections at A, B or C are relatively heavy plays.\n\nHeavy play is perhaps the mistake all kyu players share. Attacks that are too ambitious, or commit a player to killing large groups, often involve the need to save every single attacking stone, in order to deny the defender eye shape. This in turn may lead to lack of liberties and too many cutting points in the attacker’s shape. Two Japanese technical terms that are very important from a professional point of view, but are less well-known than they should be, are amarigatachi and amashi. Amarigatachi is the kind of weakened or over-extended shape that the attacker is left with, after an attack pushed too hard. Amashi is a high-level defensive strategy, of leaving a group weak enough to tempt the opponent to attack; if then amarigatachi results, the plan succeeds.\n\nFixation on eye shape];AE[je][kc]AB[cf][cg][de][dh][ee][ei][fb][fc][fe][gd][gf][he][hf][hg][id][jd][jf][kd][ld][qd][qj]AW[cd][ce][dd][df][dj][eb][ec][ef][ff][fh][gg][hc][hd][hh][ic][if][ig][ih][jc][lc][mc][nd][pd][qc][qe]C[Figure 10];W[kf]LB[kf:1][lg:A][oi:x][oj:x][pi:x][pj:x];C[The clamp play in action. If White attacks with a more distant play such as A, Black may gain an eye in the centre with ease. That doesn’t mean that White 1 is necessarily good. White really should play one of the ‘x’ points first, for a less direct plan of roundabout attack.];TR[ff][hd]C[Figure 11];B[jg]LB[jg:2]TR[ff][hd];W[ki]LB[ki:3]TR[ff][hd];B[kg]LB[kg:4]TR[ff][hd];W[lf]LB[lf:5]TR[ff][hd];B[lh]LB[lh:6]TR[ff][hd];W[mj]LB[mj:7]TR[ff][hd];LB[jg:2][kg:4][ki:3][lf:5][lh:6][mj:7]TR[ff][hd];C[The ○ stones steal an eye, so that the Black group seems to be under pressure. However when White plays 5, required for consistency, that is a heavy play: it commits White to saving these two stones. This is typical of where the natural wish to attack decisively may lead.];AE[lf][lh][mj]C[Figure 12];W[ed]LB[ed:1]TR[qj];B[lf]LB[lf:2]TR[qj];W[ke]LB[ke:3]TR[qj];B[mh]LB[mh:4]TR[qj];W[oi]LB[oi:5]TR[qj];B[mj]LB[mj:6]TR[qj];LB[ed:1][ke:3][lf:2][mh:4][mj:6][oi:5]TR[qj];C[Now replace White 5 of the previous diagram by 1 here. Next White 3 loses points. Unless White kills Black this will be an obviously bad play. White’s conception of how to fight is too direct. More advanced and appropriate thinking is to attack the ● stone first, in some roundabout way.];AE[kd][ke][kf][kg][ki][lc][ld][lf][mc][mh][mj][nd][oi][pd][qc][qd][qe][qj]AB[ed]C[Figure 13];B[cb]LB[cb:1]TR[ed];C[Figure 14];W[db]LB[db:2];B[cc]LB[cc:3];W[bb]LB[bb:4];B[bc]LB[bc:5];W[ca]LB[ca:6];B[ad]LB[ad:7];W[be]LB[be:8];B[ae]LB[ae:9];W[bf]LB[bf:10];B[bg]LB[bg:11];W[af]LB[af:12];B[dc]LB[dc:13];LB[ad:7][ae:9][af:12][bb:4][bc:5][be:8][bf:10][bg:11][ca:6][cc:3][db:2][dc:13];C[A Black play at the marked point is sente, against the corner, because Black 1 (another eye-stealing play) is strong. For example (right) White dies. But still White shouldn’t rush to take away this half eye.];C[For flexibility attacker and defender should stay light\n\nIn the diagrams above are shown heavy or wasteful plays used to keep up an attack.\n\nLight shape is very important to both defender and attacker:\n\n- the defender benefits from being able to give up a few stones while saving most of a group;\n- the attacker should attack in a way that doesn’t assume the target weak group will die, while retaining good shape from the point of view of building territory or influence.\n\nPerhaps these conclusions run against the intuitions of beginners.])"
+		},
+		{
+			"id": "50f2d098-5af3-57ca-849f-d06a8f77fcdd",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 2.6 Fighting: eye shape",
+			"file": "/api/lessonbuilder/lesson-24/sgf/50f2d098-5af3-57ca-849f-d06a8f77fcdd",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[fq][go][gp][gq][hr]AW[dq][ep][eq][fp][hp][hq][ir][jq]C[There are examples such as these ones on individual eyes.\n\nBlack to play. Find the next move.];B[er]TE[1]LB[er:1]C[The recognition of half eyes is not as easy as you might think. Black 3 completes an eye. (Right) White fails.];W[dr]LB[dr:2];B[fs]LB[fs:3])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-2",
+				"shape",
+				"connection",
+				"cut",
+				"eye",
+				"liberties",
+				"territory",
+				"influence",
+				"tesuji",
+				"forcing"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/liberties"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/empty_triangle"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/clamp"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/cap"
+				},
+				{
+					"type": "concept",
+					"id": "terms/eye"
+				},
+				{
+					"type": "concept",
+					"id": "terms/false-eye"
+				},
+				{
+					"type": "concept",
+					"id": "terms/connection"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/kikashi"
+				},
+				{
+					"type": "concept",
+					"id": "terms/territory"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "2.6 Fighting: eye shape",
+		"rank": "5k",
+		"lessonNumber": 24,
+		"content": "There are examples such as these ones on individual eyes. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-24",
+			"lessonNumber": 24,
+			"lessonTitle": "2.6 Fighting: eye shape",
+			"introSgf": "/api/lessonbuilder/lesson-24/sgf/c587d719-f0fb-5852-b5a1-2d0b593b1a23",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-24/sgf/50f2d098-5af3-57ca-849f-d06a8f77fcdd"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-24"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-2",
+		"shape",
+		"connection",
+		"cut",
+		"eye",
+		"liberties",
+		"territory",
+		"influence",
+		"tesuji",
+		"forcing"
+	],
+	"conceptReferences": [
+		{
+			"type": "concept",
+			"id": "terms/liberties"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/empty_triangle"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/clamp"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/cap"
+		},
+		{
+			"type": "concept",
+			"id": "terms/eye"
+		},
+		{
+			"type": "concept",
+			"id": "terms/false-eye"
+		},
+		{
+			"type": "concept",
+			"id": "terms/connection"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/kikashi"
+		},
+		{
+			"type": "concept",
+			"id": "terms/territory"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 2,
+		"chapterTitle": "Shape Basics",
+		"section": "2.6",
+		"sectionTitle": "2.6 Fighting: eye shape",
+		"anchor": "c2s6",
+		"figures": [
+			"c2s6-f1",
+			"c2s6-f2",
+			"c2s6-f3",
+			"c2s6-f4",
+			"c2s6-f5",
+			"c2s6-f6",
+			"c2s6-f7",
+			"c2s6-f8",
+			"c2s6-f9",
+			"c2s6-f10",
+			"c2s6-f11",
+			"c2s6-f12",
+			"c2s6-f13",
+			"c2s6-f14"
+		],
+		"boxes": [
+			"box",
+			"For flexibility attacker and defender should stay light"
+		],
+		"guide": {
+			"intro": "There are examples such as these ones on individual eyes.",
+			"groups": [
+				{
+					"heading": "Single eyes on the edge",
+					"text": "The recognition of half eyes is not as easy as you might think. Black 3 completes an eye. (Right) White fails.",
+					"figures": [
+						{
+							"id": "c2s6-f1",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[fq][go][gp][gq][hr]AW[dq][ep][eq][fp][hp][hq][ir][jq];B[er]LB[er:1];W[dr]LB[dr:2];B[fs]LB[fs:3];LB[dr:2][er:1][fs:3])"
+						},
+						{
+							"id": "c2s6-f2",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[er][fq][fs][go][gp][gq][hr]AW[dq][dr][ep][eq][fp][hp][hq][ir][jq];W[gr]LB[gr:1];B[hs]LB[hs:2];LB[gr:1][hs:2])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) Black 1 makes the eye: now White A is met by Black B, and after White C next, Black D is good enough. (Right) Black 1 here fails; Black needs both E and F to make the eye.\n\nLife-and-death illustrates the old principle hard cases make bad law.",
+					"figures": [
+						{
+							"id": "c2s6-f3",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[er][fq][go][gp][gq]AW[dq][dr][ep][eq][fp][hp][hq][jp][jq][lp][lr];B[fs]LB[fs:1][gr:A][hr:B][hs:C][ir:D])"
+						},
+						{
+							"id": "c2s6-f4",
+							"caption": "",
+							"moves": 0,
+							"steps": 7,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[er][fq][go][gp][gq]AW[dq][dr][ep][eq][fp][hp][hq][jp][jq][lp][lr];AB[hr]LB[hr:1];AW[fr]LB[fr:2];AB[gr]LB[gr:3];AE[er]AW[es]LB[es:4];AB[ir]LB[ir:5];AW[jr]LB[jr:6];AB[er]LB[es:4][fr:2][gr:3][gs:E][hr:1][ir:5][is:F][jr:6])"
+						}
+					]
+				},
+				{
+					"heading": "Attacking eye shape",
+					"text": "Only in the centre of the board does eye shape follow relatively simple rules. Fundamental shapes for the attacker are the eye-stealing play (left) and clamp (right), in relation with the ○ stones.\n\nEnthusiasm for destroying eyes or making them can go too far, as we shall see. These plays are one kind of suji (style of playing, basic tactic or technique). The play in the left-hand diagram is often described as the eye-stealing tesuji, when played in sparser positions in which the potential eye is as yet unformed.",
+					"figures": [
+						{
+							"id": "c2s6-f5",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[hh][hi][ih][ij][ji][jj]AW[hj][hk][kh][ki][kj]TR[hj];W[jh]LB[jh:1]TR[hj])"
+						},
+						{
+							"id": "c2s6-f6",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[hh][hi][ih][ij][jh][ji]AW[hj][hk][kj]TR[hj];W[jj]LB[jj:1]TR[hj])"
+						}
+					]
+				},
+				{
+					"heading": "Defending eye shape, versus running out",
+					"text": "It is wrong to assume that the first task in defending a weak group is to build eye shape. If stones are worth saving, one’s duty may be first to run out with them, making it easier to connect to another group, and also adding liberties in case of an ultimate capturing race.\n\nThe defender has to decide how much relative weight should be given to constructing eyes, and how much to running out. (Left) White makes a definite eye. This play might look heavy on some occasions (see box below). (Right) White can develop more rapidly by allowing the eye to be destroyed. If Black plays 2, White sacrifices one stone (Black 6 connects). This is generally better play.",
+					"figures": [
+						{
+							"id": "c2s6-f7",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[df][dh][ff][fg][gh][hh][ig][ii][jf][jg]AW[fh][fi][ge][gf][gg][hg][if];W[ie]LB[ie:1])"
+						},
+						{
+							"id": "c2s6-f8",
+							"caption": "6: connects",
+							"moves": 0,
+							"steps": 8,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[df][dh][ff][fg][gh][hh][ig][ii][jf][jg]AW[fh][fi][ge][gf][gg][hg][if]C[6: connects];AW[id]LB[id:1];AB[ie]LB[ie:2];AW[je]LB[je:3];AE[if]AB[hf]LB[hf:4];AW[he]LB[he:5];AB[if]LB[if:6];AW[hc]LB[hc:7];AW[if]LB[hc:7][he:5][hf:4][id:1][ie:2][je:3])"
+						}
+					]
+				},
+				{
+					"heading": "Light and heavy",
+					"text": "Two of the most important ways in which shape may be qualified are as light or heavy.\n\nTo make light shape is to consider future convenience and flexibility over short-term solidity and the safety of each stone.\n\nLight shape is usually to be recognised by its mobility and avoidance of solid connections. Flexibility is gained by the willingness to sacrifice stones. White 1 here “solves” the connection problem, by being prepared to sacrifice one stone if Black cuts at B, forcing with A or C.\n\nHeavy shape on the other hand emphasises current profit and connection, over longer-term worries about defence and the possible requirement to sacrifice some of one’s stones later. White’s connections at A, B or C are relatively heavy plays.\n\nHeavy play is perhaps the mistake all kyu players share. Attacks that are too ambitious, or commit a player to killing large groups, often involve the need to save every single attacking stone, in order to deny the defender eye shape. This in turn may lead to lack of liberties and too many cutting points in the attacker’s shape. Two Japanese technical terms that are very important from a professional point of view, but are less well-known than they should be, are amarigatachi and amashi. Amarigatachi is the kind of weakened or over-extended shape that the attacker is left with, after an attack pushed too hard. Amashi is a high-level defensive strategy, of leaving a group weak enough to tempt the opponent to attack; if then amarigatachi results, the plan succeeds.",
+					"figures": [
+						{
+							"id": "c2s6-f9",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ie][if]AW[id][je];W[kc]LB[jc:A][jd:B][kc:1][kd:C])"
+						}
+					]
+				},
+				{
+					"heading": "Fixation on eye shape",
+					"text": "The clamp play in action. If White attacks with a more distant play such as A, Black may gain an eye in the centre with ease. That doesn’t mean that White 1 is necessarily good. White really should play one of the ‘x’ points first, for a less direct plan of roundabout attack.",
+					"figures": [
+						{
+							"id": "c2s6-f10",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cf][cg][de][dh][ee][ei][fb][fc][fe][gd][gf][he][hf][hg][id][ie][jd][jf][kd][ld][qd][qj]AW[cd][ce][dd][df][dj][eb][ec][ef][ff][fh][gg][hc][hd][hh][ic][if][ig][ih][jc][lc][mc][nd][pd][qc][qe];W[kf]LB[kf:1][lg:A][oi:x][oj:x][pi:x][pj:x])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "The ○ stones steal an eye, so that the Black group seems to be under pressure. However when White plays 5, required for consistency, that is a heavy play: it commits White to saving these two stones. This is typical of where the natural wish to attack decisively may lead.",
+					"figures": [
+						{
+							"id": "c2s6-f11",
+							"caption": "",
+							"moves": 6,
+							"steps": 7,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cf][cg][de][dh][ee][ei][fb][fc][fe][gd][gf][he][hf][hg][id][ie][jd][jf][kd][ld][qd][qj]AW[cd][ce][dd][df][dj][eb][ec][ef][ff][fh][gg][hc][hd][hh][ic][if][ig][ih][jc][kf][lc][mc][nd][pd][qc][qe]TR[ff][hd];B[jg]LB[jg:2]TR[ff][hd];W[ki]LB[ki:3]TR[ff][hd];B[kg]LB[kg:4]TR[ff][hd];W[lf]LB[lf:5]TR[ff][hd];B[lh]LB[lh:6]TR[ff][hd];W[mj]LB[mj:7]TR[ff][hd];LB[jg:2][kg:4][ki:3][lf:5][lh:6][mj:7]TR[ff][hd])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Now replace White 5 of the previous diagram by 1 here. Next White 3 loses points. Unless White kills Black this will be an obviously bad play. White’s conception of how to fight is too direct. More advanced and appropriate thinking is to attack the ● stone first, in some roundabout way.",
+					"figures": [
+						{
+							"id": "c2s6-f12",
+							"caption": "",
+							"moves": 6,
+							"steps": 7,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cf][cg][de][dh][ee][ei][fb][fc][fe][gd][gf][he][hf][hg][id][ie][jd][jf][jg][kd][kg][ld][qd][qj]AW[cd][ce][dd][df][dj][eb][ec][ef][ff][fh][gg][hc][hd][hh][ic][if][ig][ih][jc][kf][ki][lc][mc][nd][pd][qc][qe]TR[qj];W[ed]LB[ed:1]TR[qj];B[lf]LB[lf:2]TR[qj];W[ke]LB[ke:3]TR[qj];B[mh]LB[mh:4]TR[qj];W[oi]LB[oi:5]TR[qj];B[mj]LB[mj:6]TR[qj];LB[ed:1][ke:3][lf:2][mh:4][mj:6][oi:5]TR[qj])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "A Black play at the marked point is sente, against the corner, because Black 1 (another eye-stealing play) is strong. For example (right) White dies. But still White shouldn’t rush to take away this half eye.\n\nFor flexibility attacker and defender should stay light\n\nIn the diagrams above are shown heavy or wasteful plays used to keep up an attack.\n\nLight shape is very important to both defender and attacker:\n\n- the defender benefits from being able to give up a few stones while saving most of a group;\n- the attacker should attack in a way that doesn’t assume the target weak group will die, while retaining good shape from the point of view of building territory or influence.\n\nPerhaps these conclusions run against the intuitions of beginners.",
+					"figures": [
+						{
+							"id": "c2s6-f13",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cf][cg][de][dh][ed][ee][ei][fb][fc][fe][gd][gf][he][hf][hg][id][ie][jd][jf][jg]AW[cd][ce][dd][df][dj][eb][ec][ef][ff][fh][gg][hc][hd][hh][ic][if][ig][ih][jc]TR[ed];B[cb]LB[cb:1]TR[ed])"
+						},
+						{
+							"id": "c2s6-f14",
+							"caption": "",
+							"moves": 12,
+							"steps": 13,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cb][cf][cg][de][dh][ed][ee][ei][fb][fc][fe][gd][gf][he][hf][hg][id][ie][jd][jf][jg]AW[cd][ce][dd][df][dj][eb][ec][ef][ff][fh][gg][hc][hd][hh][ic][if][ig][ih][jc];W[db]LB[db:2];B[cc]LB[cc:3];W[bb]LB[bb:4];B[bc]LB[bc:5];W[ca]LB[ca:6];B[ad]LB[ad:7];W[be]LB[be:8];B[ae]LB[ae:9];W[bf]LB[bf:10];B[bg]LB[bg:11];W[af]LB[af:12];B[dc]LB[dc:13];LB[ad:7][ae:9][af:12][bb:4][bc:5][be:8][bf:10][bg:11][ca:6][cc:3][db:2][dc:13])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": []
+}

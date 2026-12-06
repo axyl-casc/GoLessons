@@ -1,0 +1,235 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-45",
+	"title": "6.1 Open skirts and crawling plays",
+	"rank": "5k",
+	"level": null,
+	"description": "Plays on the fourth line are much used in modern go, despite the open skirt they leave on the second line. They emphasise influence over territory. Proper shape to block off is essential, since attacking play alone isn’t enough. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 45,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "ab62c03a-3010-5b36-85f1-e03dbf2a3a7b",
+			"type": "lesson",
+			"title": "Guided lesson: 6.1 Open skirts and crawling plays",
+			"file": "/api/lessonbuilder/lesson-45/sgf/ab62c03a-3010-5b36-85f1-e03dbf2a3a7b",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[da][dg][fg][jg][nh][pg]AW[ji][lh]C[Shape Up! Chapter 6: Blocking Off\n\n6.1 Open skirts and crawling plays];C[Plays on the fourth line are much used in modern go, despite the open skirt they leave on the second line. They emphasise influence over territory. Proper shape to block off is essential, since attacking play alone isn’t enough.];C[Figure 1];C[White has slid under a fourth line play. How should the game continue?];C[Figure 2];B[ih]LB[ih:1];W[ii]LB[ii:2];B[hi]LB[hi:3];W[kg]LB[kg:4];B[jh]LB[jh:5];W[hh]LB[hh:6];B[gi]LB[gi:7];W[jf]LB[jf:8];LB[gi:7][hh:6][hi:3][ih:1][ii:2][jf:8][jh:5][kg:4];C[Black normally plays back with a diagonal at 1. Then the onus is on White to make good shape. The ‘odd diagonal’ at 4 is appropriate, once Black has answered 2 with 3. It looks to make good eye shape at 5. If Black denies White the chance as shown, White 6 and 8 ensure White reasonable shape.];AE[gi][hh][hi][ih][ii][jf][jh][kg]C[Figure 3];B[ih]LB[ih:1];W[hi]LB[hi:2];B[ii]LB[ii:3];W[ij]LB[ij:4];B[gh]LB[gh:5];LB[gh:5][hi:2][ih:1][ii:3][ij:4][ki:A];C[It is a novice’s mistake to jump in at 2 in this sort of position. The territory on the edge is less important than eye shape, until the endgame. Black 5 is strong, and White is left with a weakness at A.];AE[gh][hi][ih][ii][ij]C[Figure 4];AB[ii]LB[ii:1];AW[ih]LB[ih:2];AB[jh]LB[jh:3];AW[hi]LB[hi:4];AB[ki]LB[ki:5];AE[ii]AW[ij]LB[ij:6];AB[kh]LB[kh:7];AW[fi]LB[fi:8];AB[ii]LB[fi:8][hi:4][ih:2][ii:1][ij:6][jh:3][kh:7][ki:5];C[Another mistake is to take violent action with Black 1, to shut off the edge. White will normally be quite happy to sacrifice on the right, to gain a ponnuki and safety for a group on the left inside Black’s former framework.];AE[dg][fg][fi][hi][ih][ii][ij][jh][kh][ki][pg]AB[cg][eg][ng][ni][og][oh][qg]AW[lf][mh][mi][nf][nh]C[Figure 5];B[hi]LB[hi:1]TR[jg];W[ih]LB[ih:2]TR[jg];B[gh]LB[gh:3]TR[jg];W[ig]LB[ig:4]TR[jg];LB[gh:3][hi:1][ig:4][ih:2]TR[jg];C[If the situation demands it, Black can block White’s progress on the second line. As shown here, Black has little chance of attacking White’s group, which has strengthened itself by plays on the right. It therefore makes sense to treat the ● stone lightly with 1 and 3. Black is content with securing the left-hand corner, in sente.])"
+		},
+		{
+			"id": "930e0390-e3eb-5c21-8911-0bbcd3b57719",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 6.1 Open skirts and crawling plays",
+			"file": "/api/lessonbuilder/lesson-45/sgf/930e0390-e3eb-5c21-8911-0bbcd3b57719",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[da][dg][fg][jg][nh][pg]AW[ji][lh]C[Plays on the fourth line are much used in modern go, despite the open skirt they leave on the second line. They emphasise influence over territory. Proper shape to block off is essential, since attacking play alone isn’t enough.\n\nBlack to play. Find the next move.];B[ih]TE[1]LB[ih:1]C[Black normally plays back with a diagonal at 1. Then the onus is on White to make good shape. The ‘odd diagonal’ at 4 is appropriate, once Black has answered 2 with 3. It looks to make good eye shape at 5. If Black denies White the chance as shown, White 6 and 8 ensure White reasonable shape.];W[ii]LB[ii:2];B[hi]LB[hi:3];W[kg]LB[kg:4];B[jh]LB[jh:5];W[hh]LB[hh:6];B[gi]LB[gi:7];W[jf]LB[jf:8])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-6",
+				"shape",
+				"eye",
+				"jump",
+				"endgame",
+				"territory",
+				"influence"
+			],
+			"conceptReferences": [
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/crawl"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/ponnuki"
+				},
+				{
+					"type": "concept",
+					"id": "terms/eye"
+				},
+				{
+					"type": "concept",
+					"id": "terms/false-eye"
+				},
+				{
+					"type": "concept",
+					"id": "terms/territory"
+				},
+				{
+					"type": "concept",
+					"id": "terms/influence"
+				},
+				{
+					"type": "concept",
+					"id": "terms/fourth-line"
+				},
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				},
+				{
+					"type": "concept",
+					"id": "terms/flexible"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "6.1 Open skirts and crawling plays",
+		"rank": "5k",
+		"lessonNumber": 45,
+		"content": "Plays on the fourth line are much used in modern go, despite the open skirt they leave on the second line. They emphasise influence over territory. Proper shape to block off is essential, since attacking play alone isn’t enough. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-45",
+			"lessonNumber": 45,
+			"lessonTitle": "6.1 Open skirts and crawling plays",
+			"introSgf": "/api/lessonbuilder/lesson-45/sgf/ab62c03a-3010-5b36-85f1-e03dbf2a3a7b",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-45/sgf/930e0390-e3eb-5c21-8911-0bbcd3b57719"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-45"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-6",
+		"shape",
+		"eye",
+		"jump",
+		"endgame",
+		"territory",
+		"influence"
+	],
+	"conceptReferences": [
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/crawl"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/ponnuki"
+		},
+		{
+			"type": "concept",
+			"id": "terms/eye"
+		},
+		{
+			"type": "concept",
+			"id": "terms/false-eye"
+		},
+		{
+			"type": "concept",
+			"id": "terms/territory"
+		},
+		{
+			"type": "concept",
+			"id": "terms/influence"
+		},
+		{
+			"type": "concept",
+			"id": "terms/fourth-line"
+		},
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		},
+		{
+			"type": "concept",
+			"id": "terms/flexible"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 6,
+		"chapterTitle": "Blocking Off",
+		"section": "6.1",
+		"sectionTitle": "6.1 Open skirts and crawling plays",
+		"anchor": "c6s1",
+		"figures": [
+			"c6s1-f1",
+			"c6s1-f2",
+			"c6s1-f3",
+			"c6s1-f4",
+			"c6s1-f5"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "Plays on the fourth line are much used in modern go, despite the open skirt they leave on the second line. They emphasise influence over territory. Proper shape to block off is essential, since attacking play alone isn’t enough.",
+			"groups": [
+				{
+					"heading": "",
+					"text": "White has slid under a fourth line play. How should the game continue?",
+					"figures": [
+						{
+							"id": "c6s1-f1",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[da][dg][fg][jg][nh][pg]AW[ji][lh])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Black normally plays back with a diagonal at 1. Then the onus is on White to make good shape. The ‘odd diagonal’ at 4 is appropriate, once Black has answered 2 with 3. It looks to make good eye shape at 5. If Black denies White the chance as shown, White 6 and 8 ensure White reasonable shape.",
+					"figures": [
+						{
+							"id": "c6s1-f2",
+							"caption": "",
+							"moves": 8,
+							"steps": 9,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[da][dg][fg][jg][nh][pg]AW[ji][lh];B[ih]LB[ih:1];W[ii]LB[ii:2];B[hi]LB[hi:3];W[kg]LB[kg:4];B[jh]LB[jh:5];W[hh]LB[hh:6];B[gi]LB[gi:7];W[jf]LB[jf:8];LB[gi:7][hh:6][hi:3][ih:1][ii:2][jf:8][jh:5][kg:4])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "It is a novice’s mistake to jump in at 2 in this sort of position. The territory on the edge is less important than eye shape, until the endgame. Black 5 is strong, and White is left with a weakness at A.",
+					"figures": [
+						{
+							"id": "c6s1-f3",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[da][dg][fg][jg][nh][pg]AW[ji][lh];B[ih]LB[ih:1];W[hi]LB[hi:2];B[ii]LB[ii:3];W[ij]LB[ij:4];B[gh]LB[gh:5];LB[gh:5][hi:2][ih:1][ii:3][ij:4][ki:A])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Another mistake is to take violent action with Black 1, to shut off the edge. White will normally be quite happy to sacrifice on the right, to gain a ponnuki and safety for a group on the left inside Black’s former framework.",
+					"figures": [
+						{
+							"id": "c6s1-f4",
+							"caption": "",
+							"moves": 0,
+							"steps": 9,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[da][dg][fg][jg][nh][pg]AW[ji][lh];AB[ii]LB[ii:1];AW[ih]LB[ih:2];AB[jh]LB[jh:3];AW[hi]LB[hi:4];AB[ki]LB[ki:5];AE[ii]AW[ij]LB[ij:6];AB[kh]LB[kh:7];AW[fi]LB[fi:8];AB[ii]LB[fi:8][hi:4][ih:2][ii:1][ij:6][jh:3][kh:7][ki:5])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "If the situation demands it, Black can block White’s progress on the second line. As shown here, Black has little chance of attacking White’s group, which has strengthened itself by plays on the right. It therefore makes sense to treat the ● stone lightly with 1 and 3. Black is content with securing the left-hand corner, in sente.",
+					"figures": [
+						{
+							"id": "c6s1-f5",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cg][da][eg][jg][ng][ni][og][oh][qg]AW[ji][lf][lh][mh][mi][nf][nh]TR[jg];B[hi]LB[hi:1]TR[jg];W[ih]LB[ih:2]TR[jg];B[gh]LB[gh:3]TR[jg];W[ig]LB[ig:4]TR[jg];LB[gh:3][hi:1][ig:4][ih:2]TR[jg])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": []
+}

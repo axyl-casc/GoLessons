@@ -1,0 +1,315 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-85",
+	"title": "14.3 The diagonal jump",
+	"rank": "1k",
+	"level": null,
+	"description": "There is an immediate and natural tactical query (left) over the use of the diagonal jump: what if the opponent plays through the middle? (Right) Here White 3 tides over the crisis; Black has no decisive continuation. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 85,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "72cb8983-a5bc-5f37-910a-e9c1d6899985",
+			"type": "lesson",
+			"title": "Guided lesson: 14.3 The diagonal jump",
+			"file": "/api/lessonbuilder/lesson-85/sgf/72cb8983-a5bc-5f37-910a-e9c1d6899985",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AW[gj][ih]C[Shape Up! Chapter 14: Haengma\n\n14.3 The diagonal jump];C[Figure 1];B[hi]LB[hi:1];AE[gj][hi][ih]AB[cp][hq]AW[eq]C[Figure 2];W[go]LB[go:1];B[fp]LB[fp:2];W[do]LB[do:3];LB[do:3][fp:2][go:1];C[There is an immediate and natural tactical query (left) over the use of the diagonal jump: what if the opponent plays through the middle? (Right) Here White 3 tides over the crisis; Black has no decisive continuation.];C[Figure 3];B[dp]LB[dp:4];W[ep]LB[ep:5];B[eo]LB[eo:6];W[fo]LB[fo:7];B[en]LB[en:8];W[gq]LB[gq:9];LB[dp:4][en:8][eo:6][ep:5][fo:7][gq:9];AE[dp][en][eo][ep][fo][gq]C[Figure 4];B[ep]LB[ep:4];W[dp]LB[dp:5];B[dq]LB[dq:6];W[cq]LB[cq:7];B[dr]LB[dr:8];W[cr]LB[cr:9];B[er]LB[er:10];W[co]LB[co:11];LB[co:11][cq:7][cr:9][dp:5][dq:6][dr:8][ep:4][er:10];C[For example (left) one way for Black to cut leads to capture of the initial stone; and (right) another gives up the corner.];AE[co][cq][cr][do][dp][dq][dr][ep][er][fp][go][hq]AB[iq]C[Figure 5];B[dq]LB[dq:1];W[ep]LB[ep:2];B[dn]LB[dn:3];W[gn]LB[gn:4];LB[dn:3][dq:1][ep:2][gn:4];C[Figure 6];B[fo]LB[fo:5];W[hp]LB[hp:6];B[hq]LB[hq:7];W[gp]LB[gp:8];B[gq]LB[gq:9];W[fp]LB[fp:10];B[jo]LB[jo:11];LB[fo:5][fp:10][gp:8][gq:9][hp:6][hq:7][jo:11];C[This example shows a classic use of the diagonal jump (it is taken from the games of Meijin Shusai, the protagonist in Kawabata’s novel The Master of Go). White has played away once from the position. Black attacks with the diagonal attachment 1. White 4 is one way of handling the group. Up to 11 White has made some sort of shape.];C[Figure 7];W[co]LB[co:12];B[do]LB[do:13];W[dp]LB[dp:14];B[cq]LB[cq:15];W[cn]LB[cn:16];B[cm]LB[cm:17];W[bm]LB[bm:18];B[cl]LB[cl:19];W[bp]LB[bp:20];B[bq]LB[bq:21];W[bl]LB[bl:22];B[ck]LB[ck:23];W[bk]LB[bk:24];B[cj]LB[cj:25];LB[bk:24][bl:22][bm:18][bp:20][bq:21][cj:25][ck:23][cl:19][cm:17][cn:16][co:12][cq:15][do:13][dp:14];C[Figure 8];W[bo]LB[bo:26];B[er]LB[er:27];W[fr]LB[fr:28];B[ds]LB[ds:29];W[fq]LB[fq:30];B[aq]LB[aq:31];W[an]LB[an:32];B[gl]LB[gl:33];W[in]LB[in:34];LB[an:32][aq:31][bo:26][ds:29][er:27][fq:30][fr:28][gl:33][in:34];C[Then White cuts across Black (cf. 3.5H). Both sides live on the left edge. With the capping play 33 fighting returns to the centre.];AE[an][aq][bk][bl][bm][bo][bp][bq][cj][ck][cl][cm][cn][co][cq][dn][do][dp][dq][ds][ep][er][fo][fp][fq][fr][gl][gn][gp][gq][hp][hq][in][iq][jo]AB[ip]C[Figure 9];B[dq]LB[dq:1];W[ep]LB[ep:2];B[dn]LB[dn:3];W[gn]LB[gn:4];LB[dn:3][dq:1][ep:2][gn:4];C[Figure 10];B[gp]LB[gp:5];W[gq]LB[gq:6];B[hq]LB[hq:7];W[fp]LB[fp:8];B[go]LB[go:9];W[fo]LB[fo:10];B[hn]LB[hn:11];W[fm]LB[fm:12];B[hm]LB[hm:13];W[dl]LB[dl:14];B[cn]LB[cn:15];W[fk]LB[fk:16];LB[cn:15][dl:14][fk:16][fm:12][fo:10][fp:8][go:9][gp:5][gq:6][hm:13][hn:11][ho:A][hq:7];C[This example is from a more recent game (Cho Chikun-Yamabe). This time the pincer stone is one the fourth line. Black tries to wreck White’s shape. However the result to 16 is balanced; White can aim to cut at A.];AE[cn][dl][fk][fm][fo][fp][go][gq][hm][hn][hq]C[Figure 11];W[en]LB[en:1]TR[gp];B[dm]LB[dm:2]TR[gp];LB[co:A][dm:2][en:1]TR[gp];AE[dm][en]AB[go][hq]AW[fp][gq]C[Figure 12];W[en]LB[en:1];B[dm]LB[dm:2];LB[dm:2][en:1][fo:A];C[Here are two variations to explain these manoeuvres. (Left) White doesn’t want to play the contact move 1. After Black answers at 2, there would be little chance of White using the play at A to cut across Black. In the game sequence White is still threatening this at 14; which is why Black with 15 chooses to make solid shape. (Right) White shuns the chance of making the table shape like this, preferring the empty triangle at A. Besides the reason just explained, White wants to make the cut on the outside atari.])"
+		},
+		{
+			"id": "5d709408-9771-5f36-b1f7-6763012dc50b",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 14.3 The diagonal jump",
+			"file": "/api/lessonbuilder/lesson-85/sgf/5d709408-9771-5f36-b1f7-6763012dc50b",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AW[gj][ih]C[There is an immediate and natural tactical query (left) over the use of the diagonal jump: what if the opponent plays through the middle? (Right) Here White 3 tides over the crisis; Black has no decisive continuation.\n\nBlack to play. Find the next move.];B[hi]TE[1]LB[hi:1]C[There is an immediate and natural tactical query (left) over the use of the diagonal jump: what if the opponent plays through the middle? (Right) Here White 3 tides over the crisis; Black has no decisive continuation.])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-14",
+				"shape",
+				"cut",
+				"jump",
+				"pincer"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/keima"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/high_table1"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/empty_triangle"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/cap"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/extend_from_attatchment"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/atari"
+				},
+				{
+					"type": "concept",
+					"id": "terms/pincer"
+				},
+				{
+					"type": "concept",
+					"id": "terms/fourth-line"
+				},
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "14.3 The diagonal jump",
+		"rank": "1k",
+		"lessonNumber": 85,
+		"content": "There is an immediate and natural tactical query (left) over the use of the diagonal jump: what if the opponent plays through the middle? (Right) Here White 3 tides over the crisis; Black has no decisive continuation. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-85",
+			"lessonNumber": 85,
+			"lessonTitle": "14.3 The diagonal jump",
+			"introSgf": "/api/lessonbuilder/lesson-85/sgf/72cb8983-a5bc-5f37-910a-e9c1d6899985",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-85/sgf/5d709408-9771-5f36-b1f7-6763012dc50b"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-85"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-14",
+		"shape",
+		"cut",
+		"jump",
+		"pincer"
+	],
+	"conceptReferences": [
+		{
+			"type": "concept",
+			"id": "terms/keima"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/high_table1"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/empty_triangle"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/cap"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/extend_from_attatchment"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/atari"
+		},
+		{
+			"type": "concept",
+			"id": "terms/pincer"
+		},
+		{
+			"type": "concept",
+			"id": "terms/fourth-line"
+		},
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 14,
+		"chapterTitle": "Haengma",
+		"section": "14.3",
+		"sectionTitle": "14.3 The diagonal jump",
+		"anchor": "c14s3",
+		"figures": [
+			"c14s3-f1",
+			"c14s3-f2",
+			"c14s3-f3",
+			"c14s3-f4",
+			"c14s3-f5",
+			"c14s3-f6",
+			"c14s3-f7",
+			"c14s3-f8",
+			"c14s3-f9",
+			"c14s3-f10",
+			"c14s3-f11",
+			"c14s3-f12"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "There is an immediate and natural tactical query (left) over the use of the diagonal jump: what if the opponent plays through the middle? (Right) Here White 3 tides over the crisis; Black has no decisive continuation.",
+					"figures": [
+						{
+							"id": "c14s3-f1",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AW[gj][ih];B[hi]LB[hi:1])"
+						},
+						{
+							"id": "c14s3-f2",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cp][hq]AW[eq];W[go]LB[go:1];B[fp]LB[fp:2];W[do]LB[do:3];LB[do:3][fp:2][go:1])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "For example (left) one way for Black to cut leads to capture of the initial stone; and (right) another gives up the corner.",
+					"figures": [
+						{
+							"id": "c14s3-f3",
+							"caption": "",
+							"moves": 6,
+							"steps": 7,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cp][fp][hq]AW[do][eq][go];B[dp]LB[dp:4];W[ep]LB[ep:5];B[eo]LB[eo:6];W[fo]LB[fo:7];B[en]LB[en:8];W[gq]LB[gq:9];LB[dp:4][en:8][eo:6][ep:5][fo:7][gq:9])"
+						},
+						{
+							"id": "c14s3-f4",
+							"caption": "",
+							"moves": 8,
+							"steps": 9,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cp][fp][hq]AW[do][eq][go];B[ep]LB[ep:4];W[dp]LB[dp:5];B[dq]LB[dq:6];W[cq]LB[cq:7];B[dr]LB[dr:8];W[cr]LB[cr:9];B[er]LB[er:10];W[co]LB[co:11];LB[co:11][cq:7][cr:9][dp:5][dq:6][dr:8][ep:4][er:10])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "This example shows a classic use of the diagonal jump (it is taken from the games of Meijin Shusai, the protagonist in Kawabata’s novel The Master of Go). White has played away once from the position. Black attacks with the diagonal attachment 1. White 4 is one way of handling the group. Up to 11 White has made some sort of shape.",
+					"figures": [
+						{
+							"id": "c14s3-f5",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cp][iq]AW[eq];B[dq]LB[dq:1];W[ep]LB[ep:2];B[dn]LB[dn:3];W[gn]LB[gn:4];LB[dn:3][dq:1][ep:2][gn:4])"
+						},
+						{
+							"id": "c14s3-f6",
+							"caption": "",
+							"moves": 7,
+							"steps": 8,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cp][dn][dq][iq]AW[ep][eq][gn];B[fo]LB[fo:5];W[hp]LB[hp:6];B[hq]LB[hq:7];W[gp]LB[gp:8];B[gq]LB[gq:9];W[fp]LB[fp:10];B[jo]LB[jo:11];LB[fo:5][fp:10][gp:8][gq:9][hp:6][hq:7][jo:11])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Then White cuts across Black (cf. 3.5H). Both sides live on the left edge. With the capping play 33 fighting returns to the centre.",
+					"figures": [
+						{
+							"id": "c14s3-f7",
+							"caption": "",
+							"moves": 14,
+							"steps": 15,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cp][dn][dq][fo][gq][hq][iq][jo]AW[ep][eq][fp][gn][gp][hp];W[co]LB[co:12];B[do]LB[do:13];W[dp]LB[dp:14];B[cq]LB[cq:15];W[cn]LB[cn:16];B[cm]LB[cm:17];W[bm]LB[bm:18];B[cl]LB[cl:19];W[bp]LB[bp:20];B[bq]LB[bq:21];W[bl]LB[bl:22];B[ck]LB[ck:23];W[bk]LB[bk:24];B[cj]LB[cj:25];LB[bk:24][bl:22][bm:18][bp:20][bq:21][cj:25][ck:23][cl:19][cm:17][cn:16][co:12][cq:15][do:13][dp:14])"
+						},
+						{
+							"id": "c14s3-f8",
+							"caption": "",
+							"moves": 9,
+							"steps": 10,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[bq][cj][ck][cl][cm][cp][cq][dn][do][dq][fo][gq][hq][iq][jo]AW[bk][bl][bm][bp][cn][co][dp][ep][eq][fp][gn][gp][hp];W[bo]LB[bo:26];B[er]LB[er:27];W[fr]LB[fr:28];B[ds]LB[ds:29];W[fq]LB[fq:30];B[aq]LB[aq:31];W[an]LB[an:32];B[gl]LB[gl:33];W[in]LB[in:34];LB[an:32][aq:31][bo:26][ds:29][er:27][fq:30][fr:28][gl:33][in:34])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "This example is from a more recent game (Cho Chikun-Yamabe). This time the pincer stone is one the fourth line. Black tries to wreck White’s shape. However the result to 16 is balanced; White can aim to cut at A.",
+					"figures": [
+						{
+							"id": "c14s3-f9",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cp][ip]AW[eq];B[dq]LB[dq:1];W[ep]LB[ep:2];B[dn]LB[dn:3];W[gn]LB[gn:4];LB[dn:3][dq:1][ep:2][gn:4])"
+						},
+						{
+							"id": "c14s3-f10",
+							"caption": "",
+							"moves": 12,
+							"steps": 13,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cp][dn][dq][ip]AW[ep][eq][gn];B[gp]LB[gp:5];W[gq]LB[gq:6];B[hq]LB[hq:7];W[fp]LB[fp:8];B[go]LB[go:9];W[fo]LB[fo:10];B[hn]LB[hn:11];W[fm]LB[fm:12];B[hm]LB[hm:13];W[dl]LB[dl:14];B[cn]LB[cn:15];W[fk]LB[fk:16];LB[cn:15][dl:14][fk:16][fm:12][fo:10][fp:8][go:9][gp:5][gq:6][hm:13][hn:11][ho:A][hq:7])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Here are two variations to explain these manoeuvres. (Left) White doesn’t want to play the contact move 1. After Black answers at 2, there would be little chance of White using the play at A to cut across Black. In the game sequence White is still threatening this at 14; which is why Black with 15 chooses to make solid shape. (Right) White shuns the chance of making the table shape like this, preferring the empty triangle at A. Besides the reason just explained, White wants to make the cut on the outside atari.",
+					"figures": [
+						{
+							"id": "c14s3-f11",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cp][dn][dq][gp][ip]AW[ep][eq][gn]TR[gp];W[en]LB[en:1]TR[gp];B[dm]LB[dm:2]TR[gp];LB[co:A][dm:2][en:1]TR[gp])"
+						},
+						{
+							"id": "c14s3-f12",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cp][dn][dq][go][gp][hq][ip]AW[ep][eq][fp][gn][gq];W[en]LB[en:1];B[dm]LB[dm:2];LB[dm:2][en:1][fo:A])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": [
+		{
+			"fromChapter": 14,
+			"fromSection": "14.3",
+			"fromAnchor": "c14s3",
+			"fromLessonAnchor": "c14s3",
+			"label": "3.5H",
+			"href": "ch3.xhtml#c3s5H",
+			"toChapter": 3,
+			"toSection": "3.5",
+			"toAnchor": "c3s5H",
+			"toLesson": "3 - Close Range Play 1/lesson-29.json",
+			"context": "Then White cuts across Black (cf. 3.5H). Both sides live on the left edge. With the capping play 33 fighting returns to the centre."
+		}
+	]
+}

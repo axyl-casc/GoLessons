@@ -1,0 +1,345 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-59",
+	"title": "8.3 The high pincer attack",
+	"rank": "5k",
+	"level": null,
+	"description": "Black 1 here is a fundamental attacking shape, when for some reason White neglects to extend along the top side. White has to decide whether life on the side or running out is more important. Any of A to E in reply may be suitable on occasion. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 59,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "e160a831-e646-5560-ba0a-68f10fd86687",
+			"type": "lesson",
+			"title": "Guided lesson: 8.3 The high pincer attack",
+			"file": "/api/lessonbuilder/lesson-59/sgf/e160a831-e646-5560-ba0a-68f10fd86687",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[dc][dd][fd][fe]AW[ec][fc][gd]C[Shape Up! Chapter 8: Attach-Extend Mysteries\n\n8.3 The high pincer attack];C[Figure 1];B[id]LB[id:1];LB[ge:A][hd:C][he:B][ib:E][ic:D]C[Figure 2];C[Black 1 here is a fundamental attacking shape, when for some reason White neglects to extend along the top side. White has to decide whether life on the side or running out is more important. Any of A to E in reply may be suitable on occasion.];C[Figure 3];W[ge]LB[ge:2];B[gf]LB[gf:3];W[he]LB[he:4];LB[ge:2][gf:3][he:4];C[Figure 4];B[hb]LB[hb:1];W[hc]LB[hc:2];B[ic]LB[ic:3];W[gb]LB[gb:4];LB[gb:4][hb:1][hc:2][ic:3];C[Most usual is to run out with 2 and 4 in the left-hand diagram. This requires some explanation, though. (Right) It can be found in the peep, played in line with 7.7. White’s resource of 2 and 4, to take sente, is the reason White submits to making an empty triangle. Here is another case for pushing into a knight’s move (7.6). In fact Black ought to play 3 at 4, to resist.];AE[gb][ge][gf][hb][hc][he][ic]C[Figure 5];W[he]LB[he:2];B[ie]LB[ie:3];W[hf]LB[hf:4];B[hb]LB[hb:5];LB[hb:5][he:2][hf:4][ie:3];C[Figure 6];W[hc]LB[hc:6];B[ic]LB[ic:7];W[gb]LB[gb:8];B[hd]LB[hd:9];W[ge]LB[ge:10];B[gc]LB[gc:11];W[hc]LB[gb:8][gc:11][ge:10][hc:6][hd:9][ic:7];C[Response B implies White will have to react passively to 5 here, since the same idea (right) runs into bad shape with 10 and a desperate ko fight.];AE[gb][ge][hb][hc][hd][he][hf][ic][ie]C[Figure 7];W[hd]LB[hd:2];B[ie]LB[ie:3];W[ic]LB[ic:4];B[jc]LB[jc:5];W[hb]LB[hb:6];B[ib]LB[ib:7];W[hc]LB[hc:8];B[jb]LB[jb:9];W[db]LB[db:10];B[cb]LB[cb:11];W[ea]LB[ea:12];LB[cb:11][db:10][ea:12][hb:6][hc:8][hd:2][ib:7][ic:4][ie:3][jb:9][jc:5];AE[cb][db][ea][hb][hc][ib][jb]C[Figure 8];W[jb]LB[jb:6];B[ib]LB[ib:7];W[hc]LB[hc:8];B[kb]LB[kb:9];W[jd]LB[jd:10];B[kc]LB[kc:11];W[gf]LB[gf:12];B[hb]LB[hb:13];W[if]LB[if:14];LB[gf:12][hb:13][hc:8][ib:7][if:14][jb:6][jd:10][kb:9][kc:11];C[Amongst ways to seek life, White C is easy to understand (left). White makes space for eyes, while leaving Black some cutting points. (Right) Another option is double hane with 6 here, emerging into the centre.];AE[gf][hb][hc][hd][ib][ic][ie][if][jb][jc][jd][kb][kc]C[Figure 9];W[ic]LB[ic:2];B[jc]LB[jc:3];LB[ic:2][jc:3];C[Figure 10];W[jd]LB[jd:4];B[hc]LB[hc:5];W[ib]LB[ib:6];B[ie]LB[ie:7];LB[hb:A][hc:5][hd:B][ib:6][ie:7][jd:4];C[White D looks to cross-cut and then live on the edge. Since Black 7 at A is a tactical failure, and 7 at B leads Black into poor, rather heavy shape after White A, this is a reasonable tactic; Black 7 should calmly extend as shown, and leave the decisions to White.];AE[hc][ib][ic][ie][jc][jd]C[Figure 11];W[ib]LB[ib:2];C[Figure 12];B[hc]LB[hc:3];W[hb]LB[hb:4];B[gc]LB[gc:5];W[gb]LB[gb:6];LB[ed:A][gb:6][gc:5][hb:4][hc:3][jd:B];C[Sliding all the way to E is perhaps the simplest way for White to play. It anticipates Black 3 and 5, cutting off one stone. White has conceded central influence to Black, but the points A and B are now useful ways for White to attack Black’s shape. This final way of playing comes closest to the idea of calculated risk, to be introduced at the start of Chapter 12. White should in any case think twice before allowing Black to attack in this fashion.])"
+		},
+		{
+			"id": "753cf849-c57f-508d-b7e3-f35daff2e28a",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 8.3 The high pincer attack",
+			"file": "/api/lessonbuilder/lesson-59/sgf/753cf849-c57f-508d-b7e3-f35daff2e28a",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[dc][dd][fd][fe]AW[ec][fc][gd]C[Black 1 here is a fundamental attacking shape, when for some reason White neglects to extend along the top side. White has to decide whether life on the side or running out is more important. Any of A to E in reply may be suitable on occasion.\n\nBlack to play. Find the next move.];B[id]TE[1]LB[id:1]C[Black 1 here is a fundamental attacking shape, when for some reason White neglects to extend along the top side. White has to decide whether life on the side or running out is more important. Any of A to E in reply may be suitable on occasion.])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-8",
+				"shape",
+				"cut",
+				"eye",
+				"hane",
+				"pincer",
+				"influence"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/pincer"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/keima_cut"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/empty_triangle"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/crosscut"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/knights_move_slide"
+				},
+				{
+					"type": "concept",
+					"id": "terms/eye"
+				},
+				{
+					"type": "concept",
+					"id": "terms/false-eye"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/influence"
+				},
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "8.3 The high pincer attack",
+		"rank": "5k",
+		"lessonNumber": 59,
+		"content": "Black 1 here is a fundamental attacking shape, when for some reason White neglects to extend along the top side. White has to decide whether life on the side or running out is more important. Any of A to E in reply may be suitable on occasion. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-59",
+			"lessonNumber": 59,
+			"lessonTitle": "8.3 The high pincer attack",
+			"introSgf": "/api/lessonbuilder/lesson-59/sgf/e160a831-e646-5560-ba0a-68f10fd86687",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-59/sgf/753cf849-c57f-508d-b7e3-f35daff2e28a"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-59"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-8",
+		"shape",
+		"cut",
+		"eye",
+		"hane",
+		"pincer",
+		"influence"
+	],
+	"conceptReferences": [
+		{
+			"type": "concept",
+			"id": "terms/pincer"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/keima_cut"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/empty_triangle"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/crosscut"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/knights_move_slide"
+		},
+		{
+			"type": "concept",
+			"id": "terms/eye"
+		},
+		{
+			"type": "concept",
+			"id": "terms/false-eye"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/influence"
+		},
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 8,
+		"chapterTitle": "Attach-Extend Mysteries",
+		"section": "8.3",
+		"sectionTitle": "8.3 The high pincer attack",
+		"anchor": "c8s3",
+		"figures": [
+			"c8s3-f1",
+			"c8s3-f2",
+			"c8s3-f3",
+			"c8s3-f4",
+			"c8s3-f5",
+			"c8s3-f6",
+			"c8s3-f7",
+			"c8s3-f8",
+			"c8s3-f9",
+			"c8s3-f10",
+			"c8s3-f11",
+			"c8s3-f12"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "Black 1 here is a fundamental attacking shape, when for some reason White neglects to extend along the top side. White has to decide whether life on the side or running out is more important. Any of A to E in reply may be suitable on occasion.",
+					"figures": [
+						{
+							"id": "c8s3-f1",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[dc][dd][fd][fe]AW[ec][fc][gd];B[id]LB[id:1])"
+						},
+						{
+							"id": "c8s3-f2",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[dc][dd][fd][fe][id]AW[ec][fc][gd]LB[ge:A][hd:C][he:B][ib:E][ic:D])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Most usual is to run out with 2 and 4 in the left-hand diagram. This requires some explanation, though. (Right) It can be found in the peep, played in line with 7.7. White’s resource of 2 and 4, to take sente, is the reason White submits to making an empty triangle. Here is another case for pushing into a knight’s move (7.6). In fact Black ought to play 3 at 4, to resist.",
+					"figures": [
+						{
+							"id": "c8s3-f3",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dc][dd][fd][fe][id]AW[ec][fc][gd];W[ge]LB[ge:2];B[gf]LB[gf:3];W[he]LB[he:4];LB[ge:2][gf:3][he:4])"
+						},
+						{
+							"id": "c8s3-f4",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[dc][dd][fd][fe][gf][id]AW[ec][fc][gd][ge][he];B[hb]LB[hb:1];W[hc]LB[hc:2];B[ic]LB[ic:3];W[gb]LB[gb:4];LB[gb:4][hb:1][hc:2][ic:3])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Response B implies White will have to react passively to 5 here, since the same idea (right) runs into bad shape with 10 and a desperate ko fight.",
+					"figures": [
+						{
+							"id": "c8s3-f5",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dc][dd][fd][fe][id]AW[ec][fc][gd];W[he]LB[he:2];B[ie]LB[ie:3];W[hf]LB[hf:4];B[hb]LB[hb:5];LB[hb:5][he:2][hf:4][ie:3])"
+						},
+						{
+							"id": "c8s3-f6",
+							"caption": "",
+							"moves": 7,
+							"steps": 7,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dc][dd][fd][fe][hb][id][ie]AW[ec][fc][gd][he][hf];W[hc]LB[hc:6];B[ic]LB[ic:7];W[gb]LB[gb:8];B[hd]LB[hd:9];W[ge]LB[ge:10];B[gc]LB[gc:11];W[hc]LB[gb:8][gc:11][ge:10][hc:6][hd:9][ic:7])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Amongst ways to seek life, White C is easy to understand (left). White makes space for eyes, while leaving Black some cutting points. (Right) Another option is double hane with 6 here, emerging into the centre.",
+					"figures": [
+						{
+							"id": "c8s3-f7",
+							"caption": "",
+							"moves": 11,
+							"steps": 12,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dc][dd][fd][fe][id]AW[ec][fc][gd];W[hd]LB[hd:2];B[ie]LB[ie:3];W[ic]LB[ic:4];B[jc]LB[jc:5];W[hb]LB[hb:6];B[ib]LB[ib:7];W[hc]LB[hc:8];B[jb]LB[jb:9];W[db]LB[db:10];B[cb]LB[cb:11];W[ea]LB[ea:12];LB[cb:11][db:10][ea:12][hb:6][hc:8][hd:2][ib:7][ic:4][ie:3][jb:9][jc:5])"
+						},
+						{
+							"id": "c8s3-f8",
+							"caption": "",
+							"moves": 9,
+							"steps": 10,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dc][dd][fd][fe][id][ie][jc]AW[ec][fc][gd][hd][ic];W[jb]LB[jb:6];B[ib]LB[ib:7];W[hc]LB[hc:8];B[kb]LB[kb:9];W[jd]LB[jd:10];B[kc]LB[kc:11];W[gf]LB[gf:12];B[hb]LB[hb:13];W[if]LB[if:14];LB[gf:12][hb:13][hc:8][ib:7][if:14][jb:6][jd:10][kb:9][kc:11])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "White D looks to cross-cut and then live on the edge. Since Black 7 at A is a tactical failure, and 7 at B leads Black into poor, rather heavy shape after White A, this is a reasonable tactic; Black 7 should calmly extend as shown, and leave the decisions to White.",
+					"figures": [
+						{
+							"id": "c8s3-f9",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dc][dd][fd][fe][id]AW[ec][fc][gd];W[ic]LB[ic:2];B[jc]LB[jc:3];LB[ic:2][jc:3])"
+						},
+						{
+							"id": "c8s3-f10",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dc][dd][fd][fe][id][jc]AW[ec][fc][gd][ic];W[jd]LB[jd:4];B[hc]LB[hc:5];W[ib]LB[ib:6];B[ie]LB[ie:7];LB[hb:A][hc:5][hd:B][ib:6][ie:7][jd:4])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Sliding all the way to E is perhaps the simplest way for White to play. It anticipates Black 3 and 5, cutting off one stone. White has conceded central influence to Black, but the points A and B are now useful ways for White to attack Black’s shape. This final way of playing comes closest to the idea of calculated risk, to be introduced at the start of Chapter 12. White should in any case think twice before allowing Black to attack in this fashion.",
+					"figures": [
+						{
+							"id": "c8s3-f11",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dc][dd][fd][fe][id]AW[ec][fc][gd];W[ib]LB[ib:2])"
+						},
+						{
+							"id": "c8s3-f12",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[dc][dd][fd][fe][id]AW[ec][fc][gd][ib];B[hc]LB[hc:3];W[hb]LB[hb:4];B[gc]LB[gc:5];W[gb]LB[gb:6];LB[ed:A][gb:6][gc:5][hb:4][hc:3][jd:B])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": [
+		{
+			"fromChapter": 8,
+			"fromSection": "8.3",
+			"fromAnchor": "c8s3",
+			"fromLessonAnchor": "c8s3",
+			"label": "7.7",
+			"href": "ch7.xhtml#c7s7",
+			"toChapter": 7,
+			"toSection": "7.7",
+			"toAnchor": "c7s7",
+			"toLesson": "7 - Eight Faces of Cutting/lesson-55.json",
+			"context": "Most usual is to run out with 2 and 4 in the left-hand diagram. This requires some explanation, though. (Right) It can be found in the peep, played in line with 7.7. White’s resource of 2 and 4, to take sente, is the reason White submits to making an empty triangle. Here is another case for pushing into a knight’s move (7.6). In fact Black ought to play 3 at 4, to resist."
+		},
+		{
+			"fromChapter": 8,
+			"fromSection": "8.3",
+			"fromAnchor": "c8s3",
+			"fromLessonAnchor": "c8s3",
+			"label": "7.6",
+			"href": "ch7.xhtml#c7s6",
+			"toChapter": 7,
+			"toSection": "7.6",
+			"toAnchor": "c7s6",
+			"toLesson": "7 - Eight Faces of Cutting/lesson-54.json",
+			"context": "Most usual is to run out with 2 and 4 in the left-hand diagram. This requires some explanation, though. (Right) It can be found in the peep, played in line with 7.7. White’s resource of 2 and 4, to take sente, is the reason White submits to making an empty triangle. Here is another case for pushing into a knight’s move (7.6). In fact Black ought to play 3 at 4, to resist."
+		},
+		{
+			"fromChapter": 8,
+			"fromSection": "8.3",
+			"fromAnchor": "c8s3",
+			"fromLessonAnchor": "c8s3",
+			"label": "Chapter 12",
+			"href": "ch12.xhtml",
+			"toChapter": 12,
+			"toSection": "",
+			"toAnchor": "",
+			"toLesson": "12 - Outnumbered/lesson-75.json",
+			"context": "Sliding all the way to E is perhaps the simplest way for White to play. It anticipates Black 3 and 5, cutting off one stone. White has conceded central influence to Black, but the points A and B are now useful ways for White to attack Black’s shape. This final way of playing comes closest to the idea of calculated risk, to be introduced at the start of Chapter 12. White should in any case think twice before allowing Black to attack in this fashion."
+		}
+	]
+}

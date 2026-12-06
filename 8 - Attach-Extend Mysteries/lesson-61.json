@@ -1,0 +1,225 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-61",
+	"title": "8.5 The low pincer attack",
+	"rank": "1k",
+	"level": null,
+	"description": "Black could also play 1 on the third line, perhaps when somewhat stronger locally. (Right) The standard way. Black could now peep at A or B, but seems to need a play at C quite urgently. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 61,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "2161b12c-dc31-56fb-a5b6-d04ae2b266d4",
+			"type": "lesson",
+			"title": "Guided lesson: 8.5 The low pincer attack",
+			"file": "/api/lessonbuilder/lesson-61/sgf/2161b12c-dc31-56fb-a5b6-d04ae2b266d4",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cj][dc][dd][fd][fe]AW[ec][fc][gd]C[Shape Up! Chapter 8: Attach-Extend Mysteries\n\n8.5 The low pincer attack];C[Figure 1];B[ic]LB[ic:1];C[Figure 2];W[ge]LB[ge:2];B[gf]LB[gf:3];W[id]LB[id:4];B[jd]LB[jd:5];W[ie]LB[ie:6];LB[df:C][ge:2][gf:3][hb:A][hc:B][id:4][ie:6][jd:5];C[Black could also play 1 on the third line, perhaps when somewhat stronger locally. (Right) The standard way. Black could now peep at A or B, but seems to need a play at C quite urgently.];AE[ge][gf][id][ie][jd]C[Figure 3];W[id]LB[id:2];B[hd]LB[hd:3];LB[hd:3][id:2];C[Figure 4];W[he]LB[he:4];B[hc]LB[hc:5];LB[gc:A][ge:B][hc:5][he:4];C[White shouldn’t fall into the trap of playing 2 this way. Black’s wedge at 3 is strong here. (Right) White 4 played this way means Black cuts at A or B.];AE[hc][he]C[Figure 5];W[hc]LB[hc:4];B[he]LB[he:5];W[jc]LB[jc:6];B[ib]LB[ib:7];W[jb]LB[jb:8];B[hb]LB[hb:9];W[gc]LB[gc:10];B[jd]LB[jd:11];W[ie]LB[ie:12];B[if]LB[if:13];W[je]LB[je:14];B[kd]LB[kd:15];LB[gc:10][hb:9][hc:4][he:5][ib:7][ie:12][if:13][jb:8][jc:6][jd:11][je:14][jf:A][kd:15][kf:B];AE[cj][gc][hb][hc][he][ib][ie][if][jb][jc][jd][je][kd]C[Figure 6];W[hc]LB[hc:4];B[he]LB[he:5];W[jc]LB[jc:6];B[ib]LB[ib:7];W[ge]LB[ge:8];B[gf]LB[gf:9];W[gc]LB[gc:10];B[jd]LB[jd:11];W[ie]LB[ie:12];B[hf]LB[hf:13];W[je]LB[je:14];B[kd]LB[kd:15];W[jb]LB[jb:16];B[kf]LB[kf:17];LB[gc:10][ge:8][gf:9][hc:4][he:5][hf:13][ib:7][ie:12][jb:16][jc:6][jd:11][je:14][kd:15][kf:17];C[Therefore White 4 must be on the other side, leading to complexities. (Left) After 15 Black has a ladder (A) or net and squeeze (B). (Right) In this other variation White cannot reasonably break out.];AB[cj]C[Figure 7];AW[ke]LB[ke:1];AB[le]LB[le:2];AW[ld]LB[ld:3];AB[kc]LB[kc:4];AW[kb]LB[kb:5];AB[lc]LB[lc:6];AW[lf]LB[lf:7];AE[ld]AB[md]LB[md:8];AW[jf]LB[jf:9];AB[kg]LB[kg:10];AW[jg]LB[jg:11];AB[jh]LB[jh:12];AW[ig]LB[ig:13];AB[ih]LB[ih:14];AW[hg]LB[hg:15];AB[gh]LB[gh:16];AW[ld]LB[gh:16][hg:15][ig:13][ih:14][jf:9][jg:11][jh:12][kb:5][kc:4][ke:1][kg:10][lc:6][ld:3][le:2][lf:7][md:8];C[Doesn’t work: White is simply creating more and more influence for Black.\n\nThe low pincer is more severe on White, but is worse shape and potentially an overplay, since the pincer stone may be subject to counter-attack.\n\nThese tactical variations are possibly misleading, therefore. In professional play either of the pincers may be employed, depending on the requirements of the whole board position.])"
+		},
+		{
+			"id": "7690de59-81d0-5590-86b1-349501251eed",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 8.5 The low pincer attack",
+			"file": "/api/lessonbuilder/lesson-61/sgf/7690de59-81d0-5590-86b1-349501251eed",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cj][dc][dd][fd][fe]AW[ec][fc][gd]C[Black could also play 1 on the third line, perhaps when somewhat stronger locally. (Right) The standard way. Black could now peep at A or B, but seems to need a play at C quite urgently.\n\nBlack to play. Find the next move.];B[ic]TE[1]LB[ic:1]C[Black could also play 1 on the third line, perhaps when somewhat stronger locally. (Right) The standard way. Black could now peep at A or B, but seems to need a play at C quite urgently.])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-8",
+				"shape",
+				"cut",
+				"pincer",
+				"influence"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/pincer"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/keima_cut"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/wedge"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/influence"
+				},
+				{
+					"type": "concept",
+					"id": "terms/third-line"
+				},
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "8.5 The low pincer attack",
+		"rank": "1k",
+		"lessonNumber": 61,
+		"content": "Black could also play 1 on the third line, perhaps when somewhat stronger locally. (Right) The standard way. Black could now peep at A or B, but seems to need a play at C quite urgently. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-61",
+			"lessonNumber": 61,
+			"lessonTitle": "8.5 The low pincer attack",
+			"introSgf": "/api/lessonbuilder/lesson-61/sgf/2161b12c-dc31-56fb-a5b6-d04ae2b266d4",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-61/sgf/7690de59-81d0-5590-86b1-349501251eed"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-61"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-8",
+		"shape",
+		"cut",
+		"pincer",
+		"influence"
+	],
+	"conceptReferences": [
+		{
+			"type": "concept",
+			"id": "terms/pincer"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/keima_cut"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/wedge"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/influence"
+		},
+		{
+			"type": "concept",
+			"id": "terms/third-line"
+		},
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 8,
+		"chapterTitle": "Attach-Extend Mysteries",
+		"section": "8.5",
+		"sectionTitle": "8.5 The low pincer attack",
+		"anchor": "c8s5",
+		"figures": [
+			"c8s5-f1",
+			"c8s5-f2",
+			"c8s5-f3",
+			"c8s5-f4",
+			"c8s5-f5",
+			"c8s5-f6",
+			"c8s5-f7"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "Black could also play 1 on the third line, perhaps when somewhat stronger locally. (Right) The standard way. Black could now peep at A or B, but seems to need a play at C quite urgently.",
+					"figures": [
+						{
+							"id": "c8s5-f1",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cj][dc][dd][fd][fe]AW[ec][fc][gd];B[ic]LB[ic:1])"
+						},
+						{
+							"id": "c8s5-f2",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cj][dc][dd][fd][fe][ic]AW[ec][fc][gd];W[ge]LB[ge:2];B[gf]LB[gf:3];W[id]LB[id:4];B[jd]LB[jd:5];W[ie]LB[ie:6];LB[df:C][ge:2][gf:3][hb:A][hc:B][id:4][ie:6][jd:5])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "White shouldn’t fall into the trap of playing 2 this way. Black’s wedge at 3 is strong here. (Right) White 4 played this way means Black cuts at A or B.",
+					"figures": [
+						{
+							"id": "c8s5-f3",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cj][dc][dd][fd][fe][ic]AW[ec][fc][gd];W[id]LB[id:2];B[hd]LB[hd:3];LB[hd:3][id:2])"
+						},
+						{
+							"id": "c8s5-f4",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cj][dc][dd][fd][fe][hd][ic]AW[ec][fc][gd][id];W[he]LB[he:4];B[hc]LB[hc:5];LB[gc:A][ge:B][hc:5][he:4])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Therefore White 4 must be on the other side, leading to complexities. (Left) After 15 Black has a ladder (A) or net and squeeze (B). (Right) In this other variation White cannot reasonably break out.",
+					"figures": [
+						{
+							"id": "c8s5-f5",
+							"caption": "",
+							"moves": 12,
+							"steps": 13,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cj][dc][dd][fd][fe][hd][ic]AW[ec][fc][gd][id];W[hc]LB[hc:4];B[he]LB[he:5];W[jc]LB[jc:6];B[ib]LB[ib:7];W[jb]LB[jb:8];B[hb]LB[hb:9];W[gc]LB[gc:10];B[jd]LB[jd:11];W[ie]LB[ie:12];B[if]LB[if:13];W[je]LB[je:14];B[kd]LB[kd:15];LB[gc:10][hb:9][hc:4][he:5][ib:7][ie:12][if:13][jb:8][jc:6][jd:11][je:14][jf:A][kd:15][kf:B])"
+						},
+						{
+							"id": "c8s5-f6",
+							"caption": "",
+							"moves": 14,
+							"steps": 15,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dc][dd][fd][fe][hd][ic]AW[ec][fc][gd][id];W[hc]LB[hc:4];B[he]LB[he:5];W[jc]LB[jc:6];B[ib]LB[ib:7];W[ge]LB[ge:8];B[gf]LB[gf:9];W[gc]LB[gc:10];B[jd]LB[jd:11];W[ie]LB[ie:12];B[hf]LB[hf:13];W[je]LB[je:14];B[kd]LB[kd:15];W[jb]LB[jb:16];B[kf]LB[kf:17];LB[gc:10][ge:8][gf:9][hc:4][he:5][hf:13][ib:7][ie:12][jb:16][jc:6][jd:11][je:14][kd:15][kf:17])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Doesn’t work: White is simply creating more and more influence for Black.\n\nThe low pincer is more severe on White, but is worse shape and potentially an overplay, since the pincer stone may be subject to counter-attack.\n\nThese tactical variations are possibly misleading, therefore. In professional play either of the pincers may be employed, depending on the requirements of the whole board position.",
+					"figures": [
+						{
+							"id": "c8s5-f7",
+							"caption": "",
+							"moves": 0,
+							"steps": 17,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cj][dc][dd][fd][fe][gf][hd][he][hf][ib][ic][jd][kd][kf]AW[ec][fc][gc][gd][ge][hc][id][ie][jb][jc][je];AW[ke]LB[ke:1];AB[le]LB[le:2];AW[ld]LB[ld:3];AB[kc]LB[kc:4];AW[kb]LB[kb:5];AB[lc]LB[lc:6];AW[lf]LB[lf:7];AE[ld]AB[md]LB[md:8];AW[jf]LB[jf:9];AB[kg]LB[kg:10];AW[jg]LB[jg:11];AB[jh]LB[jh:12];AW[ig]LB[ig:13];AB[ih]LB[ih:14];AW[hg]LB[hg:15];AB[gh]LB[gh:16];AW[ld]LB[gh:16][hg:15][ig:13][ih:14][jf:9][jg:11][jh:12][kb:5][kc:4][ke:1][kg:10][lc:6][ld:3][le:2][lf:7][md:8])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": []
+}

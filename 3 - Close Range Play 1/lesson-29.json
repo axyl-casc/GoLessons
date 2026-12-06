@@ -1,0 +1,876 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-29",
+	"title": "3.5 Compound shapes reference collection",
+	"rank": "10k",
+	"level": null,
+	"description": "[Diagram: box diagram] The bend itself, such as Black 1 in this diagram, is a basic shape learned early in everyone’s go career. It can make a large change both in territorial terms, and in the balance of influence. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 29,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "2bad9484-0cb8-5bca-8daf-2245bbbee7bb",
+			"type": "lesson",
+			"title": "Guided lesson: 3.5 Compound shapes reference collection",
+			"file": "/api/lessonbuilder/lesson-29/sgf/2bad9484-0cb8-5bca-8daf-2245bbbee7bb",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[gi][ii][ki]C[Shape Up! Chapter 3: Close Range Play 1\n\n3.5 Compound shapes reference collection];C[A: Two one-point jumps];C[Figure 1];C[This is the most common shape for running out into the centre. The formation has hidden depths.];C[Figure 2];W[hi]LB[hi:1];B[hh]LB[hh:2];W[hj]LB[hj:3];B[ih]LB[ih:4];W[gh]LB[gh:5];LB[gh:5][hh:2][hi:1][hj:3][ih:4];AE[gh][hh][hi][hj][ih]C[Figure 3];W[hi]LB[hi:1]TR[ii];B[hh]LB[hh:2]TR[ii];W[hj]LB[hj:3]TR[ii];B[gh]LB[gh:4]TR[ii];W[ih]LB[ih:5]TR[ii];B[ig]LB[ig:6]TR[ii];W[jh]LB[jh:7]TR[ii];LB[gh:4][hh:2][hi:1][hj:3][ig:6][ih:5][jg:A][jh:7][kg:B]TR[ii];C[There are quite a number of cutting tactics to consider in this shape. Generally White can hope to succeed with one of them only if supported by other stones in this area. (Left) Black can respond to the wedge play White 1 with 2 and 4, on the side of Black’s choice. Normally one way to play 2 works well for Black. Therefore White has to examine both cross-cut fights started by a play 5. (Right) Black has the further option of sacrificing the ● stone and continuing with A, or B for a net and squeeze.];AE[gh][hh][hi][hj][ig][ih][jh]AW[jk]C[Figure 4];W[jh]LB[jh:1]TR[jk];B[ji]LB[ji:2]TR[jk];W[hi]LB[hi:3]TR[jk];B[hh]LB[hh:4]TR[jk];W[hj]LB[hj:5]TR[jk];B[ih]LB[ih:6]TR[jk];W[gh]LB[gh:7]TR[jk];LB[gh:7][hh:4][hi:3][hj:5][ih:6][jh:1][ji:2]TR[jk];AE[gh][hh][hi][hj][ih][jh][ji][jk]AW[ig][ik]C[Figure 5];W[hi]LB[hi:1]TR[ig][ik];B[hh]LB[hh:2]TR[ig][ik];W[ji]LB[ji:3]TR[ig][ik];B[jj]LB[jj:4]TR[ig][ik];LB[hh:2][hi:1][ih:D][jh:C][ji:3][jj:4]TR[ig][ik];C[If we add stones for White the range of possible strong-arm tactics expands. (Left) With this extra ○ stone, White will be able to cut somewhere with more support. (Right) The double wedge 1 and 3 may be severe, provided cutting Black is worth a trade for a ponnuki. In this case White’s two ○ stones mean White can plan for Black 4 (if Black plays on the other side with C, White D is a spectacular cut).];C[B: The big bend];AE[gi][hh][hi][ig][ii][ik][ji][jj][ki]AB[hc][jc][je]C[Figure 6];C[The other way to combine two one-point jumps. It is very often seen with a White stone at the fourth corner of the square.];AE[hc][jc][je]AB[ho][hq][jo]AW[jq]C[Figure 7];W[ip]LB[ip:1];B[hp]LB[hp:2];W[io]LB[io:3];B[in]LB[in:4];LB[hp:2][in:4][io:3][ip:1];C[Figure 8];W[hn]LB[hn:5];B[kq]LB[kq:6];LB[hn:5][kq:6];C[The obvious flaw in this shape is the double peeping play White 1. When this position occurs on the side of the board, Black has the tactical resource at 6. White then may find it impossible to gain from the cut at 5.];C[Figure 9];W[jn]LB[jn:7];B[im]LB[im:8];W[ko]LB[ko:9];B[jm]LB[jm:10];W[kn]LB[kn:11];B[jr]LB[jr:12];LB[im:8][jm:10][jn:7][jr:12][kn:11][ko:9];AE[im][jm][jn][jr][kn][ko]C[Figure 10];W[jr]LB[jr:7];B[jp]LB[jp:8];W[iq]LB[iq:9];B[kr]LB[kr:10];W[hr]LB[hr:11];B[js]LB[js:12];W[ir]LB[ir:13];B[gr]LB[gr:14];LB[gr:14][hr:11][iq:9][ir:13][jp:8][jr:7][js:12][kr:10];C[(Left) If White moves out in the centre with 7 and 9, Black can bridge under with 12. Normally this fight will go well for Black. (Right) Outright resistance with White 7 in this diagram is a simple failure.];C[[Diagram: box diagram\\]\n\nThe bend itself, such as Black 1 in this diagram, is a basic shape learned early in everyone’s go career. It can make a large change both in territorial terms, and in the balance of influence.];AE[gr][hn][ho][hp][hq][hr][in][io][ip][iq][ir][jo][jp][jq][jr][js][kq][kr]AB[kj][kk]AW[jk][jl]C[Figure 11];B[jj]LB[jj:1];C[C: The diagonal play protection against the wedge];AE[jj][jk][jl][kk]AB[ij][lk]C[Figure 12];C[Adding a diagonal play normally covers the wedge weakness in the one-point jump, and also allows a switch of direction. But this shape isn’t always good.];AE[kj][lk]AB[gj][jk]C[Figure 13];W[hj]LB[hj:1];B[hk]LB[hk:2];W[hi]LB[hi:3];B[gk]LB[gk:4];LB[gk:4][hi:3][hj:1][hk:2];AE[gj][gk][hi][hj][hk][ij][jk]AB[ec][fc][gc][hc][ic][ld]AW[ed][fd][gd][hd][id][jd]C[Figure 14];B[kc]LB[kc:1];W[mc]LB[mc:2];LB[kb:A][kc:1][mc:2];C[(Left) This is the fundamental pattern behind the addition of a diagonal play to a one-point jump. Black remains connected up to 4. (Right) However in this case Black 1 is inferior to Black at A (see shape J). White can play at 2, on the key angle point. Next White at A is good, or peep one to the left.];C[D: Adding the knight’s move cover];AE[ec][ed][fc][fd][gc][gd][hc][hd][ic][id][jd][kc][ld][mc]AB[gi][ii][jk]C[Figure 15];C[This is not a shape generally recommended; but it has a special use as an alternative to the big bend (B).];AE[gi][ii][jk]AB[gm][go][gq][il]AW[io][iq]C[Figure 16];C[Figure 17];W[hn]LB[hn:1];B[gn]LB[gn:2];W[hm]LB[hm:3];B[hl]LB[hl:4];W[gl]LB[gl:5];B[jn]LB[jn:6];LB[gl:5][gn:2][hl:4][hm:3][hn:1][im:A][jn:6];C[Here is a useful point about fighting in the centre. White can peep, and then cut Black. However Black’s knight’s move has the advantage that Black 4 is connected to the stone next to it, which is therefore better placed where it stands rather than at A. After Black 6 it is a hard fight, but Black is doing well. White cannot immediately expect to push through at A and cut.];C[E: The light knight’s move extension];AE[gl][gm][gn][go][gq][hl][hm][hn][il][io][iq][jn]AB[gi][ii][kj]C[Figure 18];C[This shape is easily cut. Whether it is a success or not will depend on foresight about that happening.];AE[gi]AW[ik]C[Figure 19];B[gi]LB[gi:1];W[ji]LB[ji:2];B[jj]LB[jj:3];W[ij]LB[ij:4];B[jh]LB[jh:5];W[hi]LB[hi:6];B[ih]LB[ih:7];W[hh]LB[hh:8];LB[gi:1][hh:8][hi:6][ih:7][ij:4][jh:5][ji:2][jj:3];AE[gi][hh][hi][ih][ii][ik][jh][ji][jj][kj]AB[ij][kk]AW[il]C[Figure 20];B[ik]LB[ik:1];W[hl]LB[hl:2];B[gj]LB[gj:3];LB[gj:3][hl:2][ik:1];C[It is usually disastrous for Black to be cut as in the left-hand diagram. White 2 follows the proverb of 7.5, striking at the waist of the knight’s move. Black can reinforce (right), but the exchange of 1 for 2 there is a loss (see 5.4). Compare with shape I.];C[F: Two diagonal plays for running out];AE[gj][hl][ij][ik][il]AB[ii][jj]C[Figure 21];C[This is a conservative play for running in the centre.];AE[ii][jj][kk]AB[mc][qd][rc][re]AW[od][pc][qc]C[Figure 22];W[ne]LB[ld:A][ne:1][qf:B];AE[ne][od][pc][qc][qd][rc][re]AB[oc][pd][qe]AW[mc][qg]C[Figure 23];W[qc]LB[qc:1];B[pb]LB[pb:2];LB[pb:2][qc:1][re:A];C[(Left) White 1 comes out into the centre. Black has developed on both sides, but White will be able to play next at A or B. (Right) This three crows formation in the corner has a weak point at the 3–3 point. After Black 2 White A is a big sente endgame play; Black finds it hard to resist. This is an example of a large corner that may be slightly too large for comfort.];C[G: The bulge];AE[mc][oc][pb][pd][qc][qe][qg]AB[hi][ij][ji]C[Figure 24];C[This shape is powerful in one direction, but has an obvious weakness in the other, at the point completing the potential eye. Its orientation relative to the edge may matter. Called also ‘the cat’s face’.];AE[hi][ij][ji]AB[gh][hg][hh]AW[ff][gg][hf]C[Figure 25];W[fh]LB[fh:1][ge:A];AE[ff][fh][gg][gh][hf][hg][hh]AB[pf][qc][qd][qi]AW[ob][pc]C[Figure 26];W[qb]LB[qb:1];B[rb]LB[rb:2];W[lc]LB[lc:3];B[qa]LB[qa:4];W[pa]LB[pa:5];LB[lc:3][pa:5][qa:4][qb:1][rb:2];C[This shape is 75% of a ponnuki, but that doesn’t imply it should be developed into one. (Left) Here White 1 is good, even though Black can then peep at A. (Right) White 1 and 3 make a resilient shape to fight ko with 5.];AE[lc][ob][pa][pc][pf][qa][qb][qc][qd][qi][rb]AB[cp][cq][dp][ep]AW[dq][eq][fp]C[Figure 27];W[gq]LB[gq:1];B[fo]LB[fo:2];W[go]LB[go:3];B[gn]LB[gn:4];W[fn]LB[fn:5];B[eo]LB[eo:6];W[ho]LB[ho:7];B[fm]LB[fm:8];W[hn]LB[hn:9];B[gm]LB[gm:10];W[hm]LB[hm:11];B[hl]LB[hl:12];W[gl]LB[gl:13];LB[eo:6][fm:8][fn:5][fo:2][gl:13][gm:10][gn:4][go:3][gq:1][hl:12][hm:11][hn:9][ho:7];AE[cq][dp][dq][eo][ep][eq][fm][fn][fo][fp][gl][gm][gn][go][gq][hl][hm][hn][ho]C[Figure 28];W[eq]LB[eq:1];B[iq]LB[iq:2];W[cq]LB[cq:3];B[bq]LB[bq:4];W[dp]LB[dp:5];B[cr]LB[cr:6];LB[bq:4][co:A][cq:3][cr:6][dp:5][dq:C][dr:B][eq:1][iq:2];C[(Left) This hanging connection White 1 is excellent shape as a prelude to a pushing battle in the centre. (Right) White 5 creates the bulge shape. White will answer Black 6 at A or B, avoiding White C and an empty triangle.];AE[bq][cp][cq][cr][dp][eq][iq]AB[ca][de][pe]AW[jf]C[Figure 29];B[lf]LB[lf:1];W[ff]LB[ff:2];B[hf]LB[hf:3];W[df]LB[df:4];B[ee]LB[ee:5];W[ef]LB[ef:6];B[fe]LB[fe:7];W[ge]LB[ge:8];B[gf]LB[gf:9];LB[df:4][ee:5][ef:6][fe:7][ff:2][ge:8][gf:9][hf:3][lf:1];C[Black 5 here is powerful, preventing White forming a bulge shape (from a game Sakata-Takemiya).\n\nH: Maximum shape];AE[ca][de][df][ee][ef][fe][ff][ge][gf][hf][jf][lf][pe]AB[hd][ic][kd]C[Figure 30];C[This is a thin but efficient shape that may be used for a maximum attack based on the diagonal attachment.];AE[hd][ic][kd]AB[ck][dq]AW[co]C[Figure 31];B[cp]LB[cp:1];W[do]LB[do:2];B[fp]LB[fp:3];W[el]LB[el:4];B[hp]LB[hp:5];LB[cp:1][do:2][el:4][fp:3][hp:5];AE[hp]C[Figure 32];W[eq]LB[eq:1];B[ep]LB[ep:2];W[dp]LB[dp:3];B[cq]LB[cq:4];W[fq]LB[fq:5];B[gq]LB[gq:6];W[gr]LB[gr:7];LB[cq:4][dp:3][ep:2][eq:1][fq:5][gq:6][gr:7];C[Black attacks White, making use of the pincer stone on the left side. The reinforcement at 5 prevents the cut White 1 in the right-hand diagram.];C[NB: ‘Maximum’ means best for taking territory while attacking, not to kill.\n\nI: Diagonal connection to the running knight’s move];AE[ck][co][cp][cq][do][dp][dq][el][ep][eq][fp][fq][gq][gr]AB[hh][ii][kj]C[Figure 33];C[This shape has a common use in running fights, as a corrected version of shape E.];AE[hh][ii][kj]AB[fl][hk][ij]AW[hm]C[Figure 34];W[gk]LB[gk:1];B[gl]LB[gl:2];W[hl]LB[hl:3];B[gj]LB[gj:4];LB[gj:4][gk:1][gl:2][hl:3];AE[fl][gj][gk][gl][hk][hl][hm][ij]AB[eg][gf]AW[cb][eb][ei][gh]C[Figure 35];B[dc]LB[dc:1];W[db]LB[db:2];B[he]LB[he:3];W[ih]LB[ih:4];B[gb]LB[gb:5];LB[db:2][dc:1][gb:5][gg:A][he:3][hh:B][if:C][ih:4][jh:D];C[The left-hand diagram shows that the cut is defended by a ladder. The diagonal play is advantageous here, compared to shape E. (Right) Black plays 1 to set up a ladder covering the cut shown in the left-hand diagram. This shape works well in such a context, provided Black can attack on the left side. It is better than the sequence Black A, White B, Black C, White D to cover the cut, that was mentioned under shape E.];C[J: The big bulge];AE[cb][db][dc][eb][eg][ei][gb][gf][gh][ih]AB[ic][kd]C[Figure 36];C[Of the patterns formed from two knight’s moves, this is the only one that is a versatile good shape.];AE[he][ic]AB[dc][ec][fc][gc][hc]AW[dd][ed][fd][gd][hd][id]C[Figure 37];B[jb]LB[jb:1];W[mc]LB[mc:2];B[le]LB[le:3];LB[jb:1][jc:B][jd:C][kc:A][lc:D][ld:E][le:3][mc:2];AE[dc][dd][ec][ed][fc][fd][gc][gd][hc][hd][id][jb][kd][mc]AB[jc][oc][qd][qj]AW[lc][le]C[Figure 38];B[md]LB[md:1];W[ld]LB[ld:2];B[nf]LB[nf:3];LB[ld:2][md:1][me:A][nc:E][nd:C][ne:B][nf:3][od:D];C[(Left) The correct way to connect under here. White 2 may threaten White A to Black E, but Black 3 (just seen under I) is good. Compare with C. (Right) A good way to take territory while attacking. Black can sacrifice one stone with B and then D after White A.];C[K: The dog’s face];AE[lc][ld][le][md][nf][oc][qd][qj]AB[hc][ie]C[Figure 39];C[Known also as the sake bottle, looked at the other way up. It is well connected but worse than the big bend for eye shape. (By the way the progression of faces goes cat, dog, horse, Loch Ness monster …)];AE[hc][ie][jc]AB[ip]AW[fo][fq][in][lp]C[Figure 40];B[gp]LB[gp:1]TR[in];W[fp]LB[fp:2]TR[in];B[hn]LB[hn:3]TR[in];LB[fp:2][gp:1][hn:3]TR[in];AE[fo][fp][fq][gp][hn][in][ip]AB[lp]AW[io][iq]C[4: elsewhere];B[jp]LB[jp:1];W[ip]LB[ip:2];B[kn]LB[kn:3];B[jq]LB[jq:5];LB[ip:2][jp:1][jq:5][kn:3];AE[ip][jp][jq][kn]C[4: elsewhere];B[jp]LB[jp:1];W[ip]LB[ip:2];B[ln]LB[ln:3];B[jo]LB[jo:5];LB[ip:2][jo:5][jp:1][ln:3];C[(Left) When Black is capped by White’s ○ stone, the combination of the peep at 1 and the contact play at 3 is a good way to fight. More material of this kind in 9.2. (Right pair) How to play when Black isn’t capped? An interesting shape issue. After 1, playing 3 as the dog’s face will become good shape if Black plays 5 on the third line; jumping out if Black 5 is on the fifth line. Usually though Black should omit the peep, jumping out first.];C[L: The odd diagonal];AE[io][ip][iq][jo][jp][ln][lp]AB[ii][jk][kj]C[Figure 43];C[A special purpose shape. It tends to concede something in the way of key points, so requires a local justification.];AE[jk][kj]AB[gi][hk]AW[ii]C[Figure 44];B[ij]LB[ij:1];W[hi]LB[hi:2];LB[gj:A][hi:2][hj:B][ij:1][ji:C];AE[gi][hi][hk][ii][ij]AB[id][ke]AW[if][ld][le]C[Figure 45];B[jf]LB[jf:1];W[jg]LB[jg:2];B[kf]LB[kf:3];LB[ie:A][jf:1][jg:2][kd:B][kf:3];C[The reason for the name is shown in the left-hand diagram. After White 2 none of A, B, or C is a perfect shape for Black. (Right) A very common example. Black emerges into the centre with the arrowhead shape 3. If White 2 is at A instead, Black B is good.];C[M: Attack with the knight’s move];AE[if][jg][ke][kf][ld][le]AB[hb]C[Figure 46];C[This is the classic attacking pattern, in cases when the opponent has no time to cut through.];AE[hb][id][jf]AB[jl]AW[hl]C[Figure 47];B[ij]LB[ij:1];W[gj]LB[gj:2];B[hh]LB[hh:3];W[fh]LB[fh:4];LB[fh:4][gj:2][hh:3][ij:1];AE[fh][gj][hh][ij]AB[hj]AW[ik]C[Figure 48];B[kj]LB[kj:1];W[ij]LB[ij:2];B[hh]LB[hh:3];W[ji]LB[ji:4];B[lh]LB[lh:5];LB[hh:3][ij:2][ji:4][kj:1][lh:5];C[There are in fact two ways of leaning in such an attack. (Left) Black builds a framework to the right by direct pressure. (Right) Black may appear to be falling back, but is actually attacking by keeping ahead of White (cf. 4.9).];C[Rapid attacks like these naturally leave behind some weaknesses for Black.];AE[hh][hj][hl][ik][ji][jl][kj][lh]AB[gi][ij][ki]C[Figure 49];C[N: The flying V];C[Normally this is just a territorial shape in the bulge family, but it has an attacking reputation based on Bruce Wilcox’s teachings.];AE[gi][ij][ki]AB[dr][fq][jq]AW[cq][dn][dp]C[Figure 50];B[hp]LB[fo:A][hp:1];AE[cq][dn][dp][dr][fq][hp]AB[hq][jo][lq]AW[jq]C[Figure 51];W[ip]LB[ip:1];B[hn]LB[hn:2];W[kp]LB[kp:3];B[ln]LB[ln:4];LB[hn:2][ip:1][kp:3][ln:4];C[(Left) Here 1, not A, is correct shape – it completes territory and stabilises a group. (Right) The start of the flying V, which may later be extended on both sides as in pattern M.];AE[hn][hq][ip][jo][jq][kp][ln][lq]AB[gc][id][jf]C[Figure 52];C[O: The anonymous shape];C[This one completes the list; it isn’t much seen in fighting.];AE[gc][id][jf]AB[fp][ip]AW[cq][do]C[Figure 53];W[fn]LB[fn:1];AE[cq][do][fn][fp][ip]AB[hp]C[Figure 54];W[jq]LB[jq:1];B[io]LB[io:2];W[ko]LB[ko:3];LB[hr:A][io:2][jp:B][jq:1][ko:3][kq:C];C[(Left) This is a play at a key point, the focus of two frameworks. (Right) A common development on the side during a running fight. White’s next play round here would be at A, rather than anything else. This shape can be cut by Black B. But normally it is good enough for White to run back at C in reply.])"
+		},
+		{
+			"id": "602fc81d-7076-54c3-bb89-c6d94e33f315",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 3.5 Compound shapes reference collection",
+			"file": "/api/lessonbuilder/lesson-29/sgf/602fc81d-7076-54c3-bb89-c6d94e33f315",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[gi][ii][ki]C[[Diagram: box diagram\\]\n\nThe bend itself, such as Black 1 in this diagram, is a basic shape learned early in everyone’s go career. It can make a large change both in territorial terms, and in the balance of influence.\n\nWhite to play. Find the next move.];W[hi]TE[1]LB[hi:1]C[There are quite a number of cutting tactics to consider in this shape. Generally White can hope to succeed with one of them only if supported by other stones in this area. (Left) Black can respond to the wedge play White 1 with 2 and 4, on the side of Black’s choice. Normally one way to play 2 works well for Black. Therefore White has to examine both cross-cut fights started by a play 5. (Right) Black has the further option of sacrificing the ● stone and continuing with A, or B for a net and squeeze.];B[hh]LB[hh:2];W[hj]LB[hj:3];B[ih]LB[ih:4];W[gh]LB[gh:5])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-3",
+				"shape",
+				"connection",
+				"cut",
+				"eye",
+				"jump",
+				"pincer",
+				"endgame",
+				"territory",
+				"influence"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/connection"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/ponnuki"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/wedge"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/one_space_jump"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/empty_triangle"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/big_bulge"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/crosscut"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/cap"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/knights_move_slide"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "3.5 Compound shapes reference collection",
+		"rank": "10k",
+		"lessonNumber": 29,
+		"content": "[Diagram: box diagram] The bend itself, such as Black 1 in this diagram, is a basic shape learned early in everyone’s go career. It can make a large change both in territorial terms, and in the balance of influence. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-29",
+			"lessonNumber": 29,
+			"lessonTitle": "3.5 Compound shapes reference collection",
+			"introSgf": "/api/lessonbuilder/lesson-29/sgf/2bad9484-0cb8-5bca-8daf-2245bbbee7bb",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-29/sgf/602fc81d-7076-54c3-bb89-c6d94e33f315"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-29"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-3",
+		"shape",
+		"connection",
+		"cut",
+		"eye",
+		"jump",
+		"pincer",
+		"endgame",
+		"territory",
+		"influence"
+	],
+	"conceptReferences": [
+		{
+			"type": "concept",
+			"id": "terms/connection"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/ponnuki"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/wedge"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/one_space_jump"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/empty_triangle"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/big_bulge"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/crosscut"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/cap"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/knights_move_slide"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 3,
+		"chapterTitle": "Close Range Play 1",
+		"section": "3.5",
+		"sectionTitle": "3.5 Compound shapes reference collection",
+		"anchor": "c3s5",
+		"figures": [
+			"c3s5-f1",
+			"c3s5-f2",
+			"c3s5-f3",
+			"c3s5-f4",
+			"c3s5-f5",
+			"c3s5-f6",
+			"c3s5-f7",
+			"c3s5-f8",
+			"c3s5-f9",
+			"c3s5-f10",
+			"c3s5-f11",
+			"c3s5-f12",
+			"c3s5-f13",
+			"c3s5-f14",
+			"c3s5-f15",
+			"c3s5-f16",
+			"c3s5-f17",
+			"c3s5-f18",
+			"c3s5-f19",
+			"c3s5-f20",
+			"c3s5-f21",
+			"c3s5-f22",
+			"c3s5-f23",
+			"c3s5-f24",
+			"c3s5-f25",
+			"c3s5-f26",
+			"c3s5-f27",
+			"c3s5-f28",
+			"c3s5-f29",
+			"c3s5-f30",
+			"c3s5-f31",
+			"c3s5-f32",
+			"c3s5-f33",
+			"c3s5-f34",
+			"c3s5-f35",
+			"c3s5-f36",
+			"c3s5-f37",
+			"c3s5-f38",
+			"c3s5-f39",
+			"c3s5-f40",
+			"c3s5-f41",
+			"c3s5-f42",
+			"c3s5-f43",
+			"c3s5-f44",
+			"c3s5-f45",
+			"c3s5-f46",
+			"c3s5-f47",
+			"c3s5-f48",
+			"c3s5-f49",
+			"c3s5-f50",
+			"c3s5-f51",
+			"c3s5-f52",
+			"c3s5-f53",
+			"c3s5-f54"
+		],
+		"boxes": [
+			"box"
+		],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "A: Two one-point jumps",
+					"text": "This is the most common shape for running out into the centre. The formation has hidden depths.",
+					"figures": [
+						{
+							"id": "c3s5-f1",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gi][ii][ki])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "There are quite a number of cutting tactics to consider in this shape. Generally White can hope to succeed with one of them only if supported by other stones in this area. (Left) Black can respond to the wedge play White 1 with 2 and 4, on the side of Black’s choice. Normally one way to play 2 works well for Black. Therefore White has to examine both cross-cut fights started by a play 5. (Right) Black has the further option of sacrificing the ● stone and continuing with A, or B for a net and squeeze.",
+					"figures": [
+						{
+							"id": "c3s5-f2",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[gi][ii][ki];W[hi]LB[hi:1];B[hh]LB[hh:2];W[hj]LB[hj:3];B[ih]LB[ih:4];W[gh]LB[gh:5];LB[gh:5][hh:2][hi:1][hj:3][ih:4])"
+						},
+						{
+							"id": "c3s5-f3",
+							"caption": "",
+							"moves": 7,
+							"steps": 8,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[gi][ii][ki]TR[ii];W[hi]LB[hi:1]TR[ii];B[hh]LB[hh:2]TR[ii];W[hj]LB[hj:3]TR[ii];B[gh]LB[gh:4]TR[ii];W[ih]LB[ih:5]TR[ii];B[ig]LB[ig:6]TR[ii];W[jh]LB[jh:7]TR[ii];LB[gh:4][hh:2][hi:1][hj:3][ig:6][ih:5][jg:A][jh:7][kg:B]TR[ii])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "If we add stones for White the range of possible strong-arm tactics expands. (Left) With this extra ○ stone, White will be able to cut somewhere with more support. (Right) The double wedge 1 and 3 may be severe, provided cutting Black is worth a trade for a ponnuki. In this case White’s two ○ stones mean White can plan for Black 4 (if Black plays on the other side with C, White D is a spectacular cut).",
+					"figures": [
+						{
+							"id": "c3s5-f4",
+							"caption": "",
+							"moves": 7,
+							"steps": 8,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[gi][ii][ki]AW[jk]TR[jk];W[jh]LB[jh:1]TR[jk];B[ji]LB[ji:2]TR[jk];W[hi]LB[hi:3]TR[jk];B[hh]LB[hh:4]TR[jk];W[hj]LB[hj:5]TR[jk];B[ih]LB[ih:6]TR[jk];W[gh]LB[gh:7]TR[jk];LB[gh:7][hh:4][hi:3][hj:5][ih:6][jh:1][ji:2]TR[jk])"
+						},
+						{
+							"id": "c3s5-f5",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[gi][ii][ki]AW[ig][ik]TR[ig][ik];W[hi]LB[hi:1]TR[ig][ik];B[hh]LB[hh:2]TR[ig][ik];W[ji]LB[ji:3]TR[ig][ik];B[jj]LB[jj:4]TR[ig][ik];LB[hh:2][hi:1][ih:D][jh:C][ji:3][jj:4]TR[ig][ik])"
+						}
+					]
+				},
+				{
+					"heading": "B: The big bend",
+					"text": "The other way to combine two one-point jumps. It is very often seen with a White stone at the fourth corner of the square.",
+					"figures": [
+						{
+							"id": "c3s5-f6",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[hc][jc][je])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "The obvious flaw in this shape is the double peeping play White 1. When this position occurs on the side of the board, Black has the tactical resource at 6. White then may find it impossible to gain from the cut at 5.",
+					"figures": [
+						{
+							"id": "c3s5-f7",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ho][hq][jo]AW[jq];W[ip]LB[ip:1];B[hp]LB[hp:2];W[io]LB[io:3];B[in]LB[in:4];LB[hp:2][in:4][io:3][ip:1])"
+						},
+						{
+							"id": "c3s5-f8",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ho][hp][hq][in][jo]AW[io][ip][jq];W[hn]LB[hn:5];B[kq]LB[kq:6];LB[hn:5][kq:6])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) If White moves out in the centre with 7 and 9, Black can bridge under with 12. Normally this fight will go well for Black. (Right) Outright resistance with White 7 in this diagram is a simple failure.",
+					"figures": [
+						{
+							"id": "c3s5-f9",
+							"caption": "",
+							"moves": 6,
+							"steps": 7,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ho][hp][hq][in][jo][kq]AW[hn][io][ip][jq];W[jn]LB[jn:7];B[im]LB[im:8];W[ko]LB[ko:9];B[jm]LB[jm:10];W[kn]LB[kn:11];B[jr]LB[jr:12];LB[im:8][jm:10][jn:7][jr:12][kn:11][ko:9])"
+						},
+						{
+							"id": "c3s5-f10",
+							"caption": "",
+							"moves": 8,
+							"steps": 9,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ho][hp][hq][in][jo][kq]AW[hn][io][ip][jq];W[jr]LB[jr:7];B[jp]LB[jp:8];W[iq]LB[iq:9];B[kr]LB[kr:10];W[hr]LB[hr:11];B[js]LB[js:12];W[ir]LB[ir:13];B[gr]LB[gr:14];LB[gr:14][hr:11][iq:9][ir:13][jp:8][jr:7][js:12][kr:10])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "[Diagram: box diagram]\n\nThe bend itself, such as Black 1 in this diagram, is a basic shape learned early in everyone’s go career. It can make a large change both in territorial terms, and in the balance of influence.",
+					"figures": [
+						{
+							"id": "c3s5-f11",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[kj][kk]AW[jk][jl];B[jj]LB[jj:1])"
+						}
+					]
+				},
+				{
+					"heading": "C: The diagonal play protection against the wedge",
+					"text": "Adding a diagonal play normally covers the wedge weakness in the one-point jump, and also allows a switch of direction. But this shape isn’t always good.",
+					"figures": [
+						{
+							"id": "c3s5-f12",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ij][kj][lk])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) This is the fundamental pattern behind the addition of a diagonal play to a one-point jump. Black remains connected up to 4. (Right) However in this case Black 1 is inferior to Black at A (see shape J). White can play at 2, on the key angle point. Next White at A is good, or peep one to the left.",
+					"figures": [
+						{
+							"id": "c3s5-f13",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[gj][ij][jk];W[hj]LB[hj:1];B[hk]LB[hk:2];W[hi]LB[hi:3];B[gk]LB[gk:4];LB[gk:4][hi:3][hj:1][hk:2])"
+						},
+						{
+							"id": "c3s5-f14",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ec][fc][gc][hc][ic][ld]AW[ed][fd][gd][hd][id][jd];B[kc]LB[kc:1];W[mc]LB[mc:2];LB[kb:A][kc:1][mc:2])"
+						}
+					]
+				},
+				{
+					"heading": "D: Adding the knight’s move cover",
+					"text": "This is not a shape generally recommended; but it has a special use as an alternative to the big bend (B).",
+					"figures": [
+						{
+							"id": "c3s5-f15",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gi][ii][jk])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Here is a useful point about fighting in the centre. White can peep, and then cut Black. However Black’s knight’s move has the advantage that Black 4 is connected to the stone next to it, which is therefore better placed where it stands rather than at A. After Black 6 it is a hard fight, but Black is doing well. White cannot immediately expect to push through at A and cut.",
+					"figures": [
+						{
+							"id": "c3s5-f16",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gm][go][gq][il]AW[io][iq])"
+						},
+						{
+							"id": "c3s5-f17",
+							"caption": "",
+							"moves": 6,
+							"steps": 7,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[gm][go][gq][il]AW[io][iq];W[hn]LB[hn:1];B[gn]LB[gn:2];W[hm]LB[hm:3];B[hl]LB[hl:4];W[gl]LB[gl:5];B[jn]LB[jn:6];LB[gl:5][gn:2][hl:4][hm:3][hn:1][im:A][jn:6])"
+						}
+					]
+				},
+				{
+					"heading": "E: The light knight’s move extension",
+					"text": "This shape is easily cut. Whether it is a success or not will depend on foresight about that happening.",
+					"figures": [
+						{
+							"id": "c3s5-f18",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gi][ii][kj])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "It is usually disastrous for Black to be cut as in the left-hand diagram. White 2 follows the proverb of 7.5, striking at the waist of the knight’s move. Black can reinforce (right), but the exchange of 1 for 2 there is a loss (see 5.4). Compare with shape I.",
+					"figures": [
+						{
+							"id": "c3s5-f19",
+							"caption": "",
+							"moves": 8,
+							"steps": 9,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ii][kj]AW[ik];B[gi]LB[gi:1];W[ji]LB[ji:2];B[jj]LB[jj:3];W[ij]LB[ij:4];B[jh]LB[jh:5];W[hi]LB[hi:6];B[ih]LB[ih:7];W[hh]LB[hh:8];LB[gi:1][hh:8][hi:6][ih:7][ij:4][jh:5][ji:2][jj:3])"
+						},
+						{
+							"id": "c3s5-f20",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ij][kk]AW[il];B[ik]LB[ik:1];W[hl]LB[hl:2];B[gj]LB[gj:3];LB[gj:3][hl:2][ik:1])"
+						}
+					]
+				},
+				{
+					"heading": "F: Two diagonal plays for running out",
+					"text": "This is a conservative play for running in the centre.",
+					"figures": [
+						{
+							"id": "c3s5-f21",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ii][jj][kk])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) White 1 comes out into the centre. Black has developed on both sides, but White will be able to play next at A or B. (Right) This three crows formation in the corner has a weak point at the 3–3 point. After Black 2 White A is a big sente endgame play; Black finds it hard to resist. This is an example of a large corner that may be slightly too large for comfort.",
+					"figures": [
+						{
+							"id": "c3s5-f22",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[mc][qd][rc][re]AW[od][pc][qc];W[ne]LB[ld:A][ne:1][qf:B])"
+						},
+						{
+							"id": "c3s5-f23",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[oc][pd][qe]AW[mc][qg];W[qc]LB[qc:1];B[pb]LB[pb:2];LB[pb:2][qc:1][re:A])"
+						}
+					]
+				},
+				{
+					"heading": "G: The bulge",
+					"text": "This shape is powerful in one direction, but has an obvious weakness in the other, at the point completing the potential eye. Its orientation relative to the edge may matter. Called also ‘the cat’s face’.",
+					"figures": [
+						{
+							"id": "c3s5-f24",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[hi][ij][ji])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "This shape is 75% of a ponnuki, but that doesn’t imply it should be developed into one. (Left) Here White 1 is good, even though Black can then peep at A. (Right) White 1 and 3 make a resilient shape to fight ko with 5.",
+					"figures": [
+						{
+							"id": "c3s5-f25",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[gh][hg][hh]AW[ff][gg][hf];W[fh]LB[fh:1][ge:A])"
+						},
+						{
+							"id": "c3s5-f26",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[pf][qc][qd][qi]AW[ob][pc];W[qb]LB[qb:1];B[rb]LB[rb:2];W[lc]LB[lc:3];B[qa]LB[qa:4];W[pa]LB[pa:5];LB[lc:3][pa:5][qa:4][qb:1][rb:2])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) This hanging connection White 1 is excellent shape as a prelude to a pushing battle in the centre. (Right) White 5 creates the bulge shape. White will answer Black 6 at A or B, avoiding White C and an empty triangle.",
+					"figures": [
+						{
+							"id": "c3s5-f27",
+							"caption": "",
+							"moves": 13,
+							"steps": 14,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cp][cq][dp][ep]AW[dq][eq][fp];W[gq]LB[gq:1];B[fo]LB[fo:2];W[go]LB[go:3];B[gn]LB[gn:4];W[fn]LB[fn:5];B[eo]LB[eo:6];W[ho]LB[ho:7];B[fm]LB[fm:8];W[hn]LB[hn:9];B[gm]LB[gm:10];W[hm]LB[hm:11];B[hl]LB[hl:12];W[gl]LB[gl:13];LB[eo:6][fm:8][fn:5][fo:2][gl:13][gm:10][gn:4][go:3][gq:1][hl:12][hm:11][hn:9][ho:7])"
+						},
+						{
+							"id": "c3s5-f28",
+							"caption": "",
+							"moves": 6,
+							"steps": 7,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cp];W[eq]LB[eq:1];B[iq]LB[iq:2];W[cq]LB[cq:3];B[bq]LB[bq:4];W[dp]LB[dp:5];B[cr]LB[cr:6];LB[bq:4][co:A][cq:3][cr:6][dp:5][dq:C][dr:B][eq:1][iq:2])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Black 5 here is powerful, preventing White forming a bulge shape (from a game Sakata-Takemiya).",
+					"figures": [
+						{
+							"id": "c3s5-f29",
+							"caption": "",
+							"moves": 9,
+							"steps": 10,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ca][de][pe]AW[jf];B[lf]LB[lf:1];W[ff]LB[ff:2];B[hf]LB[hf:3];W[df]LB[df:4];B[ee]LB[ee:5];W[ef]LB[ef:6];B[fe]LB[fe:7];W[ge]LB[ge:8];B[gf]LB[gf:9];LB[df:4][ee:5][ef:6][fe:7][ff:2][ge:8][gf:9][hf:3][lf:1])"
+						}
+					]
+				},
+				{
+					"heading": "H: Maximum shape",
+					"text": "This is a thin but efficient shape that may be used for a maximum attack based on the diagonal attachment.",
+					"figures": [
+						{
+							"id": "c3s5-f30",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[hd][ic][kd])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Black attacks White, making use of the pincer stone on the left side. The reinforcement at 5 prevents the cut White 1 in the right-hand diagram.\n\nNB: ‘Maximum’ means best for taking territory while attacking, not to kill.",
+					"figures": [
+						{
+							"id": "c3s5-f31",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ck][dq]AW[co];B[cp]LB[cp:1];W[do]LB[do:2];B[fp]LB[fp:3];W[el]LB[el:4];B[hp]LB[hp:5];LB[cp:1][do:2][el:4][fp:3][hp:5])"
+						},
+						{
+							"id": "c3s5-f32",
+							"caption": "",
+							"moves": 7,
+							"steps": 8,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ck][cp][dq][fp]AW[co][do][el];W[eq]LB[eq:1];B[ep]LB[ep:2];W[dp]LB[dp:3];B[cq]LB[cq:4];W[fq]LB[fq:5];B[gq]LB[gq:6];W[gr]LB[gr:7];LB[cq:4][dp:3][ep:2][eq:1][fq:5][gq:6][gr:7])"
+						}
+					]
+				},
+				{
+					"heading": "I: Diagonal connection to the running knight’s move",
+					"text": "This shape has a common use in running fights, as a corrected version of shape E.",
+					"figures": [
+						{
+							"id": "c3s5-f33",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[hh][ii][kj])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "The left-hand diagram shows that the cut is defended by a ladder. The diagonal play is advantageous here, compared to shape E. (Right) Black plays 1 to set up a ladder covering the cut shown in the left-hand diagram. This shape works well in such a context, provided Black can attack on the left side. It is better than the sequence Black A, White B, Black C, White D to cover the cut, that was mentioned under shape E.",
+					"figures": [
+						{
+							"id": "c3s5-f34",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[fl][hk][ij]AW[hm];W[gk]LB[gk:1];B[gl]LB[gl:2];W[hl]LB[hl:3];B[gj]LB[gj:4];LB[gj:4][gk:1][gl:2][hl:3])"
+						},
+						{
+							"id": "c3s5-f35",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[eg][gf]AW[cb][eb][ei][gh];B[dc]LB[dc:1];W[db]LB[db:2];B[he]LB[he:3];W[ih]LB[ih:4];B[gb]LB[gb:5];LB[db:2][dc:1][gb:5][gg:A][he:3][hh:B][if:C][ih:4][jh:D])"
+						}
+					]
+				},
+				{
+					"heading": "J: The big bulge",
+					"text": "Of the patterns formed from two knight’s moves, this is the only one that is a versatile good shape.",
+					"figures": [
+						{
+							"id": "c3s5-f36",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[he][ic][kd])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) The correct way to connect under here. White 2 may threaten White A to Black E, but Black 3 (just seen under I) is good. Compare with C. (Right) A good way to take territory while attacking. Black can sacrifice one stone with B and then D after White A.",
+					"figures": [
+						{
+							"id": "c3s5-f37",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[dc][ec][fc][gc][hc][kd]AW[dd][ed][fd][gd][hd][id];B[jb]LB[jb:1];W[mc]LB[mc:2];B[le]LB[le:3];LB[jb:1][jc:B][jd:C][kc:A][lc:D][ld:E][le:3][mc:2])"
+						},
+						{
+							"id": "c3s5-f38",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jc][oc][qd][qj]AW[lc][le];B[md]LB[md:1];W[ld]LB[ld:2];B[nf]LB[nf:3];LB[ld:2][md:1][me:A][nc:E][nd:C][ne:B][nf:3][od:D])"
+						}
+					]
+				},
+				{
+					"heading": "K: The dog’s face",
+					"text": "Known also as the sake bottle, looked at the other way up. It is well connected but worse than the big bend for eye shape. (By the way the progression of faces goes cat, dog, horse, Loch Ness monster …)",
+					"figures": [
+						{
+							"id": "c3s5-f39",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[hc][ie][jc])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) When Black is capped by White’s ○ stone, the combination of the peep at 1 and the contact play at 3 is a good way to fight. More material of this kind in 9.2. (Right pair) How to play when Black isn’t capped? An interesting shape issue. After 1, playing 3 as the dog’s face will become good shape if Black plays 5 on the third line; jumping out if Black 5 is on the fifth line. Usually though Black should omit the peep, jumping out first.",
+					"figures": [
+						{
+							"id": "c3s5-f40",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ip]AW[fo][fq][in][lp]TR[in];B[gp]LB[gp:1]TR[in];W[fp]LB[fp:2]TR[in];B[hn]LB[hn:3]TR[in];LB[fp:2][gp:1][hn:3]TR[in])"
+						},
+						{
+							"id": "c3s5-f41",
+							"caption": "4: elsewhere",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[lp]AW[io][iq]C[4: elsewhere];B[jp]LB[jp:1];W[ip]LB[ip:2];B[kn]LB[kn:3];B[jq]LB[jq:5];LB[ip:2][jp:1][jq:5][kn:3])"
+						},
+						{
+							"id": "c3s5-f42",
+							"caption": "4: elsewhere",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[lp]AW[io][iq]C[4: elsewhere];B[jp]LB[jp:1];W[ip]LB[ip:2];B[ln]LB[ln:3];B[jo]LB[jo:5];LB[ip:2][jo:5][jp:1][ln:3])"
+						}
+					]
+				},
+				{
+					"heading": "L: The odd diagonal",
+					"text": "A special purpose shape. It tends to concede something in the way of key points, so requires a local justification.",
+					"figures": [
+						{
+							"id": "c3s5-f43",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ii][jk][kj])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "The reason for the name is shown in the left-hand diagram. After White 2 none of A, B, or C is a perfect shape for Black. (Right) A very common example. Black emerges into the centre with the arrowhead shape 3. If White 2 is at A instead, Black B is good.",
+					"figures": [
+						{
+							"id": "c3s5-f44",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gi][hk]AW[ii];B[ij]LB[ij:1];W[hi]LB[hi:2];LB[gj:A][hi:2][hj:B][ij:1][ji:C])"
+						},
+						{
+							"id": "c3s5-f45",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[id][ke]AW[if][ld][le];B[jf]LB[jf:1];W[jg]LB[jg:2];B[kf]LB[kf:3];LB[ie:A][jf:1][jg:2][kd:B][kf:3])"
+						}
+					]
+				},
+				{
+					"heading": "M: Attack with the knight’s move",
+					"text": "This is the classic attacking pattern, in cases when the opponent has no time to cut through.",
+					"figures": [
+						{
+							"id": "c3s5-f46",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[hb][id][jf])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "There are in fact two ways of leaning in such an attack. (Left) Black builds a framework to the right by direct pressure. (Right) Black may appear to be falling back, but is actually attacking by keeping ahead of White (cf. 4.9).\n\nRapid attacks like these naturally leave behind some weaknesses for Black.",
+					"figures": [
+						{
+							"id": "c3s5-f47",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jl]AW[hl];B[ij]LB[ij:1];W[gj]LB[gj:2];B[hh]LB[hh:3];W[fh]LB[fh:4];LB[fh:4][gj:2][hh:3][ij:1])"
+						},
+						{
+							"id": "c3s5-f48",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[hj][jl]AW[hl][ik];B[kj]LB[kj:1];W[ij]LB[ij:2];B[hh]LB[hh:3];W[ji]LB[ji:4];B[lh]LB[lh:5];LB[hh:3][ij:2][ji:4][kj:1][lh:5])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "N: The flying V\n\nNormally this is just a territorial shape in the bulge family, but it has an attacking reputation based on Bruce Wilcox’s teachings.",
+					"figures": [
+						{
+							"id": "c3s5-f49",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gi][ij][ki])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) Here 1, not A, is correct shape – it completes territory and stabilises a group. (Right) The start of the flying V, which may later be extended on both sides as in pattern M.",
+					"figures": [
+						{
+							"id": "c3s5-f50",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[dr][fq][jq]AW[cq][dn][dp];B[hp]LB[fo:A][hp:1])"
+						},
+						{
+							"id": "c3s5-f51",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[hq][jo][lq]AW[jq];W[ip]LB[ip:1];B[hn]LB[hn:2];W[kp]LB[kp:3];B[ln]LB[ln:4];LB[hn:2][ip:1][kp:3][ln:4])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "O: The anonymous shape\n\nThis one completes the list; it isn’t much seen in fighting.",
+					"figures": [
+						{
+							"id": "c3s5-f52",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gc][id][jf])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) This is a play at a key point, the focus of two frameworks. (Right) A common development on the side during a running fight. White’s next play round here would be at A, rather than anything else. This shape can be cut by Black B. But normally it is good enough for White to run back at C in reply.",
+					"figures": [
+						{
+							"id": "c3s5-f53",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[fp][ip]AW[cq][do];W[fn]LB[fn:1])"
+						},
+						{
+							"id": "c3s5-f54",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[hp];W[jq]LB[jq:1];B[io]LB[io:2];W[ko]LB[ko:3];LB[hr:A][io:2][jp:B][jq:1][ko:3][kq:C])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": [
+		{
+			"fromChapter": 3,
+			"fromSection": "3.5",
+			"fromAnchor": "c3s5",
+			"fromLessonAnchor": "c3s5",
+			"label": "7.5",
+			"href": "ch7.xhtml#c7s5",
+			"toChapter": 7,
+			"toSection": "7.5",
+			"toAnchor": "c7s5",
+			"toLesson": "7 - Eight Faces of Cutting/lesson-53.json",
+			"context": "It is usually disastrous for Black to be cut as in the left-hand diagram. White 2 follows the proverb of 7.5, striking at the waist of the knight’s move. Black can reinforce (right), but the exchange of 1 for 2 there is a loss (see 5.4). Compare with shape I."
+		},
+		{
+			"fromChapter": 3,
+			"fromSection": "3.5",
+			"fromAnchor": "c3s5",
+			"fromLessonAnchor": "c3s5",
+			"label": "5.4",
+			"href": "ch5.xhtml#c5s4",
+			"toChapter": 5,
+			"toSection": "5.4",
+			"toAnchor": "c5s4",
+			"toLesson": "5 - Close Range Play 2/lesson-42.json",
+			"context": "It is usually disastrous for Black to be cut as in the left-hand diagram. White 2 follows the proverb of 7.5, striking at the waist of the knight’s move. Black can reinforce (right), but the exchange of 1 for 2 there is a loss (see 5.4). Compare with shape I."
+		},
+		{
+			"fromChapter": 3,
+			"fromSection": "3.5",
+			"fromAnchor": "c3s5",
+			"fromLessonAnchor": "c3s5",
+			"label": "9.2",
+			"href": "ch9.xhtml#c9s2",
+			"toChapter": 9,
+			"toSection": "9.2",
+			"toAnchor": "c9s2",
+			"toLesson": "9 - Escapology/lesson-63.json",
+			"context": "(Left) When Black is capped by White’s ○ stone, the combination of the peep at 1 and the contact play at 3 is a good way to fight. More material of this kind in 9.2. (Right pair) How to play when Black isn’t capped An interesting shape issue. After 1, playing 3 as the dog’s face will become good shape if Black plays 5 on the third line; jumping out if Black 5 is on the fifth line. Usually though Black should omit the peep, jumping out first."
+		},
+		{
+			"fromChapter": 3,
+			"fromSection": "3.5",
+			"fromAnchor": "c3s5",
+			"fromLessonAnchor": "c3s5",
+			"label": "4.9",
+			"href": "ch4.xhtml#c4s9",
+			"toChapter": 4,
+			"toSection": "4.9",
+			"toAnchor": "c4s9",
+			"toLesson": "4 - Starting from Hane/lesson-38.json",
+			"context": "There are in fact two ways of leaning in such an attack. (Left) Black builds a framework to the right by direct pressure. (Right) Black may appear to be falling back, but is actually attacking by keeping ahead of White (cf. 4.9)."
+		}
+	]
+}

@@ -1,0 +1,155 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-30",
+	"title": "4.1 Play hane at the head of two stones",
+	"rank": "10k",
+	"level": null,
+	"description": "The Black stone marked with a triangle is an example of the hane (‘hah-nay’) play, round the end of your opponent’s stones, leaving a cutting point. (Right) Black 1 is hane at the head of two White stones, and Black 3 is a second hane. When it works, this double hane is a powerful way to play. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 30,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "b5749496-a3d9-50aa-87c7-2232c3b7fe6b",
+			"type": "lesson",
+			"title": "Guided lesson: 4.1 Play hane at the head of two stones",
+			"file": "/api/lessonbuilder/lesson-30/sgf/b5749496-a3d9-50aa-87c7-2232c3b7fe6b",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[fh][gh][hi]AW[fi][gi]TR[hi]C[Shape Up! Chapter 4: Starting from Hane\n\n4.1 Play hane at the head of two stones];TR[hi]C[Figure 1];AE[hi]C[Figure 2];B[hi]LB[hi:1];W[hj]LB[hj:2];B[ij]LB[ij:3];LB[hi:1][hj:2][ij:3];C[The Black stone marked with a triangle is an example of the hane (‘hah-nay’) play, round the end of your opponent’s stones, leaving a cutting point. (Right) Black 1 is hane at the head of two White stones, and Black 3 is a second hane. When it works, this double hane is a powerful way to play.];AE[fh][fi][gh][gi][hi][hj][ij]AB[bi][ci]AW[bj][cj]C[Figure 3];B[dj]LB[dj:1];W[dk]LB[dk:2];B[ek]LB[ek:3];W[ej]LB[ej:4];B[di]LB[di:5];W[dl]LB[dl:6];B[fj]LB[fj:7];LB[di:5][dj:1][dk:2][dl:6][ej:4][ek:3][fj:7];AE[bi][bj][ci][cj][di][dj][dk][dl][ej][ek][fj]AB[dp]C[Figure 4];W[cq]LB[cq:1];B[cp]LB[cp:2];W[dq]LB[dq:3];B[eq]LB[eq:4];W[er]LB[er:5];B[fr]LB[fr:6];W[fq]LB[fq:7];B[ep]LB[ep:8];LB[cp:2][cq:1][dq:3][dr:B][ep:8][eq:4][er:5][fq:7][fr:6][gr:A];C[(Left) White must defend at 6, so Black succeeds, bending White back through 90 degrees. (Right) After a 3–3 invasion, Black may play double hane with 4 and 6, since Black B retakes the corner if White now plays A.])"
+		},
+		{
+			"id": "505e65a6-811f-5ab2-b2b1-407ee637d425",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 4.1 Play hane at the head of two stones",
+			"file": "/api/lessonbuilder/lesson-30/sgf/505e65a6-811f-5ab2-b2b1-407ee637d425",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[fh][gh]AW[fi][gi]C[The Black stone marked with a triangle is an example of the hane (‘hah-nay’) play, round the end of your opponent’s stones, leaving a cutting point. (Right) Black 1 is hane at the head of two White stones, and Black 3 is a second hane. When it works, this double hane is a powerful way to play.\n\nBlack to play. Find the next move.];B[hi]TE[1]LB[hi:1]C[The Black stone marked with a triangle is an example of the hane (‘hah-nay’) play, round the end of your opponent’s stones, leaving a cutting point. (Right) Black 1 is hane at the head of two White stones, and Black 3 is a second hane. When it works, this double hane is a powerful way to play.];W[hj]LB[hj:2];B[ij]LB[ij:3])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-4",
+				"cut",
+				"hane",
+				"invasion"
+			],
+			"conceptReferences": [
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/hane_at_headof2"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/invasion"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "4.1 Play hane at the head of two stones",
+		"rank": "10k",
+		"lessonNumber": 30,
+		"content": "The Black stone marked with a triangle is an example of the hane (‘hah-nay’) play, round the end of your opponent’s stones, leaving a cutting point. (Right) Black 1 is hane at the head of two White stones, and Black 3 is a second hane. When it works, this double hane is a powerful way to play. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-30",
+			"lessonNumber": 30,
+			"lessonTitle": "4.1 Play hane at the head of two stones",
+			"introSgf": "/api/lessonbuilder/lesson-30/sgf/b5749496-a3d9-50aa-87c7-2232c3b7fe6b",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-30/sgf/505e65a6-811f-5ab2-b2b1-407ee637d425"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-30"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-4",
+		"cut",
+		"hane",
+		"invasion"
+	],
+	"conceptReferences": [
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/hane_at_headof2"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/invasion"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 4,
+		"chapterTitle": "Starting from Hane",
+		"section": "4.1",
+		"sectionTitle": "4.1 Play hane at the head of two stones",
+		"anchor": "c4s1",
+		"figures": [
+			"c4s1-f1",
+			"c4s1-f2",
+			"c4s1-f3",
+			"c4s1-f4"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "The Black stone marked with a triangle is an example of the hane (‘hah-nay’) play, round the end of your opponent’s stones, leaving a cutting point. (Right) Black 1 is hane at the head of two White stones, and Black 3 is a second hane. When it works, this double hane is a powerful way to play.",
+					"figures": [
+						{
+							"id": "c4s1-f1",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[fh][gh][hi]AW[fi][gi]TR[hi])"
+						},
+						{
+							"id": "c4s1-f2",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[fh][gh]AW[fi][gi];B[hi]LB[hi:1];W[hj]LB[hj:2];B[ij]LB[ij:3];LB[hi:1][hj:2][ij:3])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) White must defend at 6, so Black succeeds, bending White back through 90 degrees. (Right) After a 3–3 invasion, Black may play double hane with 4 and 6, since Black B retakes the corner if White now plays A.",
+					"figures": [
+						{
+							"id": "c4s1-f3",
+							"caption": "",
+							"moves": 7,
+							"steps": 8,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[bi][ci]AW[bj][cj];B[dj]LB[dj:1];W[dk]LB[dk:2];B[ek]LB[ek:3];W[ej]LB[ej:4];B[di]LB[di:5];W[dl]LB[dl:6];B[fj]LB[fj:7];LB[di:5][dj:1][dk:2][dl:6][ej:4][ek:3][fj:7])"
+						},
+						{
+							"id": "c4s1-f4",
+							"caption": "",
+							"moves": 8,
+							"steps": 9,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dp];W[cq]LB[cq:1];B[cp]LB[cp:2];W[dq]LB[dq:3];B[eq]LB[eq:4];W[er]LB[er:5];B[fr]LB[fr:6];W[fq]LB[fq:7];B[ep]LB[ep:8];LB[cp:2][cq:1][dq:3][dr:B][ep:8][eq:4][er:5][fq:7][fr:6][gr:A])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": []
+}

@@ -1,0 +1,191 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-78",
+	"title": "12.4 Two plays against the star point",
+	"rank": "5k",
+	"level": null,
+	"description": "The normal reasons for the appearance of these shapes would be ko threats or ladder-breakers ignored. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 78,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "1659cf8e-a012-5dba-86aa-ba72c3299001",
+			"type": "lesson",
+			"title": "Guided lesson: 12.4 Two plays against the star point",
+			"file": "/api/lessonbuilder/lesson-78/sgf/1659cf8e-a012-5dba-86aa-ba72c3299001",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dd]C[Shape Up! Chapter 12: Outnumbered\n\n12.4 Two plays against the star point];C[The normal reasons for the appearance of these shapes would be ko threats or ladder-breakers ignored.];C[2: elsewhere];W[ed]LB[ed:1];W[de]LB[de:3];LB[de:3][ed:1];C[Figure 2];B[cc]LB[cc:4];W[ee]LB[ee:5];B[eb]LB[eb:6];LB[cc:4][cd:A][dc:B][eb:6][ee:5];C[After 1 and 3, Black can make shape by playing to preserve symmetry at 4. Then White simply connects with 5. The point is that neither atari play at A or B is very good. Black takes advantage of this by sliding out to 6.];AE[eb][ee]C[Figure 3];W[cd]LB[cd:5];B[dc]LB[dc:6];W[ce]LB[ce:7];B[fb]LB[fb:8];W[ci]LB[ci:9];LB[cd:5][ce:7][ci:9][dc:6][fb:8];AE[cc][cd][ce][ci][dc][fb]C[Figure 4];B[dc]LB[dc:4];W[ee]LB[ee:5];B[fb]LB[fb:6];W[ce]LB[ce:7];B[bd]LB[bd:8];W[be]LB[be:9];B[gd]LB[gd:10];W[dj]LB[dj:11];LB[bd:8][be:9][ce:7][dc:4][dj:11][ee:5][fb:6][gd:10];C[If White does play atari we can expect a result like in the left-hand diagram. White hasn’t made the most of this position. If Black had descended (right) White would develop in a similar way, but with much more influence.];AE[bd][be][ce][dc][de][dj][ed][ee][fb][gd]C[2: elsewhere];W[ed]LB[ed:1];W[dc]LB[dc:3];LB[dc:3][ed:1];C[Figure 6];B[cc]LB[cc:4][cd:B][de:A];C[That means also that White 3 here is questionable. Black can answer with 4. White A, Black B returns us to a previous variation. But White B, Black A is a tough fight, when White wants a clear advantage.])"
+		},
+		{
+			"id": "c19ec1bd-0038-54cc-a601-62d7656f7df8",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 12.4 Two plays against the star point",
+			"file": "/api/lessonbuilder/lesson-78/sgf/c19ec1bd-0038-54cc-a601-62d7656f7df8",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dd]C[The normal reasons for the appearance of these shapes would be ko threats or ladder-breakers ignored.\n\nWhite to play. Find the next move.];W[ed]TE[1]LB[ed:1]C[After 1 and 3, Black can make shape by playing to preserve symmetry at 4. Then White simply connects with 5. The point is that neither atari play at A or B is very good. Black takes advantage of this by sliding out to 6.];W[de]LB[de:3])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-12",
+				"shape",
+				"influence"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/enclosure"
+				},
+				{
+					"type": "concept",
+					"id": "terms/connection"
+				},
+				{
+					"type": "concept",
+					"id": "terms/atari"
+				},
+				{
+					"type": "concept",
+					"id": "terms/influence"
+				},
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "12.4 Two plays against the star point",
+		"rank": "5k",
+		"lessonNumber": 78,
+		"content": "The normal reasons for the appearance of these shapes would be ko threats or ladder-breakers ignored. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-78",
+			"lessonNumber": 78,
+			"lessonTitle": "12.4 Two plays against the star point",
+			"introSgf": "/api/lessonbuilder/lesson-78/sgf/1659cf8e-a012-5dba-86aa-ba72c3299001",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-78/sgf/c19ec1bd-0038-54cc-a601-62d7656f7df8"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-78"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-12",
+		"shape",
+		"influence"
+	],
+	"conceptReferences": [
+		{
+			"type": "concept",
+			"id": "terms/enclosure"
+		},
+		{
+			"type": "concept",
+			"id": "terms/connection"
+		},
+		{
+			"type": "concept",
+			"id": "terms/atari"
+		},
+		{
+			"type": "concept",
+			"id": "terms/influence"
+		},
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 12,
+		"chapterTitle": "Outnumbered",
+		"section": "12.4",
+		"sectionTitle": "12.4 Two plays against the star point",
+		"anchor": "c12s4",
+		"figures": [
+			"c12s4-f1",
+			"c12s4-f2",
+			"c12s4-f3",
+			"c12s4-f4",
+			"c12s4-f5",
+			"c12s4-f6"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "The normal reasons for the appearance of these shapes would be ko threats or ladder-breakers ignored.",
+			"groups": [
+				{
+					"heading": "",
+					"text": "After 1 and 3, Black can make shape by playing to preserve symmetry at 4. Then White simply connects with 5. The point is that neither atari play at A or B is very good. Black takes advantage of this by sliding out to 6.",
+					"figures": [
+						{
+							"id": "c12s4-f1",
+							"caption": "2: elsewhere",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dd]C[2: elsewhere];W[ed]LB[ed:1];W[de]LB[de:3];LB[de:3][ed:1])"
+						},
+						{
+							"id": "c12s4-f2",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[dd]AW[de][ed];B[cc]LB[cc:4];W[ee]LB[ee:5];B[eb]LB[eb:6];LB[cc:4][cd:A][dc:B][eb:6][ee:5])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "If White does play atari we can expect a result like in the left-hand diagram. White hasn’t made the most of this position. If Black had descended (right) White would develop in a similar way, but with much more influence.",
+					"figures": [
+						{
+							"id": "c12s4-f3",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cc][dd]AW[de][ed];W[cd]LB[cd:5];B[dc]LB[dc:6];W[ce]LB[ce:7];B[fb]LB[fb:8];W[ci]LB[ci:9];LB[cd:5][ce:7][ci:9][dc:6][fb:8])"
+						},
+						{
+							"id": "c12s4-f4",
+							"caption": "",
+							"moves": 8,
+							"steps": 9,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[dd]AW[de][ed];B[dc]LB[dc:4];W[ee]LB[ee:5];B[fb]LB[fb:6];W[ce]LB[ce:7];B[bd]LB[bd:8];W[be]LB[be:9];B[gd]LB[gd:10];W[dj]LB[dj:11];LB[bd:8][be:9][ce:7][dc:4][dj:11][ee:5][fb:6][gd:10])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "That means also that White 3 here is questionable. Black can answer with 4. White A, Black B returns us to a previous variation. But White B, Black A is a tough fight, when White wants a clear advantage.",
+					"figures": [
+						{
+							"id": "c12s4-f5",
+							"caption": "2: elsewhere",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dd]C[2: elsewhere];W[ed]LB[ed:1];W[dc]LB[dc:3];LB[dc:3][ed:1])"
+						},
+						{
+							"id": "c12s4-f6",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[dd]AW[dc][ed];B[cc]LB[cc:4][cd:B][de:A])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": []
+}

@@ -1,0 +1,287 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-84",
+	"title": "14.2 The large knight’s move",
+	"rank": "5k",
+	"level": null,
+	"description": "The final two chapters of this book have something in common. They both touch on more advanced topics that can be said to require middlegame thinking. That is, they push on beyond the circle of ideas in the Introduction and early chapters, to deeper aspects of fighting. They also concern ways of playing that may appear dangerous to those who haven’t studied them. This chapter looks at examples of what Korean players. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 84,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "3016270a-1894-5834-bfe3-c03a2dc5e02b",
+			"type": "lesson",
+			"title": "Guided lesson: 14.2 The large knight’s move",
+			"file": "/api/lessonbuilder/lesson-84/sgf/3016270a-1894-5834-bfe3-c03a2dc5e02b",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dg][ed][pd][pg]AW[ie][kg]C[Shape Up! Chapter 14: Haengma\n\n14.2 The large knight’s move];C[The final two chapters of this book have something in common. They both touch on more advanced topics that can be said to require middlegame thinking. That is, they push on beyond the circle of ideas in the Introduction and early chapters, to deeper aspects of fighting. They also concern ways of playing that may appear dangerous to those who haven’t studied them.\n\nThis chapter looks at examples of what Korean players call haengma (literally, the moving horse), a kind of distillation of the feeling of movement on the board that accompanies the development of groups.\n\nWe shall look at the “next” shapes after those of Chapter 3.];C[Figure 1];C[From left to right these are: the large knight’s move, the diagonal jump, the two-point jump. These shapes are hard to handle. Typically they may be cut, in a number of ways. They do have advantages: they develop rapidly (important in a running fight: jumping one line further may bring an instant gain); they maintain flexibility in your position and are inherently light plays; and they offer chances to construct good shape with one or two more plays.];AE[dg][ed][ie][kg][pd][pg]AB[fq][ko][kq]AW[hq][nq]C[Figure 2];W[jp]LB[jp:1];B[kp]LB[kp:2];W[in]LB[in:3];LB[in:3][jp:1][kp:2];AE[in][jp][kp]C[Figure 3];W[in]LB[in:1][jp:A];C[A typical piece of shape reasoning can be seen in this example. (Left) This sequence makes light shape for White (the big bulge, shape J of 3.5). White will be able to treat the stone 1 lightly if Black tries to cut here. (Right) What about jumping directly to 1, holding back the peep at A (123 principle)? After all, forcing plays generally lose something; and one can’t be entirely certain that the opponent will answer as predicted.];C[Figure 4];B[ip]LB[ip:2];W[hp]LB[hp:3];B[io]LB[io:4];W[ho]LB[ho:5];B[hn]LB[hn:6];W[fo]LB[fo:7];LB[fo:7][hn:6][ho:5][hp:3][io:4][ip:2];AE[fo][hn][ho][hp][io][ip]C[Figure 5];B[gp]LB[gp:1];W[hp]LB[hp:2];B[ho]LB[ho:3];W[io]LB[io:4];B[ip]LB[ip:5];W[jp]LB[jp:6];B[iq]LB[iq:7];W[jq]LB[jq:8];B[ir]LB[ir:9];W[jr]LB[jr:10];B[hr]LB[hr:11];W[jo]LB[jo:12];LB[gp:1][ho:3][hp:2][hr:11][io:4][ip:5][iq:7][ir:9][jo:12][jp:6][jq:8][jr:10];C[These two diagrams are typical of what one must consider. On the left Black cuts, making strong shape for the stones to the right. White 7 ought to be a good play for White; if not, White’s plan is bad. The right-hand diagram is a crude cutting sequence for Black, and normally White’s result will be fine.];C[Haengma as dynamic shape\n\nThe looser shapes may become fixed in a number of ways. A successful use of haengma may depend on your opponent’s best choice of how to fix it also being good for you, looked at from the point of view of overall fighting.];AE[fq][gp][ho][hp][hq][hr][in][io][ip][iq][ir][jo][jp][jq][jr][ko][kq][nq]AB[ca][je][jg][og][pf][ph][pi]AW[dg][gg][ng][nh][oh][qa]C[Figure 6];W[md]LB[md:1]TR[qa];B[lg]LB[lg:2]TR[qa];W[ne]LB[ne:3]TR[qa];B[qd]LB[qd:4]TR[qa];LB[lg:2][md:1][ne:3][qd:4]TR[qa];C[Here in a professional game the shape is fixed immediately. Black 2 is at a key shape point: a white stone here would make good shape too. White 3 connects safely and now White 1 is well placed (White wishes to move towards the black group on the lower side, and away from the ○ stone on the right to avoid a double attack). In this case making one-point jumps out into the centre isn’t so interesting for White.];AE[ca][dg][gg][je][md][ne][ng][nh][oh][pf][pi][qa][qd]AB[ji][pe][qh][rf]AW[ce][dh][hh][lg][og][pg]C[Figure 7];W[md]LB[md:1]TR[og][pg];B[ne]LB[ne:2]TR[og][pg];W[me]LB[me:3]TR[og][pg];B[nf]LB[nf:4]TR[og][pg];W[mh]LB[mh:5]TR[og][pg];B[je]LB[je:6]TR[og][pg];W[kd]LB[kd:7]TR[og][pg];LB[ch:x][fh:x][je:6][kd:7][md:1][me:3][mh:5][ne:2][nf:4]TR[og][pg];C[Here in another top-level game White combines attack with defence, by treating the ○ stones lightly. White hopes to cover the weak points ‘x’, by attacking the Black group.\n\nThe Go Seigen style\n\nThese examples are taken from the games of Go Seigen (b. 1915), the Chinese player Wu Qingyuan who became naturalised in Japan where he moved in his early teens, and who is generally considered to have been the outstanding player of the twentieth century. Alongside his numerous innovations in opening play, Go Seigen cultivated a light middlegame style. The free use of the large knight’s move is typical of his brilliance.\n\nThe Korean player Cho Hun-hyeon, like Go Seigen a pupil of Segoe Kensaku, is the top current haengma exponent.])"
+		},
+		{
+			"id": "2bc3b542-f29f-55c7-921d-c00180acab55",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 14.2 The large knight’s move",
+			"file": "/api/lessonbuilder/lesson-84/sgf/2bc3b542-f29f-55c7-921d-c00180acab55",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[fq][ko][kq]AW[hq][nq]C[The final two chapters of this book have something in common. They both touch on more advanced topics that can be said to require middlegame thinking. That is, they push on beyond the circle of ideas in the Introduction and early chapters, to deeper aspects of fighting. They also concern ways of playing that may appear dangerous to those who haven’t studied them.\n\nThis chapter looks at examples of what Korean players call haengma (literally, the moving horse), a kind of distillation of the feeling of movement on the board that accompanies the development of groups.\n\nWe shall look at the “next” shapes after those of Chapter 3.\n\nWhite to play. Find the next move.];W[jp]TE[1]LB[jp:1]C[A typical piece of shape reasoning can be seen in this example. (Left) This sequence makes light shape for White (the big bulge, shape J of 3.5). White will be able to treat the stone 1 lightly if Black tries to cut here. (Right) What about jumping directly to 1, holding back the peep at A (123 principle)? After all, forcing plays generally lose something; and one can’t be entirely certain that the opponent will answer as predicted.];B[kp]LB[kp:2];W[in]LB[in:3])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-14",
+				"shape",
+				"cut",
+				"jump",
+				"opening",
+				"forcing"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/keima"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/one_space_jump"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/two_space_jump"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/big_bulge"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/knights_move_slide"
+				},
+				{
+					"type": "concept",
+					"id": "terms/connection"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/kikashi"
+				},
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				},
+				{
+					"type": "concept",
+					"id": "terms/flexible"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "14.2 The large knight’s move",
+		"rank": "5k",
+		"lessonNumber": 84,
+		"content": "The final two chapters of this book have something in common. They both touch on more advanced topics that can be said to require middlegame thinking. That is, they push on beyond the circle of ideas in the Introduction and early chapters, to deeper aspects of fighting. They also concern ways of playing that may appear dangerous to those who haven’t studied them. This chapter looks at examples of what Korean players. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-84",
+			"lessonNumber": 84,
+			"lessonTitle": "14.2 The large knight’s move",
+			"introSgf": "/api/lessonbuilder/lesson-84/sgf/3016270a-1894-5834-bfe3-c03a2dc5e02b",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-84/sgf/2bc3b542-f29f-55c7-921d-c00180acab55"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-84"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-14",
+		"shape",
+		"cut",
+		"jump",
+		"opening",
+		"forcing"
+	],
+	"conceptReferences": [
+		{
+			"type": "concept",
+			"id": "terms/keima"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/one_space_jump"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/two_space_jump"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/big_bulge"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/knights_move_slide"
+		},
+		{
+			"type": "concept",
+			"id": "terms/connection"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/kikashi"
+		},
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		},
+		{
+			"type": "concept",
+			"id": "terms/flexible"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 14,
+		"chapterTitle": "Haengma",
+		"section": "14.2",
+		"sectionTitle": "14.2 The large knight’s move",
+		"anchor": "c14s2",
+		"figures": [
+			"c14s2-f1",
+			"c14s2-f2",
+			"c14s2-f3",
+			"c14s2-f4",
+			"c14s2-f5",
+			"c14s2-f6",
+			"c14s2-f7"
+		],
+		"boxes": [
+			"Haengma as dynamic shape",
+			"The Go Seigen style"
+		],
+		"guide": {
+			"intro": "The final two chapters of this book have something in common. They both touch on more advanced topics that can be said to require middlegame thinking. That is, they push on beyond the circle of ideas in the Introduction and early chapters, to deeper aspects of fighting. They also concern ways of playing that may appear dangerous to those who haven’t studied them.\n\nThis chapter looks at examples of what Korean players call haengma (literally, the moving horse), a kind of distillation of the feeling of movement on the board that accompanies the development of groups.\n\nWe shall look at the “next” shapes after those of Chapter 3.",
+			"groups": [
+				{
+					"heading": "",
+					"text": "From left to right these are: the large knight’s move, the diagonal jump, the two-point jump. These shapes are hard to handle. Typically they may be cut, in a number of ways. They do have advantages: they develop rapidly (important in a running fight: jumping one line further may bring an instant gain); they maintain flexibility in your position and are inherently light plays; and they offer chances to construct good shape with one or two more plays.",
+					"figures": [
+						{
+							"id": "c14s2-f1",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[dg][ed][pd][pg]AW[ie][kg])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "A typical piece of shape reasoning can be seen in this example. (Left) This sequence makes light shape for White (the big bulge, shape J of 3.5). White will be able to treat the stone 1 lightly if Black tries to cut here. (Right) What about jumping directly to 1, holding back the peep at A (123 principle)? After all, forcing plays generally lose something; and one can’t be entirely certain that the opponent will answer as predicted.",
+					"figures": [
+						{
+							"id": "c14s2-f2",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[fq][ko][kq]AW[hq][nq];W[jp]LB[jp:1];B[kp]LB[kp:2];W[in]LB[in:3];LB[in:3][jp:1][kp:2])"
+						},
+						{
+							"id": "c14s2-f3",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[fq][ko][kq]AW[hq][nq];W[in]LB[in:1][jp:A])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "These two diagrams are typical of what one must consider. On the left Black cuts, making strong shape for the stones to the right. White 7 ought to be a good play for White; if not, White’s plan is bad. The right-hand diagram is a crude cutting sequence for Black, and normally White’s result will be fine.\n\nHaengma as dynamic shape\n\nThe looser shapes may become fixed in a number of ways. A successful use of haengma may depend on your opponent’s best choice of how to fix it also being good for you, looked at from the point of view of overall fighting.",
+					"figures": [
+						{
+							"id": "c14s2-f4",
+							"caption": "",
+							"moves": 6,
+							"steps": 7,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[fq][ko][kq]AW[hq][in][nq];B[ip]LB[ip:2];W[hp]LB[hp:3];B[io]LB[io:4];W[ho]LB[ho:5];B[hn]LB[hn:6];W[fo]LB[fo:7];LB[fo:7][hn:6][ho:5][hp:3][io:4][ip:2])"
+						},
+						{
+							"id": "c14s2-f5",
+							"caption": "",
+							"moves": 12,
+							"steps": 13,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[fq][ko][kq]AW[hq][in][nq];B[gp]LB[gp:1];W[hp]LB[hp:2];B[ho]LB[ho:3];W[io]LB[io:4];B[ip]LB[ip:5];W[jp]LB[jp:6];B[iq]LB[iq:7];W[jq]LB[jq:8];B[ir]LB[ir:9];W[jr]LB[jr:10];B[hr]LB[hr:11];W[jo]LB[jo:12];LB[gp:1][ho:3][hp:2][hr:11][io:4][ip:5][iq:7][ir:9][jo:12][jp:6][jq:8][jr:10])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Here in a professional game the shape is fixed immediately. Black 2 is at a key shape point: a white stone here would make good shape too. White 3 connects safely and now White 1 is well placed (White wishes to move towards the black group on the lower side, and away from the ○ stone on the right to avoid a double attack). In this case making one-point jumps out into the centre isn’t so interesting for White.",
+					"figures": [
+						{
+							"id": "c14s2-f6",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ca][je][jg][og][pf][ph][pi]AW[dg][gg][ng][nh][oh][qa]TR[qa];W[md]LB[md:1]TR[qa];B[lg]LB[lg:2]TR[qa];W[ne]LB[ne:3]TR[qa];B[qd]LB[qd:4]TR[qa];LB[lg:2][md:1][ne:3][qd:4]TR[qa])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Here in another top-level game White combines attack with defence, by treating the ○ stones lightly. White hopes to cover the weak points ‘x’, by attacking the Black group.\n\nThe Go Seigen style\n\nThese examples are taken from the games of Go Seigen (b. 1915), the Chinese player Wu Qingyuan who became naturalised in Japan where he moved in his early teens, and who is generally considered to have been the outstanding player of the twentieth century. Alongside his numerous innovations in opening play, Go Seigen cultivated a light middlegame style. The free use of the large knight’s move is typical of his brilliance.\n\nThe Korean player Cho Hun-hyeon, like Go Seigen a pupil of Segoe Kensaku, is the top current haengma exponent.",
+					"figures": [
+						{
+							"id": "c14s2-f7",
+							"caption": "",
+							"moves": 7,
+							"steps": 8,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[jg][ji][pe][ph][qh][rf]AW[ce][dh][hh][lg][og][pg]TR[og][pg];W[md]LB[md:1]TR[og][pg];B[ne]LB[ne:2]TR[og][pg];W[me]LB[me:3]TR[og][pg];B[nf]LB[nf:4]TR[og][pg];W[mh]LB[mh:5]TR[og][pg];B[je]LB[je:6]TR[og][pg];W[kd]LB[kd:7]TR[og][pg];LB[ch:x][fh:x][je:6][kd:7][md:1][me:3][mh:5][ne:2][nf:4]TR[og][pg])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": [
+		{
+			"fromChapter": 14,
+			"fromSection": "14.1",
+			"fromAnchor": "c14s1",
+			"fromLessonAnchor": "c14s2",
+			"label": "Chapter 3",
+			"href": "ch3.xhtml",
+			"toChapter": 3,
+			"toSection": "",
+			"toAnchor": "",
+			"toLesson": "3 - Close Range Play 1/lesson-25.json",
+			"context": "We shall look at the “next” shapes after those of Chapter 3."
+		},
+		{
+			"fromChapter": 14,
+			"fromSection": "14.2",
+			"fromAnchor": "c14s2",
+			"fromLessonAnchor": "c14s2",
+			"label": "3.5",
+			"href": "ch3.xhtml#c3s5",
+			"toChapter": 3,
+			"toSection": "3.5",
+			"toAnchor": "c3s5",
+			"toLesson": "3 - Close Range Play 1/lesson-29.json",
+			"context": "A typical piece of shape reasoning can be seen in this example. (Left) This sequence makes light shape for White (the big bulge, shape J of 3.5). White will be able to treat the stone 1 lightly if Black tries to cut here. (Right) What about jumping directly to 1, holding back the peep at A (123 principle) After all, forcing plays generally lose something; and one can’t be entirely certain that the opponent will answer as predicted."
+		}
+	]
+}

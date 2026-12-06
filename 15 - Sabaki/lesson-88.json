@@ -1,0 +1,459 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-88",
+	"title": "15.1 A fundamental pattern",
+	"rank": "1k",
+	"level": null,
+	"description": "The sabaki concept is one of the most important developed in the Japanese tradition of professional go. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 88,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "8d30e007-197c-57c7-a445-80c31d083864",
+			"type": "lesson",
+			"title": "Guided lesson: 15.1 A fundamental pattern",
+			"file": "/api/lessonbuilder/lesson-88/sgf/8d30e007-197c-57c7-a445-80c31d083864",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jp][mo][no][np][pj][pn][pp][pq]AW[ko][kp][mp][nq][oq]TR[mp][nq][oq][pn]C[Shape Up! Chapter 15: Sabaki\n\n15.1 A fundamental pattern];C[The sabaki concept is one of the most important developed in the Japanese tradition of professional go.];TR[mp][nq][oq][pn]C[Figure 1];C[Figure 2];B[mq]LB[mq:1];W[mr]LB[mr:2];B[lq]LB[lq:3];W[kq]LB[kq:4];B[lr]LB[lr:5];W[kr]LB[kr:6];B[nr]LB[nr:7];LB[kq:4][kr:6][lq:3][lr:5][mq:1][mr:2][nr:7];C[This example occurred in 13.3. White should have planned how to play before arriving in this position. (Left) Black has played an extra marked stone, to cover the possible cut in the attach-extend formation. After that the ○ stones are in White’s view disposable, non-key stones, and may be sacrificed. That’s because they no longer relate to a cut. White imagines a continuation (right) to weaken the black stone on the lower side. This is a sabaki idea.];AE[kq][kr][lq][lr][mq][mr][nr]C[Figure 3];B[mq]LB[mq:1];W[lp]LB[lp:2];B[mr]LB[mr:3];W[nr]LB[nr:4];LB[lp:2][mq:1][mr:3][nr:4];C[Figure 4];B[kr]LB[kr:5];W[kq]LB[kq:6];B[lr]LB[lr:7];W[jq]LB[jq:8];LB[jq:8][kq:6][kr:5][lr:7];C[In contrast, if White tries to hold onto the single stone when Black plays atari, Black 5 is strong. White’s result is worse than before.];AE[jp][jq][ko][kp][kq][kr][lp][lr][mo][mp][mq][mr][no][np][nq][nr][oq][pj][pn][pp][pq]AB[pd][qf]C[Figure 5];W[pc]LB[pc:1];B[oc]LB[oc:2];W[ob]LB[ob:3];LB[ob:3][oc:2][pc:1][pf:x][pg:x][qg:x];C[Figure 6];B[pb]LB[pb:4];W[qc]LB[qc:5];B[nb]LB[nb:6];W[od]LB[od:7];B[nc]LB[nc:8];W[qb]LB[qb:9];B[oa]LB[oa:10];W[pe]LB[pe:11];B[qd]LB[qd:12];W[qe]LB[qe:13];B[rd]LB[rd:14];W[re]LB[re:15];B[oe]LB[oe:16];W[sd]LB[sd:17];B[nd]LB[nd:18];W[rc]LB[rc:19];AW[ob][od]LB[nb:6][nc:8][nd:18][oa:10][od:7][oe:16][pb:4][pe:11][pf:A][qb:9][qc:5][qd:12][qe:13][rc:19][rd:14][re:15][sd:17];C[When Black has enclosed the corner this way, or with a stone at one of the ‘x’ points, White often comes in at the 4–3 point. If Black blocks outside (cf. 11.4) White 3 (counter-hane) is played as a possible disposable stone. (Right) This immediate capture by Black leads to a result that may well be bad overall. After 19 White will break out at A, or capture three stones.];C[In this pattern White’s play 3 often depends on several further sabaki ideas.];AE[nb][nc][nd][oa][od][oe][pb][pe][qb][qc][qd][qe][rc][rd][re][sd]C[Figure 7];B[pb]LB[pb:1];W[qc]LB[qc:2];B[qb]LB[qb:3];W[qd]LB[qd:4];B[pe]LB[pe:5];W[nb]LB[nb:6];B[rb]LB[rb:7];LB[nb:6][pb:1][pe:5][qb:3][qc:2][qd:4][rb:7];C[Figure 8];W[nc]LB[nc:8];B[od]LB[od:9];LB[nc:8][od:9];C[(Left) This way of playing for Black aims to capture more stones. However White retains flexibility after 6. (Right) Bad play by White.];AE[nc][od]C[Figure 9];AW[od]LB[od:1];AB[nc]LB[nc:2];AW[mc]LB[mc:3];AB[nd]LB[nd:4];AW[me]LB[me:5];AB[ne]LB[ne:6];AW[nf]LB[nf:7];AB[md]LB[md:8];AW[ld]LB[ld:9];AE[od]AB[oe]LB[oe:10];AW[od]LB[ld:9][mc:3][md:8][me:5][nc:2][nd:4][ne:6][nf:7][od:1][oe:10];AE[ld][mc][md][me][nc][nd][ne][nf][od][oe]AB[jc]C[Figure 10];W[kc]LB[kc:1]TR[jc];B[kd]LB[kd:2]TR[jc];W[ld]LB[ld:3]TR[jc];B[jd]LB[jd:4]TR[jc];W[od]LB[od:5]TR[jc];B[nc]LB[nc:6]TR[jc];W[mc]LB[mc:7]TR[jc];B[nd]LB[nd:8]TR[jc];W[ne]LB[ne:9]TR[jc];LB[jd:4][kc:1][kd:2][ld:3][mc:7][nc:6][nd:8][ne:9][od:5]TR[jc];C[Depending on circumstances, White should use the potential of the stones in the corner in ways like these. White must foresee all this from the start.];AE[jc][jd][kc][kd][ld][mc][nb][nc][nd][ne][ob][oc][od][pb][pc][pe][qb][qc][qd][rb]C[Figure 11];W[pc]LB[pc:1];B[oc]LB[oc:2];W[ob]LB[ob:3];B[qc]LB[qc:4];W[pb]LB[pb:5];B[nc]LB[nc:6];LB[nc:6][ob:3][oc:2][pb:5][pc:1][qc:4];LB[lc:A][qd:C][rc:B]C[Figure 12];C[By playing atari at 4 Black may succeed in making White heavy; in any case White will not be able to use sacrifice tactics in the same way as just seen. Black tries to deny White the chance to play sabaki. Key points in this shape are A, B and C. White needs a plan based on one of them.];C[Figure 13];W[rc]LB[rc:1];B[qd]LB[qd:2];W[qb]LB[qb:3];B[nb]LB[nb:4];W[ra]LB[ra:5];LB[nb:4][qb:3][qd:2][ra:5][rc:1];AE[nb][qb][qd][ra][rc]C[Figure 14];AW[rc]LB[rc:1];AB[qb]LB[qb:2];AW[qd]LB[qd:3];AB[rd]LB[rd:4];AW[qe]LB[qe:5];AB[rb]LB[rb:6];AW[pe]LB[pe:7];AB[od]LB[od:8];AW[re]LB[re:9];AE[rc]AB[sc]LB[sc:10];AW[rc]LB[od:8][pe:7][qb:2][qd:3][qe:5][rb:6][rc:1][rd:4][re:9][sc:10];C[The clamp 1 is the way to live quickly for White. (Left) White is alive in the corner. (Right) If Black resists with 2, White once more breaks through the enclosure, in sente.];AE[nc][ob][oc][od][pb][pc][pe][qb][qc][qd][qe][rb][rc][rd][re][sc]AW[lc]C[Figure 15];W[pc]LB[pc:1]TR[lc];B[oc]LB[oc:2]TR[lc];W[ob]LB[ob:3]TR[lc];B[qc]LB[qc:4]TR[lc];W[pb]LB[pb:5]TR[lc];LB[ob:3][oc:2][pb:5][pc:1][qc:4]TR[lc];AE[ob][oc][pb][pc][qc]C[Figure 16];W[pc]LB[pc:1]TR[lc];B[oc]LB[oc:2]TR[lc];W[ob]LB[ob:3]TR[lc];B[pb]LB[pb:4]TR[lc];W[qc]LB[qc:5]TR[lc];B[qb]LB[qb:6]TR[lc];W[qd]LB[qd:7]TR[lc];B[pe]LB[pe:8]TR[lc];W[nb]LB[nb:9]TR[lc];B[rb]LB[rb:10]TR[lc];W[od]LB[od:11]TR[lc];LB[nb:9][ob:3][oc:2][od:11][pb:4][pc:1][pe:8][qb:6][qc:5][qd:7][rb:10]TR[lc];C[(Right) With the ○ stone already in place, White 1 and 3 are good shape. Now neither Black atari play at 4 as shown works well.];C[The pattern of the ○ stone and White 1 and 3 (called counter-hane) is worth remembering. It will be seen again in 15.2];AE[lc][nb][od][pe][qb][qd][rb]AB[nc][qc]AW[pb]C[Figure 17];W[mc]LB[mc:1];B[nb]LB[nb:2];W[mb]LB[mb:3];B[qb]LB[qb:4];W[me]LB[me:5];LB[mb:3][mc:1][me:5][nb:2][qb:4];AE[mb][mc][me][nb][qb]C[Figure 18];AW[qd]LB[qd:1];AB[rd]LB[rd:2];AW[od]LB[od:3];AE[qd]AB[qe]LB[qe:4];AW[lc]LB[lc:5];AB[nb]LB[nb:6];AW[qd]LB[lc:5][nb:6][od:3][qd:1][qe:4][rd:2];C[Other ideas here are heavily dependent on context. The nose play (left) builds influence across the top side. (Right) The cut at 1 can be a way to build central influence.];AE[qd]C[Figure 19];W[pe]LB[pe:7]TR[ob][pb][pc];B[qd]LB[qd:8]TR[ob][pb][pc];W[nd]LB[nd:9]TR[ob][pb][pc];B[lb]LB[lb:10]TR[ob][pb][pc];W[md]LB[md:11]TR[ob][pb][pc];B[mb]LB[mb:12]TR[ob][pb][pc];W[kc]LB[kc:13]TR[ob][pb][pc];LB[kc:13][lb:10][mb:12][md:11][nd:9][pe:7][qd:8]TR[ob][pb][pc];AE[kc][mb][md]C[Figure 20];W[md]LB[md:11];B[kb]LB[kb:12];W[mb]LB[mb:13];B[ma]LB[ma:14];W[mc]LB[mc:15];B[na]LB[na:16];W[jc]LB[jc:17];LB[jc:17][kb:12][ma:14][mb:13][mc:15][md:11][na:16];C[(Left) Continuing a sequence from pro play, the three ○ stones are used as a sacrifice to build in the centre. Black 12 is correct shape. (Right) Black 12 played here is usually bad shape, and White will gain extra plays on the outside, because Black now suffers from shortage of liberties.];AE[jc][kb][lb][lc][ma][mb][mc][md][na][nb][nd][od][pe][qd][qe][qf][rd]AB[pf]C[Figure 21];W[qd]LB[qd:1]TR[pf];B[qe]LB[qe:2]TR[pf];W[rd]LB[rd:3]TR[pf];B[rc]LB[rc:4]TR[pf];W[od]LB[od:5]TR[pf];B[pe]LB[pe:6]TR[pf];LB[od:5][pe:6][qd:1][qe:2][rc:4][rd:3]TR[pf];C[Figure 22];W[rb]LB[rb:7];B[re]LB[re:8];W[qb]LB[qb:9];B[sd]LB[sd:10];W[nb]LB[nb:11];B[mc]LB[mc:12];W[lb]LB[lb:13];AW[qd][rd]LB[lb:13][mc:12][nb:11][qb:9][rb:7][re:8][sd:10];C[In the case of the one-point enclosure (● stone) White normally cuts first of all (left). The idea is to sacrifice two stones and also leave White 5 on the outside. This is suggested by the empty triangle it leaves for Black. (Right) When White jumps out at 13, this group can live with one further play in the corner, and has a definite eye there.])"
+		},
+		{
+			"id": "d3c356d9-5605-5fcc-89f0-7e169f75ff08",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 15.1 A fundamental pattern",
+			"file": "/api/lessonbuilder/lesson-88/sgf/d3c356d9-5605-5fcc-89f0-7e169f75ff08",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jp][mo][no][np][pj][pn][pp][pq]AW[ko][kp][mp][nq][oq]C[The sabaki concept is one of the most important developed in the Japanese tradition of professional go.\n\nBlack to play. Find the next move.];B[mq]TE[1]LB[mq:1]C[This example occurred in 13.3. White should have planned how to play before arriving in this position. (Left) Black has played an extra marked stone, to cover the possible cut in the attach-extend formation. After that the ○ stones are in White’s view disposable, non-key stones, and may be sacrificed. That’s because they no longer relate to a cut. White imagines a continuation (right) to weaken the black stone on the lower side. This is a sabaki idea.];W[mr]LB[mr:2];B[lq]LB[lq:3];W[kq]LB[kq:4];B[lr]LB[lr:5];W[kr]LB[kr:6];B[nr]LB[nr:7])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-15",
+				"shape",
+				"cut",
+				"eye",
+				"liberties",
+				"hane",
+				"jump",
+				"sabaki",
+				"influence"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/sabaki"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/empty_triangle"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/clamp"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/cap"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/extend_from_attatchment"
+				},
+				{
+					"type": "concept",
+					"id": "terms/eye"
+				},
+				{
+					"type": "concept",
+					"id": "terms/false-eye"
+				},
+				{
+					"type": "concept",
+					"id": "terms/liberties"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/atari"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "15.1 A fundamental pattern",
+		"rank": "1k",
+		"lessonNumber": 88,
+		"content": "The sabaki concept is one of the most important developed in the Japanese tradition of professional go. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-88",
+			"lessonNumber": 88,
+			"lessonTitle": "15.1 A fundamental pattern",
+			"introSgf": "/api/lessonbuilder/lesson-88/sgf/8d30e007-197c-57c7-a445-80c31d083864",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-88/sgf/d3c356d9-5605-5fcc-89f0-7e169f75ff08"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-88"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-15",
+		"shape",
+		"cut",
+		"eye",
+		"liberties",
+		"hane",
+		"jump",
+		"sabaki",
+		"influence"
+	],
+	"conceptReferences": [
+		{
+			"type": "concept",
+			"id": "terms/sabaki"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/empty_triangle"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/clamp"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/cap"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/extend_from_attatchment"
+		},
+		{
+			"type": "concept",
+			"id": "terms/eye"
+		},
+		{
+			"type": "concept",
+			"id": "terms/false-eye"
+		},
+		{
+			"type": "concept",
+			"id": "terms/liberties"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/atari"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 15,
+		"chapterTitle": "Sabaki",
+		"section": "15.1",
+		"sectionTitle": "15.1 A fundamental pattern",
+		"anchor": "c15s1",
+		"figures": [
+			"c15s1-f1",
+			"c15s1-f2",
+			"c15s1-f3",
+			"c15s1-f4",
+			"c15s1-f5",
+			"c15s1-f6",
+			"c15s1-f7",
+			"c15s1-f8",
+			"c15s1-f9",
+			"c15s1-f10",
+			"c15s1-f11",
+			"c15s1-f12",
+			"c15s1-f13",
+			"c15s1-f14",
+			"c15s1-f15",
+			"c15s1-f16",
+			"c15s1-f17",
+			"c15s1-f18",
+			"c15s1-f19",
+			"c15s1-f20",
+			"c15s1-f21",
+			"c15s1-f22"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "The sabaki concept is one of the most important developed in the Japanese tradition of professional go.",
+			"groups": [
+				{
+					"heading": "",
+					"text": "This example occurred in 13.3. White should have planned how to play before arriving in this position. (Left) Black has played an extra marked stone, to cover the possible cut in the attach-extend formation. After that the ○ stones are in White’s view disposable, non-key stones, and may be sacrificed. That’s because they no longer relate to a cut. White imagines a continuation (right) to weaken the black stone on the lower side. This is a sabaki idea.",
+					"figures": [
+						{
+							"id": "c15s1-f1",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jp][mo][no][np][pj][pn][pp][pq]AW[ko][kp][mp][nq][oq]TR[mp][nq][oq][pn])"
+						},
+						{
+							"id": "c15s1-f2",
+							"caption": "",
+							"moves": 7,
+							"steps": 8,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jp][mo][no][np][pj][pn][pp][pq]AW[ko][kp][mp][nq][oq];B[mq]LB[mq:1];W[mr]LB[mr:2];B[lq]LB[lq:3];W[kq]LB[kq:4];B[lr]LB[lr:5];W[kr]LB[kr:6];B[nr]LB[nr:7];LB[kq:4][kr:6][lq:3][lr:5][mq:1][mr:2][nr:7])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "In contrast, if White tries to hold onto the single stone when Black plays atari, Black 5 is strong. White’s result is worse than before.",
+					"figures": [
+						{
+							"id": "c15s1-f3",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jp][mo][no][np][pj][pn][pp][pq]AW[ko][kp][mp][nq][oq];B[mq]LB[mq:1];W[lp]LB[lp:2];B[mr]LB[mr:3];W[nr]LB[nr:4];LB[lp:2][mq:1][mr:3][nr:4])"
+						},
+						{
+							"id": "c15s1-f4",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jp][mo][mq][mr][no][np][pj][pn][pp][pq]AW[ko][kp][lp][mp][nq][nr][oq];B[kr]LB[kr:5];W[kq]LB[kq:6];B[lr]LB[lr:7];W[jq]LB[jq:8];LB[jq:8][kq:6][kr:5][lr:7])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "When Black has enclosed the corner this way, or with a stone at one of the ‘x’ points, White often comes in at the 4–3 point. If Black blocks outside (cf. 11.4) White 3 (counter-hane) is played as a possible disposable stone. (Right) This immediate capture by Black leads to a result that may well be bad overall. After 19 White will break out at A, or capture three stones.\n\nIn this pattern White’s play 3 often depends on several further sabaki ideas.",
+					"figures": [
+						{
+							"id": "c15s1-f5",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[pd][qf];W[pc]LB[pc:1];B[oc]LB[oc:2];W[ob]LB[ob:3];LB[ob:3][oc:2][pc:1][pf:x][pg:x][qg:x])"
+						},
+						{
+							"id": "c15s1-f6",
+							"caption": "",
+							"moves": 16,
+							"steps": 17,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[oc][pd][qf]AW[ob][pc];B[pb]LB[pb:4];W[qc]LB[qc:5];B[nb]LB[nb:6];W[od]LB[od:7];B[nc]LB[nc:8];W[qb]LB[qb:9];B[oa]LB[oa:10];W[pe]LB[pe:11];B[qd]LB[qd:12];W[qe]LB[qe:13];B[rd]LB[rd:14];W[re]LB[re:15];B[oe]LB[oe:16];W[sd]LB[sd:17];B[nd]LB[nd:18];W[rc]LB[rc:19];AW[ob][od]LB[nb:6][nc:8][nd:18][oa:10][od:7][oe:16][pb:4][pe:11][pf:A][qb:9][qc:5][qd:12][qe:13][rc:19][rd:14][re:15][sd:17])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) This way of playing for Black aims to capture more stones. However White retains flexibility after 6. (Right) Bad play by White.",
+					"figures": [
+						{
+							"id": "c15s1-f7",
+							"caption": "",
+							"moves": 7,
+							"steps": 8,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[oc][pd][qf]AW[ob][pc];B[pb]LB[pb:1];W[qc]LB[qc:2];B[qb]LB[qb:3];W[qd]LB[qd:4];B[pe]LB[pe:5];W[nb]LB[nb:6];B[rb]LB[rb:7];LB[nb:6][pb:1][pe:5][qb:3][qc:2][qd:4][rb:7])"
+						},
+						{
+							"id": "c15s1-f8",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[oc][pb][pd][pe][qb][qf][rb]AW[nb][ob][pc][qc][qd];W[nc]LB[nc:8];B[od]LB[od:9];LB[nc:8][od:9])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Depending on circumstances, White should use the potential of the stones in the corner in ways like these. White must foresee all this from the start.",
+					"figures": [
+						{
+							"id": "c15s1-f9",
+							"caption": "",
+							"moves": 0,
+							"steps": 11,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[oc][pb][pd][pe][qb][qf][rb]AW[nb][ob][pc][qc][qd];AW[od]LB[od:1];AB[nc]LB[nc:2];AW[mc]LB[mc:3];AB[nd]LB[nd:4];AW[me]LB[me:5];AB[ne]LB[ne:6];AW[nf]LB[nf:7];AB[md]LB[md:8];AW[ld]LB[ld:9];AE[od]AB[oe]LB[oe:10];AW[od]LB[ld:9][mc:3][md:8][me:5][nc:2][nd:4][ne:6][nf:7][od:1][oe:10])"
+						},
+						{
+							"id": "c15s1-f10",
+							"caption": "",
+							"moves": 9,
+							"steps": 10,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[jc][oc][pb][pd][pe][qb][qf][rb]AW[nb][ob][pc][qc][qd]TR[jc];W[kc]LB[kc:1]TR[jc];B[kd]LB[kd:2]TR[jc];W[ld]LB[ld:3]TR[jc];B[jd]LB[jd:4]TR[jc];W[od]LB[od:5]TR[jc];B[nc]LB[nc:6]TR[jc];W[mc]LB[mc:7]TR[jc];B[nd]LB[nd:8]TR[jc];W[ne]LB[ne:9]TR[jc];LB[jd:4][kc:1][kd:2][ld:3][mc:7][nc:6][nd:8][ne:9][od:5]TR[jc])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "By playing atari at 4 Black may succeed in making White heavy; in any case White will not be able to use sacrifice tactics in the same way as just seen. Black tries to deny White the chance to play sabaki. Key points in this shape are A, B and C. White needs a plan based on one of them.",
+					"figures": [
+						{
+							"id": "c15s1-f11",
+							"caption": "",
+							"moves": 6,
+							"steps": 7,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[pd][qf];W[pc]LB[pc:1];B[oc]LB[oc:2];W[ob]LB[ob:3];B[qc]LB[qc:4];W[pb]LB[pb:5];B[nc]LB[nc:6];LB[nc:6][ob:3][oc:2][pb:5][pc:1][qc:4])"
+						},
+						{
+							"id": "c15s1-f12",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[nc][oc][pd][qc][qf]AW[ob][pb][pc]LB[lc:A][qd:C][rc:B])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "The clamp 1 is the way to live quickly for White. (Left) White is alive in the corner. (Right) If Black resists with 2, White once more breaks through the enclosure, in sente.",
+					"figures": [
+						{
+							"id": "c15s1-f13",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[nc][oc][pd][qc][qf]AW[ob][pb][pc];W[rc]LB[rc:1];B[qd]LB[qd:2];W[qb]LB[qb:3];B[nb]LB[nb:4];W[ra]LB[ra:5];LB[nb:4][qb:3][qd:2][ra:5][rc:1])"
+						},
+						{
+							"id": "c15s1-f14",
+							"caption": "",
+							"moves": 0,
+							"steps": 11,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[nc][oc][pd][qc][qf]AW[ob][pb][pc];AW[rc]LB[rc:1];AB[qb]LB[qb:2];AW[qd]LB[qd:3];AB[rd]LB[rd:4];AW[qe]LB[qe:5];AB[rb]LB[rb:6];AW[pe]LB[pe:7];AB[od]LB[od:8];AW[re]LB[re:9];AE[rc]AB[sc]LB[sc:10];AW[rc]LB[od:8][pe:7][qb:2][qd:3][qe:5][rb:6][rc:1][rd:4][re:9][sc:10])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Right) With the ○ stone already in place, White 1 and 3 are good shape. Now neither Black atari play at 4 as shown works well.\n\nThe pattern of the ○ stone and White 1 and 3 (called counter-hane) is worth remembering. It will be seen again in 15.2",
+					"figures": [
+						{
+							"id": "c15s1-f15",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[pd][qf]AW[lc]TR[lc];W[pc]LB[pc:1]TR[lc];B[oc]LB[oc:2]TR[lc];W[ob]LB[ob:3]TR[lc];B[qc]LB[qc:4]TR[lc];W[pb]LB[pb:5]TR[lc];LB[ob:3][oc:2][pb:5][pc:1][qc:4]TR[lc])"
+						},
+						{
+							"id": "c15s1-f16",
+							"caption": "",
+							"moves": 11,
+							"steps": 12,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[pd][qf]AW[lc]TR[lc];W[pc]LB[pc:1]TR[lc];B[oc]LB[oc:2]TR[lc];W[ob]LB[ob:3]TR[lc];B[pb]LB[pb:4]TR[lc];W[qc]LB[qc:5]TR[lc];B[qb]LB[qb:6]TR[lc];W[qd]LB[qd:7]TR[lc];B[pe]LB[pe:8]TR[lc];W[nb]LB[nb:9]TR[lc];B[rb]LB[rb:10]TR[lc];W[od]LB[od:11]TR[lc];LB[nb:9][ob:3][oc:2][od:11][pb:4][pc:1][pe:8][qb:6][qc:5][qd:7][rb:10]TR[lc])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Other ideas here are heavily dependent on context. The nose play (left) builds influence across the top side. (Right) The cut at 1 can be a way to build central influence.",
+					"figures": [
+						{
+							"id": "c15s1-f17",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[nc][oc][pd][qc][qf]AW[ob][pb][pc];W[mc]LB[mc:1];B[nb]LB[nb:2];W[mb]LB[mb:3];B[qb]LB[qb:4];W[me]LB[me:5];LB[mb:3][mc:1][me:5][nb:2][qb:4])"
+						},
+						{
+							"id": "c15s1-f18",
+							"caption": "",
+							"moves": 0,
+							"steps": 7,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[nc][oc][pd][qc][qf]AW[ob][pb][pc];AW[qd]LB[qd:1];AB[rd]LB[rd:2];AW[od]LB[od:3];AE[qd]AB[qe]LB[qe:4];AW[lc]LB[lc:5];AB[nb]LB[nb:6];AW[qd]LB[lc:5][nb:6][od:3][qd:1][qe:4][rd:2])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) Continuing a sequence from pro play, the three ○ stones are used as a sacrifice to build in the centre. Black 12 is correct shape. (Right) Black 12 played here is usually bad shape, and White will gain extra plays on the outside, because Black now suffers from shortage of liberties.",
+					"figures": [
+						{
+							"id": "c15s1-f19",
+							"caption": "",
+							"moves": 7,
+							"steps": 8,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[nb][nc][oc][pd][qc][qe][qf][rd]AW[lc][ob][od][pb][pc]TR[ob][pb][pc];W[pe]LB[pe:7]TR[ob][pb][pc];B[qd]LB[qd:8]TR[ob][pb][pc];W[nd]LB[nd:9]TR[ob][pb][pc];B[lb]LB[lb:10]TR[ob][pb][pc];W[md]LB[md:11]TR[ob][pb][pc];B[mb]LB[mb:12]TR[ob][pb][pc];W[kc]LB[kc:13]TR[ob][pb][pc];LB[kc:13][lb:10][mb:12][md:11][nd:9][pe:7][qd:8]TR[ob][pb][pc])"
+						},
+						{
+							"id": "c15s1-f20",
+							"caption": "",
+							"moves": 7,
+							"steps": 8,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[lb][nb][nc][oc][pd][qc][qd][qe][qf][rd]AW[lc][nd][ob][od][pb][pc][pe];W[md]LB[md:11];B[kb]LB[kb:12];W[mb]LB[mb:13];B[ma]LB[ma:14];W[mc]LB[mc:15];B[na]LB[na:16];W[jc]LB[jc:17];LB[jc:17][kb:12][ma:14][mb:13][mc:15][md:11][na:16])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "In the case of the one-point enclosure (● stone) White normally cuts first of all (left). The idea is to sacrifice two stones and also leave White 5 on the outside. This is suggested by the empty triangle it leaves for Black. (Right) When White jumps out at 13, this group can live with one further play in the corner, and has a definite eye there.",
+					"figures": [
+						{
+							"id": "c15s1-f21",
+							"caption": "",
+							"moves": 6,
+							"steps": 7,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[nc][oc][pd][pf][qc]AW[ob][pb][pc]TR[pf];W[qd]LB[qd:1]TR[pf];B[qe]LB[qe:2]TR[pf];W[rd]LB[rd:3]TR[pf];B[rc]LB[rc:4]TR[pf];W[od]LB[od:5]TR[pf];B[pe]LB[pe:6]TR[pf];LB[od:5][pe:6][qd:1][qe:2][rc:4][rd:3]TR[pf])"
+						},
+						{
+							"id": "c15s1-f22",
+							"caption": "",
+							"moves": 7,
+							"steps": 8,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[nc][oc][pd][pe][pf][qc][qe][rc]AW[ob][od][pb][pc][qd][rd];W[rb]LB[rb:7];B[re]LB[re:8];W[qb]LB[qb:9];B[sd]LB[sd:10];W[nb]LB[nb:11];B[mc]LB[mc:12];W[lb]LB[lb:13];AW[qd][rd]LB[lb:13][mc:12][nb:11][qb:9][rb:7][re:8][sd:10])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": [
+		{
+			"fromChapter": 15,
+			"fromSection": "15.1",
+			"fromAnchor": "c15s1",
+			"fromLessonAnchor": "c15s1",
+			"label": "13.3",
+			"href": "ch13.xhtml#c13s3",
+			"toChapter": 13,
+			"toSection": "13.3",
+			"toAnchor": "c13s3",
+			"toLesson": "13 - Theory Applying to Effective Play/lesson-80.json",
+			"context": "＞\n\n＜\n\n▶︎\n\nThis example occurred in 13.3. White should have planned how to play before arriving in this position. (Left) Black has played an extra marked stone, to cover the possible cut in the attach-extend formation. After that the ○ stones are in White’s view disposable, non-key stones, and may be sacrificed. That’s because they no longer relate to a cut. White imagines a continuation (right) to weaken the black stone on the lower side. This is a sabaki idea."
+		},
+		{
+			"fromChapter": 15,
+			"fromSection": "15.1",
+			"fromAnchor": "c15s1",
+			"fromLessonAnchor": "c15s1",
+			"label": "11.4",
+			"href": "ch11.xhtml#c11s4",
+			"toChapter": 11,
+			"toSection": "11.4",
+			"toAnchor": "c11s4",
+			"toLesson": "11 - Cramp/lesson-73.json",
+			"context": "When Black has enclosed the corner this way, or with a stone at one of the ‘x’ points, White often comes in at the 4–3 point. If Black blocks outside (cf. 11.4) White 3 (counter-hane) is played as a possible disposable stone. (Right) This immediate capture by Black leads to a result that may well be bad overall. After 19 White will break out at A, or capture three stones."
+		},
+		{
+			"fromChapter": 15,
+			"fromSection": "15.1",
+			"fromAnchor": "c15s1",
+			"fromLessonAnchor": "c15s1",
+			"label": "15.2",
+			"href": "#c15s2",
+			"toChapter": 15,
+			"toSection": "15.2",
+			"toAnchor": "c15s2",
+			"toLesson": "15 - Sabaki/lesson-89.json",
+			"context": "The pattern of the ○ stone and White 1 and 3 (called counter-hane) is worth remembering. It will be seen again in 15.2"
+		}
+	]
+}

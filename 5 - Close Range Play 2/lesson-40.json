@@ -1,0 +1,342 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-40",
+	"title": "5.2 Answering the outside attachment",
+	"rank": "5k",
+	"level": null,
+	"description": "When Black plays 1, White has a choice of answers A to D. The right-hand diagram, after White plays A, leads to a cross-cut fight (7.1). Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 40,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "2ea4594e-6681-5ff3-84a9-abd0980fdc76",
+			"type": "lesson",
+			"title": "Guided lesson: 5.2 Answering the outside attachment",
+			"file": "/api/lessonbuilder/lesson-40/sgf/2ea4594e-6681-5ff3-84a9-abd0980fdc76",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gh]AW[ih]C[Shape Up! Chapter 5: Close Range Play 2\n\n5.2 Answering the outside attachment];C[Figure 1];B[ig]LB[hg:A][hh:B][ig:1][jg:C][jh:D];C[Figure 2];W[hg]LB[hg:2];B[hh]LB[hh:3];LB[hg:2][hh:3];C[When Black plays 1, White has a choice of answers A to D. The right-hand diagram, after White plays A, leads to a cross-cut fight (7.1).];AE[hg][hh]C[Figure 3];W[hh]LB[hh:2];B[hg]LB[hg:3];LB[hg:3][hh:2];AE[hg][hh]AW[jg]C[Figure 4];C[(Left) Answer B is a butting play (4.5) and therefore usually bad shape. (Right) After C Black may continue with P, Q, R, S or T.];C[Figure 5];B[hh]LB[hh:1];W[if]LB[if:2];B[hg]LB[hg:3];W[jh]LB[jh:4];LB[hg:3][hh:1][if:2][jh:4];AE[hg][hh][if][jh]C[Figure 6];B[hg]LB[hg:1];W[jh]LB[jh:2];LB[hg:1][jf:y][jh:2][ji:x][jj:x][kh:x][ki:x][kj:x][lg:x][lh:x][li:x];C[Answer P allows White to give Black an empty triangle (left), but does consolidate over the gain line. This pattern is sometimes seen, when both the initial stones are on the third line. After Q, which is a more normal idea, White can connect solidly (right); but might also play any of the ‘x’ points instead to cover the cut indirectly, or stick out at ‘y’.];AE[gh][hg][ig][jg][jh]AB[fi][hh]AW[hi]C[Figure 7];B[hg]LB[hg:1];W[gi]LB[gi:2];B[fh]LB[fh:3];LB[fh:3][gh:A][gi:2][hg:1];AE[fh][fi][gi][hg][hh][hi][ih]AB[nd][pc]AW[pd][pf][qc]C[Figure 8];B[qb]LB[qb:1];C[(Left) A normal idea is for Black to extend at 1, one way into the basic attach-extend pattern. Black 3 at A causes bad shape for both. (Right) Answer S is a special purpose technique, used here to live quickly.];C[Figure 9];AW[oc]LB[oc:2];AB[pb]LB[pb:3];AW[od]LB[od:4];AB[qd]LB[qd:5];AW[qe]LB[qe:6];AB[rd]LB[rd:7];AW[re]LB[re:8];AE[qc]AB[rc]LB[rc:9];AW[qc]LB[nb:A][oc:2][od:4][pb:3][qd:5][qe:6][rc:9][rd:7][re:8];AE[nd][oc][pb][pc][pd][qb][qc][qe][rc][rd][re]AB[od]AW[ld][qd]C[Figure 10];AB[qc]LB[qc:1];AW[rc]LB[rc:2];AB[rd]LB[rd:3];AW[re]LB[re:4];AB[pd]LB[pd:5];AW[qe]LB[qe:6];AB[rb]LB[rb:7];AE[rd]AW[sd]LB[sd:8];AB[pb]LB[pb:9];AB[rd]LB[pb:9][pd:5][qc:1][qe:6][rb:7][rc:2][rd:3][re:4][sd:8];C[(Left) White should play atari at 2, and let Black live small and in gote. Black A later will be big. (Right) This is a typical case of response T. White 4 seems to allow Black life too easily, considering that Black played away here. These two examples belong with the material of 12.1.];AE[ld][od][pb][pd][pf][qc][qd][qe][rb][rc][rd][re][sd]AB[iq]AW[kq]C[Figure 11];B[kp]LB[kp:1];W[lq]LB[lq:2];LB[kp:1][lq:2];AE[kp][lq]C[Figure 12];B[kp]LB[kp:1];W[lp]LB[lp:2];B[ko]LB[ko:3];LB[jq:A][ko:3][kp:1][kr:B][lo:D][lp:2][lq:C];C[There remains to look at White 2 in the left-hand diagram here, answer D from the original list. When White is attacking, and Black defending, White may choose this way to give Black the minimum of help. If White needs the point 2 anyway, this is theoretically sound (cf. 13.2). (Right) White may now continue with 4 at any one of A to D in this diagram; but Black has been helped towards good shape with 3, and White’s cutting point remains.])"
+		},
+		{
+			"id": "492825d7-1190-5fc8-9d58-a6709fb419c6",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 5.2 Answering the outside attachment",
+			"file": "/api/lessonbuilder/lesson-40/sgf/492825d7-1190-5fc8-9d58-a6709fb419c6",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gh]AW[ih]C[When Black plays 1, White has a choice of answers A to D. The right-hand diagram, after White plays A, leads to a cross-cut fight (7.1).\n\nBlack to play. Find the next move.];B[ig]TE[1]LB[hg:A][hh:B][ig:1][jg:C][jh:D]C[When Black plays 1, White has a choice of answers A to D. The right-hand diagram, after White plays A, leads to a cross-cut fight (7.1).])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-5",
+				"shape",
+				"cut"
+			],
+			"conceptReferences": [
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/ko_lock"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/empty_triangle"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/crosscut"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/extend_from_attatchment"
+				},
+				{
+					"type": "concept",
+					"id": "terms/connection"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/atari"
+				},
+				{
+					"type": "concept",
+					"id": "terms/third-line"
+				},
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "5.2 Answering the outside attachment",
+		"rank": "5k",
+		"lessonNumber": 40,
+		"content": "When Black plays 1, White has a choice of answers A to D. The right-hand diagram, after White plays A, leads to a cross-cut fight (7.1). Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-40",
+			"lessonNumber": 40,
+			"lessonTitle": "5.2 Answering the outside attachment",
+			"introSgf": "/api/lessonbuilder/lesson-40/sgf/2ea4594e-6681-5ff3-84a9-abd0980fdc76",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-40/sgf/492825d7-1190-5fc8-9d58-a6709fb419c6"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-40"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-5",
+		"shape",
+		"cut"
+	],
+	"conceptReferences": [
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/ko_lock"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/empty_triangle"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/crosscut"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/extend_from_attatchment"
+		},
+		{
+			"type": "concept",
+			"id": "terms/connection"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/atari"
+		},
+		{
+			"type": "concept",
+			"id": "terms/third-line"
+		},
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 5,
+		"chapterTitle": "Close Range Play 2",
+		"section": "5.2",
+		"sectionTitle": "5.2 Answering the outside attachment",
+		"anchor": "c5s2",
+		"figures": [
+			"c5s2-f1",
+			"c5s2-f2",
+			"c5s2-f3",
+			"c5s2-f4",
+			"c5s2-f5",
+			"c5s2-f6",
+			"c5s2-f7",
+			"c5s2-f8",
+			"c5s2-f9",
+			"c5s2-f10",
+			"c5s2-f11",
+			"c5s2-f12"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "When Black plays 1, White has a choice of answers A to D. The right-hand diagram, after White plays A, leads to a cross-cut fight (7.1).",
+					"figures": [
+						{
+							"id": "c5s2-f1",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gh]AW[ih];B[ig]LB[hg:A][hh:B][ig:1][jg:C][jh:D])"
+						},
+						{
+							"id": "c5s2-f2",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[gh][ig]AW[ih];W[hg]LB[hg:2];B[hh]LB[hh:3];LB[hg:2][hh:3])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) Answer B is a butting play (4.5) and therefore usually bad shape. (Right) After C Black may continue with P, Q, R, S or T.",
+					"figures": [
+						{
+							"id": "c5s2-f3",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[gh][ig]AW[ih];W[hh]LB[hh:2];B[hg]LB[hg:3];LB[hg:3][hh:2])"
+						},
+						{
+							"id": "c5s2-f4",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gh][ig]AW[ih][jg]LB[hg:Q][hh:P][if:R][jf:S][jh:T])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Answer P allows White to give Black an empty triangle (left), but does consolidate over the gain line. This pattern is sometimes seen, when both the initial stones are on the third line. After Q, which is a more normal idea, White can connect solidly (right); but might also play any of the ‘x’ points instead to cover the cut indirectly, or stick out at ‘y’.",
+					"figures": [
+						{
+							"id": "c5s2-f5",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gh][ig]AW[ih][jg];B[hh]LB[hh:1];W[if]LB[if:2];B[hg]LB[hg:3];W[jh]LB[jh:4];LB[hg:3][hh:1][if:2][jh:4])"
+						},
+						{
+							"id": "c5s2-f6",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gh][ig]AW[ih][jg];B[hg]LB[hg:1];W[jh]LB[jh:2];LB[hg:1][jf:y][jh:2][ji:x][jj:x][kh:x][ki:x][kj:x][lg:x][lh:x][li:x])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) A normal idea is for Black to extend at 1, one way into the basic attach-extend pattern. Black 3 at A causes bad shape for both. (Right) Answer S is a special purpose technique, used here to live quickly.",
+					"figures": [
+						{
+							"id": "c5s2-f7",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[fi][hh]AW[hi][ih];B[hg]LB[hg:1];W[gi]LB[gi:2];B[fh]LB[fh:3];LB[fh:3][gh:A][gi:2][hg:1])"
+						},
+						{
+							"id": "c5s2-f8",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[nd][pc]AW[pd][pf][qc];B[qb]LB[qb:1])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) White should play atari at 2, and let Black live small and in gote. Black A later will be big. (Right) This is a typical case of response T. White 4 seems to allow Black life too easily, considering that Black played away here. These two examples belong with the material of 12.1.",
+					"figures": [
+						{
+							"id": "c5s2-f9",
+							"caption": "",
+							"moves": 0,
+							"steps": 9,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[nd][pc][qb]AW[pd][pf][qc];AW[oc]LB[oc:2];AB[pb]LB[pb:3];AW[od]LB[od:4];AB[qd]LB[qd:5];AW[qe]LB[qe:6];AB[rd]LB[rd:7];AW[re]LB[re:8];AE[qc]AB[rc]LB[rc:9];AW[qc]LB[nb:A][oc:2][od:4][pb:3][qd:5][qe:6][rc:9][rd:7][re:8])"
+						},
+						{
+							"id": "c5s2-f10",
+							"caption": "",
+							"moves": 0,
+							"steps": 10,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[od]AW[ld][pf][qd];AB[qc]LB[qc:1];AW[rc]LB[rc:2];AB[rd]LB[rd:3];AW[re]LB[re:4];AB[pd]LB[pd:5];AW[qe]LB[qe:6];AB[rb]LB[rb:7];AE[rd]AW[sd]LB[sd:8];AB[pb]LB[pb:9];AB[rd]LB[pb:9][pd:5][qc:1][qe:6][rb:7][rc:2][rd:3][re:4][sd:8])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "There remains to look at White 2 in the left-hand diagram here, answer D from the original list. When White is attacking, and Black defending, White may choose this way to give Black the minimum of help. If White needs the point 2 anyway, this is theoretically sound (cf. 13.2). (Right) White may now continue with 4 at any one of A to D in this diagram; but Black has been helped towards good shape with 3, and White’s cutting point remains.",
+					"figures": [
+						{
+							"id": "c5s2-f11",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[iq]AW[kq];B[kp]LB[kp:1];W[lq]LB[lq:2];LB[kp:1][lq:2])"
+						},
+						{
+							"id": "c5s2-f12",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[iq]AW[kq];B[kp]LB[kp:1];W[lp]LB[lp:2];B[ko]LB[ko:3];LB[jq:A][ko:3][kp:1][kr:B][lo:D][lp:2][lq:C])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": [
+		{
+			"fromChapter": 5,
+			"fromSection": "5.2",
+			"fromAnchor": "c5s2",
+			"fromLessonAnchor": "c5s2",
+			"label": "7.1",
+			"href": "ch7.xhtml#c7s1",
+			"toChapter": 7,
+			"toSection": "7.1",
+			"toAnchor": "c7s1",
+			"toLesson": "7 - Eight Faces of Cutting/lesson-49.json",
+			"context": "When Black plays 1, White has a choice of answers A to D. The right-hand diagram, after White plays A, leads to a cross-cut fight (7.1)."
+		},
+		{
+			"fromChapter": 5,
+			"fromSection": "5.2",
+			"fromAnchor": "c5s2",
+			"fromLessonAnchor": "c5s2",
+			"label": "4.5",
+			"href": "ch4.xhtml#c4s5",
+			"toChapter": 4,
+			"toSection": "4.5",
+			"toAnchor": "c4s5",
+			"toLesson": "4 - Starting from Hane/lesson-34.json",
+			"context": "(Left) Answer B is a butting play (4.5) and therefore usually bad shape. (Right) After C Black may continue with P, Q, R, S or T."
+		},
+		{
+			"fromChapter": 5,
+			"fromSection": "5.2",
+			"fromAnchor": "c5s2",
+			"fromLessonAnchor": "c5s2",
+			"label": "12.1",
+			"href": "ch12.xhtml#c12s1",
+			"toChapter": 12,
+			"toSection": "12.1",
+			"toAnchor": "c12s1",
+			"toLesson": "12 - Outnumbered/lesson-75.json",
+			"context": "(Left) White should play atari at 2, and let Black live small and in gote. Black A later will be big. (Right) This is a typical case of response T. White 4 seems to allow Black life too easily, considering that Black played away here. These two examples belong with the material of 12.1."
+		},
+		{
+			"fromChapter": 5,
+			"fromSection": "5.2",
+			"fromAnchor": "c5s2",
+			"fromLessonAnchor": "c5s2",
+			"label": "13.2",
+			"href": "ch13.xhtml#c13s2",
+			"toChapter": 13,
+			"toSection": "13.2",
+			"toAnchor": "c13s2",
+			"toLesson": "13 - Theory Applying to Effective Play/lesson-79.json",
+			"context": "There remains to look at White 2 in the left-hand diagram here, answer D from the original list. When White is attacking, and Black defending, White may choose this way to give Black the minimum of help. If White needs the point 2 anyway, this is theoretically sound (cf. 13.2). (Right) White may now continue with 4 at any one of A to D in this diagram; but Black has been helped towards good shape with 3, and White’s cutting point remains."
+		}
+	]
+}

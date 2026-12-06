@@ -1,0 +1,253 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-50",
+	"title": "7.2 Cross-cuts: exceptions",
+	"rank": "5k",
+	"level": null,
+	"description": "Atari after a cross-cut is common, in the presence of other nearby stones. When it takes the form of a ‘driving’ sequence, a kind of short broken ladder, or loose ladder, that succeeds in weakening the opponent’s other stones, it may be very good. In this case Black 1 falls into a trap: White 2 is strong. White is able to bring the two ● stones under attack. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 50,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "9312a34e-fce7-529d-8400-aca4cfc0e8c8",
+			"type": "lesson",
+			"title": "Guided lesson: 7.2 Cross-cuts: exceptions",
+			"file": "/api/lessonbuilder/lesson-50/sgf/9312a34e-fce7-529d-8400-aca4cfc0e8c8",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[kc][kd][oc][pc][qd]AW[lc][nc][od]C[Shape Up! Chapter 7: Eight Faces of Cutting\n\n7.2 Cross-cuts: exceptions];C[Figure 1];B[nd]LB[nd:1];W[ne]LB[ne:2];LB[nd:1][ne:2];TR[kc][kd]C[Figure 2];B[md]LB[md:3]TR[kc][kd];W[ld]LB[ld:4]TR[kc][kd];B[me]LB[me:5]TR[kc][kd];W[le]LB[le:6]TR[kc][kd];B[mf]LB[mf:7]TR[kc][kd];W[ke]LB[ke:8]TR[kc][kd];LB[ke:8][ld:4][le:6][md:3][me:5][mf:7]TR[kc][kd];C[Atari after a cross-cut is common, in the presence of other nearby stones. When it takes the form of a ‘driving’ sequence, a kind of short broken ladder, or loose ladder, that succeeds in weakening the opponent’s other stones, it may be very good. In this case Black 1 falls into a trap: White 2 is strong. White is able to bring the two ● stones under attack.];AE[kc][kd][ke][lc][ld][le][md][me][mf][nc][nd][ne][oc][od][pc][qd]AB[dd]AW[fc]C[Figure 3];B[fd]LB[fd:1];W[gd]LB[gd:2];B[gc]LB[gc:3];W[eb]LB[eb:4];LB[eb:4][fd:1][gc:3][gd:2];C[Figure 4];B[ec]LB[ec:5];W[fb]LB[fb:6];B[db]LB[db:7];W[cc]LB[cc:8];B[dc]LB[dc:9];W[fe]LB[fe:10];B[ed]LB[ed:11];W[hc]LB[hc:12];B[ge]LB[ge:13];W[hd]LB[hd:14];B[ff]LB[ff:15];W[he]LB[he:16];B[gf]LB[gf:17];LB[cc:8][db:7][dc:9][ec:5][ed:11][fb:6][fe:10][ff:15][ge:13][gf:17][hc:12][hd:14][he:16];C[Diagonal play after cross-cut. This special-purpose opening play by Black was noted in 5.3. White makes the most of Black’s stretched shape.];AE[cc][db][dd][eb][ec][ed][fb][fc][fd][ff][gd][ge][gf][hc][hd][he]AB[di]AW[ce]C[Figure 5];W[hd]LB[hd:1];B[gd]LB[gd:2];W[ge]LB[ge:3];B[he]LB[he:4];W[jd]LB[jd:5];LB[gd:2][ge:3][hd:1][he:4][jd:5];C[Figure 6];B[hf]LB[hf:6];W[hc]LB[hc:7];B[hb]LB[hb:8];W[ib]LB[ib:9];B[gb]LB[gb:10];W[fg]LB[fg:11];LB[fg:11][gb:10][hb:8][hc:7][hf:6][ib:9];C[One-point jump after cross-cut: a very useful tesuji. White’s idea is to set up a ko lock (5.6). Black 6 resists, but White 5 ends up on a good point anyway (cf. 7.1).])"
+		},
+		{
+			"id": "73a6015c-56ec-571a-8770-c740f2b6004d",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 7.2 Cross-cuts: exceptions",
+			"file": "/api/lessonbuilder/lesson-50/sgf/73a6015c-56ec-571a-8770-c740f2b6004d",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[kc][kd][oc][pc][qd]AW[lc][nc][od]C[Atari after a cross-cut is common, in the presence of other nearby stones. When it takes the form of a ‘driving’ sequence, a kind of short broken ladder, or loose ladder, that succeeds in weakening the opponent’s other stones, it may be very good. In this case Black 1 falls into a trap: White 2 is strong. White is able to bring the two ● stones under attack.\n\nBlack to play. Find the next move.];B[nd]TE[1]LB[nd:1]C[Atari after a cross-cut is common, in the presence of other nearby stones. When it takes the form of a ‘driving’ sequence, a kind of short broken ladder, or loose ladder, that succeeds in weakening the opponent’s other stones, it may be very good. In this case Black 1 falls into a trap: White 2 is strong. White is able to bring the two ● stones under attack.];W[ne]LB[ne:2])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-7",
+				"shape",
+				"cut",
+				"jump",
+				"opening",
+				"tesuji"
+			],
+			"conceptReferences": [
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/crosscut"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/one_space_jump"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/ko_lock"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/atari"
+				},
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				},
+				{
+					"type": "concept",
+					"id": "terms/tesuji"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "7.2 Cross-cuts: exceptions",
+		"rank": "5k",
+		"lessonNumber": 50,
+		"content": "Atari after a cross-cut is common, in the presence of other nearby stones. When it takes the form of a ‘driving’ sequence, a kind of short broken ladder, or loose ladder, that succeeds in weakening the opponent’s other stones, it may be very good. In this case Black 1 falls into a trap: White 2 is strong. White is able to bring the two ● stones under attack. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-50",
+			"lessonNumber": 50,
+			"lessonTitle": "7.2 Cross-cuts: exceptions",
+			"introSgf": "/api/lessonbuilder/lesson-50/sgf/9312a34e-fce7-529d-8400-aca4cfc0e8c8",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-50/sgf/73a6015c-56ec-571a-8770-c740f2b6004d"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-50"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-7",
+		"shape",
+		"cut",
+		"jump",
+		"opening",
+		"tesuji"
+	],
+	"conceptReferences": [
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/crosscut"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/one_space_jump"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/ko_lock"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/atari"
+		},
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		},
+		{
+			"type": "concept",
+			"id": "terms/tesuji"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 7,
+		"chapterTitle": "Eight Faces of Cutting",
+		"section": "7.2",
+		"sectionTitle": "7.2 Cross-cuts: exceptions",
+		"anchor": "c7s2",
+		"figures": [
+			"c7s2-f1",
+			"c7s2-f2",
+			"c7s2-f3",
+			"c7s2-f4",
+			"c7s2-f5",
+			"c7s2-f6"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "Atari after a cross-cut is common, in the presence of other nearby stones. When it takes the form of a ‘driving’ sequence, a kind of short broken ladder, or loose ladder, that succeeds in weakening the opponent’s other stones, it may be very good. In this case Black 1 falls into a trap: White 2 is strong. White is able to bring the two ● stones under attack.",
+					"figures": [
+						{
+							"id": "c7s2-f1",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[kc][kd][oc][pc][qd]AW[lc][nc][od];B[nd]LB[nd:1];W[ne]LB[ne:2];LB[nd:1][ne:2])"
+						},
+						{
+							"id": "c7s2-f2",
+							"caption": "",
+							"moves": 6,
+							"steps": 7,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[kc][kd][nd][oc][pc][qd]AW[lc][nc][ne][od]TR[kc][kd];B[md]LB[md:3]TR[kc][kd];W[ld]LB[ld:4]TR[kc][kd];B[me]LB[me:5]TR[kc][kd];W[le]LB[le:6]TR[kc][kd];B[mf]LB[mf:7]TR[kc][kd];W[ke]LB[ke:8]TR[kc][kd];LB[ke:8][ld:4][le:6][md:3][me:5][mf:7]TR[kc][kd])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Diagonal play after cross-cut. This special-purpose opening play by Black was noted in 5.3. White makes the most of Black’s stretched shape.",
+					"figures": [
+						{
+							"id": "c7s2-f3",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[dd]AW[fc];B[fd]LB[fd:1];W[gd]LB[gd:2];B[gc]LB[gc:3];W[eb]LB[eb:4];LB[eb:4][fd:1][gc:3][gd:2])"
+						},
+						{
+							"id": "c7s2-f4",
+							"caption": "",
+							"moves": 13,
+							"steps": 14,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[dd][fd][gc]AW[eb][fc][gd];B[ec]LB[ec:5];W[fb]LB[fb:6];B[db]LB[db:7];W[cc]LB[cc:8];B[dc]LB[dc:9];W[fe]LB[fe:10];B[ed]LB[ed:11];W[hc]LB[hc:12];B[ge]LB[ge:13];W[hd]LB[hd:14];B[ff]LB[ff:15];W[he]LB[he:16];B[gf]LB[gf:17];LB[cc:8][db:7][dc:9][ec:5][ed:11][fb:6][fe:10][ff:15][ge:13][gf:17][hc:12][hd:14][he:16])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "One-point jump after cross-cut: a very useful tesuji. White’s idea is to set up a ko lock (5.6). Black 6 resists, but White 5 ends up on a good point anyway (cf. 7.1).",
+					"figures": [
+						{
+							"id": "c7s2-f5",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dc][di][gc]AW[ce][fe];W[hd]LB[hd:1];B[gd]LB[gd:2];W[ge]LB[ge:3];B[he]LB[he:4];W[jd]LB[jd:5];LB[gd:2][ge:3][hd:1][he:4][jd:5])"
+						},
+						{
+							"id": "c7s2-f6",
+							"caption": "",
+							"moves": 6,
+							"steps": 7,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[dc][di][gc][gd][he]AW[ce][fe][ge][hd][jd];B[hf]LB[hf:6];W[hc]LB[hc:7];B[hb]LB[hb:8];W[ib]LB[ib:9];B[gb]LB[gb:10];W[fg]LB[fg:11];LB[fg:11][gb:10][hb:8][hc:7][hf:6][ib:9])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": [
+		{
+			"fromChapter": 7,
+			"fromSection": "7.2",
+			"fromAnchor": "c7s2",
+			"fromLessonAnchor": "c7s2",
+			"label": "5.3",
+			"href": "ch5.xhtml#c5s3",
+			"toChapter": 5,
+			"toSection": "5.3",
+			"toAnchor": "c5s3",
+			"toLesson": "5 - Close Range Play 2/lesson-41.json",
+			"context": "Diagonal play after cross-cut. This special-purpose opening play by Black was noted in 5.3. White makes the most of Black’s stretched shape."
+		},
+		{
+			"fromChapter": 7,
+			"fromSection": "7.2",
+			"fromAnchor": "c7s2",
+			"fromLessonAnchor": "c7s2",
+			"label": "5.6",
+			"href": "ch5.xhtml#c5s6",
+			"toChapter": 5,
+			"toSection": "5.6",
+			"toAnchor": "c5s6",
+			"toLesson": "5 - Close Range Play 2/lesson-44.json",
+			"context": "One-point jump after cross-cut: a very useful tesuji. White’s idea is to set up a ko lock (5.6). Black 6 resists, but White 5 ends up on a good point anyway (cf. 7.1)."
+		},
+		{
+			"fromChapter": 7,
+			"fromSection": "7.2",
+			"fromAnchor": "c7s2",
+			"fromLessonAnchor": "c7s2",
+			"label": "7.1",
+			"href": "#c7s1",
+			"toChapter": 7,
+			"toSection": "7.1",
+			"toAnchor": "c7s1",
+			"toLesson": "7 - Eight Faces of Cutting/lesson-49.json",
+			"context": "One-point jump after cross-cut: a very useful tesuji. White’s idea is to set up a ko lock (5.6). Black 6 resists, but White 5 ends up on a good point anyway (cf. 7.1)."
+		}
+	]
+}

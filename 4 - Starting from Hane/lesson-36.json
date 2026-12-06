@@ -1,0 +1,243 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-36",
+	"title": "4.7 Eye-stealing patterns",
+	"rank": "5k",
+	"level": null,
+	"description": "After 4.6 we look again ideas brought up in 2.6. Here are two ways to resist an eye-stealing play. Black A is met by White B, Black C by White D. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 36,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "37d031a5-8e3a-5a05-a20a-80c004a4bbe7",
+			"type": "lesson",
+			"title": "Guided lesson: 4.7 Eye-stealing patterns",
+			"file": "/api/lessonbuilder/lesson-36/sgf/37d031a5-8e3a-5a05-a20a-80c004a4bbe7",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[gh][ij][jj]AW[gj][hj][ih][ii]C[Shape Up! Chapter 4: Starting from Hane\n\n4.7 Eye-stealing patterns];C[Figure 1];W[gg]LB[gg:1];B[fg]LB[fg:2];W[hg]LB[hg:3];LB[fg:2][gg:1][hg:3];AE[fg][gg][gh][gj][hg][hj][ih][ii][ij][jj]AB[go][gp][gq][ho][in][lq]AW[hp][hq][hr][io][jo]C[Figure 2];B[jq]LB[jq:1];W[kr]LB[kr:2];LB[iq:D][jp:B][jq:1][jr:A][kq:C][kr:2];C[After 4.6 we look again ideas brought up in 2.6. Here are two ways to resist an eye-stealing play. Black A is met by White B, Black C by White D.];AE[go][gp][gq][ho][hp][hq][hr][in][io][jo][jq][kr][lq]AB[ce][dh][di][ih][ii][ji]AW[cb][jg][jh][ki][li][oc][pi][qc]C[Figure 3];B[nd]LB[nd:1];W[mb]LB[mb:2];B[ld]LB[ld:3];W[jd]LB[jd:4];B[kc]LB[kc:5];W[ka]LB[ka:6];B[jc]LB[jc:7];W[id]LB[id:8];B[ic]LB[ic:9];W[hd]LB[hd:10];B[lg]LB[lg:11];W[mh]LB[mh:12];B[mg]LB[mg:13];LB[hd:10][ic:9][id:8][jc:7][jd:4][ka:6][kc:5][ld:3][lg:11][mb:2][mg:13][mh:12][nd:1];C[In this fight White should have played at 13 with 12. As soon as Black plays 13 for a high table shape, Black is strong and White is in trouble.];AE[cb][ce][dh][di][hd][ic][id][ih][ii][jc][jd][jg][jh][ji][ka][kc][ki][ld][lg][li][mb][mg][mh][nd][oc][pi][qc]AB[ff][fg][ge][gh]AW[gf][gg][hh][ig]C[Figure 4];B[if]LB[if:1]TR[gh];W[jg]LB[jg:2]TR[gh];LB[if:1][jg:2]TR[gh];AE[jg]C[Figure 5];W[jf]LB[jf:2]TR[gh];B[jg]LB[jg:3]TR[gh];LB[jf:2][jg:3]TR[gh];C[The simple play at White 2 (left), related to the nose plays of 4.3, is perhaps easy to miss in a game. It corrects White’s bad shape based on the position of the ● stone. (Right) White 2 here runs into trouble, since Black can safely cut at 3 without losing the stone played as 1. The ● stone causes White a shortage of liberties.])"
+		},
+		{
+			"id": "6166f66f-7816-5b09-ae1d-cec70c429613",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 4.7 Eye-stealing patterns",
+			"file": "/api/lessonbuilder/lesson-36/sgf/6166f66f-7816-5b09-ae1d-cec70c429613",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[gh][ij][jj]AW[gj][hj][ih][ii]C[After 4.6 we look again ideas brought up in 2.6. Here are two ways to resist an eye-stealing play. Black A is met by White B, Black C by White D.\n\nWhite to play. Find the next move.];W[gg]TE[1]LB[gg:1]C[After 4.6 we look again ideas brought up in 2.6. Here are two ways to resist an eye-stealing play. Black A is met by White B, Black C by White D.];B[fg]LB[fg:2];W[hg]LB[hg:3])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-4",
+				"shape",
+				"cut",
+				"eye",
+				"liberties"
+			],
+			"conceptReferences": [
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/hane_at_headof2"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/high_table1"
+				},
+				{
+					"type": "concept",
+					"id": "terms/eye"
+				},
+				{
+					"type": "concept",
+					"id": "terms/false-eye"
+				},
+				{
+					"type": "concept",
+					"id": "terms/liberties"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "4.7 Eye-stealing patterns",
+		"rank": "5k",
+		"lessonNumber": 36,
+		"content": "After 4.6 we look again ideas brought up in 2.6. Here are two ways to resist an eye-stealing play. Black A is met by White B, Black C by White D. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-36",
+			"lessonNumber": 36,
+			"lessonTitle": "4.7 Eye-stealing patterns",
+			"introSgf": "/api/lessonbuilder/lesson-36/sgf/37d031a5-8e3a-5a05-a20a-80c004a4bbe7",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-36/sgf/6166f66f-7816-5b09-ae1d-cec70c429613"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-36"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-4",
+		"shape",
+		"cut",
+		"eye",
+		"liberties"
+	],
+	"conceptReferences": [
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/hane_at_headof2"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/high_table1"
+		},
+		{
+			"type": "concept",
+			"id": "terms/eye"
+		},
+		{
+			"type": "concept",
+			"id": "terms/false-eye"
+		},
+		{
+			"type": "concept",
+			"id": "terms/liberties"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 4,
+		"chapterTitle": "Starting from Hane",
+		"section": "4.7",
+		"sectionTitle": "4.7 Eye-stealing patterns",
+		"anchor": "c4s7",
+		"figures": [
+			"c4s7-f1",
+			"c4s7-f2",
+			"c4s7-f3",
+			"c4s7-f4",
+			"c4s7-f5"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "After 4.6 we look again ideas brought up in 2.6. Here are two ways to resist an eye-stealing play. Black A is met by White B, Black C by White D.",
+					"figures": [
+						{
+							"id": "c4s7-f1",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[gh][ij][jj]AW[gj][hj][ih][ii];W[gg]LB[gg:1];B[fg]LB[fg:2];W[hg]LB[hg:3];LB[fg:2][gg:1][hg:3])"
+						},
+						{
+							"id": "c4s7-f2",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[go][gp][gq][ho][in][lq]AW[hp][hq][hr][io][jo];B[jq]LB[jq:1];W[kr]LB[kr:2];LB[iq:D][jp:B][jq:1][jr:A][kq:C][kr:2])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "In this fight White should have played at 13 with 12. As soon as Black plays 13 for a high table shape, Black is strong and White is in trouble.",
+					"figures": [
+						{
+							"id": "c4s7-f3",
+							"caption": "",
+							"moves": 13,
+							"steps": 14,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ce][dh][di][ih][ii][ji]AW[cb][jg][jh][ki][li][oc][pi][qc];B[nd]LB[nd:1];W[mb]LB[mb:2];B[ld]LB[ld:3];W[jd]LB[jd:4];B[kc]LB[kc:5];W[ka]LB[ka:6];B[jc]LB[jc:7];W[id]LB[id:8];B[ic]LB[ic:9];W[hd]LB[hd:10];B[lg]LB[lg:11];W[mh]LB[mh:12];B[mg]LB[mg:13];LB[hd:10][ic:9][id:8][jc:7][jd:4][ka:6][kc:5][ld:3][lg:11][mb:2][mg:13][mh:12][nd:1])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "The simple play at White 2 (left), related to the nose plays of 4.3, is perhaps easy to miss in a game. It corrects White’s bad shape based on the position of the ● stone. (Right) White 2 here runs into trouble, since Black can safely cut at 3 without losing the stone played as 1. The ● stone causes White a shortage of liberties.",
+					"figures": [
+						{
+							"id": "c4s7-f4",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ff][fg][ge][gh]AW[gf][gg][hh][ig]TR[gh];B[if]LB[if:1]TR[gh];W[jg]LB[jg:2]TR[gh];LB[if:1][jg:2]TR[gh])"
+						},
+						{
+							"id": "c4s7-f5",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ff][fg][ge][gh][if]AW[gf][gg][hh][ig]TR[gh];W[jf]LB[jf:2]TR[gh];B[jg]LB[jg:3]TR[gh];LB[jf:2][jg:3]TR[gh])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": [
+		{
+			"fromChapter": 4,
+			"fromSection": "4.7",
+			"fromAnchor": "c4s7",
+			"fromLessonAnchor": "c4s7",
+			"label": "4.6",
+			"href": "#c4s6",
+			"toChapter": 4,
+			"toSection": "4.6",
+			"toAnchor": "c4s6",
+			"toLesson": "4 - Starting from Hane/lesson-35.json",
+			"context": "After 4.6 we look again ideas brought up in 2.6. Here are two ways to resist an eye-stealing play. Black A is met by White B, Black C by White D."
+		},
+		{
+			"fromChapter": 4,
+			"fromSection": "4.7",
+			"fromAnchor": "c4s7",
+			"fromLessonAnchor": "c4s7",
+			"label": "2.6",
+			"href": "ch2.xhtml#c2s6",
+			"toChapter": 2,
+			"toSection": "2.6",
+			"toAnchor": "c2s6",
+			"toLesson": "2 - Shape Basics/lesson-24.json",
+			"context": "After 4.6 we look again ideas brought up in 2.6. Here are two ways to resist an eye-stealing play. Black A is met by White B, Black C by White D."
+		},
+		{
+			"fromChapter": 4,
+			"fromSection": "4.7",
+			"fromAnchor": "c4s7",
+			"fromLessonAnchor": "c4s7",
+			"label": "4.3",
+			"href": "#c4s3",
+			"toChapter": 4,
+			"toSection": "4.3",
+			"toAnchor": "c4s3",
+			"toLesson": "4 - Starting from Hane/lesson-32.json",
+			"context": "The simple play at White 2 (left), related to the nose plays of 4.3, is perhaps easy to miss in a game. It corrects White’s bad shape based on the position of the ● stone. (Right) White 2 here runs into trouble, since Black can safely cut at 3 without losing the stone played as 1. The ● stone causes White a shortage of liberties."
+		}
+	]
+}

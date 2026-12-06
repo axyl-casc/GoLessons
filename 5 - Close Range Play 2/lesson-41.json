@@ -1,0 +1,346 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-41",
+	"title": "5.3 Answering the attachment on top",
+	"rank": "10k",
+	"level": null,
+	"description": "White’s normal answers are A to D here. (Cf. also 4.4, for a shape to avoid.) White at A can be said to depend on the ladder in the right-hand diagram. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 41,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "d58d29e8-d994-5c3e-a430-043ad58bf05d",
+			"type": "lesson",
+			"title": "Guided lesson: 5.3 Answering the attachment on top",
+			"file": "/api/lessonbuilder/lesson-41/sgf/d58d29e8-d994-5c3e-a430-043ad58bf05d",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gg]AW[ih]C[Shape Up! Chapter 5: Close Range Play 2\n\n5.3 Answering the attachment on top];C[Figure 1];B[ig]LB[hg:A][hh:B][ig:1][jg:C][jh:D];C[Figure 2];W[hg]LB[hg:2];B[hh]LB[hh:3];W[hf]LB[hf:4];B[gh]LB[gh:5];W[jg]LB[jg:6];LB[gh:5][hf:4][hg:2][hh:3][jg:6];C[White’s normal answers are A to D here. (Cf. also 4.4, for a shape to avoid.) White at A can be said to depend on the ladder in the right-hand diagram.];AE[gh][hf][hg][hh][jg]C[Figure 3];W[hg]LB[hg:2];B[hf]LB[hf:3];W[hh]LB[hh:4];LB[gf:x][hf:3][hg:2][hh:4][if:x];AE[hf][hg][hh]C[Figure 4];W[hh]LB[hh:2];B[hg]LB[hg:3];W[jh]LB[jh:4];B[kf]LB[kf:5];LB[hg:3][hh:2][jh:4][kf:5];C[If that ladder is good for White, and Black has to play atari on top (left), White is doing well because of the cutting points marked ‘x’. (Right) White at B simplifies the development to a trade of influence.];AE[gg][hg][hh][ig][ih][jh][kf]AB[dp][fp]AW[fq]C[Figure 5];W[gp]LB[gp:2];B[eq]LB[eq:3];W[fo]LB[fo:4];B[ep]LB[ep:5];W[gq]LB[gq:6];B[dn]LB[dn:7];LB[dn:7][ep:5][eq:3][fo:4][gp:2][gq:6];AE[dn][dp][ep][eq][fo][fp][fq][gp][gq]AB[gg][ig]AW[ih]C[Figure 6];W[jg]LB[jg:2];B[if]LB[if:3];LB[if:3][jg:2];C[When White answers at C, two standard patterns may occur. (Left) The attach-block shape made by Black 3 is a corner opening, in which Black 7 is important to guard the ‘nose’ weakness in the corner (see 4.3). (Right) The attach-extend pattern again, which was met in 5.2 in another form.];C[Figure 7];AE[ig][jg]C[Figure 8];C[To understand the attach-extend pattern in gain line terms, compare it with the capping play (● stone). You can say Black has moved over the gain line, but has also made stronger shape, and given White a cutting point.];AE[gg][if][ih]AB[fc]AW[cf][dc][ee][hc]C[Figure 9];B[fe]LB[fe:1];W[ff]LB[ff:2];B[ed]LB[ed:3];W[de]LB[de:4];B[ge]LB[ge:5];LB[cc:C][cd:B][dd:A][de:4][ed:3][fe:1][ff:2][ge:5];TR[hc]C[Figure 10];B[dd]LB[dd:1]TR[hc];W[cd]LB[cd:2]TR[hc];B[cc]LB[cc:3]TR[hc];W[cb]LB[cb:4]TR[hc];B[bc]LB[bc:5]TR[hc];W[ec]LB[ec:6]TR[hc];B[fd]LB[fd:7]TR[hc];W[bb]LB[bb:8]TR[hc];B[bd]LB[bd:9]TR[hc];W[ce]LB[ce:10]TR[hc];B[fb]LB[fb:11]TR[hc];W[da]LB[da:12]TR[hc];B[ea]LB[ea:13]TR[hc];W[db]LB[db:14]TR[hc];LB[bb:8][bc:5][bd:9][cb:4][cc:3][cd:2][ce:10][da:12][db:14][dd:1][ea:13][ec:6][fb:11][fd:7]TR[hc];C[Before extending in the attach-extend pattern, one can play the bulge point (3 in the left-hand diagram). In this case, Black leaves behind the useful cutting sequence Black A, White B, Black C. (Right) There is this possible capturing race in prospect. White 6 saves the corner, but Black is able to play useful moves on the outside affecting the ○ stone.];C[White’s answer D makes it easy for Black to take the bulge point.];AE[bb][bc][bd][cb][cc][cd][ce][cf][da][db][dc][dd][de][ea][ec][ed][ee][fb][fc][fd][fe][ff][ge][hc]AB[dp][fp]AW[fq][gp]C[Figure 11];B[gq]LB[gq:1];AE[dp][fp][fq][gp][gq]AB[gg][ig]AW[ih][jg]C[Figure 12];B[ie]LB[ie:1];W[if]LB[if:2];B[he]LB[he:3];LB[he:3][ie:1][if:2];C[(Left) Black 1 here is a recognised play when Black is trying to make White overconcentrated on the lower edge (more on this in 7.2). (Right) Black 1 is a light idea, suitable for some defensive fights.])"
+		},
+		{
+			"id": "e552dc43-e013-5458-b5d8-4d57994ac794",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 5.3 Answering the attachment on top",
+			"file": "/api/lessonbuilder/lesson-41/sgf/e552dc43-e013-5458-b5d8-4d57994ac794",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gg]AW[ih]C[White’s normal answers are A to D here. (Cf. also 4.4, for a shape to avoid.) White at A can be said to depend on the ladder in the right-hand diagram.\n\nBlack to play. Find the next move.];B[ig]TE[1]LB[hg:A][hh:B][ig:1][jg:C][jh:D]C[White’s normal answers are A to D here. (Cf. also 4.4, for a shape to avoid.) White at A can be said to depend on the ladder in the right-hand diagram.])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-5",
+				"shape",
+				"cut",
+				"opening",
+				"influence"
+			],
+			"conceptReferences": [
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/ko_lock"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/big_bulge"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/cap"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/extend_from_attatchment"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/atari"
+				},
+				{
+					"type": "concept",
+					"id": "terms/influence"
+				},
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				},
+				{
+					"type": "concept",
+					"id": "terms/flexible"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "5.3 Answering the attachment on top",
+		"rank": "10k",
+		"lessonNumber": 41,
+		"content": "White’s normal answers are A to D here. (Cf. also 4.4, for a shape to avoid.) White at A can be said to depend on the ladder in the right-hand diagram. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-41",
+			"lessonNumber": 41,
+			"lessonTitle": "5.3 Answering the attachment on top",
+			"introSgf": "/api/lessonbuilder/lesson-41/sgf/d58d29e8-d994-5c3e-a430-043ad58bf05d",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-41/sgf/e552dc43-e013-5458-b5d8-4d57994ac794"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-41"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-5",
+		"shape",
+		"cut",
+		"opening",
+		"influence"
+	],
+	"conceptReferences": [
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/ko_lock"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/big_bulge"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/cap"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/extend_from_attatchment"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/atari"
+		},
+		{
+			"type": "concept",
+			"id": "terms/influence"
+		},
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		},
+		{
+			"type": "concept",
+			"id": "terms/flexible"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 5,
+		"chapterTitle": "Close Range Play 2",
+		"section": "5.3",
+		"sectionTitle": "5.3 Answering the attachment on top",
+		"anchor": "c5s3",
+		"figures": [
+			"c5s3-f1",
+			"c5s3-f2",
+			"c5s3-f3",
+			"c5s3-f4",
+			"c5s3-f5",
+			"c5s3-f6",
+			"c5s3-f7",
+			"c5s3-f8",
+			"c5s3-f9",
+			"c5s3-f10",
+			"c5s3-f11",
+			"c5s3-f12"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "White’s normal answers are A to D here. (Cf. also 4.4, for a shape to avoid.) White at A can be said to depend on the ladder in the right-hand diagram.",
+					"figures": [
+						{
+							"id": "c5s3-f1",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gg]AW[ih];B[ig]LB[hg:A][hh:B][ig:1][jg:C][jh:D])"
+						},
+						{
+							"id": "c5s3-f2",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[gg][ig]AW[ih];W[hg]LB[hg:2];B[hh]LB[hh:3];W[hf]LB[hf:4];B[gh]LB[gh:5];W[jg]LB[jg:6];LB[gh:5][hf:4][hg:2][hh:3][jg:6])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "If that ladder is good for White, and Black has to play atari on top (left), White is doing well because of the cutting points marked ‘x’. (Right) White at B simplifies the development to a trade of influence.",
+					"figures": [
+						{
+							"id": "c5s3-f3",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[gg][ig]AW[ih];W[hg]LB[hg:2];B[hf]LB[hf:3];W[hh]LB[hh:4];LB[gf:x][hf:3][hg:2][hh:4][if:x])"
+						},
+						{
+							"id": "c5s3-f4",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[gg][ig]AW[ih];W[hh]LB[hh:2];B[hg]LB[hg:3];W[jh]LB[jh:4];B[kf]LB[kf:5];LB[hg:3][hh:2][jh:4][kf:5])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "When White answers at C, two standard patterns may occur. (Left) The attach-block shape made by Black 3 is a corner opening, in which Black 7 is important to guard the ‘nose’ weakness in the corner (see 4.3). (Right) The attach-extend pattern again, which was met in 5.2 in another form.",
+					"figures": [
+						{
+							"id": "c5s3-f5",
+							"caption": "",
+							"moves": 6,
+							"steps": 7,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dp][fp]AW[fq];W[gp]LB[gp:2];B[eq]LB[eq:3];W[fo]LB[fo:4];B[ep]LB[ep:5];W[gq]LB[gq:6];B[dn]LB[dn:7];LB[dn:7][ep:5][eq:3][fo:4][gp:2][gq:6])"
+						},
+						{
+							"id": "c5s3-f6",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[gg][ig]AW[ih];W[jg]LB[jg:2];B[if]LB[if:3];LB[if:3][jg:2])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "To understand the attach-extend pattern in gain line terms, compare it with the capping play (● stone). You can say Black has moved over the gain line, but has also made stronger shape, and given White a cutting point.",
+					"figures": [
+						{
+							"id": "c5s3-f7",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gg][if][ig]AW[ih][jg])"
+						},
+						{
+							"id": "c5s3-f8",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gg][if]AW[ih]TR[if])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Before extending in the attach-extend pattern, one can play the bulge point (3 in the left-hand diagram). In this case, Black leaves behind the useful cutting sequence Black A, White B, Black C. (Right) There is this possible capturing race in prospect. White 6 saves the corner, but Black is able to play useful moves on the outside affecting the ○ stone.\n\nWhite’s answer D makes it easy for Black to take the bulge point.",
+					"figures": [
+						{
+							"id": "c5s3-f9",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[fc]AW[cf][dc][ee][hc];B[fe]LB[fe:1];W[ff]LB[ff:2];B[ed]LB[ed:3];W[de]LB[de:4];B[ge]LB[ge:5];LB[cc:C][cd:B][dd:A][de:4][ed:3][fe:1][ff:2][ge:5])"
+						},
+						{
+							"id": "c5s3-f10",
+							"caption": "",
+							"moves": 14,
+							"steps": 15,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ed][fc][fe][ge]AW[cf][dc][de][ee][ff][hc]TR[hc];B[dd]LB[dd:1]TR[hc];W[cd]LB[cd:2]TR[hc];B[cc]LB[cc:3]TR[hc];W[cb]LB[cb:4]TR[hc];B[bc]LB[bc:5]TR[hc];W[ec]LB[ec:6]TR[hc];B[fd]LB[fd:7]TR[hc];W[bb]LB[bb:8]TR[hc];B[bd]LB[bd:9]TR[hc];W[ce]LB[ce:10]TR[hc];B[fb]LB[fb:11]TR[hc];W[da]LB[da:12]TR[hc];B[ea]LB[ea:13]TR[hc];W[db]LB[db:14]TR[hc];LB[bb:8][bc:5][bd:9][cb:4][cc:3][cd:2][ce:10][da:12][db:14][dd:1][ea:13][ec:6][fb:11][fd:7]TR[hc])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) Black 1 here is a recognised play when Black is trying to make White overconcentrated on the lower edge (more on this in 7.2). (Right) Black 1 is a light idea, suitable for some defensive fights.",
+					"figures": [
+						{
+							"id": "c5s3-f11",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[dp][fp]AW[fq][gp];B[gq]LB[gq:1])"
+						},
+						{
+							"id": "c5s3-f12",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gg][ig]AW[ih][jg];B[ie]LB[ie:1];W[if]LB[if:2];B[he]LB[he:3];LB[he:3][ie:1][if:2])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": [
+		{
+			"fromChapter": 5,
+			"fromSection": "5.3",
+			"fromAnchor": "c5s3",
+			"fromLessonAnchor": "c5s3",
+			"label": "4.4",
+			"href": "ch4.xhtml#c4s4",
+			"toChapter": 4,
+			"toSection": "4.4",
+			"toAnchor": "c4s4",
+			"toLesson": "4 - Starting from Hane/lesson-33.json",
+			"context": "White’s normal answers are A to D here. (Cf. also 4.4, for a shape to avoid.) White at A can be said to depend on the ladder in the right-hand diagram."
+		},
+		{
+			"fromChapter": 5,
+			"fromSection": "5.3",
+			"fromAnchor": "c5s3",
+			"fromLessonAnchor": "c5s3",
+			"label": "4.3",
+			"href": "ch4.xhtml#c4s3",
+			"toChapter": 4,
+			"toSection": "4.3",
+			"toAnchor": "c4s3",
+			"toLesson": "4 - Starting from Hane/lesson-32.json",
+			"context": "When White answers at C, two standard patterns may occur. (Left) The attach-block shape made by Black 3 is a corner opening, in which Black 7 is important to guard the ‘nose’ weakness in the corner (see 4.3). (Right) The attach-extend pattern again, which was met in 5.2 in another form."
+		},
+		{
+			"fromChapter": 5,
+			"fromSection": "5.3",
+			"fromAnchor": "c5s3",
+			"fromLessonAnchor": "c5s3",
+			"label": "5.2",
+			"href": "#c5s2",
+			"toChapter": 5,
+			"toSection": "5.2",
+			"toAnchor": "c5s2",
+			"toLesson": "5 - Close Range Play 2/lesson-40.json",
+			"context": "When White answers at C, two standard patterns may occur. (Left) The attach-block shape made by Black 3 is a corner opening, in which Black 7 is important to guard the ‘nose’ weakness in the corner (see 4.3). (Right) The attach-extend pattern again, which was met in 5.2 in another form."
+		},
+		{
+			"fromChapter": 5,
+			"fromSection": "5.3",
+			"fromAnchor": "c5s3",
+			"fromLessonAnchor": "c5s3",
+			"label": "7.2",
+			"href": "ch7.xhtml#c7s2",
+			"toChapter": 7,
+			"toSection": "7.2",
+			"toAnchor": "c7s2",
+			"toLesson": "7 - Eight Faces of Cutting/lesson-50.json",
+			"context": "(Left) Black 1 here is a recognised play when Black is trying to make White overconcentrated on the lower edge (more on this in 7.2). (Right) Black 1 is a light idea, suitable for some defensive fights."
+		}
+	]
+}

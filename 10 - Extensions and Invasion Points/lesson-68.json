@@ -1,0 +1,287 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-68",
+	"title": "10.5 On the fourth line",
+	"rank": "1k",
+	"level": null,
+	"description": "When a game is being played on a very large scale, one sees fourth line plays such as 1, to be followed up by 3 at a key point. In this case Black is thinking more about central development than points on the top side. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 68,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "be038a99-75e5-5ddb-ad7b-9c3510548658",
+			"type": "lesson",
+			"title": "Guided lesson: 10.5 On the fourth line",
+			"file": "/api/lessonbuilder/lesson-68/sgf/be038a99-75e5-5ddb-ad7b-9c3510548658",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jd][pd]AW[cc]C[Shape Up! Chapter 10: Extensions and Invasion Points\n\n10.5 On the fourth line];C[Figure 1];B[fd]LB[fd:1];W[df]LB[df:2];B[ff]LB[ff:3];LB[df:2][fd:1][ff:3];C[When a game is being played on a very large scale, one sees fourth line plays such as 1, to be followed up by 3 at a key point. In this case Black is thinking more about central development than points on the top side.];AE[cc][df][fd][ff]AW[dd]C[Figure 2];B[fd]LB[fd:1];W[df]LB[df:2];B[dc]LB[dc:3];W[cc]LB[cc:4];B[ec]LB[ec:5];W[cb]LB[cb:6];B[ff]LB[ff:7];LB[cb:6][cc:4][dc:3][df:2][ec:5][fd:1][ff:7][gf:A];C[Playing 3 and so on before jumping to 7 is big, but there is some risk that White will play at A rather than 6, a plan tried out by top pros.];AE[cb][cc][dc][df][ec][fd][ff][pd]C[7: elsewhere];B[fd]LB[fd:1];W[df]LB[df:2];B[ff]LB[ff:3];W[fc]LB[fc:4];B[gc]LB[gc:5];W[ec]LB[ec:6];W[gd]LB[gd:8];B[he]LB[he:9];LB[df:2][ec:6][fc:4][fd:1][ff:3][gc:5][gd:8][he:9];AE[gd][he]C[Figure 4];W[gd]LB[gd:8];B[ge]LB[ge:9];W[hd]LB[hd:10];B[hc]LB[hc:11];W[he]LB[he:12];B[hf]LB[hf:13];W[ie]LB[ie:14];B[ic]LB[ic:15];W[if]LB[if:16];B[hg]LB[hg:17];W[ig]LB[ig:18];LB[gd:8][ge:9][hc:11][hd:10][he:12][hf:13][hg:17][ic:15][ie:14][if:16][ig:18];C[(Left) If Black jumps to 3 immediately White could play 4 and 6, to which Black has no very good answer (connecting at 8 is overconcentrated). If Black plays away with 7, White can cut at 8. Black 9 looks to sacrifice Black 5 to build up outer strength. (Right) A rare example (in this book, rather than in games) of playing into very bad shape. Black 9 is terrible. Black gains only a weak group.];AE[dd][df][ec][fc][ff][gc][gd][ge][hc][hd][he][hf][hg][ic][ie][if][ig]C[Figure 5];AE[fd]AB[gd]C[Figure 6];C[The three-point extension (left) may be invaded at A or B. It is a loose extension, so that unless Black is strong locally, these invasions probably live. (Right) There is no definite invasion point in the two-space extension on the fourth line. However it doesn’t hold any territory firmly.];AE[gd][jd]AB[nc][qd]AW[cc]C[Figure 7];B[fd]LB[fd:1];W[df]LB[df:2];B[id]LB[id:3];W[ff]LB[ff:4];LB[df:2][fd:1][ff:4][id:3][jd:A];C[On the top side, Black 1 and 3 may suggest themselves. White 4, sooner or later, is a focal point. The normal way of thinking for Black is to hold back, with 3 not A. If Black 3 were at A, White 4 would have more effect on Black; the invasions suggested above would be more severe.];AE[cc][df][fd][ff][id][nc][qd]AB[gd][jd]C[Figure 8];W[hc]LB[hc:1];B[gc]LB[gc:2];W[id]LB[id:3];B[ie]LB[ie:4];W[jc]LB[jc:5];LB[gc:2][hc:1][id:3][ie:4][jc:5];AE[gc][hc][id][ie][jc]AW[gf]C[Figure 9];W[id]LB[id:1];B[ic]LB[ic:2];W[jc]LB[jc:3];B[ie]LB[ie:4];W[hd]LB[hd:5];B[he]LB[he:6];W[hc]LB[hc:7];B[gc]LB[gc:8];W[hb]LB[hb:9];B[ge]LB[ge:10];LB[gc:8][ge:10][hb:9][hc:7][hd:5][he:6][ic:2][id:1][ie:4][jc:3];C[It has to be understood that Black is aiming for influence first, in placing two stones on the fourth line. The number of possible later tactical sequences, such as these, is quite large. Adding to the discussion in 10.1: we can say in this case the Black formation on the fourth line isn’t inherently stable.])"
+		},
+		{
+			"id": "57196fa4-1832-5440-a111-a784cc3d7fae",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 10.5 On the fourth line",
+			"file": "/api/lessonbuilder/lesson-68/sgf/57196fa4-1832-5440-a111-a784cc3d7fae",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jd][pd]AW[cc]C[When a game is being played on a very large scale, one sees fourth line plays such as 1, to be followed up by 3 at a key point. In this case Black is thinking more about central development than points on the top side.\n\nBlack to play. Find the next move.];B[fd]TE[1]LB[fd:1]C[When a game is being played on a very large scale, one sees fourth line plays such as 1, to be followed up by 3 at a key point. In this case Black is thinking more about central development than points on the top side.];W[df]LB[df:2];B[ff]LB[ff:3])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-10",
+				"shape",
+				"cut",
+				"jump",
+				"invasion",
+				"territory",
+				"influence"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/extend"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/33-invasion"
+				},
+				{
+					"type": "concept",
+					"id": "terms/connection"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/territory"
+				},
+				{
+					"type": "concept",
+					"id": "terms/influence"
+				},
+				{
+					"type": "concept",
+					"id": "terms/invasion"
+				},
+				{
+					"type": "concept",
+					"id": "terms/fourth-line"
+				},
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "10.5 On the fourth line",
+		"rank": "1k",
+		"lessonNumber": 68,
+		"content": "When a game is being played on a very large scale, one sees fourth line plays such as 1, to be followed up by 3 at a key point. In this case Black is thinking more about central development than points on the top side. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-68",
+			"lessonNumber": 68,
+			"lessonTitle": "10.5 On the fourth line",
+			"introSgf": "/api/lessonbuilder/lesson-68/sgf/be038a99-75e5-5ddb-ad7b-9c3510548658",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-68/sgf/57196fa4-1832-5440-a111-a784cc3d7fae"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-68"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-10",
+		"shape",
+		"cut",
+		"jump",
+		"invasion",
+		"territory",
+		"influence"
+	],
+	"conceptReferences": [
+		{
+			"type": "concept",
+			"id": "terms/extend"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/33-invasion"
+		},
+		{
+			"type": "concept",
+			"id": "terms/connection"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/territory"
+		},
+		{
+			"type": "concept",
+			"id": "terms/influence"
+		},
+		{
+			"type": "concept",
+			"id": "terms/invasion"
+		},
+		{
+			"type": "concept",
+			"id": "terms/fourth-line"
+		},
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 10,
+		"chapterTitle": "Extensions and Invasion Points",
+		"section": "10.5",
+		"sectionTitle": "10.5 On the fourth line",
+		"anchor": "c10s5",
+		"figures": [
+			"c10s5-f1",
+			"c10s5-f2",
+			"c10s5-f3",
+			"c10s5-f4",
+			"c10s5-f5",
+			"c10s5-f6",
+			"c10s5-f7",
+			"c10s5-f8",
+			"c10s5-f9"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "When a game is being played on a very large scale, one sees fourth line plays such as 1, to be followed up by 3 at a key point. In this case Black is thinking more about central development than points on the top side.",
+					"figures": [
+						{
+							"id": "c10s5-f1",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jd][pd]AW[cc];B[fd]LB[fd:1];W[df]LB[df:2];B[ff]LB[ff:3];LB[df:2][fd:1][ff:3])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Playing 3 and so on before jumping to 7 is big, but there is some risk that White will play at A rather than 6, a plan tried out by top pros.",
+					"figures": [
+						{
+							"id": "c10s5-f2",
+							"caption": "",
+							"moves": 7,
+							"steps": 8,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jd][pd]AW[dd];B[fd]LB[fd:1];W[df]LB[df:2];B[dc]LB[dc:3];W[cc]LB[cc:4];B[ec]LB[ec:5];W[cb]LB[cb:6];B[ff]LB[ff:7];LB[cb:6][cc:4][dc:3][df:2][ec:5][fd:1][ff:7][gf:A])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) If Black jumps to 3 immediately White could play 4 and 6, to which Black has no very good answer (connecting at 8 is overconcentrated). If Black plays away with 7, White can cut at 8. Black 9 looks to sacrifice Black 5 to build up outer strength. (Right) A rare example (in this book, rather than in games) of playing into very bad shape. Black 9 is terrible. Black gains only a weak group.",
+					"figures": [
+						{
+							"id": "c10s5-f3",
+							"caption": "7: elsewhere",
+							"moves": 8,
+							"steps": 9,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jd]AW[dd]C[7: elsewhere];B[fd]LB[fd:1];W[df]LB[df:2];B[ff]LB[ff:3];W[fc]LB[fc:4];B[gc]LB[gc:5];W[ec]LB[ec:6];W[gd]LB[gd:8];B[he]LB[he:9];LB[df:2][ec:6][fc:4][fd:1][ff:3][gc:5][gd:8][he:9])"
+						},
+						{
+							"id": "c10s5-f4",
+							"caption": "",
+							"moves": 11,
+							"steps": 12,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[fd][ff][gc][jd]AW[dd][df][ec][fc];W[gd]LB[gd:8];B[ge]LB[ge:9];W[hd]LB[hd:10];B[hc]LB[hc:11];W[he]LB[he:12];B[hf]LB[hf:13];W[ie]LB[ie:14];B[ic]LB[ic:15];W[if]LB[if:16];B[hg]LB[hg:17];W[ig]LB[ig:18];LB[gd:8][ge:9][hc:11][hd:10][he:12][hf:13][hg:17][ic:15][ie:14][if:16][ig:18])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "The three-point extension (left) may be invaded at A or B. It is a loose extension, so that unless Black is strong locally, these invasions probably live. (Right) There is no definite invasion point in the two-space extension on the fourth line. However it doesn’t hold any territory firmly.",
+					"figures": [
+						{
+							"id": "c10s5-f5",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[fd][jd]LB[hc:A][hd:B])"
+						},
+						{
+							"id": "c10s5-f6",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gd][jd])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "On the top side, Black 1 and 3 may suggest themselves. White 4, sooner or later, is a focal point. The normal way of thinking for Black is to hold back, with 3 not A. If Black 3 were at A, White 4 would have more effect on Black; the invasions suggested above would be more severe.",
+					"figures": [
+						{
+							"id": "c10s5-f7",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[nc][qd]AW[cc];B[fd]LB[fd:1];W[df]LB[df:2];B[id]LB[id:3];W[ff]LB[ff:4];LB[df:2][fd:1][ff:4][id:3][jd:A])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "It has to be understood that Black is aiming for influence first, in placing two stones on the fourth line. The number of possible later tactical sequences, such as these, is quite large. Adding to the discussion in 10.1: we can say in this case the Black formation on the fourth line isn’t inherently stable.",
+					"figures": [
+						{
+							"id": "c10s5-f8",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[gd][jd];W[hc]LB[hc:1];B[gc]LB[gc:2];W[id]LB[id:3];B[ie]LB[ie:4];W[jc]LB[jc:5];LB[gc:2][hc:1][id:3][ie:4][jc:5])"
+						},
+						{
+							"id": "c10s5-f9",
+							"caption": "",
+							"moves": 10,
+							"steps": 11,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[gd][jd]AW[gf];W[id]LB[id:1];B[ic]LB[ic:2];W[jc]LB[jc:3];B[ie]LB[ie:4];W[hd]LB[hd:5];B[he]LB[he:6];W[hc]LB[hc:7];B[gc]LB[gc:8];W[hb]LB[hb:9];B[ge]LB[ge:10];LB[gc:8][ge:10][hb:9][hc:7][hd:5][he:6][ic:2][id:1][ie:4][jc:3])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": [
+		{
+			"fromChapter": 10,
+			"fromSection": "10.5",
+			"fromAnchor": "c10s5",
+			"fromLessonAnchor": "c10s5",
+			"label": "10.1",
+			"href": "#c10s1",
+			"toChapter": 10,
+			"toSection": "10.2",
+			"toAnchor": "c10s1",
+			"toLesson": "10 - Extensions and Invasion Points/lesson-65.json",
+			"context": "It has to be understood that Black is aiming for influence first, in placing two stones on the fourth line. The number of possible later tactical sequences, such as these, is quite large. Adding to the discussion in 10.1: we can say in this case the Black formation on the fourth line isn’t inherently stable."
+		}
+	]
+}

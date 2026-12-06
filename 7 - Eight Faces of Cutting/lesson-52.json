@@ -1,0 +1,219 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-52",
+	"title": "7.4 Staircase connections",
+	"rank": "10k",
+	"level": null,
+	"description": "Connecting solidly to leave no weakness is usually the prerogative of the attacker. We call the shape in the left-hand diagram a staircase connection. (Right) The result here is one seen in 7.1 The idea is therefore related to extending after a cross-cut (see 13.2 also): depending on the ladder Black 1 here may turn out to be superfluous, or better played as atari at 2. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 52,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "ab0e055f-df77-5317-be0a-4ce4473d546f",
+			"type": "lesson",
+			"title": "Guided lesson: 7.4 Staircase connections",
+			"file": "/api/lessonbuilder/lesson-52/sgf/ab0e055f-df77-5317-be0a-4ce4473d546f",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[hf][ig]AW[gf][hg]C[Shape Up! Chapter 7: Eight Faces of Cutting\n\n7.4 Staircase connections];C[Figure 1];B[if]LB[if:1];AE[if]C[Figure 2];B[gg]LB[gg:1];W[hh]LB[hh:2];B[if]LB[if:3];LB[gg:1][hh:2][if:3];C[Connecting solidly to leave no weakness is usually the prerogative of the attacker. We call the shape in the left-hand diagram a staircase connection. (Right) The result here is one seen in 7.1 The idea is therefore related to extending after a cross-cut (see 13.2 also): depending on the ladder Black 1 here may turn out to be superfluous, or better played as atari at 2.];AE[gf][gg][hf][hg][hh][if][ig]AB[da][dg][ja][jg][pa][pg]C[Figure 3];W[fh]LB[fh:1];B[eh]LB[eh:2];W[fg]LB[fg:3];B[de]LB[de:4];W[ih]LB[ih:5];B[ig]LB[ig:6];W[jh]LB[jh:7];B[kh]LB[kh:8];W[ki]LB[ki:9];B[kg]LB[kg:10];W[li]LB[li:11];B[hh]LB[hh:12];W[hi]LB[hi:13];B[gi]LB[gi:14];W[gh]LB[gh:15];B[hg]LB[hg:16];LB[de:4][eh:2][fg:3][fh:1][gh:15][gi:14][hg:16][hh:12][hi:13][ig:6][ih:5][jh:7][kg:10][kh:8][ki:9][li:11];C[Let’s compare Black 10 here, which may seem slow, to double hane at 11 (next diagram). In fact White is in a mess after Black 16, and Black solid.];AE[gh][gi][hg][hh][hi][kg][li]C[Figure 4];B[li]LB[li:1];W[lh]LB[lh:2];B[kg]LB[kg:3];W[mi]LB[mi:4];B[ji]LB[ji:5];W[lj]LB[lj:6];B[hh]LB[hh:7];W[ii]LB[ii:8];B[hi]LB[hi:9];W[jj]LB[jj:10];AB[ji][li]LB[hg:A][hh:7][hi:9][ii:8][ji:5][jj:10][kg:3][lh:2][li:1][lj:6][mi:4];C[Following 4.1 blindly in this case isn’t as good. After 10 White is alive, and has the cut at A to aim at. If Black wants to play double hane, a second hane play at 7, at the other end of White’s two-stone chain, must come first.])"
+		},
+		{
+			"id": "2f146643-e205-5a49-a3f4-ec08b2fb1ddf",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 7.4 Staircase connections",
+			"file": "/api/lessonbuilder/lesson-52/sgf/2f146643-e205-5a49-a3f4-ec08b2fb1ddf",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[hf][ig]AW[gf][hg]C[Connecting solidly to leave no weakness is usually the prerogative of the attacker. We call the shape in the left-hand diagram a staircase connection. (Right) The result here is one seen in 7.1 The idea is therefore related to extending after a cross-cut (see 13.2 also): depending on the ladder Black 1 here may turn out to be superfluous, or better played as atari at 2.\n\nBlack to play. Find the next move.];B[if]TE[1]LB[if:1]C[Connecting solidly to leave no weakness is usually the prerogative of the attacker. We call the shape in the left-hand diagram a staircase connection. (Right) The result here is one seen in 7.1 The idea is therefore related to extending after a cross-cut (see 13.2 also): depending on the ladder Black 1 here may turn out to be superfluous, or better played as atari at 2.])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-7",
+				"shape",
+				"connection",
+				"cut",
+				"hane"
+			],
+			"conceptReferences": [
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/crosscut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/connection"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/atari"
+				},
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "7.4 Staircase connections",
+		"rank": "10k",
+		"lessonNumber": 52,
+		"content": "Connecting solidly to leave no weakness is usually the prerogative of the attacker. We call the shape in the left-hand diagram a staircase connection. (Right) The result here is one seen in 7.1 The idea is therefore related to extending after a cross-cut (see 13.2 also): depending on the ladder Black 1 here may turn out to be superfluous, or better played as atari at 2. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-52",
+			"lessonNumber": 52,
+			"lessonTitle": "7.4 Staircase connections",
+			"introSgf": "/api/lessonbuilder/lesson-52/sgf/ab0e055f-df77-5317-be0a-4ce4473d546f",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-52/sgf/2f146643-e205-5a49-a3f4-ec08b2fb1ddf"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-52"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-7",
+		"shape",
+		"connection",
+		"cut",
+		"hane"
+	],
+	"conceptReferences": [
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/crosscut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/connection"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/atari"
+		},
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 7,
+		"chapterTitle": "Eight Faces of Cutting",
+		"section": "7.4",
+		"sectionTitle": "7.4 Staircase connections",
+		"anchor": "c7s4",
+		"figures": [
+			"c7s4-f1",
+			"c7s4-f2",
+			"c7s4-f3",
+			"c7s4-f4"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "Connecting solidly to leave no weakness is usually the prerogative of the attacker. We call the shape in the left-hand diagram a staircase connection. (Right) The result here is one seen in 7.1 The idea is therefore related to extending after a cross-cut (see 13.2 also): depending on the ladder Black 1 here may turn out to be superfluous, or better played as atari at 2.",
+					"figures": [
+						{
+							"id": "c7s4-f1",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[hf][ig]AW[gf][hg];B[if]LB[if:1])"
+						},
+						{
+							"id": "c7s4-f2",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[hf][ig]AW[gf][hg];B[gg]LB[gg:1];W[hh]LB[hh:2];B[if]LB[if:3];LB[gg:1][hh:2][if:3])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Let’s compare Black 10 here, which may seem slow, to double hane at 11 (next diagram). In fact White is in a mess after Black 16, and Black solid.",
+					"figures": [
+						{
+							"id": "c7s4-f3",
+							"caption": "",
+							"moves": 16,
+							"steps": 17,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[da][dg][ja][jg][pa][pg];W[fh]LB[fh:1];B[eh]LB[eh:2];W[fg]LB[fg:3];B[de]LB[de:4];W[ih]LB[ih:5];B[ig]LB[ig:6];W[jh]LB[jh:7];B[kh]LB[kh:8];W[ki]LB[ki:9];B[kg]LB[kg:10];W[li]LB[li:11];B[hh]LB[hh:12];W[hi]LB[hi:13];B[gi]LB[gi:14];W[gh]LB[gh:15];B[hg]LB[hg:16];LB[de:4][eh:2][fg:3][fh:1][gh:15][gi:14][hg:16][hh:12][hi:13][ig:6][ih:5][jh:7][kg:10][kh:8][ki:9][li:11])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Following 4.1 blindly in this case isn’t as good. After 10 White is alive, and has the cut at A to aim at. If Black wants to play double hane, a second hane play at 7, at the other end of White’s two-stone chain, must come first.",
+					"figures": [
+						{
+							"id": "c7s4-f4",
+							"caption": "",
+							"moves": 10,
+							"steps": 11,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[da][de][dg][eh][ig][ja][jg][kh][pa][pg]AW[fg][fh][ih][jh][ki];B[li]LB[li:1];W[lh]LB[lh:2];B[kg]LB[kg:3];W[mi]LB[mi:4];B[ji]LB[ji:5];W[lj]LB[lj:6];B[hh]LB[hh:7];W[ii]LB[ii:8];B[hi]LB[hi:9];W[jj]LB[jj:10];AB[ji][li]LB[hg:A][hh:7][hi:9][ii:8][ji:5][jj:10][kg:3][lh:2][li:1][lj:6][mi:4])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": [
+		{
+			"fromChapter": 7,
+			"fromSection": "7.4",
+			"fromAnchor": "c7s4",
+			"fromLessonAnchor": "c7s4",
+			"label": "7.1",
+			"href": "#c7s1",
+			"toChapter": 7,
+			"toSection": "7.1",
+			"toAnchor": "c7s1",
+			"toLesson": "7 - Eight Faces of Cutting/lesson-49.json",
+			"context": "Connecting solidly to leave no weakness is usually the prerogative of the attacker. We call the shape in the left-hand diagram a staircase connection. (Right) The result here is one seen in 7.1 The idea is therefore related to extending after a cross-cut (see 13.2 also): depending on the ladder Black 1 here may turn out to be superfluous, or better played as atari at 2."
+		},
+		{
+			"fromChapter": 7,
+			"fromSection": "7.4",
+			"fromAnchor": "c7s4",
+			"fromLessonAnchor": "c7s4",
+			"label": "13.2",
+			"href": "ch13.xhtml#c13s2",
+			"toChapter": 13,
+			"toSection": "13.2",
+			"toAnchor": "c13s2",
+			"toLesson": "13 - Theory Applying to Effective Play/lesson-79.json",
+			"context": "Connecting solidly to leave no weakness is usually the prerogative of the attacker. We call the shape in the left-hand diagram a staircase connection. (Right) The result here is one seen in 7.1 The idea is therefore related to extending after a cross-cut (see 13.2 also): depending on the ladder Black 1 here may turn out to be superfluous, or better played as atari at 2."
+		},
+		{
+			"fromChapter": 7,
+			"fromSection": "7.4",
+			"fromAnchor": "c7s4",
+			"fromLessonAnchor": "c7s4",
+			"label": "4.1",
+			"href": "ch4.xhtml#c4s1",
+			"toChapter": 4,
+			"toSection": "4.1",
+			"toAnchor": "c4s1",
+			"toLesson": "4 - Starting from Hane/lesson-30.json",
+			"context": "Following 4.1 blindly in this case isn’t as good. After 10 White is alive, and has the cut at A to aim at. If Black wants to play double hane, a second hane play at 7, at the other end of White’s two-stone chain, must come first."
+		}
+	]
+}

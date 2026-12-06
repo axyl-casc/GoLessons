@@ -1,0 +1,177 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-14",
+	"title": "1.1 Three strong shapes",
+	"rank": "10k",
+	"level": null,
+	"description": "This chapter introduces a number of strong shapes. Strong shape isn’t the only kind of good shape, but this is a place to start. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 14,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "60b90815-87ee-59ee-a54c-65f974dfb98c",
+			"type": "lesson",
+			"title": "Guided lesson: 1.1 Three strong shapes",
+			"file": "/api/lessonbuilder/lesson-14/sgf/60b90815-87ee-59ee-a54c-65f974dfb98c",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gh][gj][hh][ij]C[Shape Up! Chapter 1: Table Shapes\n\n1.1 Three strong shapes];C[This chapter introduces a number of strong shapes. Strong shape isn’t the only kind of good shape, but this is a place to start.];C[Figure 1];AB[ii]C[Figure 2];AE[ii][ij]AB[hj]C[Figure 3];C[(Left) The basic table shape. (Centre) The double table, a perfect eye shape, and made up of two superposed table shapes, the second one marked. (Right) The bamboo joint, differing from the table shape only as marked.];AE[gh][gj][hh][hj]AB[cb][db][dc][eb][fc]AW[bc][cc][cf][dd][ec][ed]C[Figure 4];B[fd]LB[fd:1];W[ef]LB[ef:2];LB[ef:2][fd:1];TR[ef]C[Figure 5];W[fe]LB[fe:1]TR[ef];B[ge]LB[ge:2]TR[ef];W[gf]LB[gf:3]TR[ef];B[he]LB[he:4]TR[ef];W[hf]LB[hf:5]TR[ef];B[ie]LB[ie:6]TR[ef];LB[fe:1][ge:2][gf:3][he:4][hf:5][ie:6]TR[ef];C[(Left) When White plays 2 here, the White group develops perfect shape. (Right) If White’s strategy requires subsequent plays pushing in the centre, they are easy to find, and the ○ stone is exactly placed.])"
+		},
+		{
+			"id": "113b97c7-f80d-5ec5-a248-393be95065a7",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 1.1 Three strong shapes",
+			"file": "/api/lessonbuilder/lesson-14/sgf/113b97c7-f80d-5ec5-a248-393be95065a7",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cb][db][dc][eb][fc]AW[bc][cc][cf][dd][ec][ed]C[This chapter introduces a number of strong shapes. Strong shape isn’t the only kind of good shape, but this is a place to start.\n\nBlack to play. Find the next move.];B[fd]TE[1]LB[fd:1]C[(Left) When White plays 2 here, the White group develops perfect shape. (Right) If White’s strategy requires subsequent plays pushing in the centre, they are easy to find, and the ○ stone is exactly placed.];W[ef]LB[ef:2])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-1",
+				"shape",
+				"eye"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/high_table1"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/bamboo_joint"
+				},
+				{
+					"type": "concept",
+					"id": "terms/eye"
+				},
+				{
+					"type": "concept",
+					"id": "terms/false-eye"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "1.1 Three strong shapes",
+		"rank": "10k",
+		"lessonNumber": 14,
+		"content": "This chapter introduces a number of strong shapes. Strong shape isn’t the only kind of good shape, but this is a place to start. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-14",
+			"lessonNumber": 14,
+			"lessonTitle": "1.1 Three strong shapes",
+			"introSgf": "/api/lessonbuilder/lesson-14/sgf/60b90815-87ee-59ee-a54c-65f974dfb98c",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-14/sgf/113b97c7-f80d-5ec5-a248-393be95065a7"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-14"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-1",
+		"shape",
+		"eye"
+	],
+	"conceptReferences": [
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/high_table1"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/bamboo_joint"
+		},
+		{
+			"type": "concept",
+			"id": "terms/eye"
+		},
+		{
+			"type": "concept",
+			"id": "terms/false-eye"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 1,
+		"chapterTitle": "Table Shapes",
+		"section": "1.1",
+		"sectionTitle": "1.1 Three strong shapes",
+		"anchor": "c1s1",
+		"figures": [
+			"c1s1-f1",
+			"c1s1-f2",
+			"c1s1-f3",
+			"c1s1-f4",
+			"c1s1-f5"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "This chapter introduces a number of strong shapes. Strong shape isn’t the only kind of good shape, but this is a place to start.",
+			"groups": [
+				{
+					"heading": "",
+					"text": "(Left) The basic table shape. (Centre) The double table, a perfect eye shape, and made up of two superposed table shapes, the second one marked. (Right) The bamboo joint, differing from the table shape only as marked.",
+					"figures": [
+						{
+							"id": "c1s1-f1",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gh][gj][hh][ij])"
+						},
+						{
+							"id": "c1s1-f2",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gh][gj][hh][ii][ij]TR[gh][gj][ii][ij])"
+						},
+						{
+							"id": "c1s1-f3",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gh][gj][hh][hj]TR[hj])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) When White plays 2 here, the White group develops perfect shape. (Right) If White’s strategy requires subsequent plays pushing in the centre, they are easy to find, and the ○ stone is exactly placed.",
+					"figures": [
+						{
+							"id": "c1s1-f4",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cb][db][dc][eb][fc]AW[bc][cc][cf][dd][ec][ed];B[fd]LB[fd:1];W[ef]LB[ef:2];LB[ef:2][fd:1])"
+						},
+						{
+							"id": "c1s1-f5",
+							"caption": "",
+							"moves": 6,
+							"steps": 7,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cb][db][dc][eb][fc][fd]AW[bc][cc][cf][dd][ec][ed][ef]TR[ef];W[fe]LB[fe:1]TR[ef];B[ge]LB[ge:2]TR[ef];W[gf]LB[gf:3]TR[ef];B[he]LB[he:4]TR[ef];W[hf]LB[hf:5]TR[ef];B[ie]LB[ie:6]TR[ef];LB[fe:1][ge:2][gf:3][he:4][hf:5][ie:6]TR[ef])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": []
+}

@@ -1,0 +1,232 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-64",
+	"title": "9.3 About sector lines and the mid-point",
+	"rank": "1k",
+	"level": null,
+	"description": "An aspect of the middlegame in which escape is very important is reduction play. This is a schematic example. Black has two perfect walls. Where should White play to reduce Black’s framework? The line with the letters on is equidistant from the walls; this makes sense in terms of the proverb stay away from thickness. Experience shows that point C is deep enough. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 64,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "30f570b1-445b-5b37-842a-938420e042c8",
+			"type": "lesson",
+			"title": "Guided lesson: 9.3 About sector lines and the mid-point",
+			"file": "/api/lessonbuilder/lesson-64/sgf/30f570b1-445b-5b37-842a-938420e042c8",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ff][fg][fh][fi][fj][fk][nc][nd][ne][nf][ng][nh][ni][nj][nk]LB[jb:A][jc:B][jd:C][je:D][jf:E][jg:F]C[Shape Up! Chapter 9: Escapology\n\n9.3 About sector lines and the mid-point];LB[jb:A][jc:B][jd:C][je:D][jf:E][jg:F]C[Figure 1];C[An aspect of the middlegame in which escape is very important is reduction play. This is a schematic example. Black has two perfect walls. Where should White play to reduce Black’s framework? The line with the letters on is equidistant from the walls; this makes sense in terms of the proverb stay away from thickness. Experience shows that point C is deep enough.];C[Figure 2];W[je]LB[je:1];B[jc]LB[jc:2];W[he]LB[he:3];B[gd]LB[gd:4];W[ic]LB[ic:5];LB[gd:4][he:3][ic:5][jc:2][je:1];C[The immediate problem with D is the capping play. Here it seems that White may make an escape with 3 and 5.];AE[fh][fi][fj][fk][ic][nh][ni][nj][nk]C[Figure 3];W[ic]LB[ic:5];B[id]LB[id:6];W[jd]LB[jd:7];B[ib]LB[ib:8];W[hc]LB[hc:9];B[hd]LB[hd:10];W[kc]LB[kc:11];B[jb]LB[jb:12];W[ld]LB[ld:13];B[lb]LB[lb:14];LB[hc:9][hd:10][ib:8][ic:5][id:6][jb:12][jd:7][kc:11][lb:14][ld:13];C[Black brings the strength of the wall on the right to bear. The combination of 8 and 10 is powerful, and it seems likely that White will die.];AE[ff][gd][hc][hd][he][ib][ic][id][jb][jc][jd][je][kc][lb][ld][nc]AB[fh][fi][fj][fk][fl][nh][ni][nj][nk][nl]C[Figure 4];W[je]LB[je:1];B[jc]LB[jc:2];W[he]LB[he:3];B[fe]LB[fe:4];W[ic]LB[ic:5];LB[fe:4][he:3][ic:5][jc:2][je:1];C[White’s play at C is much more comfortable, when Black caps. White 1 played this deep cannot be shut in by force.\n\nThat doesn’t mean that C is correct; a play at B might be sensible, with Black’s walls being so perfect. There is some discussion at the end of Chapter 13 about these decisions, and counting.];AE[fe][fl][he][ic][jc][je][nl]AB[ff][nc]C[Figure 5];C[Now we have drawn in the sector line (in the sense of Bruce Wilcox), joining the tops of Black’s walls. It passes between points C and D. Very often the play at or just outside the mid-point of the sector line is the correct one for reduction. There are rather too many configurations to study, so this sort of rule-of-thumb may be helpful. It complements the variations listed in 9.2.\n\nA sector line, being a line drawn between stones of the same colour, differs from the gain lines of Chapter 5. Bold escapes must cut across sector lines. There are two parts of the rule to explain. One aspect of the mid-point rule is respect for the existing lines, so when capped you need only cross freshly created ones. Looking at the central point assumes, until told otherwise, that Black’s walls are equally strong. If there is a noticeable weakness in one of the walls, common sense (converse to ‘stay away from thickness’) says you should bias your play more to that side. (Example in section 15.2, A large-scale example.)])"
+		},
+		{
+			"id": "6da46d52-6360-59a7-9f8c-a4c474bed562",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 9.3 About sector lines and the mid-point",
+			"file": "/api/lessonbuilder/lesson-64/sgf/6da46d52-6360-59a7-9f8c-a4c474bed562",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ff][fg][fh][fi][fj][fk][nc][nd][ne][nf][ng][nh][ni][nj][nk]C[An aspect of the middlegame in which escape is very important is reduction play. This is a schematic example. Black has two perfect walls. Where should White play to reduce Black’s framework? The line with the letters on is equidistant from the walls; this makes sense in terms of the proverb stay away from thickness. Experience shows that point C is deep enough.\n\nWhite to play. Find the next move.];W[je]TE[1]LB[je:1]C[The immediate problem with D is the capping play. Here it seems that White may make an escape with 3 and 5.];B[jc]LB[jc:2];W[he]LB[he:3];B[gd]LB[gd:4];W[ic]LB[ic:5])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-9",
+				"cut",
+				"reduction"
+			],
+			"conceptReferences": [
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/cap"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/reduction"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "9.3 About sector lines and the mid-point",
+		"rank": "1k",
+		"lessonNumber": 64,
+		"content": "An aspect of the middlegame in which escape is very important is reduction play. This is a schematic example. Black has two perfect walls. Where should White play to reduce Black’s framework? The line with the letters on is equidistant from the walls; this makes sense in terms of the proverb stay away from thickness. Experience shows that point C is deep enough. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-64",
+			"lessonNumber": 64,
+			"lessonTitle": "9.3 About sector lines and the mid-point",
+			"introSgf": "/api/lessonbuilder/lesson-64/sgf/30f570b1-445b-5b37-842a-938420e042c8",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-64/sgf/6da46d52-6360-59a7-9f8c-a4c474bed562"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-64"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-9",
+		"cut",
+		"reduction"
+	],
+	"conceptReferences": [
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/cap"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/reduction"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 9,
+		"chapterTitle": "Escapology",
+		"section": "9.3",
+		"sectionTitle": "9.3 About sector lines and the mid-point",
+		"anchor": "c9s3",
+		"figures": [
+			"c9s3-f1",
+			"c9s3-f2",
+			"c9s3-f3",
+			"c9s3-f4",
+			"c9s3-f5"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "An aspect of the middlegame in which escape is very important is reduction play. This is a schematic example. Black has two perfect walls. Where should White play to reduce Black’s framework? The line with the letters on is equidistant from the walls; this makes sense in terms of the proverb stay away from thickness. Experience shows that point C is deep enough.",
+					"figures": [
+						{
+							"id": "c9s3-f1",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ff][fg][fh][fi][fj][fk][nc][nd][ne][nf][ng][nh][ni][nj][nk]LB[jb:A][jc:B][jd:C][je:D][jf:E][jg:F])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "The immediate problem with D is the capping play. Here it seems that White may make an escape with 3 and 5.",
+					"figures": [
+						{
+							"id": "c9s3-f2",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ff][fg][fh][fi][fj][fk][nc][nd][ne][nf][ng][nh][ni][nj][nk];W[je]LB[je:1];B[jc]LB[jc:2];W[he]LB[he:3];B[gd]LB[gd:4];W[ic]LB[ic:5];LB[gd:4][he:3][ic:5][jc:2][je:1])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Black brings the strength of the wall on the right to bear. The combination of 8 and 10 is powerful, and it seems likely that White will die.",
+					"figures": [
+						{
+							"id": "c9s3-f3",
+							"caption": "",
+							"moves": 10,
+							"steps": 11,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ff][fg][gd][jc][nc][nd][ne][nf][ng]AW[he][je];W[ic]LB[ic:5];B[id]LB[id:6];W[jd]LB[jd:7];B[ib]LB[ib:8];W[hc]LB[hc:9];B[hd]LB[hd:10];W[kc]LB[kc:11];B[jb]LB[jb:12];W[ld]LB[ld:13];B[lb]LB[lb:14];LB[hc:9][hd:10][ib:8][ic:5][id:6][jb:12][jd:7][kc:11][lb:14][ld:13])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "White’s play at C is much more comfortable, when Black caps. White 1 played this deep cannot be shut in by force.\n\nThat doesn’t mean that C is correct; a play at B might be sensible, with Black’s walls being so perfect. There is some discussion at the end of Chapter 13 about these decisions, and counting.",
+					"figures": [
+						{
+							"id": "c9s3-f4",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[fg][fh][fi][fj][fk][fl][nd][ne][nf][ng][nh][ni][nj][nk][nl];W[je]LB[je:1];B[jc]LB[jc:2];W[he]LB[he:3];B[fe]LB[fe:4];W[ic]LB[ic:5];LB[fe:4][he:3][ic:5][jc:2][je:1])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Now we have drawn in the sector line (in the sense of Bruce Wilcox), joining the tops of Black’s walls. It passes between points C and D. Very often the play at or just outside the mid-point of the sector line is the correct one for reduction. There are rather too many configurations to study, so this sort of rule-of-thumb may be helpful. It complements the variations listed in 9.2.\n\nA sector line, being a line drawn between stones of the same colour, differs from the gain lines of Chapter 5. Bold escapes must cut across sector lines. There are two parts of the rule to explain. One aspect of the mid-point rule is respect for the existing lines, so when capped you need only cross freshly created ones. Looking at the central point assumes, until told otherwise, that Black’s walls are equally strong. If there is a noticeable weakness in one of the walls, common sense (converse to ‘stay away from thickness’) says you should bias your play more to that side. (Example in section 15.2, A large-scale example.)",
+					"figures": [
+						{
+							"id": "c9s3-f5",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ff][fg][fh][fi][fj][fk][nc][nd][ne][nf][ng][nh][ni][nj][nk]LB[jd:C][je:D])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": [
+		{
+			"fromChapter": 9,
+			"fromSection": "9.3",
+			"fromAnchor": "c9s3",
+			"fromLessonAnchor": "c9s3",
+			"label": "Chapter 13",
+			"href": "ch13.xhtml",
+			"toChapter": 13,
+			"toSection": "",
+			"toAnchor": "",
+			"toLesson": "13 - Theory Applying to Effective Play/lesson-79.json",
+			"context": "That doesn’t mean that C is correct; a play at B might be sensible, with Black’s walls being so perfect. There is some discussion at the end of Chapter 13 about these decisions, and counting."
+		},
+		{
+			"fromChapter": 9,
+			"fromSection": "9.3",
+			"fromAnchor": "c9s3",
+			"fromLessonAnchor": "c9s3",
+			"label": "9.2",
+			"href": "#c9s2",
+			"toChapter": 9,
+			"toSection": "9.2",
+			"toAnchor": "c9s2",
+			"toLesson": "9 - Escapology/lesson-63.json",
+			"context": "Now we have drawn in the sector line (in the sense of Bruce Wilcox), joining the tops of Black’s walls. It passes between points C and D. Very often the play at or just outside the mid-point of the sector line is the correct one for reduction. There are rather too many configurations to study, so this sort of rule-of-thumb may be helpful. It complements the variations listed in 9.2."
+		},
+		{
+			"fromChapter": 9,
+			"fromSection": "9.3",
+			"fromAnchor": "c9s3",
+			"fromLessonAnchor": "c9s3",
+			"label": "Chapter 5",
+			"href": "ch5.xhtml",
+			"toChapter": 5,
+			"toSection": "",
+			"toAnchor": "",
+			"toLesson": "5 - Close Range Play 2/lesson-39.json",
+			"context": "A sector line, being a line drawn between stones of the same colour, differs from the gain lines of Chapter 5. Bold escapes must cut across sector lines. There are two parts of the rule to explain. One aspect of the mid-point rule is respect for the existing lines, so when capped you need only cross freshly created ones. Looking at the central point assumes, until told otherwise, that Black’s walls are equally strong. If there is a noticeable weakness in one of the walls, common sense (converse to ‘stay away from thickness’) says you should bias your play more to that side. (Example in section"
+		},
+		{
+			"fromChapter": 9,
+			"fromSection": "9.3",
+			"fromAnchor": "c9s3",
+			"fromLessonAnchor": "c9s3",
+			"label": "15.2, A large-scale example",
+			"href": "ch15.xhtml#c15s2",
+			"toChapter": 15,
+			"toSection": "15.2",
+			"toAnchor": "c15s2",
+			"toLesson": "15 - Sabaki/lesson-89.json",
+			"context": "A sector line, being a line drawn between stones of the same colour, differs from the gain lines of Chapter 5. Bold escapes must cut across sector lines. There are two parts of the rule to explain. One aspect of the mid-point rule is respect for the existing lines, so when capped you need only cross freshly created ones. Looking at the central point assumes, until told otherwise, that Black’s walls are equally strong. If there is a noticeable weakness in one of the walls, common sense (converse to ‘stay away from thickness’) says you should bias your play more to that side. (Example in section"
+		}
+	]
+}

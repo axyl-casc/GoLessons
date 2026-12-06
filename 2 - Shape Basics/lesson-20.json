@@ -1,0 +1,398 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-20",
+	"title": "2.2 Empty triangles – every dog has its day",
+	"rank": "10k",
+	"level": null,
+	"description": "Those who have learned as axiomatic that the empty triangle – this ● shape, in which the point A isn’t occupied by a White stone – is a bad shape, may be surprised later to find that it has some possible advantages. From the point of view of 2.1, that’s a matter of seeing how it matches the needs of the position. To start with, two reasons that the empty triangle is considered a bad shape. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 20,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "8d16e2bb-ccb6-5dc9-b346-7a8dd0da5404",
+			"type": "lesson",
+			"title": "Guided lesson: 2.2 Empty triangles – every dog has its day",
+			"file": "/api/lessonbuilder/lesson-20/sgf/8d16e2bb-ccb6-5dc9-b346-7a8dd0da5404",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[he][hf][ie]LB[if:A]TR[he][hf][ie]C[Shape Up! Chapter 2: Shape Basics\n\n2.2 Empty triangles – every dog has its day];LB[if:A]TR[he][hf][ie]C[Figure 1];C[Those who have learned as axiomatic that the empty triangle – this ● shape, in which the point A isn’t occupied by a White stone – is a bad shape, may be surprised later to find that it has some possible advantages. From the point of view of 2.1, that’s a matter of seeing how it matches the needs of the position.];C[To start with, two reasons that the empty triangle is considered a bad shape.];AE[he][hf][ie]AB[gj][hi]C[Figure 2];C[Figure 3];W[gi]LB[gi:1];B[hj]LB[hj:2];LB[gi:1][hj:2];C[Firstly, it is inefficient. If Black makes the diagonal shape in the left-hand diagram, the two stones are already connected. If White plays 1 in the right-hand diagram Black can connect with 2; and vice versa.];AE[gj][hj]AB[fi][gi]C[Figure 4];AE[fi]AB[gj]C[Figure 5];C[Secondly the shape formed is short of liberties. Three stones in a line (left) have an initial eight liberties. In the empty triangle (right) they have only seven. This difference may appear to be quite small, but soon makes itself felt in any close fighting.];AB[fi]C[Figure 6];AE[fi]AB[hj]C[Figure 7];C[(Left) This shape has two empty triangles in it, and has no extra liberties to show for the fourth stone. (Right) The 2x2 block is just as short of liberties, but is also very clearly an inefficient shape that uses stones badly.];AE[gi][gj][hi][hj]AB[gq][hp][iq]AW[ep][fp][gp][hq][hr]C[Figure 8];B[jp]LB[jp:1];W[ir]LB[ir:2];B[jr]LB[jr:3];W[kq]LB[kq:4];B[jq]LB[jq:5];W[ho]LB[ho:6];B[ip]LB[ip:7];W[gr]LB[gr:8];LB[gr:8][ho:6][ip:7][ir:2][jp:1][jq:5][jr:3][kq:4];AE[ep][fp][gp][gq][gr][ho][hp][hq][hr][ip][iq][ir][jp][jq][jr][kq]AB[ab][bb][cc][dc][ec]AW[bc][bd][cd][dd][ed][fb][fc]C[Figure 9];B[eb]LB[eb:1];W[da]LB[da:2];LB[da:2][eb:1];C[Some practical cases. (Left) Gross inefficiency: Black should just play 1 at 7. (Right) Black 1 is wrong and White 2 kills the corner; Black could live by playing the key point 2 (cf. 4.6).];AE[ab][bb][bc][bd][cc][cd][da][dc][dd][eb][ec][ed][fb][fc]AB[cl][cn][dm][do][eq][fq][go][gp][hq]AW[dn][dp][dq][en][ep][fo][fp][gn][ip]C[Figure 10];W[iq]LB[iq:1];B[ho]LB[ho:2];LB[ho:2][iq:1];AE[cl][cn][dm][dn][do][dp][dq][en][ep][eq][fo][fp][fq][gn][go][gp][ho][hq][ip][iq]AB[hg][if][ih][jg][ji]AW[gf][gg][hf][hh][ie][ii]C[Figure 11];B[jf]LB[ig:A][jf:1][jh:B];C[For contrast, two examples of empty triangles as fine shape. (Left) Black 2 avoids being shut in. (Right) If Black cannot fight the ko, this play 1 starts to looks good after White A, Black B.];C[While an empty triangle is bad shape more often than not, it seems impossible to give an exhaustive list of cases where it may qualify as good shape. There are examples in sections 1.2, 2.4, 3.5, 4.2, 7.1, 8.3, 12.2, 14.3, and 15.1, and at the start of Chapter 15.])"
+		},
+		{
+			"id": "6927a752-d148-5b4e-8d24-08619b368324",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 2.2 Empty triangles – every dog has its day",
+			"file": "/api/lessonbuilder/lesson-20/sgf/6927a752-d148-5b4e-8d24-08619b368324",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[gj][hi]C[Those who have learned as axiomatic that the empty triangle – this ● shape, in which the point A isn’t occupied by a White stone – is a bad shape, may be surprised later to find that it has some possible advantages. From the point of view of 2.1, that’s a matter of seeing how it matches the needs of the position.\n\nTo start with, two reasons that the empty triangle is considered a bad shape.\n\nWhite to play. Find the next move.];W[gi]TE[1]LB[gi:1]C[Firstly, it is inefficient. If Black makes the diagonal shape in the left-hand diagram, the two stones are already connected. If White plays 1 in the right-hand diagram Black can connect with 2; and vice versa.];B[hj]LB[hj:2])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-2",
+				"shape",
+				"liberties"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/liberties"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/empty_triangle"
+				},
+				{
+					"type": "concept",
+					"id": "terms/connection"
+				},
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "2.2 Empty triangles – every dog has its day",
+		"rank": "10k",
+		"lessonNumber": 20,
+		"content": "Those who have learned as axiomatic that the empty triangle – this ● shape, in which the point A isn’t occupied by a White stone – is a bad shape, may be surprised later to find that it has some possible advantages. From the point of view of 2.1, that’s a matter of seeing how it matches the needs of the position. To start with, two reasons that the empty triangle is considered a bad shape. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-20",
+			"lessonNumber": 20,
+			"lessonTitle": "2.2 Empty triangles – every dog has its day",
+			"introSgf": "/api/lessonbuilder/lesson-20/sgf/8d16e2bb-ccb6-5dc9-b346-7a8dd0da5404",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-20/sgf/6927a752-d148-5b4e-8d24-08619b368324"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-20"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-2",
+		"shape",
+		"liberties"
+	],
+	"conceptReferences": [
+		{
+			"type": "concept",
+			"id": "terms/liberties"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/empty_triangle"
+		},
+		{
+			"type": "concept",
+			"id": "terms/connection"
+		},
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 2,
+		"chapterTitle": "Shape Basics",
+		"section": "2.2",
+		"sectionTitle": "2.2 Empty triangles – every dog has its day",
+		"anchor": "c2s2",
+		"figures": [
+			"c2s2-f1",
+			"c2s2-f2",
+			"c2s2-f3",
+			"c2s2-f4",
+			"c2s2-f5",
+			"c2s2-f6",
+			"c2s2-f7",
+			"c2s2-f8",
+			"c2s2-f9",
+			"c2s2-f10",
+			"c2s2-f11"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "Those who have learned as axiomatic that the empty triangle – this ● shape, in which the point A isn’t occupied by a White stone – is a bad shape, may be surprised later to find that it has some possible advantages. From the point of view of 2.1, that’s a matter of seeing how it matches the needs of the position.\n\nTo start with, two reasons that the empty triangle is considered a bad shape.",
+					"figures": [
+						{
+							"id": "c2s2-f1",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[he][hf][ie]LB[if:A]TR[he][hf][ie])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Firstly, it is inefficient. If Black makes the diagonal shape in the left-hand diagram, the two stones are already connected. If White plays 1 in the right-hand diagram Black can connect with 2; and vice versa.",
+					"figures": [
+						{
+							"id": "c2s2-f2",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gj][hi])"
+						},
+						{
+							"id": "c2s2-f3",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[gj][hi];W[gi]LB[gi:1];B[hj]LB[hj:2];LB[gi:1][hj:2])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Secondly the shape formed is short of liberties. Three stones in a line (left) have an initial eight liberties. In the empty triangle (right) they have only seven. This difference may appear to be quite small, but soon makes itself felt in any close fighting.",
+					"figures": [
+						{
+							"id": "c2s2-f4",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[fi][gi][hi]LB[ei:x][fh:x][fj:x][gh:x][gj:x][hh:x][hj:x][ii:x])"
+						},
+						{
+							"id": "c2s2-f5",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gi][gj][hi]LB[fi:x][fj:x][gh:x][gk:x][hh:x][hj:x][ii:x])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) This shape has two empty triangles in it, and has no extra liberties to show for the fourth stone. (Right) The 2x2 block is just as short of liberties, but is also very clearly an inefficient shape that uses stones badly.",
+					"figures": [
+						{
+							"id": "c2s2-f6",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[fi][gi][gj][hi]LB[ei:x][fh:x][fj:x][gh:x][gk:x][hh:x][hj:x][ii:x])"
+						},
+						{
+							"id": "c2s2-f7",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gi][gj][hi][hj]LB[fi:x][fj:x][gh:x][gk:x][hh:x][hk:x][ii:x][ij:x])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Some practical cases. (Left) Gross inefficiency: Black should just play 1 at 7. (Right) Black 1 is wrong and White 2 kills the corner; Black could live by playing the key point 2 (cf. 4.6).",
+					"figures": [
+						{
+							"id": "c2s2-f8",
+							"caption": "",
+							"moves": 8,
+							"steps": 9,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gq][hp][iq]AW[ep][fp][gp][hq][hr];B[jp]LB[jp:1];W[ir]LB[ir:2];B[jr]LB[jr:3];W[kq]LB[kq:4];B[jq]LB[jq:5];W[ho]LB[ho:6];B[ip]LB[ip:7];W[gr]LB[gr:8];LB[gr:8][ho:6][ip:7][ir:2][jp:1][jq:5][jr:3][kq:4])"
+						},
+						{
+							"id": "c2s2-f9",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ab][bb][cc][dc][ec]AW[bc][bd][cd][dd][ed][fb][fc];B[eb]LB[eb:1];W[da]LB[da:2];LB[da:2][eb:1])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "For contrast, two examples of empty triangles as fine shape. (Left) Black 2 avoids being shut in. (Right) If Black cannot fight the ko, this play 1 starts to looks good after White A, Black B.\n\nWhile an empty triangle is bad shape more often than not, it seems impossible to give an exhaustive list of cases where it may qualify as good shape. There are examples in sections 1.2, 2.4, 3.5, 4.2, 7.1, 8.3, 12.2, 14.3, and 15.1, and at the start of Chapter 15.",
+					"figures": [
+						{
+							"id": "c2s2-f10",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cl][cn][dm][do][eq][fq][go][gp][hq]AW[dn][dp][dq][en][ep][fo][fp][gn][ip];W[iq]LB[iq:1];B[ho]LB[ho:2];LB[ho:2][iq:1])"
+						},
+						{
+							"id": "c2s2-f11",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[hg][if][ih][jg][ji]AW[gf][gg][hf][hh][ie][ii];B[jf]LB[ig:A][jf:1][jh:B])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": [
+		{
+			"fromChapter": 2,
+			"fromSection": "2.2",
+			"fromAnchor": "c2s2",
+			"fromLessonAnchor": "c2s2",
+			"label": "2.1",
+			"href": "#c2s1",
+			"toChapter": 2,
+			"toSection": "2.1",
+			"toAnchor": "c2s1",
+			"toLesson": "2 - Shape Basics/lesson-19.json",
+			"context": "Those who have learned as axiomatic that the empty triangle – this ● shape, in which the point A isn’t occupied by a White stone – is a bad shape, may be surprised later to find that it has some possible advantages. From the point of view of 2.1, that’s a matter of seeing how it matches the needs of the position."
+		},
+		{
+			"fromChapter": 2,
+			"fromSection": "2.2",
+			"fromAnchor": "c2s2",
+			"fromLessonAnchor": "c2s2",
+			"label": "4.6",
+			"href": "ch4.xhtml#c4s6",
+			"toChapter": 4,
+			"toSection": "4.6",
+			"toAnchor": "c4s6",
+			"toLesson": "4 - Starting from Hane/lesson-35.json",
+			"context": "Some practical cases. (Left) Gross inefficiency: Black should just play 1 at 7. (Right) Black 1 is wrong and White 2 kills the corner; Black could live by playing the key point 2 (cf. 4.6)."
+		},
+		{
+			"fromChapter": 2,
+			"fromSection": "2.2",
+			"fromAnchor": "c2s2",
+			"fromLessonAnchor": "c2s2",
+			"label": "1.2",
+			"href": "ch1.xhtml#c1s2",
+			"toChapter": 1,
+			"toSection": "1.2",
+			"toAnchor": "c1s2",
+			"toLesson": "1 - Table Shapes/lesson-15.json",
+			"context": "While an empty triangle is bad shape more often than not, it seems impossible to give an exhaustive list of cases where it may qualify as good shape. There are examples in sections 1.2, 2.4, 3.5, 4.2, 7.1, 8.3, 12.2, 14.3, and 15.1, and at the start of Chapter 15."
+		},
+		{
+			"fromChapter": 2,
+			"fromSection": "2.2",
+			"fromAnchor": "c2s2",
+			"fromLessonAnchor": "c2s2",
+			"label": "2.4",
+			"href": "#c2s4",
+			"toChapter": 2,
+			"toSection": "2.4",
+			"toAnchor": "c2s4",
+			"toLesson": "2 - Shape Basics/lesson-22.json",
+			"context": "While an empty triangle is bad shape more often than not, it seems impossible to give an exhaustive list of cases where it may qualify as good shape. There are examples in sections 1.2, 2.4, 3.5, 4.2, 7.1, 8.3, 12.2, 14.3, and 15.1, and at the start of Chapter 15."
+		},
+		{
+			"fromChapter": 2,
+			"fromSection": "2.2",
+			"fromAnchor": "c2s2",
+			"fromLessonAnchor": "c2s2",
+			"label": "3.5",
+			"href": "ch3.xhtml#c3s5",
+			"toChapter": 3,
+			"toSection": "3.5",
+			"toAnchor": "c3s5",
+			"toLesson": "3 - Close Range Play 1/lesson-29.json",
+			"context": "While an empty triangle is bad shape more often than not, it seems impossible to give an exhaustive list of cases where it may qualify as good shape. There are examples in sections 1.2, 2.4, 3.5, 4.2, 7.1, 8.3, 12.2, 14.3, and 15.1, and at the start of Chapter 15."
+		},
+		{
+			"fromChapter": 2,
+			"fromSection": "2.2",
+			"fromAnchor": "c2s2",
+			"fromLessonAnchor": "c2s2",
+			"label": "4.2",
+			"href": "ch4.xhtml#c4s2",
+			"toChapter": 4,
+			"toSection": "4.2",
+			"toAnchor": "c4s2",
+			"toLesson": "4 - Starting from Hane/lesson-31.json",
+			"context": "While an empty triangle is bad shape more often than not, it seems impossible to give an exhaustive list of cases where it may qualify as good shape. There are examples in sections 1.2, 2.4, 3.5, 4.2, 7.1, 8.3, 12.2, 14.3, and 15.1, and at the start of Chapter 15."
+		},
+		{
+			"fromChapter": 2,
+			"fromSection": "2.2",
+			"fromAnchor": "c2s2",
+			"fromLessonAnchor": "c2s2",
+			"label": "7.1",
+			"href": "ch7.xhtml#c7s1",
+			"toChapter": 7,
+			"toSection": "7.1",
+			"toAnchor": "c7s1",
+			"toLesson": "7 - Eight Faces of Cutting/lesson-49.json",
+			"context": "While an empty triangle is bad shape more often than not, it seems impossible to give an exhaustive list of cases where it may qualify as good shape. There are examples in sections 1.2, 2.4, 3.5, 4.2, 7.1, 8.3, 12.2, 14.3, and 15.1, and at the start of Chapter 15."
+		},
+		{
+			"fromChapter": 2,
+			"fromSection": "2.2",
+			"fromAnchor": "c2s2",
+			"fromLessonAnchor": "c2s2",
+			"label": "8.3",
+			"href": "ch8.xhtml#c8s3",
+			"toChapter": 8,
+			"toSection": "8.3",
+			"toAnchor": "c8s3",
+			"toLesson": "8 - Attach-Extend Mysteries/lesson-59.json",
+			"context": "While an empty triangle is bad shape more often than not, it seems impossible to give an exhaustive list of cases where it may qualify as good shape. There are examples in sections 1.2, 2.4, 3.5, 4.2, 7.1, 8.3, 12.2, 14.3, and 15.1, and at the start of Chapter 15."
+		},
+		{
+			"fromChapter": 2,
+			"fromSection": "2.2",
+			"fromAnchor": "c2s2",
+			"fromLessonAnchor": "c2s2",
+			"label": "12.2",
+			"href": "ch12.xhtml#c12s2",
+			"toChapter": 12,
+			"toSection": "12.2",
+			"toAnchor": "c12s2",
+			"toLesson": "12 - Outnumbered/lesson-76.json",
+			"context": "While an empty triangle is bad shape more often than not, it seems impossible to give an exhaustive list of cases where it may qualify as good shape. There are examples in sections 1.2, 2.4, 3.5, 4.2, 7.1, 8.3, 12.2, 14.3, and 15.1, and at the start of Chapter 15."
+		},
+		{
+			"fromChapter": 2,
+			"fromSection": "2.2",
+			"fromAnchor": "c2s2",
+			"fromLessonAnchor": "c2s2",
+			"label": "14.3",
+			"href": "ch14.xhtml#c14s3",
+			"toChapter": 14,
+			"toSection": "14.3",
+			"toAnchor": "c14s3",
+			"toLesson": "14 - Haengma/lesson-85.json",
+			"context": "While an empty triangle is bad shape more often than not, it seems impossible to give an exhaustive list of cases where it may qualify as good shape. There are examples in sections 1.2, 2.4, 3.5, 4.2, 7.1, 8.3, 12.2, 14.3, and 15.1, and at the start of Chapter 15."
+		},
+		{
+			"fromChapter": 2,
+			"fromSection": "2.2",
+			"fromAnchor": "c2s2",
+			"fromLessonAnchor": "c2s2",
+			"label": "15.1",
+			"href": "ch15.xhtml#c15s1",
+			"toChapter": 15,
+			"toSection": "15.1",
+			"toAnchor": "c15s1",
+			"toLesson": "15 - Sabaki/lesson-88.json",
+			"context": "While an empty triangle is bad shape more often than not, it seems impossible to give an exhaustive list of cases where it may qualify as good shape. There are examples in sections 1.2, 2.4, 3.5, 4.2, 7.1, 8.3, 12.2, 14.3, and 15.1, and at the start of Chapter 15."
+		},
+		{
+			"fromChapter": 2,
+			"fromSection": "2.2",
+			"fromAnchor": "c2s2",
+			"fromLessonAnchor": "c2s2",
+			"label": "Chapter 15",
+			"href": "ch15.xhtml",
+			"toChapter": 15,
+			"toSection": "",
+			"toAnchor": "",
+			"toLesson": "15 - Sabaki/lesson-88.json",
+			"context": "While an empty triangle is bad shape more often than not, it seems impossible to give an exhaustive list of cases where it may qualify as good shape. There are examples in sections 1.2, 2.4, 3.5, 4.2, 7.1, 8.3, 12.2, 14.3, and 15.1, and at the start of Chapter 15."
+		}
+	]
+}

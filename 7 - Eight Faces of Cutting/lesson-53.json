@@ -1,0 +1,225 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-53",
+	"title": "7.5 Strike at the waist of a knight’s move",
+	"rank": "10k",
+	"level": null,
+	"description": "This is a single proverb, with a pair of recommendations. With a choice of how to cut White’s knight’s move, Black is urged to make the cutting play shown at the ‘waist’. This does depend on the ladder (right): Black needs to have a good ladder, or be happy to sacrifice the stone played (e.g section 7.1, Windmills to pancakes). Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 53,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "54a906e5-26c2-5b76-8d9d-1627995f3876",
+			"type": "lesson",
+			"title": "Guided lesson: 7.5 Strike at the waist of a knight’s move",
+			"file": "/api/lessonbuilder/lesson-53/sgf/54a906e5-26c2-5b76-8d9d-1627995f3876",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jk]AW[hk][ii]C[Shape Up! Chapter 7: Eight Faces of Cutting\n\n7.5 Strike at the waist of a knight’s move];C[Figure 1];B[hj]LB[hj:1];C[Figure 2];AW[ij]LB[ij:2];AB[ik]LB[ik:3];AW[gj]LB[gj:4];AB[hl]LB[hl:5];AE[hj]AW[hi]LB[hi:6];AB[gl]LB[gl:7];AB[hj]LB[gj:4][gl:7][hi:6][hl:5][ij:2][ik:3];C[This is a single proverb, with a pair of recommendations. With a choice of how to cut White’s knight’s move, Black is urged to make the cutting play shown at the ‘waist’. This does depend on the ladder (right): Black needs to have a good ladder, or be happy to sacrifice the stone played (e.g section 7.1, Windmills to pancakes).];AE[gj][gl][hi][hk][hl][ii][ij][ik][jk]AB[ji]AW[hj][ih]C[Figure 3];B[hi]LB[hi:1];AE[hi]C[Figure 4];B[ii]LB[ii:1];W[hi]LB[hi:2];B[hh]LB[hh:3];LB[hh:3][hi:2][ii:1];C[(Left) This is the other cut at a ‘waist’ (a mistranslated Japanese term that has stuck); again a ladder may matter. (Right) In this case however the alternative cut is also good shape.];AE[hh][hi][hj][ih][ii][ji]AB[fp][gr]AW[hq][hr]C[Figure 5];W[fq]LB[fq:1]TR[gr][hr];B[eq]LB[eq:2]TR[gr][hr];W[gq]LB[gq:3]TR[gr][hr];B[ep]LB[ep:4]TR[gr][hr];LB[ep:4][eq:2][fq:1][gp:A][gq:3]TR[gr][hr];AE[ep][eq][fp][fq][gq][gr][hq][hr]AB[pd][re]AW[qf]C[Figure 6];W[qd]LB[qd:1];B[qe]LB[qe:2];W[pe]LB[pe:3];B[pc]LB[pc:4];W[pf]LB[pf:5];B[rd]LB[rd:6];W[od]LB[od:7];B[oc]LB[oc:8];W[nd]LB[nd:9];B[mb]LB[mb:10];LB[mb:10][nd:9][nf:A][oc:8][od:7][pc:4][pe:3][pf:5][qd:1][qe:2][rd:6];C[The footsweep, seen in 5.4 and 6.4, is often the occasion for this pattern. (Left) In this case Black 2 at 3, White at A is dangerous for Black. (Right) A set pattern in the Chinese-style opening. Now A is the key point for both.])"
+		},
+		{
+			"id": "89110e2f-c80e-5e2c-a172-5dd9d4bee4f2",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 7.5 Strike at the waist of a knight’s move",
+			"file": "/api/lessonbuilder/lesson-53/sgf/89110e2f-c80e-5e2c-a172-5dd9d4bee4f2",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jk]AW[hk][ii]C[This is a single proverb, with a pair of recommendations. With a choice of how to cut White’s knight’s move, Black is urged to make the cutting play shown at the ‘waist’. This does depend on the ladder (right): Black needs to have a good ladder, or be happy to sacrifice the stone played (e.g section 7.1, Windmills to pancakes).\n\nBlack to play. Find the next move.];B[hj]TE[1]LB[hj:1]C[This is a single proverb, with a pair of recommendations. With a choice of how to cut White’s knight’s move, Black is urged to make the cutting play shown at the ‘waist’. This does depend on the ladder (right): Black needs to have a good ladder, or be happy to sacrifice the stone played (e.g section 7.1, Windmills to pancakes).])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-7",
+				"shape",
+				"cut",
+				"opening"
+			],
+			"conceptReferences": [
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/crosscut"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/knights_move_slide"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "7.5 Strike at the waist of a knight’s move",
+		"rank": "10k",
+		"lessonNumber": 53,
+		"content": "This is a single proverb, with a pair of recommendations. With a choice of how to cut White’s knight’s move, Black is urged to make the cutting play shown at the ‘waist’. This does depend on the ladder (right): Black needs to have a good ladder, or be happy to sacrifice the stone played (e.g section 7.1, Windmills to pancakes). Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-53",
+			"lessonNumber": 53,
+			"lessonTitle": "7.5 Strike at the waist of a knight’s move",
+			"introSgf": "/api/lessonbuilder/lesson-53/sgf/54a906e5-26c2-5b76-8d9d-1627995f3876",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-53/sgf/89110e2f-c80e-5e2c-a172-5dd9d4bee4f2"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-53"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-7",
+		"shape",
+		"cut",
+		"opening"
+	],
+	"conceptReferences": [
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/crosscut"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/knights_move_slide"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 7,
+		"chapterTitle": "Eight Faces of Cutting",
+		"section": "7.5",
+		"sectionTitle": "7.5 Strike at the waist of a knight’s move",
+		"anchor": "c7s5",
+		"figures": [
+			"c7s5-f1",
+			"c7s5-f2",
+			"c7s5-f3",
+			"c7s5-f4",
+			"c7s5-f5",
+			"c7s5-f6"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "This is a single proverb, with a pair of recommendations. With a choice of how to cut White’s knight’s move, Black is urged to make the cutting play shown at the ‘waist’. This does depend on the ladder (right): Black needs to have a good ladder, or be happy to sacrifice the stone played (e.g section 7.1, Windmills to pancakes).",
+					"figures": [
+						{
+							"id": "c7s5-f1",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jk]AW[hk][ii];B[hj]LB[hj:1])"
+						},
+						{
+							"id": "c7s5-f2",
+							"caption": "",
+							"moves": 0,
+							"steps": 7,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[hj][jk]AW[hk][ii];AW[ij]LB[ij:2];AB[ik]LB[ik:3];AW[gj]LB[gj:4];AB[hl]LB[hl:5];AE[hj]AW[hi]LB[hi:6];AB[gl]LB[gl:7];AB[hj]LB[gj:4][gl:7][hi:6][hl:5][ij:2][ik:3])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) This is the other cut at a ‘waist’ (a mistranslated Japanese term that has stuck); again a ladder may matter. (Right) In this case however the alternative cut is also good shape.",
+					"figures": [
+						{
+							"id": "c7s5-f3",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ji]AW[hj][ih];B[hi]LB[hi:1])"
+						},
+						{
+							"id": "c7s5-f4",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ji]AW[hj][ih];B[ii]LB[ii:1];W[hi]LB[hi:2];B[hh]LB[hh:3];LB[hh:3][hi:2][ii:1])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "The footsweep, seen in 5.4 and 6.4, is often the occasion for this pattern. (Left) In this case Black 2 at 3, White at A is dangerous for Black. (Right) A set pattern in the Chinese-style opening. Now A is the key point for both.",
+					"figures": [
+						{
+							"id": "c7s5-f5",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[fp][gr]AW[hq][hr]TR[gr][hr];W[fq]LB[fq:1]TR[gr][hr];B[eq]LB[eq:2]TR[gr][hr];W[gq]LB[gq:3]TR[gr][hr];B[ep]LB[ep:4]TR[gr][hr];LB[ep:4][eq:2][fq:1][gp:A][gq:3]TR[gr][hr])"
+						},
+						{
+							"id": "c7s5-f6",
+							"caption": "",
+							"moves": 10,
+							"steps": 11,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[pd][re]AW[qf];W[qd]LB[qd:1];B[qe]LB[qe:2];W[pe]LB[pe:3];B[pc]LB[pc:4];W[pf]LB[pf:5];B[rd]LB[rd:6];W[od]LB[od:7];B[oc]LB[oc:8];W[nd]LB[nd:9];B[mb]LB[mb:10];LB[mb:10][nd:9][nf:A][oc:8][od:7][pc:4][pe:3][pf:5][qd:1][qe:2][rd:6])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": [
+		{
+			"fromChapter": 7,
+			"fromSection": "7.5",
+			"fromAnchor": "c7s5",
+			"fromLessonAnchor": "c7s5",
+			"label": "7.1, Windmills to pancakes",
+			"href": "#c7s1",
+			"toChapter": 7,
+			"toSection": "7.1",
+			"toAnchor": "c7s1",
+			"toLesson": "7 - Eight Faces of Cutting/lesson-49.json",
+			"context": "This is a single proverb, with a pair of recommendations. With a choice of how to cut White’s knight’s move, Black is urged to make the cutting play shown at the ‘waist’. This does depend on the ladder (right): Black needs to have a good ladder, or be happy to sacrifice the stone played (e.g section 7.1, Windmills to pancakes)."
+		},
+		{
+			"fromChapter": 7,
+			"fromSection": "7.5",
+			"fromAnchor": "c7s5",
+			"fromLessonAnchor": "c7s5",
+			"label": "5.4",
+			"href": "ch5.xhtml#c5s4",
+			"toChapter": 5,
+			"toSection": "5.4",
+			"toAnchor": "c5s4",
+			"toLesson": "5 - Close Range Play 2/lesson-42.json",
+			"context": "The footsweep, seen in 5.4 and 6.4, is often the occasion for this pattern. (Left) In this case Black 2 at 3, White at A is dangerous for Black. (Right) A set pattern in the Chinese-style opening. Now A is the key point for both."
+		},
+		{
+			"fromChapter": 7,
+			"fromSection": "7.5",
+			"fromAnchor": "c7s5",
+			"fromLessonAnchor": "c7s5",
+			"label": "6.4",
+			"href": "ch6.xhtml#c6s4",
+			"toChapter": 6,
+			"toSection": "6.4",
+			"toAnchor": "c6s4",
+			"toLesson": "6 - Blocking Off/lesson-48.json",
+			"context": "The footsweep, seen in 5.4 and 6.4, is often the occasion for this pattern. (Left) In this case Black 2 at 3, White at A is dangerous for Black. (Right) A set pattern in the Chinese-style opening. Now A is the key point for both."
+		}
+	]
+}

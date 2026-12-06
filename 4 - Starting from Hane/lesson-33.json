@@ -1,0 +1,245 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-33",
+	"title": "4.4 Don’t permit the bulge",
+	"rank": "10k",
+	"level": null,
+	"description": "This formation, which may occur anywhere on the board, is explosive in shape terms. The plays 1 make a net difference of four cutting points. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 33,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "2d3b3df1-ec62-55e8-91e8-d434e3688170",
+			"type": "lesson",
+			"title": "Guided lesson: 4.4 Don’t permit the bulge",
+			"file": "/api/lessonbuilder/lesson-33/sgf/2d3b3df1-ec62-55e8-91e8-d434e3688170",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[gi][ii]AW[gh][ih]C[Shape Up! Chapter 4: Starting from Hane\n\n4.4 Don’t permit the bulge];C[Figure 1];W[hi]LB[hi:1];B[hj]LB[hj:2];W[hh]LB[hh:3];LB[hh:3][hi:1][hj:2];AE[hh][hi][hj]C[Figure 2];B[hh]LB[hh:1];W[hg]LB[hg:2];B[hi]LB[hi:3];LB[hg:2][hh:1][hi:3];C[This formation, which may occur anywhere on the board, is explosive in shape terms. The plays 1 make a net difference of four cutting points.];AE[gh][gi][hg][hh][hi][ih][ii]AB[bp][cp]AW[bq][cq][dp][eq]C[Figure 3];AE[dp]C[Figure 4];B[dp]LB[dp:1][dq:A][dr:B];C[The bulge of 3.5G, that is, the ○ stone, is a key point in many shapes. If Black 1 is played there, Black A, White B, will saddle White with two dangerous cutting points. Compare with the previous diagrams.];AE[bp][bq][cp][cq][eq]C[Figure 5];W[fq]LB[fq:1];B[jq]LB[jq:2];W[cq]LB[cq:3];B[cp]LB[cp:4];W[dq]LB[dq:5];B[fo]LB[fo:6];W[ep]LB[ep:7];B[eo]LB[eo:8];LB[cn:A][cp:4][cq:3][dq:5][eo:8][ep:7][fo:6][fq:1][jq:2];AE[eo][ep][fo]C[Figure 6];AB[ep]LB[ep:6];AW[fp]LB[fp:7];AB[fo]LB[fo:8];AW[go]LB[go:9];AB[eq]LB[eq:10];AW[er]LB[er:11];AB[dr]LB[dr:12];AW[cr]LB[cr:13];AB[fr]LB[fr:14];AE[dr]AW[ds]LB[ds:15];AB[gp]LB[gp:16];AB[dr]LB[cr:13][dr:12][ds:15][ep:6][eq:10][er:11][fo:8][fp:7][fr:14][go:9][gp:16][ip:A];C[(Left) Black 4 should really be at 5 in this case, but Black 6 is a serious shape error. White 7 sets up a White play at A, to which Black has no very good reply. This is the sort of bulge one shouldn’t permit to the opponent. (Right) Black 6 played at the bulge point guards Black’s shape and attacks White’s. If White plays 7 and 9, Black sets White a problem up to 16. Black’s pincer would now be better at A, which is why Black 4 is wrong.];AE[cp][cq][cr][dp][dq][dr][ds][ep][eq][er][fo][fp][fq][fr][go][gp][jq]AB[ge][gf][hg][hh][jg][jh]AW[gg][gh][gi][hf][hi][id][if][ke]C[Figure 7];B[jj]LB[ig:B][ih:C][ii:A][jj:1];AE[jj]C[Figure 8];W[ii]LB[ii:1][jj:D]TR[if];C[However in this position the bulge point A isn’t important for either player. Black should play at 1 as shown; Black A, White B, Black C reveals an empty triangle. (Right) White 1 overlaps in effect with the triangle stone, and violates another proverb: don’t peep both sides of a bamboo joint. It would be better placed at D, since Black has no interest in playing at 1.])"
+		},
+		{
+			"id": "781b55b3-f524-5efd-88cf-1ff2b962c403",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 4.4 Don’t permit the bulge",
+			"file": "/api/lessonbuilder/lesson-33/sgf/781b55b3-f524-5efd-88cf-1ff2b962c403",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[gi][ii]AW[gh][ih]C[This formation, which may occur anywhere on the board, is explosive in shape terms. The plays 1 make a net difference of four cutting points.\n\nWhite to play. Find the next move.];W[hi]TE[1]LB[hi:1]C[This formation, which may occur anywhere on the board, is explosive in shape terms. The plays 1 make a net difference of four cutting points.];B[hj]LB[hj:2];W[hh]LB[hh:3])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-4",
+				"shape",
+				"cut",
+				"pincer"
+			],
+			"conceptReferences": [
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/hane_at_headof2"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/bamboo_joint"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/empty_triangle"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/big_bulge"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/pincer"
+				},
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "4.4 Don’t permit the bulge",
+		"rank": "10k",
+		"lessonNumber": 33,
+		"content": "This formation, which may occur anywhere on the board, is explosive in shape terms. The plays 1 make a net difference of four cutting points. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-33",
+			"lessonNumber": 33,
+			"lessonTitle": "4.4 Don’t permit the bulge",
+			"introSgf": "/api/lessonbuilder/lesson-33/sgf/2d3b3df1-ec62-55e8-91e8-d434e3688170",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-33/sgf/781b55b3-f524-5efd-88cf-1ff2b962c403"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-33"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-4",
+		"shape",
+		"cut",
+		"pincer"
+	],
+	"conceptReferences": [
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/hane_at_headof2"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/bamboo_joint"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/empty_triangle"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/big_bulge"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/pincer"
+		},
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 4,
+		"chapterTitle": "Starting from Hane",
+		"section": "4.4",
+		"sectionTitle": "4.4 Don’t permit the bulge",
+		"anchor": "c4s4",
+		"figures": [
+			"c4s4-f1",
+			"c4s4-f2",
+			"c4s4-f3",
+			"c4s4-f4",
+			"c4s4-f5",
+			"c4s4-f6",
+			"c4s4-f7",
+			"c4s4-f8"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "This formation, which may occur anywhere on the board, is explosive in shape terms. The plays 1 make a net difference of four cutting points.",
+					"figures": [
+						{
+							"id": "c4s4-f1",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[gi][ii]AW[gh][ih];W[hi]LB[hi:1];B[hj]LB[hj:2];W[hh]LB[hh:3];LB[hh:3][hi:1][hj:2])"
+						},
+						{
+							"id": "c4s4-f2",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gi][ii]AW[gh][ih];B[hh]LB[hh:1];W[hg]LB[hg:2];B[hi]LB[hi:3];LB[hg:2][hh:1][hi:3])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "The bulge of 3.5G, that is, the ○ stone, is a key point in many shapes. If Black 1 is played there, Black A, White B, will saddle White with two dangerous cutting points. Compare with the previous diagrams.",
+					"figures": [
+						{
+							"id": "c4s4-f3",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[bp][cp]AW[bq][cq][dp][eq]TR[dp])"
+						},
+						{
+							"id": "c4s4-f4",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[bp][cp]AW[bq][cq][eq];B[dp]LB[dp:1][dq:A][dr:B])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) Black 4 should really be at 5 in this case, but Black 6 is a serious shape error. White 7 sets up a White play at A, to which Black has no very good reply. This is the sort of bulge one shouldn’t permit to the opponent. (Right) Black 6 played at the bulge point guards Black’s shape and attacks White’s. If White plays 7 and 9, Black sets White a problem up to 16. Black’s pincer would now be better at A, which is why Black 4 is wrong.",
+					"figures": [
+						{
+							"id": "c4s4-f5",
+							"caption": "",
+							"moves": 8,
+							"steps": 9,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dp];W[fq]LB[fq:1];B[jq]LB[jq:2];W[cq]LB[cq:3];B[cp]LB[cp:4];W[dq]LB[dq:5];B[fo]LB[fo:6];W[ep]LB[ep:7];B[eo]LB[eo:8];LB[cn:A][cp:4][cq:3][dq:5][eo:8][ep:7][fo:6][fq:1][jq:2])"
+						},
+						{
+							"id": "c4s4-f6",
+							"caption": "",
+							"moves": 0,
+							"steps": 12,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cp][dp][jq]AW[cq][dq][fq];AB[ep]LB[ep:6];AW[fp]LB[fp:7];AB[fo]LB[fo:8];AW[go]LB[go:9];AB[eq]LB[eq:10];AW[er]LB[er:11];AB[dr]LB[dr:12];AW[cr]LB[cr:13];AB[fr]LB[fr:14];AE[dr]AW[ds]LB[ds:15];AB[gp]LB[gp:16];AB[dr]LB[cr:13][dr:12][ds:15][ep:6][eq:10][er:11][fo:8][fp:7][fr:14][go:9][gp:16][ip:A])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "However in this position the bulge point A isn’t important for either player. Black should play at 1 as shown; Black A, White B, Black C reveals an empty triangle. (Right) White 1 overlaps in effect with the triangle stone, and violates another proverb: don’t peep both sides of a bamboo joint. It would be better placed at D, since Black has no interest in playing at 1.",
+					"figures": [
+						{
+							"id": "c4s4-f7",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ge][gf][hg][hh][jg][jh]AW[gg][gh][gi][hf][hi][id][if][ke];B[jj]LB[ig:B][ih:C][ii:A][jj:1])"
+						},
+						{
+							"id": "c4s4-f8",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ge][gf][hg][hh][jg][jh]AW[gg][gh][gi][hf][hi][id][if][ke]TR[if];W[ii]LB[ii:1][jj:D]TR[if])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": [
+		{
+			"fromChapter": 4,
+			"fromSection": "4.4",
+			"fromAnchor": "c4s4",
+			"fromLessonAnchor": "c4s4",
+			"label": "3.5G",
+			"href": "ch3.xhtml#c3s5G",
+			"toChapter": 3,
+			"toSection": "3.5",
+			"toAnchor": "c3s5G",
+			"toLesson": "3 - Close Range Play 1/lesson-29.json",
+			"context": "The bulge of 3.5G, that is, the ○ stone, is a key point in many shapes. If Black 1 is played there, Black A, White B, will saddle White with two dangerous cutting points. Compare with the previous diagrams."
+		}
+	]
+}

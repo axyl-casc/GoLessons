@@ -1,0 +1,197 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-17",
+	"title": "1.4 The high table",
+	"rank": "5k",
+	"level": null,
+	"description": "We call this more extended shape (left) the high table. (Right) White 4 makes good shape for the stones running out into the centre. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 17,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "8c1e105a-1d42-5736-9d60-4008aeffffc0",
+			"type": "lesson",
+			"title": "Guided lesson: 1.4 The high table",
+			"file": "/api/lessonbuilder/lesson-17/sgf/8c1e105a-1d42-5736-9d60-4008aeffffc0",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ge][gh][he][ih]C[Shape Up! Chapter 1: Table Shapes\n\n1.4 The high table];C[Figure 1];AE[ge][gh][he][ih]AB[cd][ce][dc][fc]AW[cf][de][df]C[Figure 2];B[di]LB[di:1];W[gf]LB[gf:2];B[fi]LB[fi:3];W[gd]LB[gd:4];LB[di:1][fi:3][gd:4][gf:2];C[We call this more extended shape (left) the high table. (Right) White 4 makes good shape for the stones running out into the centre.];AE[ce][cf][dc][df][di][fc][fi][gd][gf]AB[bf][cc][eb]AW[dd][ge]C[Figure 3];W[fc]LB[fc:1];AE[fc]C[Figure 4];W[gc]LB[gc:1];B[fd]LB[fd:2];W[fe]LB[fe:3];LB[fd:2][fe:3][gc:1];C[The high table may need a modification, to improve its strength from the side. When White wants to emphasise the top side, this is a good way (left). (Right) Playing 1 this way means Black 2 can expose some weak points.];AE[bf][cc][cd][dd][de][eb][fd][fe][gc][ge]AW[kq][po][pq][qk]C[Figure 5];B[lp]LB[lp:1];W[lq]LB[lq:2];B[mp]LB[mp:3];W[jo]LB[jo:4];B[lm]LB[lm:5];W[nm]LB[nm:6];B[kn]LB[kn:7];W[ko]LB[ko:8];B[lo]LB[lo:9];W[mn]LB[mn:10];B[ln]LB[ln:11];W[mk]LB[mk:12];LB[jo:4][kn:7][ko:8][lm:5][ln:11][lo:9][lp:1][lq:2][mk:12][mn:10][mp:3][nm:6];AE[jo][kn][ko][kq][lm][ln][lo][lp][lq][mk][mn][mp][nm][po][pq][qk]AB[hc][hd]C[Figure 6];B[kc]LB[kc:1];W[ke]LB[ke:2];LB[jb:A][jd:B][kc:1][ke:2];AE[hc][hd][kc][ke]AB[gd][ge]C[Figure 7];B[id]LB[id:1];W[if]LB[if:2];B[kd]LB[kd:3];LB[id:1][if:2][kd:3];C[(Left) Here Black gets into trouble as soon as White plays the key point 6. (Right) When a two-stone wall in the centre is developed, the two-point jump demands more foresight than the one-point jump. (Upper) After White 2 Black may find it necessary to reinforce, with a play like A or B. (Lower) If Black jumps only to 1 here, either of 2 or 3 next makes good shape.])"
+		},
+		{
+			"id": "5379c099-d009-5218-adf7-b2cfd9f0df45",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 1.4 The high table",
+			"file": "/api/lessonbuilder/lesson-17/sgf/5379c099-d009-5218-adf7-b2cfd9f0df45",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cd][ce][dc][fc]AW[cf][de][df]C[We call this more extended shape (left) the high table. (Right) White 4 makes good shape for the stones running out into the centre.\n\nBlack to play. Find the next move.];B[di]TE[1]LB[di:1]C[We call this more extended shape (left) the high table. (Right) White 4 makes good shape for the stones running out into the centre.];W[gf]LB[gf:2];B[fi]LB[fi:3];W[gd]LB[gd:4])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-1",
+				"shape",
+				"jump"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/high_table1"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/one_space_jump"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/two_space_jump"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "1.4 The high table",
+		"rank": "5k",
+		"lessonNumber": 17,
+		"content": "We call this more extended shape (left) the high table. (Right) White 4 makes good shape for the stones running out into the centre. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-17",
+			"lessonNumber": 17,
+			"lessonTitle": "1.4 The high table",
+			"introSgf": "/api/lessonbuilder/lesson-17/sgf/8c1e105a-1d42-5736-9d60-4008aeffffc0",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-17/sgf/5379c099-d009-5218-adf7-b2cfd9f0df45"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-17"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-1",
+		"shape",
+		"jump"
+	],
+	"conceptReferences": [
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/high_table1"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/one_space_jump"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/two_space_jump"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 1,
+		"chapterTitle": "Table Shapes",
+		"section": "1.4",
+		"sectionTitle": "1.4 The high table",
+		"anchor": "c1s4",
+		"figures": [
+			"c1s4-f1",
+			"c1s4-f2",
+			"c1s4-f3",
+			"c1s4-f4",
+			"c1s4-f5",
+			"c1s4-f6",
+			"c1s4-f7"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "We call this more extended shape (left) the high table. (Right) White 4 makes good shape for the stones running out into the centre.",
+					"figures": [
+						{
+							"id": "c1s4-f1",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ge][gh][he][ih])"
+						},
+						{
+							"id": "c1s4-f2",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cd][ce][dc][fc]AW[cf][de][df];B[di]LB[di:1];W[gf]LB[gf:2];B[fi]LB[fi:3];W[gd]LB[gd:4];LB[di:1][fi:3][gd:4][gf:2])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "The high table may need a modification, to improve its strength from the side. When White wants to emphasise the top side, this is a good way (left). (Right) Playing 1 this way means Black 2 can expose some weak points.",
+					"figures": [
+						{
+							"id": "c1s4-f3",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[bf][cc][cd][eb]AW[dd][de][ge];W[fc]LB[fc:1])"
+						},
+						{
+							"id": "c1s4-f4",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[bf][cc][cd][eb]AW[dd][de][ge];W[gc]LB[gc:1];B[fd]LB[fd:2];W[fe]LB[fe:3];LB[fd:2][fe:3][gc:1])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "",
+					"figures": [
+						{
+							"id": "c1s4-f5",
+							"caption": "",
+							"moves": 12,
+							"steps": 13,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AW[kq][po][pq][qk];B[lp]LB[lp:1];W[lq]LB[lq:2];B[mp]LB[mp:3];W[jo]LB[jo:4];B[lm]LB[lm:5];W[nm]LB[nm:6];B[kn]LB[kn:7];W[ko]LB[ko:8];B[lo]LB[lo:9];W[mn]LB[mn:10];B[ln]LB[ln:11];W[mk]LB[mk:12];LB[jo:4][kn:7][ko:8][lm:5][ln:11][lo:9][lp:1][lq:2][mk:12][mn:10][mp:3][nm:6])"
+						},
+						{
+							"id": "c1s4-f6",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[hc][hd];B[kc]LB[kc:1];W[ke]LB[ke:2];LB[jb:A][jd:B][kc:1][ke:2])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) Here Black gets into trouble as soon as White plays the key point 6. (Right) When a two-stone wall in the centre is developed, the two-point jump demands more foresight than the one-point jump. (Upper) After White 2 Black may find it necessary to reinforce, with a play like A or B. (Lower) If Black jumps only to 1 here, either of 2 or 3 next makes good shape.",
+					"figures": [
+						{
+							"id": "c1s4-f7",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gd][ge];B[id]LB[id:1];W[if]LB[if:2];B[kd]LB[kd:3];LB[id:1][if:2][kd:3])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": []
+}

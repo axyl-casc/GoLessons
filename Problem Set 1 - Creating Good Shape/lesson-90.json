@@ -1,0 +1,543 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-90",
+	"title": "Problem Set 1: Creating Good Shape",
+	"rank": "10k",
+	"level": null,
+	"description": "Practise the problems in Problem Set 1: Creating Good Shape. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 90,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "88a63359-af03-5f0d-9520-59a6d72c805c",
+			"type": "lesson",
+			"title": "Guided lesson: Problem Set 1",
+			"file": "/api/lessonbuilder/lesson-90/sgf/88a63359-af03-5f0d-9520-59a6d72c805c",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[bg][bi][cd][ce][cf][ch][dh]AW[cg][dc][dd][de][df][dg][eh][fh][hh][ib][ic][ig][je]LB[cb:A][cc:B]C[Problem Set 1: Creating Good Shape. Each problem is a puzzle. Read the position, choose the move you believe is best, and the lesson will explain why the book's answer works.];C[The first problem is shown above. The problems use the book's own answer diagrams; wrong choices are marked as bad moves.])"
+		},
+		{
+			"id": "8f9da269-cf70-52e2-972e-99535be2af3e",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 1",
+			"file": "/api/lessonbuilder/lesson-90/sgf/8f9da269-cf70-52e2-972e-99535be2af3e",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[bg][bi][cd][ce][cf][ch][dh]AW[cg][dc][dd][de][df][dg][eh][fh][hh][ib][ic][ig][je]LB[cb:A][cc:B]C[Black to play at A or B.](;B[cc]TE[1]LB[cc:1]C[Answer B is correct. Black should simply extend the three-stone chain. Then the strongest play available to White is hane at 2, an endgame play worth about 13 points.];W[cb]LB[cb:2];B[bb]LB[bb:3];W[db]LB[db:4])(;B[cb]BM[1]C[Incorrect. If Black jumps into the corner (answer A) White 2 is in the hane-at-the-head-of-three-stones position relative to the ● stones. White can capture the corner with 4, threatening 5.]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-1",
+				"creating",
+				"good",
+				"shape"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		},
+		{
+			"id": "3afcdd2e-c8f6-5ab7-a6ee-a1c0c0c41888",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 2",
+			"file": "/api/lessonbuilder/lesson-90/sgf/3afcdd2e-c8f6-5ab7-a6ee-a1c0c0c41888",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ec][fd][gd][hc][ic][jc]AW[dc][ed][fe][ge][hd][id][jd][kc][kd]LB[eb:A][fb:B]C[Black to play at A or B.](;B[fb]TE[1]LB[fb:1]C[Black should play the hanging connection (answer B). Then Black has a chance to play the cut on the outside at 5, before worrying about the safety of the group.];W[eb]LB[eb:2];B[fc]LB[fc:3];W[db]LB[db:4];B[dd]LB[dd:5])(;B[eb]BM[1]C[Incorrect. Descending (answer A) is bad shape. If White attacks immediately Black only just survives and White gains influence (left). Black’s plan of giving up two stones (right) is bad, since the cutting points ‘x’ disappear.]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-1",
+				"creating",
+				"good",
+				"shape"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		},
+		{
+			"id": "5fb1a725-e586-54b8-9636-9c5824d83504",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 3",
+			"file": "/api/lessonbuilder/lesson-90/sgf/5fb1a725-e586-54b8-9636-9c5824d83504",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jj][jp][no][nq][pn][qm]AW[lm][lo][lq][pj][pp][qn][qo]LB[nm:A][om:B]C[Black to play at A or B.](;B[nm]TE[1]LB[nm:1]C[Black should jump to 1 (answer A). This is an example of light shape. If White cuts at 2, independently of any ladder Black can give up one stone and squeeze with 3 and so on.];W[pm]LB[pm:2];B[pl]LB[pl:3];W[om]LB[om:4];B[ol]LB[ol:5];W[on]LB[on:6];B[oo]LB[oo:7];W[po]LB[po:8];B[nn]LB[nn:9];W[pn]LB[pn:10];B[ml]LB[ml:11])(;B[om]BM[1]C[Incorrect. Answer B, the hanging connection, is a heavy shape. White can play 2, and then wait for a chance to cut with C, Black D, White E.]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-1",
+				"creating",
+				"good",
+				"shape"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		},
+		{
+			"id": "36c62e6f-d659-568f-9932-3c592d03837d",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 4",
+			"file": "/api/lessonbuilder/lesson-90/sgf/36c62e6f-d659-568f-9932-3c592d03837d",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[io][jp][kn][kp]AW[ho][hp][ip][nn][np]LB[im:B][in:A]C[Black to play at A or B.](;B[im]TE[1]LB[im:1]C[Here again the right answer is B, the one-point jump. Black should play lightly, aiming at the point C, and not worrying about 2 and 4. The weak point left at D isn’t so serious.];W[in]LB[in:2];B[jn]LB[jn:3];W[jo]LB[jo:4];B[jl]LB[jl:5])(;B[in]BM[1]C[Incorrect. Extending (answer A) is heavy shape. It is easy for White to jump ahead of Black in the running fight.]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-1",
+				"creating",
+				"good",
+				"shape"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		},
+		{
+			"id": "a4931dfb-cd43-577b-860c-f57b2c4dde6c",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 5",
+			"file": "/api/lessonbuilder/lesson-90/sgf/a4931dfb-cd43-577b-860c-f57b2c4dde6c",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[dd][ef][ff]AW[df][dg][eg][gd]LB[de:A][fd:B]C[Black to play at A or B.](;B[fd]TE[1]LB[fd:1]C[Black should make the table shape (answer B). This is good shape. In this position Black should think first about moving out into the centre. (Right) This result would be good for Black (8 connects).])(;B[de]BM[1]C[Incorrect. Black A leaves an incomplete shape. (Left) White 2 is obvious and best. (Right) Then 3 is the proper play for Black, but naturally this isn’t very good shape.]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-1",
+				"creating",
+				"good",
+				"shape"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		},
+		{
+			"id": "bebefcd1-a5a1-5d49-8fd1-eade231294f9",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 6",
+			"file": "/api/lessonbuilder/lesson-90/sgf/bebefcd1-a5a1-5d49-8fd1-eade231294f9",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[fc][hd][he]AW[dd][hc][ic][id]LB[ee:A][fe:B]C[Black to play at A or B.](;B[ee]TE[1]LB[ee:1]C[Correct in this case is the knight’s move press (answer A). Black moves out quickly, and can soon attack the ○ stones.];W[cf]LB[cf:2];B[dg]LB[dg:3];W[cg]LB[cg:4];B[di]LB[di:5])(;B[fe]BM[1]C[Incorrect. Answer B is not the book solution.]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-1",
+				"creating",
+				"good",
+				"shape"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		},
+		{
+			"id": "b0faf013-5aef-5773-b470-984b130e209c",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 7",
+			"file": "/api/lessonbuilder/lesson-90/sgf/b0faf013-5aef-5773-b470-984b130e209c",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[go][gp][in][jp]AW[fo][fp][gn][gq]LB[ip:A][iq:B]C[Black to play at A or B.](;B[iq]TE[1]LB[iq:1]C[Black should play the diagonal move (answer B). This defends territory. If White spends time taking two black stones with 2 and 4, Black takes profit elsewhere.];W[io]LB[io:2];B[jo]LB[jo:3];W[hp]LB[hp:4])(;B[ip]BM[1]C[Incorrect. The table shape (answer A) is a poor move here. Black’s shape is inefficient. White can exchange 2 for 3 and be content.]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-1",
+				"creating",
+				"good",
+				"shape"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		},
+		{
+			"id": "ac46afc7-596a-5a96-8ca6-fed16de22d22",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 8",
+			"file": "/api/lessonbuilder/lesson-90/sgf/ac46afc7-596a-5a96-8ca6-fed16de22d22",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cl][dm][em][en][gm]AW[bn][cm][co][dj][dl][dn][do][dp][jp]LB[go:A][gp:B]C[Black to play at A or B.](;B[go]TE[1]LB[go:1]C[In this problem the table shape (answer A) is best. It prepares for the rescue of the isolated black stone shown in the right-hand diagram.])(;B[gp]BM[1]C[Jumping to B is a loose shape in this case. White pushes up at 2 and then plays 4: Black is in trouble. Therefore Black 3 is bad, though on a bulge point. Since the ● cutting stone also now looks like being swallowed up, it seems that Black has chosen the wrong direction to emphasise.]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-1",
+				"creating",
+				"good",
+				"shape"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		},
+		{
+			"id": "bfac57f8-6ea8-556e-8edc-0f92d7445553",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 9",
+			"file": "/api/lessonbuilder/lesson-90/sgf/bfac57f8-6ea8-556e-8edc-0f92d7445553",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jo][jq][nn][pm][po][qo]AW[ln][lp][np][pk][pq][ql][qp]LB[nl:A][ok:B]C[Black to play at A or B.](;B[ok]TE[1]LB[ok:1]C[The contact play (answer B) is the way for Black to make good shape here. In the continuation shown Black is out into the centre, and White has a cutting point to handle.];W[oj]LB[oj:2];B[nk]LB[nk:3];W[pl]LB[pl:4];B[ol]LB[ol:5])(;B[nl]BM[1]C[Incorrect. Simply jumping out (answer A) is slow. Black runs out into the centre but is subject to further sustained attack.]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-1",
+				"creating",
+				"good",
+				"shape"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		},
+		{
+			"id": "aa4c3bc6-e3df-5249-82c1-8ed9604b67c5",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 10",
+			"file": "/api/lessonbuilder/lesson-90/sgf/aa4c3bc6-e3df-5249-82c1-8ed9604b67c5",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[fc][ic][ie][kd]AW[dc][de][fe][ig][kc][lc]LB[jg:B][kf:A]C[Black to play at A or B.](;B[jg]TE[1]LB[jg:1]C[The contact play (answer B) is again correct here (the contact play on the other side of the same stone is also good). White 2 (right) isn’t a problem as Black comes out into the centre with good shape.];W[jh]LB[jh:2];B[kg]LB[kg:3])(;B[kf]BM[1]C[Incorrect. If Black answers at A, it is easy for White to find further attacking plays.]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-1",
+				"creating",
+				"good",
+				"shape"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		},
+		{
+			"id": "1c306fe1-d835-51f8-b977-0620d0a66b79",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 11",
+			"file": "/api/lessonbuilder/lesson-90/sgf/1c306fe1-d835-51f8-b977-0620d0a66b79",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[go][hq][jo][jq]AW[ep][gq][hr][lq]LB[gr:A][ir:B]C[Black to play at A or B.](;B[gr]TE[1]LB[gr:1]C[Black does better here with the cross-cut (answer A). By giving up one stone Black can secure some shape on the left and then play 7.];W[fr]LB[fr:2];B[gp]LB[gp:3];W[fq]LB[fq:4];B[ir]LB[ir:5];W[gs]LB[gs:6];B[lo]LB[lo:7])(;B[ir]BM[1]C[Incorrect. The problem with answer B, the bulge here, is that Black finishes with rigid shape. No longer does Black have the options to answer 2 at C or D. White also has the option to connect at 5 with 4, for central strength.]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-1",
+				"creating",
+				"good",
+				"shape"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		},
+		{
+			"id": "7cc1a40e-2dc3-54d1-97d4-7764fe75b999",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 12",
+			"file": "/api/lessonbuilder/lesson-90/sgf/7cc1a40e-2dc3-54d1-97d4-7764fe75b999",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[of][qf][qg][qj]AW[jc][od][pg][ph][qd]LB[pf:A][rd:B]C[Black to play at A or B.](;B[rd]TE[1]LB[rd:1]C[Correct is answer B, the contact play under White’s enclosure. With the result shown White’s two ○ stones have become a target for attack.];W[rc]LB[rc:2];B[qe]LB[qe:3];W[pc]LB[pc:4];B[oe]LB[oe:5])(;B[pf]BM[1]C[Incorrect. Simply connecting (answer A) is heavy and shapeless. When White plays 2 Black is in for a difficult fight.]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-1",
+				"creating",
+				"good",
+				"shape"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		},
+		{
+			"id": "b051beec-40b8-507a-80c0-9c48e5cf87c7",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 13",
+			"file": "/api/lessonbuilder/lesson-90/sgf/b051beec-40b8-507a-80c0-9c48e5cf87c7",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[go][gq][hq][io][ln][nn]AW[fo][fp][fq][iq][jo][mp][nq]LB[in:A][jn:B]C[Black to play at A or B.](;B[jn]TE[1]LB[jn:1]C[Correct is answer B, blocking White’s direct path out into the centre. Black has nothing to fear in the right-hand diagram, or if White 2 is played one to the left.];W[ip]LB[ip:2];B[ho]LB[ho:3])(;B[in]BM[1]C[Incorrect. Answer A is not the book solution.]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-1",
+				"creating",
+				"good",
+				"shape"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		},
+		{
+			"id": "54f57cc7-59d5-5c79-96a6-bb79af82d03f",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 14",
+			"file": "/api/lessonbuilder/lesson-90/sgf/54f57cc7-59d5-5c79-96a6-bb79af82d03f",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[bg][cb][cd][cf][ch][dc][df][di][ec][ed][ee][fc]AW[bc][bd][be][bf][cc][ce][db][de][eb][ef][eg][ei]LB[dj:A][ej:B]C[Black to play at A or B.](;B[dj]TE[1]LB[dj:1]C[In this case Black should extend (answer A). This secures for the time being the group on the left side. If something like the right-hand diagram occurs Black has settled on both sides.];W[he]LB[he:2];B[fb]LB[fb:3];W[bb]LB[bb:4];B[ic]LB[ic:5])(;B[ej]BM[1]C[Incorrect. Answer B is not the book solution.]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-1",
+				"creating",
+				"good",
+				"shape"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		},
+		{
+			"id": "adcdd23e-915d-5ce0-8b50-f2199d6f6264",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 15",
+			"file": "/api/lessonbuilder/lesson-90/sgf/adcdd23e-915d-5ce0-8b50-f2199d6f6264",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gg][gh][gi][hi][ig][ii]AW[hh][ih][jg][ji][kh]LB[ie:B][if:A]C[Black to play at A or B.](;B[ie]TE[1]LB[ie:1]C[Answer B, with a sacrificial intention, is correct here from the point of view of shape. In the right-hand diagram White is already in bad shape.];W[hg]LB[hg:2];B[hf]LB[hf:3];W[if]LB[if:4];B[jf]LB[jf:5])(;B[if]BM[1]C[Incorrect. Answer A is not the book solution.]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-1",
+				"creating",
+				"good",
+				"shape"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		},
+		{
+			"id": "58525da5-d020-5bce-b4d6-04f528e984b1",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 16",
+			"file": "/api/lessonbuilder/lesson-90/sgf/58525da5-d020-5bce-b4d6-04f528e984b1",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[db][eb][fc][fe]AW[cb][ce][dc][ec][hc][he]LB[de:A][df:B]C[Black to play at A or B.](;B[de]TE[1]LB[de:1]C[In this case the jump to A lands on the key point of White’s enclosure. If White immediately tries to cut Black (right), Black will be happy with an exchange.];W[cd]LB[cd:2];B[fg]LB[fg:3])(;B[df]BM[1]C[Incorrect. Answer B is not the book solution.]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-1",
+				"creating",
+				"good",
+				"shape"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		},
+		{
+			"id": "896f11b7-7492-5545-96c3-b495bfab7a4e",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 17",
+			"file": "/api/lessonbuilder/lesson-90/sgf/896f11b7-7492-5545-96c3-b495bfab7a4e",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[mc][mf]AW[jd][pc][pf][qe]LB[ke:A][kf:B]C[Black to play at A or B.](;B[ke]TE[1]LB[ke:1]C[Here the shoulderhit A is best for Black. It is natural for White to push with 2; but then Black develops good shape with 3. Black is now comfortable answering White C with Black D.];W[je]LB[je:2];B[kf]LB[kf:3])(;B[kf]BM[1]C[Incorrect. Answer B is not the book solution.]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-1",
+				"creating",
+				"good",
+				"shape"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		},
+		{
+			"id": "f4626fb8-103c-5eba-8ad2-373a64c0e0be",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 18",
+			"file": "/api/lessonbuilder/lesson-90/sgf/f4626fb8-103c-5eba-8ad2-373a64c0e0be",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ep][fn][fq]AW[cn][cp][dq][eq][ip]LB[hn:B][ho:A]C[Black to play at A or B.](;B[hn]TE[1]LB[hn:1]C[Answer B is the key point of this shape. As the right-hand diagram shows, it would also be the best place for White to occupy to attack it.])(;B[ho]BM[1]C[Incorrect. Answer A is not the book solution.]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-1",
+				"creating",
+				"good",
+				"shape"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		},
+		{
+			"id": "c3072d57-3876-5329-8ff5-91d93f5abbff",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 19",
+			"file": "/api/lessonbuilder/lesson-90/sgf/c3072d57-3876-5329-8ff5-91d93f5abbff",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[dn][dp][dr][ho][hq][jq]AW[cr][dl][er][fm][fo][fq]LB[ds:A][eq:B]C[Black to play at A or B.](;B[eq]TE[1]LB[eq:1]C[The bulge play B is good shape here. By sacrificing one stone Black can break out of confinement, and at the same time make the ○ stones into a weak group.];W[ds]LB[ds:2];B[fp]LB[fp:3];W[dq]LB[dq:4];B[ep]LB[ep:5])(;B[ds]BM[1]C[Incorrect. If Black descends to A to stop White’s connection along the edge, the wedge White 2 causes immediate trouble. Black cannot defend both C and D.]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-1",
+				"creating",
+				"good",
+				"shape"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		},
+		{
+			"id": "128c8a4f-8632-5118-bcdd-92583992b8ee",
+			"type": "puzzle",
+			"showInPuzzleMenu": true,
+			"title": "Problem 20",
+			"file": "/api/lessonbuilder/lesson-90/sgf/128c8a4f-8632-5118-bcdd-92583992b8ee",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[dr][fo][fq][hp][in][ip][jo]AW[dn][dp][eq][hq][iq][jp][jq]LB[ep:A][fr:B]C[Black to play at A or B.](;B[ep]TE[1]LB[ep:1]C[Black should immediately play A. If White plays 2 Black can answer at 3 and 5. Since the ● stones aren’t very important, Black has good shape: White has no good way to combine the cuts C and D.];W[dq]LB[dq:2];B[er]LB[er:3];W[gq]LB[gq:4];B[fp]LB[fp:5])(;B[fr]BM[1]C[Incorrect. Descending at B is short-sighted. White 2 can cause trouble now or in the future, at E or F.]))",
+			"tags": [
+				"shape-up",
+				"book",
+				"problem-set-1",
+				"creating",
+				"good",
+				"shape"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "Problem Set 1: Creating Good Shape",
+		"rank": "10k",
+		"lessonNumber": 90,
+		"content": "Practise the problems in Problem Set 1: Creating Good Shape. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-90",
+			"lessonNumber": 90,
+			"lessonTitle": "Problem Set 1: Creating Good Shape",
+			"introSgf": "/api/lessonbuilder/lesson-90/sgf/88a63359-af03-5f0d-9520-59a6d72c805c",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-90/sgf/8f9da269-cf70-52e2-972e-99535be2af3e",
+				"/api/lessonbuilder/lesson-90/sgf/3afcdd2e-c8f6-5ab7-a6ee-a1c0c0c41888",
+				"/api/lessonbuilder/lesson-90/sgf/5fb1a725-e586-54b8-9636-9c5824d83504",
+				"/api/lessonbuilder/lesson-90/sgf/36c62e6f-d659-568f-9932-3c592d03837d",
+				"/api/lessonbuilder/lesson-90/sgf/a4931dfb-cd43-577b-860c-f57b2c4dde6c",
+				"/api/lessonbuilder/lesson-90/sgf/bebefcd1-a5a1-5d49-8fd1-eade231294f9",
+				"/api/lessonbuilder/lesson-90/sgf/b0faf013-5aef-5773-b470-984b130e209c",
+				"/api/lessonbuilder/lesson-90/sgf/ac46afc7-596a-5a96-8ca6-fed16de22d22",
+				"/api/lessonbuilder/lesson-90/sgf/bfac57f8-6ea8-556e-8edc-0f92d7445553",
+				"/api/lessonbuilder/lesson-90/sgf/aa4c3bc6-e3df-5249-82c1-8ed9604b67c5",
+				"/api/lessonbuilder/lesson-90/sgf/1c306fe1-d835-51f8-b977-0620d0a66b79",
+				"/api/lessonbuilder/lesson-90/sgf/7cc1a40e-2dc3-54d1-97d4-7764fe75b999",
+				"/api/lessonbuilder/lesson-90/sgf/b051beec-40b8-507a-80c0-9c48e5cf87c7",
+				"/api/lessonbuilder/lesson-90/sgf/54f57cc7-59d5-5c79-96a6-bb79af82d03f",
+				"/api/lessonbuilder/lesson-90/sgf/adcdd23e-915d-5ce0-8b50-f2199d6f6264",
+				"/api/lessonbuilder/lesson-90/sgf/58525da5-d020-5bce-b4d6-04f528e984b1",
+				"/api/lessonbuilder/lesson-90/sgf/896f11b7-7492-5545-96c3-b495bfab7a4e",
+				"/api/lessonbuilder/lesson-90/sgf/f4626fb8-103c-5eba-8ad2-373a64c0e0be",
+				"/api/lessonbuilder/lesson-90/sgf/c3072d57-3876-5329-8ff5-91d93f5abbff",
+				"/api/lessonbuilder/lesson-90/sgf/128c8a4f-8632-5118-bcdd-92583992b8ee"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-90"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"problem-set-1",
+		"creating",
+		"good",
+		"shape"
+	],
+	"conceptReferences": [
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"problemSet": 1,
+		"title": "Creating Good Shape",
+		"problems": [
+			1,
+			2,
+			3,
+			4,
+			5,
+			6,
+			7,
+			8,
+			9,
+			10,
+			11,
+			12,
+			13,
+			14,
+			15,
+			16,
+			17,
+			18,
+			19,
+			20
+		]
+	},
+	"crossReferences": []
+}

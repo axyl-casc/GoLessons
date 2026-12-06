@@ -1,0 +1,240 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-38",
+	"title": "4.9 Diagonal jump : attacking perspectives",
+	"rank": "5k",
+	"level": null,
+	"description": "When White comes through the diagonal jump, the left-hand diagram is good play by Black. Black 4 is a light play, to sustain the attack. (Right) Black 2 here is a bad idea, since White will anyway play 3. Avoid forcing your opponent to play good moves!. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 38,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "bb1e8ed2-0579-57e4-9123-fa43a14b91e4",
+			"type": "lesson",
+			"title": "Guided lesson: 4.9 Diagonal jump : attacking perspectives",
+			"file": "/api/lessonbuilder/lesson-38/sgf/bb1e8ed2-0579-57e4-9123-fa43a14b91e4",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[gj][ih]AW[ij]C[Shape Up! Chapter 4: Starting from Hane\n\n4.9 Diagonal jump : attacking perspectives];C[Figure 1];W[hi]LB[hi:1];B[fh]LB[fh:2];W[hh]LB[hh:3];B[if]LB[if:4];LB[fh:2][hh:3][hi:1][if:4];AE[fh][hh][hi][if]C[Figure 2];W[hi]LB[hi:1];B[gi]LB[gi:2];W[hh]LB[hh:3];B[ig]LB[ig:4];W[gh]LB[gh:5];LB[gh:5][gi:2][hh:3][hi:1][ig:4];C[When White comes through the diagonal jump, the left-hand diagram is good play by Black. Black 4 is a light play, to sustain the attack. (Right) Black 2 here is a bad idea, since White will anyway play 3. Avoid forcing your opponent to play good moves!];AE[gh][gj][hi][ih][ij]AW[gg][gi][ii]C[Figure 3];AB[gi]C[Figure 4];C[To emphasise again: the marked stones are on vital angle points for White’s eye shape. If Black is attacking White this makes a huge difference.];AE[gg][gi][hh][ig][ii]AB[nc][oh][oj][pc][qd][qj]AW[pe][qe][qh]C[Figure 5];W[ng]LB[ng:1];B[pg]LB[pg:2];W[qg]LB[qg:3];B[ne]LB[ne:4];W[of]LB[of:5];LB[ne:4][ng:1][of:5][pg:2][qg:3];AE[nc][ne][ng][of][oh][oj][pc][pe][pg][qd][qe][qg][qh][qj]AB[cd][fc]C[Figure 6];W[fe]LB[fe:1];B[de]LB[de:2];W[dc]LB[dc:3];B[cc]LB[cc:4];LB[cc:4][dc:3][de:2][ed:A][fe:1];C[In both these practical cases Black lets White connect (at 5, A) but only with poor eye shape. People say the angle plays compromise the diagonal connection of the diagonal jump. More can be found on the diagonal jump in 11.2 and 14.3.])"
+		},
+		{
+			"id": "2caa5b80-f5c9-51e3-8099-36616817c16f",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 4.9 Diagonal jump : attacking perspectives",
+			"file": "/api/lessonbuilder/lesson-38/sgf/2caa5b80-f5c9-51e3-8099-36616817c16f",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[gj][ih]AW[ij]C[When White comes through the diagonal jump, the left-hand diagram is good play by Black. Black 4 is a light play, to sustain the attack. (Right) Black 2 here is a bad idea, since White will anyway play 3. Avoid forcing your opponent to play good moves!\n\nWhite to play. Find the next move.];W[hi]TE[1]LB[hi:1]C[When White comes through the diagonal jump, the left-hand diagram is good play by Black. Black 4 is a light play, to sustain the attack. (Right) Black 2 here is a bad idea, since White will anyway play 3. Avoid forcing your opponent to play good moves!];B[fh]LB[fh:2];W[hh]LB[hh:3];B[if]LB[if:4])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-4",
+				"shape",
+				"connection",
+				"eye",
+				"jump",
+				"forcing"
+			],
+			"conceptReferences": [
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/hane_at_headof2"
+				},
+				{
+					"type": "concept",
+					"id": "terms/eye"
+				},
+				{
+					"type": "concept",
+					"id": "terms/false-eye"
+				},
+				{
+					"type": "concept",
+					"id": "terms/connection"
+				},
+				{
+					"type": "concept",
+					"id": "terms/kikashi"
+				},
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				},
+				{
+					"type": "concept",
+					"id": "terms/flexible"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "4.9 Diagonal jump : attacking perspectives",
+		"rank": "5k",
+		"lessonNumber": 38,
+		"content": "When White comes through the diagonal jump, the left-hand diagram is good play by Black. Black 4 is a light play, to sustain the attack. (Right) Black 2 here is a bad idea, since White will anyway play 3. Avoid forcing your opponent to play good moves!. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-38",
+			"lessonNumber": 38,
+			"lessonTitle": "4.9 Diagonal jump : attacking perspectives",
+			"introSgf": "/api/lessonbuilder/lesson-38/sgf/bb1e8ed2-0579-57e4-9123-fa43a14b91e4",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-38/sgf/2caa5b80-f5c9-51e3-8099-36616817c16f"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-38"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-4",
+		"shape",
+		"connection",
+		"eye",
+		"jump",
+		"forcing"
+	],
+	"conceptReferences": [
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/hane_at_headof2"
+		},
+		{
+			"type": "concept",
+			"id": "terms/eye"
+		},
+		{
+			"type": "concept",
+			"id": "terms/false-eye"
+		},
+		{
+			"type": "concept",
+			"id": "terms/connection"
+		},
+		{
+			"type": "concept",
+			"id": "terms/kikashi"
+		},
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		},
+		{
+			"type": "concept",
+			"id": "terms/flexible"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 4,
+		"chapterTitle": "Starting from Hane",
+		"section": "4.9",
+		"sectionTitle": "4.9 Diagonal jump : attacking perspectives",
+		"anchor": "c4s9",
+		"figures": [
+			"c4s9-f1",
+			"c4s9-f2",
+			"c4s9-f3",
+			"c4s9-f4",
+			"c4s9-f5",
+			"c4s9-f6"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "When White comes through the diagonal jump, the left-hand diagram is good play by Black. Black 4 is a light play, to sustain the attack. (Right) Black 2 here is a bad idea, since White will anyway play 3. Avoid forcing your opponent to play good moves!",
+					"figures": [
+						{
+							"id": "c4s9-f1",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[gj][ih]AW[ij];W[hi]LB[hi:1];B[fh]LB[fh:2];W[hh]LB[hh:3];B[if]LB[if:4];LB[fh:2][hh:3][hi:1][if:4])"
+						},
+						{
+							"id": "c4s9-f2",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[gj][ih]AW[ij];W[hi]LB[hi:1];B[gi]LB[gi:2];W[hh]LB[hh:3];B[ig]LB[ig:4];W[gh]LB[gh:5];LB[gh:5][gi:2][hh:3][hi:1][ig:4])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "To emphasise again: the marked stones are on vital angle points for White’s eye shape. If Black is attacking White this makes a huge difference.",
+					"figures": [
+						{
+							"id": "c4s9-f3",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ig]AW[gg][gi][hh][ii]TR[gi])"
+						},
+						{
+							"id": "c4s9-f4",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[gi][ig]AW[gg][hh][ii]TR[gi])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "In both these practical cases Black lets White connect (at 5, A) but only with poor eye shape. People say the angle plays compromise the diagonal connection of the diagonal jump. More can be found on the diagonal jump in 11.2 and 14.3.",
+					"figures": [
+						{
+							"id": "c4s9-f5",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[nc][oh][oj][pc][qd][qj]AW[pe][qe][qh];W[ng]LB[ng:1];B[pg]LB[pg:2];W[qg]LB[qg:3];B[ne]LB[ne:4];W[of]LB[of:5];LB[ne:4][ng:1][of:5][pg:2][qg:3])"
+						},
+						{
+							"id": "c4s9-f6",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cd][fc];W[fe]LB[fe:1];B[de]LB[de:2];W[dc]LB[dc:3];B[cc]LB[cc:4];LB[cc:4][dc:3][de:2][ed:A][fe:1])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": [
+		{
+			"fromChapter": 4,
+			"fromSection": "4.9",
+			"fromAnchor": "c4s9",
+			"fromLessonAnchor": "c4s9",
+			"label": "11.2",
+			"href": "ch11.xhtml#c11s2",
+			"toChapter": 11,
+			"toSection": "11.2",
+			"toAnchor": "c11s2",
+			"toLesson": "11 - Cramp/lesson-71.json",
+			"context": "In both these practical cases Black lets White connect (at 5, A) but only with poor eye shape. People say the angle plays compromise the diagonal connection of the diagonal jump. More can be found on the diagonal jump in 11.2 and 14.3."
+		},
+		{
+			"fromChapter": 4,
+			"fromSection": "4.9",
+			"fromAnchor": "c4s9",
+			"fromLessonAnchor": "c4s9",
+			"label": "14.3",
+			"href": "ch14.xhtml#c14s3",
+			"toChapter": 14,
+			"toSection": "14.3",
+			"toAnchor": "c14s3",
+			"toLesson": "14 - Haengma/lesson-85.json",
+			"context": "In both these practical cases Black lets White connect (at 5, A) but only with poor eye shape. People say the angle plays compromise the diagonal connection of the diagonal jump. More can be found on the diagonal jump in 11.2 and 14.3."
+		}
+	]
+}

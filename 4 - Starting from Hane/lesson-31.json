@@ -1,0 +1,317 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-31",
+	"title": "4.2 Play hane at the head of three stones",
+	"rank": "10k",
+	"level": null,
+	"description": "The hane play Black 1 also works to put the White stones into bad shape, especially if, as in the right-hand diagram, Black can play at both ends. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 31,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "1b504b37-e22a-50ea-a404-14fd21a9259a",
+			"type": "lesson",
+			"title": "Guided lesson: 4.2 Play hane at the head of three stones",
+			"file": "/api/lessonbuilder/lesson-31/sgf/1b504b37-e22a-50ea-a404-14fd21a9259a",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[fg][gg][hg]AW[fh][gh][hh]C[Shape Up! Chapter 4: Starting from Hane\n\n4.2 Play hane at the head of three stones];C[Figure 1];B[ih]LB[ih:1];AB[eh]C[Figure 2];C[The hane play Black 1 also works to put the White stones into bad shape, especially if, as in the right-hand diagram, Black can play at both ends.];AE[eh][fg][fh][gg][gh][hg][hh][ih]AB[cp][dp][ep]AW[cq][dq][eq]C[Figure 3];B[fq]LB[fq:1];W[fr]LB[fr:2];B[gr]LB[gr:3];LB[fq:1][fr:2][gr:3];C[Figure 4];AW[gq]LB[gq:4];AB[fp]LB[fp:5];AW[hr]LB[hr:6];AB[bq]LB[bq:7];AE[gr]AW[gs]LB[gs:8];AB[cr]LB[cr:9];AW[dr]LB[dr:10];AB[ds]LB[ds:11];AW[er]LB[er:12];AB[gr]LB[bq:7][br:A][bs:B][cr:9][dr:10][ds:11][er:12][fp:5][gq:4][gs:8][hr:6];C[Let’s look at the effect of the double hane play in the left-hand diagram. While less forceful than the example in 4.1, it still makes White experience some discomfort. (Right) White can capture with 4 and 6, but 7 infiltrates the corner. After 12, Black leaves this area for later. White A may be met with Black B for a ko fight, but normally Black would play atari the other way, sacrificing without serious regrets.];AE[bq][cp][cr][dr][ds][er][fq][fr][gr][gs][hr]AB[gp][hp][ip]AW[hq][iq]C[Figure 5];B[jq]LB[jq:1];W[jr]LB[jr:2];LB[jq:1][jr:2];C[Figure 6];B[fq]LB[fq:3];W[fr]LB[fr:4];B[kr]LB[kr:5];LB[fq:3][fr:4][kr:5];C[Here is a typical use of hane to seal off the lower edge. Up to 5 Black sets White a problem.];C[Figure 7];AW[kq]LB[kq:6];AB[jp]LB[jp:7];AW[lr]LB[lr:8];AB[ir]LB[ir:9];AE[kr]AW[ks]LB[ks:10];AB[gr]LB[gr:11];AB[kr]LB[gr:11][ir:9][jp:7][kq:6][ks:10][lr:8];AE[gr][ir][jp][kq][ks][lr]C[Figure 8];W[kq]LB[kq:6];B[jp]LB[jp:7];W[ir]LB[ir:8];B[lq]LB[lq:9];LB[ir:8][jp:7][kq:6][lq:9];C[(Left) It will usually be out of the question for White to go down this road, losing three stones and being cut. (Right) White can choose this way of sacrificing 6, depending on the usefulness of a ladder-breaker.];AE[ir][jp][kq][kr][lq]C[10: connects];AB[ir]LB[ir:5];AW[kq]LB[kq:6];AB[gr]LB[gr:7];AE[jq]AW[jp]LB[jp:8];AB[hr]LB[hr:9];AW[jq]LB[jq:10];AB[er]LB[er:11];AB[jq]LB[er:11][gr:7][hr:9][ir:5][jp:8][kq:6];AE[er][gr][hr][ir][jp][kq]C[Figure 10];AB[ir]LB[ir:5];AW[hr]LB[hr:6];AB[kr]LB[kr:7];AE[ir]AW[is]LB[is:8];AB[kq]LB[kq:9];AB[ir]LB[hr:6][ir:5][is:8][kq:9][kr:7];C[(Left) If the ladder is bad or awkward for Black, there is another play to try. Black 5 here is sharp: White 6 to resist (White 10 connects) will normally look poor after Black 11. (Right) Therefore Black may succeed in sealing off the edge with 7, at the cost of White’s improved eye shape.];AE[ir][kq]AB[kp]C[Figure 11];W[jo]LB[jo:1][lq:A]TR[kp];AE[fq][fr][hr][is][jo][jq][jr][kp][kr]C[Figure 12];B[jq]LB[jq:1];W[hr]LB[hr:2];B[jr]LB[jr:3];LB[er:C][fq:A][fr:B][hr:2][jq:1][jr:3];C[(Left) Black 9 in the previous diagram is generally preferred to a hanging connection, to minimise White’s peeping plays such as 1 and A here. (Right) Sometimes White may play 2 this way, an empty triangle but not so bad, to take sente and guard against the cutting sequence Black A, White B, Black C on the other side.])"
+		},
+		{
+			"id": "128deef8-dab8-59e6-9919-c861704bae39",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 4.2 Play hane at the head of three stones",
+			"file": "/api/lessonbuilder/lesson-31/sgf/128deef8-dab8-59e6-9919-c861704bae39",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[fg][gg][hg]AW[fh][gh][hh]C[The hane play Black 1 also works to put the White stones into bad shape, especially if, as in the right-hand diagram, Black can play at both ends.\n\nBlack to play. Find the next move.];B[ih]TE[1]LB[ih:1]C[The hane play Black 1 also works to put the White stones into bad shape, especially if, as in the right-hand diagram, Black can play at both ends.])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-4",
+				"shape",
+				"connection",
+				"cut",
+				"eye",
+				"hane"
+			],
+			"conceptReferences": [
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/hane_at_headof2"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/empty_triangle"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/hane_at_headof3"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/cap"
+				},
+				{
+					"type": "concept",
+					"id": "terms/eye"
+				},
+				{
+					"type": "concept",
+					"id": "terms/false-eye"
+				},
+				{
+					"type": "concept",
+					"id": "terms/connection"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/atari"
+				},
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "4.2 Play hane at the head of three stones",
+		"rank": "10k",
+		"lessonNumber": 31,
+		"content": "The hane play Black 1 also works to put the White stones into bad shape, especially if, as in the right-hand diagram, Black can play at both ends. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-31",
+			"lessonNumber": 31,
+			"lessonTitle": "4.2 Play hane at the head of three stones",
+			"introSgf": "/api/lessonbuilder/lesson-31/sgf/1b504b37-e22a-50ea-a404-14fd21a9259a",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-31/sgf/128deef8-dab8-59e6-9919-c861704bae39"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-31"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-4",
+		"shape",
+		"connection",
+		"cut",
+		"eye",
+		"hane"
+	],
+	"conceptReferences": [
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/hane_at_headof2"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/empty_triangle"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/hane_at_headof3"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/cap"
+		},
+		{
+			"type": "concept",
+			"id": "terms/eye"
+		},
+		{
+			"type": "concept",
+			"id": "terms/false-eye"
+		},
+		{
+			"type": "concept",
+			"id": "terms/connection"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/atari"
+		},
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 4,
+		"chapterTitle": "Starting from Hane",
+		"section": "4.2",
+		"sectionTitle": "4.2 Play hane at the head of three stones",
+		"anchor": "c4s2",
+		"figures": [
+			"c4s2-f1",
+			"c4s2-f2",
+			"c4s2-f3",
+			"c4s2-f4",
+			"c4s2-f5",
+			"c4s2-f6",
+			"c4s2-f7",
+			"c4s2-f8",
+			"c4s2-f9",
+			"c4s2-f10",
+			"c4s2-f11",
+			"c4s2-f12"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "The hane play Black 1 also works to put the White stones into bad shape, especially if, as in the right-hand diagram, Black can play at both ends.",
+					"figures": [
+						{
+							"id": "c4s2-f1",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[fg][gg][hg]AW[fh][gh][hh];B[ih]LB[ih:1])"
+						},
+						{
+							"id": "c4s2-f2",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[eh][fg][gg][hg][ih]AW[fh][gh][hh]TR[eh][ih])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Let’s look at the effect of the double hane play in the left-hand diagram. While less forceful than the example in 4.1, it still makes White experience some discomfort. (Right) White can capture with 4 and 6, but 7 infiltrates the corner. After 12, Black leaves this area for later. White A may be met with Black B for a ko fight, but normally Black would play atari the other way, sacrificing without serious regrets.",
+					"figures": [
+						{
+							"id": "c4s2-f3",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cp][dp][ep]AW[cq][dq][eq];B[fq]LB[fq:1];W[fr]LB[fr:2];B[gr]LB[gr:3];LB[fq:1][fr:2][gr:3])"
+						},
+						{
+							"id": "c4s2-f4",
+							"caption": "",
+							"moves": 0,
+							"steps": 10,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cp][dp][ep][fq][gr]AW[cq][dq][eq][fr];AW[gq]LB[gq:4];AB[fp]LB[fp:5];AW[hr]LB[hr:6];AB[bq]LB[bq:7];AE[gr]AW[gs]LB[gs:8];AB[cr]LB[cr:9];AW[dr]LB[dr:10];AB[ds]LB[ds:11];AW[er]LB[er:12];AB[gr]LB[bq:7][br:A][bs:B][cr:9][dr:10][ds:11][er:12][fp:5][gq:4][gs:8][hr:6])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Here is a typical use of hane to seal off the lower edge. Up to 5 Black sets White a problem.",
+					"figures": [
+						{
+							"id": "c4s2-f5",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[dp][ep][fp][gp][hp][ip]AW[cq][dq][eq][gq][hq][iq];B[jq]LB[jq:1];W[jr]LB[jr:2];LB[jq:1][jr:2])"
+						},
+						{
+							"id": "c4s2-f6",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[dp][ep][fp][gp][hp][ip][jq]AW[cq][dq][eq][gq][hq][iq][jr];B[fq]LB[fq:3];W[fr]LB[fr:4];B[kr]LB[kr:5];LB[fq:3][fr:4][kr:5])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) It will usually be out of the question for White to go down this road, losing three stones and being cut. (Right) White can choose this way of sacrificing 6, depending on the usefulness of a ladder-breaker.",
+					"figures": [
+						{
+							"id": "c4s2-f7",
+							"caption": "",
+							"moves": 0,
+							"steps": 7,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dp][ep][fp][fq][gp][hp][ip][jq][kr]AW[cq][dq][eq][fr][gq][hq][iq][jr];AW[kq]LB[kq:6];AB[jp]LB[jp:7];AW[lr]LB[lr:8];AB[ir]LB[ir:9];AE[kr]AW[ks]LB[ks:10];AB[gr]LB[gr:11];AB[kr]LB[gr:11][ir:9][jp:7][kq:6][ks:10][lr:8])"
+						},
+						{
+							"id": "c4s2-f8",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dp][ep][fp][fq][gp][hp][ip][jq][kr]AW[cq][dq][eq][fr][gq][hq][iq][jr];W[kq]LB[kq:6];B[jp]LB[jp:7];W[ir]LB[ir:8];B[lq]LB[lq:9];LB[ir:8][jp:7][kq:6][lq:9])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) If the ladder is bad or awkward for Black, there is another play to try. Black 5 here is sharp: White 6 to resist (White 10 connects) will normally look poor after Black 11. (Right) Therefore Black may succeed in sealing off the edge with 7, at the cost of White’s improved eye shape.",
+					"figures": [
+						{
+							"id": "c4s2-f9",
+							"caption": "10: connects",
+							"moves": 0,
+							"steps": 8,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[dp][ep][fp][fq][gp][hp][ip][jq]AW[cq][dq][eq][fr][gq][hq][iq][jr]C[10: connects];AB[ir]LB[ir:5];AW[kq]LB[kq:6];AB[gr]LB[gr:7];AE[jq]AW[jp]LB[jp:8];AB[hr]LB[hr:9];AW[jq]LB[jq:10];AB[er]LB[er:11];AB[jq]LB[er:11][gr:7][hr:9][ir:5][jp:8][kq:6])"
+						},
+						{
+							"id": "c4s2-f10",
+							"caption": "",
+							"moves": 0,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[dp][ep][fp][fq][gp][hp][ip][jq]AW[cq][dq][eq][fr][gq][hq][iq][jr];AB[ir]LB[ir:5];AW[hr]LB[hr:6];AB[kr]LB[kr:7];AE[ir]AW[is]LB[is:8];AB[kq]LB[kq:9];AB[ir]LB[hr:6][ir:5][is:8][kq:9][kr:7])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "(Left) Black 9 in the previous diagram is generally preferred to a hanging connection, to minimise White’s peeping plays such as 1 and A here. (Right) Sometimes White may play 2 this way, an empty triangle but not so bad, to take sente and guard against the cutting sequence Black A, White B, Black C on the other side.",
+					"figures": [
+						{
+							"id": "c4s2-f11",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dp][ep][fp][fq][gp][hp][ip][jq][kp][kr]AW[cq][dq][eq][fr][gq][hq][hr][iq][is][jr]TR[kp];W[jo]LB[jo:1][lq:A]TR[kp])"
+						},
+						{
+							"id": "c4s2-f12",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[dp][ep][fp][gp][hp][ip]AW[cq][dq][eq][gq][hq][iq];B[jq]LB[jq:1];W[hr]LB[hr:2];B[jr]LB[jr:3];LB[er:C][fq:A][fr:B][hr:2][jq:1][jr:3])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": [
+		{
+			"fromChapter": 4,
+			"fromSection": "4.2",
+			"fromAnchor": "c4s2",
+			"fromLessonAnchor": "c4s2",
+			"label": "4.1",
+			"href": "#c4s1",
+			"toChapter": 4,
+			"toSection": "4.1",
+			"toAnchor": "c4s1",
+			"toLesson": "4 - Starting from Hane/lesson-30.json",
+			"context": "Let’s look at the effect of the double hane play in the left-hand diagram. While less forceful than the example in 4.1, it still makes White experience some discomfort. (Right) White can capture with 4 and 6, but 7 infiltrates the corner. After 12, Black leaves this area for later. White A may be met with Black B for a ko fight, but normally Black would play atari the other way, sacrificing without serious regrets."
+		}
+	]
+}

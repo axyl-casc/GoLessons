@@ -1,0 +1,207 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-16",
+	"title": "1.3 The wedge weakness",
+	"rank": "10k",
+	"level": null,
+	"description": "The table shape is sometimes worse than the bamboo joint would be, with a wedge weakness. In this case Black is powerless when White wedges in at the key point 1. There is no way to cover all three cuts A, B and C. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 16,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "d03ecdb5-da84-5db1-8e99-8f26b1795131",
+			"type": "lesson",
+			"title": "Guided lesson: 1.3 The wedge weakness",
+			"file": "/api/lessonbuilder/lesson-16/sgf/d03ecdb5-da84-5db1-8e99-8f26b1795131",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cb][cc][dd][df][ef][fb][fd][gb][hc][hd][he]AW[bb][bc][cd][ce][cf][dg][eg][ff][gc][hb][ib][ic][id]C[Shape Up! Chapter 1: Table Shapes\n\n1.3 The wedge weakness];C[Figure 1];W[ed]LB[ed:1];C[Figure 2];B[ee]LB[ee:2];W[ec]LB[ec:3];LB[dc:A][de:B][ec:3][ee:2][fe:C];C[The table shape is sometimes worse than the bamboo joint would be, with a wedge weakness. In this case Black is powerless when White wedges in at the key point 1. There is no way to cover all three cuts A, B and C.];AE[bb][bc][cb][cc][ec][ef][fb][fd][ff][gb][hb][hc][hd][he][ib][ic][id]AB[ae][bd][bf][cd][ce][cg][ci][dg][fe]AW[bg][bh][ck][dc][dd][de][df]C[Figure 3];C[Figure 4];W[di]LB[di:1];B[ch]LB[ch:2];W[bi]LB[bi:3];B[cj]LB[cj:4];W[dj]LB[dj:5];B[bj]LB[bj:6];W[bk]LB[bk:7];LB[bi:3][bj:6][bk:7][ch:2][cj:4][di:1][dj:5];C[A related shape is often seen in a loose ladder tactic. White can capture Black. The placement 1 is on the point corresponding to the wedge weakness.];AE[bi][bj][bk][ch][cj][di][dj][ee][fe]C[Figure 5];W[bi]LB[bi:1];B[di]LB[di:2];W[fi]LB[fi:3];B[dk]LB[dk:4];LB[bi:1][di:2][dk:4][fi:3];AE[di][dk][fi]C[Figure 6];B[ei]LB[ei:2];W[dh]LB[dh:3];B[ch]LB[ch:4];W[di]LB[di:5];LB[ch:4][dh:3][di:5][ei:2];C[Suppose White misses the chance of the loose ladder, and crawls out at 1 instead. Black should now make a bamboo joint (left). The weakness of the table shape against White 5 is evident (right). The weak point at 5 has remained: it is just the method to exploit it that changes (White 3 at 5 is good shape but doesn’t capture Black’s cutting stones).])"
+		},
+		{
+			"id": "93133f4d-bf31-5e90-8da3-8842089d0237",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 1.3 The wedge weakness",
+			"file": "/api/lessonbuilder/lesson-16/sgf/93133f4d-bf31-5e90-8da3-8842089d0237",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cb][cc][dd][df][ef][fb][fd][gb][hc][hd][he]AW[bb][bc][cd][ce][cf][dg][eg][ff][gc][hb][ib][ic][id]C[The table shape is sometimes worse than the bamboo joint would be, with a wedge weakness. In this case Black is powerless when White wedges in at the key point 1. There is no way to cover all three cuts A, B and C.\n\nWhite to play. Find the next move.];W[ed]TE[1]LB[ed:1]C[The table shape is sometimes worse than the bamboo joint would be, with a wedge weakness. In this case Black is powerless when White wedges in at the key point 1. There is no way to cover all three cuts A, B and C.])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-1",
+				"shape",
+				"cut"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/high_table1"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/bamboo_joint"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/wedge"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/cap"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/crawl"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "1.3 The wedge weakness",
+		"rank": "10k",
+		"lessonNumber": 16,
+		"content": "The table shape is sometimes worse than the bamboo joint would be, with a wedge weakness. In this case Black is powerless when White wedges in at the key point 1. There is no way to cover all three cuts A, B and C. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-16",
+			"lessonNumber": 16,
+			"lessonTitle": "1.3 The wedge weakness",
+			"introSgf": "/api/lessonbuilder/lesson-16/sgf/d03ecdb5-da84-5db1-8e99-8f26b1795131",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-16/sgf/93133f4d-bf31-5e90-8da3-8842089d0237"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-16"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-1",
+		"shape",
+		"cut"
+	],
+	"conceptReferences": [
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/high_table1"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/bamboo_joint"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/wedge"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/cap"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/crawl"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 1,
+		"chapterTitle": "Table Shapes",
+		"section": "1.3",
+		"sectionTitle": "1.3 The wedge weakness",
+		"anchor": "c1s3",
+		"figures": [
+			"c1s3-f1",
+			"c1s3-f2",
+			"c1s3-f3",
+			"c1s3-f4",
+			"c1s3-f5",
+			"c1s3-f6"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "The table shape is sometimes worse than the bamboo joint would be, with a wedge weakness. In this case Black is powerless when White wedges in at the key point 1. There is no way to cover all three cuts A, B and C.",
+					"figures": [
+						{
+							"id": "c1s3-f1",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cb][cc][dd][df][ef][fb][fd][gb][hc][hd][he]AW[bb][bc][cd][ce][cf][dg][eg][ff][gc][hb][ib][ic][id];W[ed]LB[ed:1])"
+						},
+						{
+							"id": "c1s3-f2",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cb][cc][dd][df][ef][fb][fd][gb][hc][hd][he]AW[bb][bc][cd][ce][cf][dg][ed][eg][ff][gc][hb][ib][ic][id];B[ee]LB[ee:2];W[ec]LB[ec:3];LB[dc:A][de:B][ec:3][ee:2][fe:C])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "A related shape is often seen in a loose ladder tactic. White can capture Black. The placement 1 is on the point corresponding to the wedge weakness.",
+					"figures": [
+						{
+							"id": "c1s3-f3",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ae][bd][bf][cd][ce][cg][ci][dg][ee][fe]AW[bg][bh][cf][ck][dc][dd][de][df][ed][eg][gc])"
+						},
+						{
+							"id": "c1s3-f4",
+							"caption": "",
+							"moves": 7,
+							"steps": 8,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ae][bd][bf][cd][ce][cg][ci][dg][ee][fe]AW[bg][bh][cf][ck][dc][dd][de][df][ed][eg][gc];W[di]LB[di:1];B[ch]LB[ch:2];W[bi]LB[bi:3];B[cj]LB[cj:4];W[dj]LB[dj:5];B[bj]LB[bj:6];W[bk]LB[bk:7];LB[bi:3][bj:6][bk:7][ch:2][cj:4][di:1][dj:5])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Suppose White misses the chance of the loose ladder, and crawls out at 1 instead. Black should now make a bamboo joint (left). The weakness of the table shape against White 5 is evident (right). The weak point at 5 has remained: it is just the method to exploit it that changes (White 3 at 5 is good shape but doesn’t capture Black’s cutting stones).",
+					"figures": [
+						{
+							"id": "c1s3-f5",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ae][bd][bf][cd][ce][cg][ci][dg]AW[bg][bh][cf][ck][dc][dd][de][df][ed][eg][gc];W[bi]LB[bi:1];B[di]LB[di:2];W[fi]LB[fi:3];B[dk]LB[dk:4];LB[bi:1][di:2][dk:4][fi:3])"
+						},
+						{
+							"id": "c1s3-f6",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ae][bd][bf][cd][ce][cg][ci][dg]AW[bg][bh][bi][cf][ck][dc][dd][de][df][ed][eg][gc];B[ei]LB[ei:2];W[dh]LB[dh:3];B[ch]LB[ch:4];W[di]LB[di:5];LB[ch:4][dh:3][di:5][ei:2])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": []
+}

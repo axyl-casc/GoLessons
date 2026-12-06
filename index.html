@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="color-scheme" content="dark" />
+		<title>Shape Up! Lesson Viewer</title>
+		<link rel="stylesheet" href="vendor/besogo/besogo.css" />
+		<link rel="stylesheet" href="vendor/besogo/board-flat.css" />
+		<link rel="stylesheet" href="aletheia-guide.css" />
+		<link rel="stylesheet" href="viewer.css" />
+	</head>
+	<body class="shape-viewer">
+		<div class="viewer-shell">
+			<aside class="viewer-sidebar" aria-label="Shape Up! lessons">
+				<header class="viewer-sidebar__header">
+					<p class="viewer-eyebrow">Companion Baduk</p>
+					<h1 class="viewer-brand">Shape Up!</h1>
+					<p class="viewer-subtitle">
+						Interactive lessons adapted from Charles Matthews and Seong-June
+						Kim's book.
+					</p>
+				</header>
+
+				<label class="viewer-search">
+					<span class="sr-only">Search lessons</span>
+					<input
+						id="lesson-search"
+						type="search"
+						placeholder="Search lessons"
+						autocomplete="off"
+					/>
+				</label>
+
+				<div
+					id="lesson-list"
+					class="viewer-lesson-list"
+					aria-live="polite"
+					aria-label="Lesson library"
+				>
+					<p class="viewer-muted">Loading lessons…</p>
+				</div>
+
+				<footer class="viewer-sidebar__footer">
+					<span id="lesson-count">Shape Up!</span>
+					<a href="proverb_database/">Go Proverb Database</a>
+					<a href="LICENSE">CC BY-SA 4.0</a>
+				</footer>
+			</aside>
+
+			<main class="viewer-main">
+				<header class="viewer-header">
+					<div class="viewer-heading">
+						<p id="viewer-breadcrumb" class="viewer-breadcrumb">
+							Shape Up! lesson viewer
+						</p>
+						<h2 id="viewer-title">Choose a lesson</h2>
+						<div class="viewer-meta">
+							<span id="viewer-rank" class="viewer-chip" hidden></span>
+							<span id="viewer-puzzle-count" class="viewer-chip" hidden></span>
+							<span class="viewer-source">Shape Up! · CC BY-SA 4.0</span>
+						</div>
+					</div>
+					<nav class="viewer-nav" aria-label="Lesson navigation">
+						<button id="prev-lesson" type="button" disabled>
+							← Previous
+						</button>
+						<button id="next-lesson" type="button" disabled>Next →</button>
+					</nav>
+				</header>
+
+				<div id="viewer-notice" class="viewer-notice" role="status" hidden></div>
+
+				<section class="viewer-stage" aria-label="Lesson player">
+					<div class="learn-layout__board">
+						<div
+							id="learncomments"
+							class="learn-layout__board-comments hidden"
+							aria-live="polite"
+						></div>
+						<div
+							id="learnboard"
+							class="learn-layout__board-surface"
+							aria-label="Go lesson board"
+						></div>
+						<div
+							id="learninfo"
+							class="learn-layout__board-info"
+							aria-live="polite"
+						></div>
+					</div>
+				</section>
+
+				<section id="viewer-related" class="viewer-related" hidden>
+					<h2>Related lessons</h2>
+					<div
+						id="viewer-related-list"
+						class="viewer-related__list"
+					></div>
+				</section>
+			</main>
+		</div>
+
+		<noscript>
+			<p class="viewer-noscript">
+				Enable JavaScript to use the lesson viewer.
+			</p>
+		</noscript>
+
+		<script src="vendor/wgo/wgo.js"></script>
+		<script src="vendor/besogo/besogo.js"></script>
+		<script src="vendor/besogo/gameRoot.js"></script>
+		<script src="vendor/besogo/parseSgf.js"></script>
+		<script src="vendor/besogo/loadSgf.js"></script>
+		<script src="vendor/besogo/editor.js"></script>
+		<script src="vendor/besogo/svgUtil.js"></script>
+		<script src="vendor/besogo/boardDisplay.js"></script>
+		<script src="vendor/besogo/coord.js"></script>
+		<script type="module" src="viewer.js"></script>
+	</body>
+</html>

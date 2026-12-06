@@ -1,0 +1,171 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-81",
+	"title": "13.4 Double-purpose plays",
+	"rank": "10k",
+	"level": null,
+	"description": "Killing two birds with one stone is a proverb in many languages. If you want your stones to work harder for you, place them where their purpose in life (or death) isn’t limited to just one future direction of play. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 81,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "b83c8444-06a9-5870-9046-34649e326411",
+			"type": "lesson",
+			"title": "Guided lesson: 13.4 Double-purpose plays",
+			"file": "/api/lessonbuilder/lesson-81/sgf/b83c8444-06a9-5870-9046-34649e326411",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dd]C[Shape Up! Chapter 13: Theory Applying to Effective Play\n\n13.4 Double-purpose plays];C[Killing two birds with one stone is a proverb in many languages. If you want your stones to work harder for you, place them where their purpose in life (or death) isn’t limited to just one future direction of play.];C[Figure 1];W[cf]LB[cf:1];B[ce]LB[ce:2];W[df]LB[df:3];B[di]LB[di:4];W[ed]LB[ed:5];B[ec]LB[ec:6];W[fd]LB[fd:7];B[de]LB[de:8];W[ef]LB[ef:9];B[dc]LB[dc:10];W[gg]LB[gg:11];LB[ce:2][cf:1][dc:10][de:8][df:3][di:4][ec:6][ed:5][ef:9][fd:7][gg:11];AE[ce][cf][dc][de][df][di][ec][ed][ef][fd][gg]C[Figure 2];W[cf]LB[cf:1];B[fd]LB[fd:2];LB[ce:A][cf:1][fd:2][jc:B];C[In the left-hand diagram Black attacks White single-mindedly. On the right Black 2 sets up subsequent plays at A to attack, or B to build a framework. This is more reasonable. The points A and B are like miai (13.3).];AB[pd]C[Figure 3];W[hc]LB[hc:3];B[kc]LB[kc:4];W[he]LB[he:5];B[ff]LB[ff:6];LB[ff:6][hc:3][he:5][kc:4];C[If White challenges Black on the upper side with 3, Black 4 has a double purpose (attack White, build up the top right), and Black 6 has three aims (attack the White groups to left and right, and avoid getting shut in).];AE[cf][dd][fd][ff][he][pd]AB[ib][jb][jc][jd][kb]AW[hb][ic][kc][lb][lc]C[Figure 4];B[ha]LB[ha:1];W[ga]LB[ga:2];B[la]LB[la:3];W[ma]LB[ma:4];B[gb]LB[gb:5];W[ia]LB[ia:6];B[mb]LB[mb:7];W[ka]LB[ka:8];B[ja]LB[ja:9];AB[ha][la]LB[ga:2][gb:5][ha:1][ia:6][ja:9][ka:8][la:3][ma:4][mb:7];AE[ha][la]C[Figure 5];W[ha]LB[ha:10];B[la]LB[la:11];W[ka]LB[ha:10][la:11];C[A well-masked trap in the endgame (White 4 should be at 7). Black 9 sets up two kos, both dangerous to White (who has to find the first ko threat).])"
+		},
+		{
+			"id": "31b059a8-57d7-5f86-bb9d-019f369d378a",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 13.4 Double-purpose plays",
+			"file": "/api/lessonbuilder/lesson-81/sgf/31b059a8-57d7-5f86-bb9d-019f369d378a",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dd]C[Killing two birds with one stone is a proverb in many languages. If you want your stones to work harder for you, place them where their purpose in life (or death) isn’t limited to just one future direction of play.\n\nWhite to play. Find the next move.];W[cf]TE[1]LB[cf:1]C[In the left-hand diagram Black attacks White single-mindedly. On the right Black 2 sets up subsequent plays at A to attack, or B to build a framework. This is more reasonable. The points A and B are like miai (13.3).];B[ce]LB[ce:2];W[df]LB[df:3];B[di]LB[di:4];W[ed]LB[ed:5];B[ec]LB[ec:6];W[fd]LB[fd:7];B[de]LB[de:8];W[ef]LB[ef:9];B[dc]LB[dc:10];W[gg]LB[gg:11])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-13",
+				"endgame"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/miai"
+				},
+				{
+					"type": "concept",
+					"id": "terms/kikashi"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "13.4 Double-purpose plays",
+		"rank": "10k",
+		"lessonNumber": 81,
+		"content": "Killing two birds with one stone is a proverb in many languages. If you want your stones to work harder for you, place them where their purpose in life (or death) isn’t limited to just one future direction of play. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-81",
+			"lessonNumber": 81,
+			"lessonTitle": "13.4 Double-purpose plays",
+			"introSgf": "/api/lessonbuilder/lesson-81/sgf/b83c8444-06a9-5870-9046-34649e326411",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-81/sgf/31b059a8-57d7-5f86-bb9d-019f369d378a"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-81"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-13",
+		"endgame"
+	],
+	"conceptReferences": [
+		{
+			"type": "concept",
+			"id": "terms/miai"
+		},
+		{
+			"type": "concept",
+			"id": "terms/kikashi"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 13,
+		"chapterTitle": "Theory Applying to Effective Play",
+		"section": "13.4",
+		"sectionTitle": "13.4 Double-purpose plays",
+		"anchor": "c13s4",
+		"figures": [
+			"c13s4-f1",
+			"c13s4-f2",
+			"c13s4-f3",
+			"c13s4-f4",
+			"c13s4-f5"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "Killing two birds with one stone is a proverb in many languages. If you want your stones to work harder for you, place them where their purpose in life (or death) isn’t limited to just one future direction of play.",
+			"groups": [
+				{
+					"heading": "",
+					"text": "In the left-hand diagram Black attacks White single-mindedly. On the right Black 2 sets up subsequent plays at A to attack, or B to build a framework. This is more reasonable. The points A and B are like miai (13.3).",
+					"figures": [
+						{
+							"id": "c13s4-f1",
+							"caption": "",
+							"moves": 11,
+							"steps": 12,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dd];W[cf]LB[cf:1];B[ce]LB[ce:2];W[df]LB[df:3];B[di]LB[di:4];W[ed]LB[ed:5];B[ec]LB[ec:6];W[fd]LB[fd:7];B[de]LB[de:8];W[ef]LB[ef:9];B[dc]LB[dc:10];W[gg]LB[gg:11];LB[ce:2][cf:1][dc:10][de:8][df:3][di:4][ec:6][ed:5][ef:9][fd:7][gg:11])"
+						},
+						{
+							"id": "c13s4-f2",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dd];W[cf]LB[cf:1];B[fd]LB[fd:2];LB[ce:A][cf:1][fd:2][jc:B])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "If White challenges Black on the upper side with 3, Black 4 has a double purpose (attack White, build up the top right), and Black 6 has three aims (attack the White groups to left and right, and avoid getting shut in).",
+					"figures": [
+						{
+							"id": "c13s4-f3",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dd][fd][pd]AW[cf];W[hc]LB[hc:3];B[kc]LB[kc:4];W[he]LB[he:5];B[ff]LB[ff:6];LB[ff:6][hc:3][he:5][kc:4])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "A well-masked trap in the endgame (White 4 should be at 7). Black 9 sets up two kos, both dangerous to White (who has to find the first ko threat).",
+					"figures": [
+						{
+							"id": "c13s4-f4",
+							"caption": "",
+							"moves": 9,
+							"steps": 10,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ib][jb][jc][jd][kb]AW[hb][hc][ic][kc][lb][lc];B[ha]LB[ha:1];W[ga]LB[ga:2];B[la]LB[la:3];W[ma]LB[ma:4];B[gb]LB[gb:5];W[ia]LB[ia:6];B[mb]LB[mb:7];W[ka]LB[ka:8];B[ja]LB[ja:9];AB[ha][la]LB[ga:2][gb:5][ha:1][ia:6][ja:9][ka:8][la:3][ma:4][mb:7])"
+						},
+						{
+							"id": "c13s4-f5",
+							"caption": "",
+							"moves": 3,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[gb][ib][ja][jb][jc][jd][kb][mb]AW[ga][hb][hc][ia][ic][ka][kc][lb][lc][ma];W[ha]LB[ha:10];B[la]LB[la:11];W[ka]LB[ha:10][la:11])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": [
+		{
+			"fromChapter": 13,
+			"fromSection": "13.4",
+			"fromAnchor": "c13s4",
+			"fromLessonAnchor": "c13s4",
+			"label": "13.3",
+			"href": "#c13s3",
+			"toChapter": 13,
+			"toSection": "13.3",
+			"toAnchor": "c13s3",
+			"toLesson": "13 - Theory Applying to Effective Play/lesson-80.json",
+			"context": "In the left-hand diagram Black attacks White single-mindedly. On the right Black 2 sets up subsequent plays at A to attack, or B to build a framework. This is more reasonable. The points A and B are like miai (13.3)."
+		}
+	]
+}

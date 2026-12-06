@@ -1,0 +1,127 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-75",
+	"title": "12.1 Calculated risks",
+	"rank": "1k",
+	"level": null,
+	"description": "There are several good reasons why you may want to leave a situation on the board, and play away. In the realm of tactics, you may wish to ignore a ko threat, or ladder-breaker. That is, you expect a greater advantage by playing elsewhere. There can also be good strategic reasons. Opening strategies from hundreds of years ago showed both players ignoring the plays of the other. In fact the vast development of corner. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 75,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "f57a7af0-33d3-5581-a20b-667b16945b23",
+			"type": "lesson",
+			"title": "Guided lesson: 12.1 Calculated risks",
+			"file": "/api/lessonbuilder/lesson-75/sgf/f57a7af0-33d3-5581-a20b-667b16945b23",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cd]AW[ed]C[Shape Up! Chapter 12: Outnumbered\n\n12.1 Calculated risks];C[There are several good reasons why you may want to leave a situation on the board, and play away. In the realm of tactics, you may wish to ignore a ko threat, or ladder-breaker. That is, you expect a greater advantage by playing elsewhere. There can also be good strategic reasons. Opening strategies from hundreds of years ago showed both players ignoring the plays of the other. In fact the vast development of corner opening theory has probably adversely affected amateur play, in the particular way that players are reluctant to ignore the other’s moves. This can result in the failing of following the opponent round the board.\n\nNaturally it is much easier to employ the strategy of leaving situations unfinished, if one can calculate in advance the risks involved.];C[2: elsewhere];W[df]LB[df:1];W[be]LB[be:3];LB[be:3][df:1];C[Figure 2];B[eb]LB[eb:4];W[dc]LB[dc:5];B[hc]LB[hc:6];LB[ce:A][dc:5][dd:B][eb:4][hc:6];C[When Black ignores White 1, White normally plays next at 3. Then Black can slip out of the corner at 4, to establish a group on the side with 6. The Black corner stone may still be useful. White has another option for attack, namely to play 3 at A. However Black at B is a normal answer (cf. 3.5L) and Black will survive unless White is very strong locally.])"
+		},
+		{
+			"id": "1b42da80-6857-5782-bcf5-c717a45f8d56",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 12.1 Calculated risks",
+			"file": "/api/lessonbuilder/lesson-75/sgf/1b42da80-6857-5782-bcf5-c717a45f8d56",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cd]AW[ed]C[There are several good reasons why you may want to leave a situation on the board, and play away. In the realm of tactics, you may wish to ignore a ko threat, or ladder-breaker. That is, you expect a greater advantage by playing elsewhere. There can also be good strategic reasons. Opening strategies from hundreds of years ago showed both players ignoring the plays of the other. In fact the vast development of corner opening theory has probably adversely affected amateur play, in the particular way that players are reluctant to ignore the other’s moves. This can result in the failing of following the opponent round the board.\n\nNaturally it is much easier to employ the strategy of leaving situations unfinished, if one can calculate in advance the risks involved.\n\nWhite to play. Find the next move.];W[df]TE[1]LB[df:1]C[When Black ignores White 1, White normally plays next at 3. Then Black can slip out of the corner at 4, to establish a group on the side with 6. The Black corner stone may still be useful. White has another option for attack, namely to play 3 at A. However Black at B is a normal answer (cf. 3.5L) and Black will survive unless White is very strong locally.];W[be]LB[be:3])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-12",
+				"opening"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/enclosure"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "12.1 Calculated risks",
+		"rank": "1k",
+		"lessonNumber": 75,
+		"content": "There are several good reasons why you may want to leave a situation on the board, and play away. In the realm of tactics, you may wish to ignore a ko threat, or ladder-breaker. That is, you expect a greater advantage by playing elsewhere. There can also be good strategic reasons. Opening strategies from hundreds of years ago showed both players ignoring the plays of the other. In fact the vast development of corner. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-75",
+			"lessonNumber": 75,
+			"lessonTitle": "12.1 Calculated risks",
+			"introSgf": "/api/lessonbuilder/lesson-75/sgf/f57a7af0-33d3-5581-a20b-667b16945b23",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-75/sgf/1b42da80-6857-5782-bcf5-c717a45f8d56"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-75"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-12",
+		"opening"
+	],
+	"conceptReferences": [
+		{
+			"type": "concept",
+			"id": "terms/enclosure"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 12,
+		"chapterTitle": "Outnumbered",
+		"section": "12.1",
+		"sectionTitle": "12.1 Calculated risks",
+		"anchor": "c12s1",
+		"figures": [
+			"c12s1-f1",
+			"c12s1-f2"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "There are several good reasons why you may want to leave a situation on the board, and play away. In the realm of tactics, you may wish to ignore a ko threat, or ladder-breaker. That is, you expect a greater advantage by playing elsewhere. There can also be good strategic reasons. Opening strategies from hundreds of years ago showed both players ignoring the plays of the other. In fact the vast development of corner opening theory has probably adversely affected amateur play, in the particular way that players are reluctant to ignore the other’s moves. This can result in the failing of following the opponent round the board.\n\nNaturally it is much easier to employ the strategy of leaving situations unfinished, if one can calculate in advance the risks involved.",
+			"groups": [
+				{
+					"heading": "",
+					"text": "When Black ignores White 1, White normally plays next at 3. Then Black can slip out of the corner at 4, to establish a group on the side with 6. The Black corner stone may still be useful. White has another option for attack, namely to play 3 at A. However Black at B is a normal answer (cf. 3.5L) and Black will survive unless White is very strong locally.",
+					"figures": [
+						{
+							"id": "c12s1-f1",
+							"caption": "2: elsewhere",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cd]AW[ed]C[2: elsewhere];W[df]LB[df:1];W[be]LB[be:3];LB[be:3][df:1])"
+						},
+						{
+							"id": "c12s1-f2",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cd]AW[be][df][ed];B[eb]LB[eb:4];W[dc]LB[dc:5];B[hc]LB[hc:6];LB[ce:A][dc:5][dd:B][eb:4][hc:6])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": [
+		{
+			"fromChapter": 12,
+			"fromSection": "12.1",
+			"fromAnchor": "c12s1",
+			"fromLessonAnchor": "c12s1",
+			"label": "3.5L",
+			"href": "ch3.xhtml#c3s5L",
+			"toChapter": 3,
+			"toSection": "3.5",
+			"toAnchor": "c3s5L",
+			"toLesson": "3 - Close Range Play 1/lesson-29.json",
+			"context": "When Black ignores White 1, White normally plays next at 3. Then Black can slip out of the corner at 4, to establish a group on the side with 6. The Black corner stone may still be useful. White has another option for attack, namely to play 3 at A. However Black at B is a normal answer (cf. 3.5L) and Black will survive unless White is very strong locally."
+		}
+	]
+}

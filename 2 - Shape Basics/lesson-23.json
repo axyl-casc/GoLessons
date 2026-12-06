@@ -1,0 +1,203 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-23",
+	"title": "2.5 How to connect",
+	"rank": "10k",
+	"level": null,
+	"description": "What if anything is wrong with White 1 here? A fundamental question is: how to connect, given a range of possible plays such as A to D. White certainly ought not to get cut round here, but which is the right play? The solid connection A demonstrates no ambition to be efficient, but allows Black nothing at all in the way of later forcing moves. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 23,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "e08f8ad6-0231-5dd7-bc5c-28e46669998d",
+			"type": "lesson",
+			"title": "Guided lesson: 2.5 How to connect",
+			"file": "/api/lessonbuilder/lesson-23/sgf/e08f8ad6-0231-5dd7-bc5c-28e46669998d",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dq][ep][fq][hq][hr]AW[gp][hp][iq][ir]C[Shape Up! Chapter 2: Shape Basics\n\n2.5 How to connect];C[Figure 1];W[ip]LB[ip:1];AE[ip]C[Figure 2];C[What if anything is wrong with White 1 here? A fundamental question is: how to connect, given a range of possible plays such as A to D. White certainly ought not to get cut round here, but which is the right play? The solid connection A demonstrates no ambition to be efficient, but allows Black nothing at all in the way of later forcing moves.];C[Figure 3];W[io]LB[io:1];B[jp]LB[jp:2];W[ip]LB[ip:3];LB[io:1][ip:3][jp:2];AE[dq][ep][fq][gp][hq][hr][io][jp]AB[eq][fp][gq][iq][ir]AW[jq][jr]C[Figure 4];W[kp]LB[kp:1];B[jo]LB[jo:2];W[ko]LB[ko:3];LB[jo:2][jp:A][ko:3][kp:1];C[The hanging connections C (left) and B (right) both allow Black a peep 2. If White is strong to the right, B may be better; the peep is a waste if it gets swallowed up. After C White has no reason to connect with 3.];AE[eq][fp][gq][ip][jo][jq][jr][ko][kp]AB[dq][ep][fq][hq][hr]AW[gp][iq][ir]C[Figure 5];W[jo]LB[jo:1];C[Figure 6];B[io]LB[io:1];W[ip]LB[ip:2];LB[io:1][ip:2];C[The choice D (left) is the normal good shape. This indirect connection is supported by two ladders (and here a net, too). The Black forcing move (right) is not worth very much: there isn’t a good way to follow it up.])"
+		},
+		{
+			"id": "b9b3d703-64d9-55b6-a08c-d96d5a3dd154",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 2.5 How to connect",
+			"file": "/api/lessonbuilder/lesson-23/sgf/b9b3d703-64d9-55b6-a08c-d96d5a3dd154",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dq][ep][fq][hq][hr]AW[gp][hp][iq][ir]C[What if anything is wrong with White 1 here? A fundamental question is: how to connect, given a range of possible plays such as A to D. White certainly ought not to get cut round here, but which is the right play? The solid connection A demonstrates no ambition to be efficient, but allows Black nothing at all in the way of later forcing moves.\n\nWhite to play. Find the next move.];W[ip]TE[1]LB[ip:1]C[What if anything is not ideal with White 1 here? A fundamental question is: how to connect, given a range of possible plays such as A to D. White certainly ought not to get cut round here, but which is the right play? The solid connection A demonstrates no ambition to be efficient, but allows Black nothing at all in the way of later forcing moves.])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-2",
+				"shape",
+				"connection",
+				"cut",
+				"forcing"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/liberties"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/empty_triangle"
+				},
+				{
+					"type": "concept",
+					"id": "terms/connection"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/kikashi"
+				},
+				{
+					"type": "concept",
+					"id": "terms/shape"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "2.5 How to connect",
+		"rank": "10k",
+		"lessonNumber": 23,
+		"content": "What if anything is wrong with White 1 here? A fundamental question is: how to connect, given a range of possible plays such as A to D. White certainly ought not to get cut round here, but which is the right play? The solid connection A demonstrates no ambition to be efficient, but allows Black nothing at all in the way of later forcing moves. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-23",
+			"lessonNumber": 23,
+			"lessonTitle": "2.5 How to connect",
+			"introSgf": "/api/lessonbuilder/lesson-23/sgf/e08f8ad6-0231-5dd7-bc5c-28e46669998d",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-23/sgf/b9b3d703-64d9-55b6-a08c-d96d5a3dd154"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-23"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-2",
+		"shape",
+		"connection",
+		"cut",
+		"forcing"
+	],
+	"conceptReferences": [
+		{
+			"type": "concept",
+			"id": "terms/liberties"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/empty_triangle"
+		},
+		{
+			"type": "concept",
+			"id": "terms/connection"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/kikashi"
+		},
+		{
+			"type": "concept",
+			"id": "terms/shape"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 2,
+		"chapterTitle": "Shape Basics",
+		"section": "2.5",
+		"sectionTitle": "2.5 How to connect",
+		"anchor": "c2s5",
+		"figures": [
+			"c2s5-f1",
+			"c2s5-f2",
+			"c2s5-f3",
+			"c2s5-f4",
+			"c2s5-f5",
+			"c2s5-f6"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "What if anything is wrong with White 1 here? A fundamental question is: how to connect, given a range of possible plays such as A to D. White certainly ought not to get cut round here, but which is the right play? The solid connection A demonstrates no ambition to be efficient, but allows Black nothing at all in the way of later forcing moves.",
+					"figures": [
+						{
+							"id": "c2s5-f1",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dq][ep][fq][hq][hr]AW[gp][hp][iq][ir];W[ip]LB[ip:1])"
+						},
+						{
+							"id": "c2s5-f2",
+							"caption": "",
+							"moves": 0,
+							"steps": 0,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[dq][ep][fq][hq][hr]AW[gp][hp][iq][ir]LB[io:C][ip:A][jo:D][jp:B])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "The hanging connections C (left) and B (right) both allow Black a peep 2. If White is strong to the right, B may be better; the peep is a waste if it gets swallowed up. After C White has no reason to connect with 3.",
+					"figures": [
+						{
+							"id": "c2s5-f3",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dq][ep][fq][hq][hr]AW[gp][hp][iq][ir];W[io]LB[io:1];B[jp]LB[jp:2];W[ip]LB[ip:3];LB[io:1][ip:3][jp:2])"
+						},
+						{
+							"id": "c2s5-f4",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[eq][fp][gq][iq][ir]AW[hp][ip][jq][jr];W[kp]LB[kp:1];B[jo]LB[jo:2];W[ko]LB[ko:3];LB[jo:2][jp:A][ko:3][kp:1])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "The choice D (left) is the normal good shape. This indirect connection is supported by two ladders (and here a net, too). The Black forcing move (right) is not worth very much: there isn’t a good way to follow it up.",
+					"figures": [
+						{
+							"id": "c2s5-f5",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[dq][ep][fq][hq][hr]AW[gp][hp][iq][ir];W[jo]LB[jo:1])"
+						},
+						{
+							"id": "c2s5-f6",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[dq][ep][fq][hq][hr]AW[gp][hp][iq][ir][jo];B[io]LB[io:1];W[ip]LB[ip:2];LB[io:1][ip:2])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": []
+}

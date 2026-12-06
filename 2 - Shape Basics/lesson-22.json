@@ -1,0 +1,380 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-22",
+	"title": "2.4 Fighting: the liberty problem",
+	"rank": "10k",
+	"level": null,
+	"description": "Here’s a sad story in four parts. Black tries hard to break out, but simply has too few liberties. As soon as White plays 5, Black’s shape is deficient in liberties. The end comes after Black 20 connects, leaving only three liberties. Capturing a single stone with 16 cannot be relied upon to gain liberties, if it only makes a false eye. In fighting even a single liberty matters. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 22,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "d737ecaa-af79-5c14-b824-bf3dac8055cc",
+			"type": "lesson",
+			"title": "Guided lesson: 2.4 Fighting: the liberty problem",
+			"file": "/api/lessonbuilder/lesson-22/sgf/d737ecaa-af79-5c14-b824-bf3dac8055cc",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[jq]AW[ho][hq]C[Shape Up! Chapter 2: Shape Basics\n\n2.4 Fighting: the liberty problem];C[Figure 1];W[kp]LB[kp:1];B[jp]LB[jp:2];W[jo]LB[jo:3];B[ko]LB[ko:4];W[kq]LB[kq:5];LB[jo:3][jp:2][ko:4][kp:1][kq:5];C[Figure 2];B[io]LB[io:6];W[jn]LB[jn:7];B[hp]LB[hp:8];W[gp]LB[gp:9];B[ip]LB[ip:10];W[in]LB[in:11];LB[gp:9][hp:8][in:11][io:6][ip:10][jn:7];C[Figure 3];B[go]LB[go:12];W[hn]LB[hn:13];B[gq]LB[gq:14];W[fp]LB[fp:15];B[hr]LB[hr:16];LB[fp:15][go:12][gq:14][hn:13][hr:16];C[20: connects];AW[jr]LB[jr:17];AE[hq]AB[iq]LB[iq:18];AW[ir]LB[ir:19];AB[hq]LB[hq:20];AW[fq]LB[fq:21];AB[fr]LB[fr:22];AW[hs]LB[hs:23];AB[gr]LB[gr:24];AW[er]LB[er:25];AW[hq]LB[er:25][fq:21][fr:22][gr:24][hs:23][iq:18][ir:19][jr:17];C[Here’s a sad story in four parts. Black tries hard to break out, but simply has too few liberties. As soon as White plays 5, Black’s shape is deficient in liberties. The end comes after Black 20 connects, leaving only three liberties. Capturing a single stone with 16 cannot be relied upon to gain liberties, if it only makes a false eye. In fighting even a single liberty matters.];AE[er][fp][fq][fr][go][gp][gq][gr][hn][ho][hp][hq][hr][hs][in][io][ip][iq][ir][jn][jo][jp][jq][jr][ko][kp][kq]AB[ee][fe]AW[de][ed][fd]C[Figure 5];B[ge]LB[ef:A][ff:B][ge:1];AE[ge]C[Figure 6];W[ge]LB[ge:1];C[Considering liberties alone, Black 1 is the key point; it gives Black five liberties, while both Black A and Black B make empty triangles, and only four liberties. For that reason White 1 is a good way to attack.];AE[ge]C[2: elsewhere];B[gf]LB[gf:1];B[gd]LB[gd:3];LB[gd:3][gf:1];AE[gd][gf]C[Figure 8];B[gf]LB[gf:1];W[gd]LB[gd:2];B[if]LB[if:3];LB[gd:2][gf:1][hf:A][if:3];C[You sometimes give greater priority to adding a second dimension to a group. Black 1 here aims at playing 3 (left). But if White answers at 2 (right), Black’s shape is slack, with a weak point at A. So Black 1 is poor shape.];AE[gd][gf][if]C[Figure 9];B[eg]LB[eg:1];W[df]LB[df:2];B[gg]LB[gg:3];LB[df:2][dg:A][eg:1][gd:B][gg:3];AE[df][eg][gg]C[Figure 10];B[eg]LB[eg:1];W[ge]LB[ge:2];B[gg]LB[gg:3];LB[eg:1][fg:C][ge:2][gg:3];C[It would be better to jump at 1. If White plays the one of the key points, 2 in the left-hand diagram, Black’s table shape with 3 becomes very good, leaving a choice of A or B next. (Right) Black 3 is still usually good, but Black will have to watch for the possible weakness at C as the game continues, because White 2 has caused a shortage of liberties. In this case Black might sometimes instead wish to play 3 at C, a bamboo joint. (Cf. 1.3).];AE[de][ed][ee][eg][fd][fe][ge]AB[jh][kh][lg][lh][li][mf][mj][nf][nj][of][og][oh][oi][oj]AW[gg][gh][gi][hf][hj][if][ij][jg][ji][jj][kf][kg][kj][lf][lj][mg][mh][mi]C[Figure 11];B[ih]LB[ih:1];AE[jh][ji]AB[ii]AW[hi]C[Figure 12];B[jh]LB[jh:1];C[The plays shown here are the unique ways for Black to win the capturing races. On the left Black gains two liberties by extending from a chain. (This is a nose play in the sense of 4.3). (Right) Black links two chains: other connecting plays, for example the bamboo joint, yield fewer liberties. Empty triangles are what-you-see-is-what-you-get, for counting liberties.];AE[gg][gh][gi][hf][hi][hj][if][ih][ii][ij][jg][jh][jj][kf][kg][kh][kj][lf][lg][lh][li][lj][mf][mg][mh][mi][mj][nf][nj][of][og][oh][oi][oj]AB[cb][cc][cd][db][fd][fe][gb][gc]AW[dc][ec][fb][fc][gd][hd][id][jd][kc]C[Figure 13];B[ib]LB[ib:1];C[Figure 14];W[ga]LB[ga:2];B[ha]LB[ha:3];W[fa]LB[fa:4];B[jb]LB[jb:5];LB[fa:4][ga:2][ha:3][jb:5];C[In this case Black is behind on a count of liberties. What about Black 1? Can Black gain enough liberties along the edge after 5?];C[9: connects];AW[hb]LB[hb:6];AE[hb]AB[hc]LB[hc:7];AW[ic]LB[ic:8];AB[hb]LB[hb:9];AW[kb]LB[kb:10];AW[hb]LB[hb:6][hc:7][ic:8][kb:10];AE[fa][ga][ha][hb][hc][ib][ic][jb][kb]C[Figure 16];B[fa]LB[fa:1];W[ea]LB[ea:2];B[ga]LB[ga:3];LB[ea:2][fa:1][ga:3];C[After the throw-in 6 it becomes clear that Black is behind in the race (9 connects at 6). In fact Black should concentrate on reducing White’s liberties (right). There Black wins because White must connect. Black 1 or 3 is the key point in this capturing race.];C[Summary on fighting shape\n\nThe study of shape isn’t about how to avoid fights, but how to enter them only on your own, well-positioned terms.\n\nThe key factors in close fighting are liberties, eye shape, and connections. The quickest way to lose a local fight is to reduce your own liberties by clumsy play. The common patterns of liberty shortage are fairly easy to pick up. On the other hand detailed discussion of connections takes up much time in an introduction to shape.\n\nSome principles on liberties in close fighting:\n\n- adding a stone to a chain normally adds one or two liberties, of which your opponent can fill one next turn;\n- it may hard to recover from losing a liberty; so avoid all unmotivated pushing into the opponent;\n- false eyes and hanging connections can cause loss of apparent liberties, as in the last example; the same is true of bamboo joints.\n\nAt various times in games you will have to worry about:\n\n- whether you can connect (many difficult aspects);\n- whether you should connect, and how then to do it;\n- whether you can cut, and how best to cut;\n- cuts leading to weak groups and running fights;\n- peeps, i.e. threats to cut, and how to answer them.\n\nThese all may involve shape reasoning. Ambition always stretches out, for extra efficiency; the usual reason for holding back is that you may be cut. (There is also fear of invasion.)\n\nShape that is capable of making eyes attracts the attention of all experienced players. Some reserve eye shape in groups increases the range of possibilities for fighting in a given part of the board; while taking care of a group that is only just alive may be quite constraining on your other projects.\n\nThe subject of eye shape is complicated. There are good reasons why whole books are devoted to life-and-death, especially on the sides and in the corners – and in the centre context becomes crucial.\n\nAlways pay close attention to context in fights (neighbouring stones, influence, the side of the board); theoretical good shape is a big help, but isn’t enough on its own.])"
+		},
+		{
+			"id": "89c0bd8a-fc4e-5e3a-a756-2a7868c3c89f",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 2.4 Fighting: the liberty problem",
+			"file": "/api/lessonbuilder/lesson-22/sgf/89c0bd8a-fc4e-5e3a-a756-2a7868c3c89f",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[jq]AW[ho][hq]C[Here’s a sad story in four parts. Black tries hard to break out, but simply has too few liberties. As soon as White plays 5, Black’s shape is deficient in liberties. The end comes after Black 20 connects, leaving only three liberties. Capturing a single stone with 16 cannot be relied upon to gain liberties, if it only makes a false eye. In fighting even a single liberty matters.\n\nWhite to play. Find the next move.];W[kp]TE[1]LB[kp:1]C[Correct! This is the move shown in the book.];B[jp]LB[jp:2];W[jo]LB[jo:3];B[ko]LB[ko:4];W[kq]LB[kq:5])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-2",
+				"shape",
+				"connection",
+				"cut",
+				"eye",
+				"liberties",
+				"jump",
+				"invasion",
+				"influence"
+			],
+			"conceptReferences": [
+				{
+					"type": "concept",
+					"id": "terms/liberties"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/empty_triangle"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/high_table1"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/bamboo_joint"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/cap"
+				},
+				{
+					"type": "concept",
+					"id": "terms/eye"
+				},
+				{
+					"type": "concept",
+					"id": "terms/false-eye"
+				},
+				{
+					"type": "concept",
+					"id": "terms/connection"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/influence"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "2.4 Fighting: the liberty problem",
+		"rank": "10k",
+		"lessonNumber": 22,
+		"content": "Here’s a sad story in four parts. Black tries hard to break out, but simply has too few liberties. As soon as White plays 5, Black’s shape is deficient in liberties. The end comes after Black 20 connects, leaving only three liberties. Capturing a single stone with 16 cannot be relied upon to gain liberties, if it only makes a false eye. In fighting even a single liberty matters. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-22",
+			"lessonNumber": 22,
+			"lessonTitle": "2.4 Fighting: the liberty problem",
+			"introSgf": "/api/lessonbuilder/lesson-22/sgf/d737ecaa-af79-5c14-b824-bf3dac8055cc",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-22/sgf/89c0bd8a-fc4e-5e3a-a756-2a7868c3c89f"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-22"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-2",
+		"shape",
+		"connection",
+		"cut",
+		"eye",
+		"liberties",
+		"jump",
+		"invasion",
+		"influence"
+	],
+	"conceptReferences": [
+		{
+			"type": "concept",
+			"id": "terms/liberties"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/empty_triangle"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/high_table1"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/bamboo_joint"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/cap"
+		},
+		{
+			"type": "concept",
+			"id": "terms/eye"
+		},
+		{
+			"type": "concept",
+			"id": "terms/false-eye"
+		},
+		{
+			"type": "concept",
+			"id": "terms/connection"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/influence"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 2,
+		"chapterTitle": "Shape Basics",
+		"section": "2.4",
+		"sectionTitle": "2.4 Fighting: the liberty problem",
+		"anchor": "c2s4",
+		"figures": [
+			"c2s4-f1",
+			"c2s4-f2",
+			"c2s4-f3",
+			"c2s4-f4",
+			"c2s4-f5",
+			"c2s4-f6",
+			"c2s4-f7",
+			"c2s4-f8",
+			"c2s4-f9",
+			"c2s4-f10",
+			"c2s4-f11",
+			"c2s4-f12",
+			"c2s4-f13",
+			"c2s4-f14",
+			"c2s4-f15",
+			"c2s4-f16"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "",
+					"figures": [
+						{
+							"id": "c2s4-f1",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[jq]AW[ho][hq];W[kp]LB[kp:1];B[jp]LB[jp:2];W[jo]LB[jo:3];B[ko]LB[ko:4];W[kq]LB[kq:5];LB[jo:3][jp:2][ko:4][kp:1][kq:5])"
+						},
+						{
+							"id": "c2s4-f2",
+							"caption": "",
+							"moves": 6,
+							"steps": 7,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jp][jq][ko]AW[ho][hq][jo][kp][kq];B[io]LB[io:6];W[jn]LB[jn:7];B[hp]LB[hp:8];W[gp]LB[gp:9];B[ip]LB[ip:10];W[in]LB[in:11];LB[gp:9][hp:8][in:11][io:6][ip:10][jn:7])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Here’s a sad story in four parts. Black tries hard to break out, but simply has too few liberties. As soon as White plays 5, Black’s shape is deficient in liberties. The end comes after Black 20 connects, leaving only three liberties. Capturing a single stone with 16 cannot be relied upon to gain liberties, if it only makes a false eye. In fighting even a single liberty matters.",
+					"figures": [
+						{
+							"id": "c2s4-f3",
+							"caption": "",
+							"moves": 5,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[hp][io][ip][jp][jq][ko]AW[gp][ho][hq][in][jn][jo][kp][kq];B[go]LB[go:12];W[hn]LB[hn:13];B[gq]LB[gq:14];W[fp]LB[fp:15];B[hr]LB[hr:16];LB[fp:15][go:12][gq:14][hn:13][hr:16])"
+						},
+						{
+							"id": "c2s4-f4",
+							"caption": "20: connects",
+							"moves": 0,
+							"steps": 10,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[go][gq][hp][hr][io][ip][jp][jq][ko]AW[fp][gp][hn][ho][hq][in][jn][jo][kp][kq]C[20: connects];AW[jr]LB[jr:17];AE[hq]AB[iq]LB[iq:18];AW[ir]LB[ir:19];AB[hq]LB[hq:20];AW[fq]LB[fq:21];AB[fr]LB[fr:22];AW[hs]LB[hs:23];AB[gr]LB[gr:24];AW[er]LB[er:25];AW[hq]LB[er:25][fq:21][fr:22][gr:24][hs:23][iq:18][ir:19][jr:17])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Considering liberties alone, Black 1 is the key point; it gives Black five liberties, while both Black A and Black B make empty triangles, and only four liberties. For that reason White 1 is a good way to attack.",
+					"figures": [
+						{
+							"id": "c2s4-f5",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ee][fe]AW[de][ed][fd];B[ge]LB[ef:A][ff:B][ge:1])"
+						},
+						{
+							"id": "c2s4-f6",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[ee][fe]AW[de][ed][fd];W[ge]LB[ge:1])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "You sometimes give greater priority to adding a second dimension to a group. Black 1 here aims at playing 3 (left). But if White answers at 2 (right), Black’s shape is slack, with a weak point at A. So Black 1 is poor shape.",
+					"figures": [
+						{
+							"id": "c2s4-f7",
+							"caption": "2: elsewhere",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ee][fe]AW[de][ed][fd]C[2: elsewhere];B[gf]LB[gf:1];B[gd]LB[gd:3];LB[gd:3][gf:1])"
+						},
+						{
+							"id": "c2s4-f8",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ee][fe]AW[de][ed][fd];B[gf]LB[gf:1];W[gd]LB[gd:2];B[if]LB[if:3];LB[gd:2][gf:1][hf:A][if:3])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "It would be better to jump at 1. If White plays the one of the key points, 2 in the left-hand diagram, Black’s table shape with 3 becomes very good, leaving a choice of A or B next. (Right) Black 3 is still usually good, but Black will have to watch for the possible weakness at C as the game continues, because White 2 has caused a shortage of liberties. In this case Black might sometimes instead wish to play 3 at C, a bamboo joint. (Cf. 1.3).",
+					"figures": [
+						{
+							"id": "c2s4-f9",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ee][fe]AW[de][ed][fd];B[eg]LB[eg:1];W[df]LB[df:2];B[gg]LB[gg:3];LB[df:2][dg:A][eg:1][gd:B][gg:3])"
+						},
+						{
+							"id": "c2s4-f10",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ee][fe]AW[de][ed][fd];B[eg]LB[eg:1];W[ge]LB[ge:2];B[gg]LB[gg:3];LB[eg:1][fg:C][ge:2][gg:3])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "The plays shown here are the unique ways for Black to win the capturing races. On the left Black gains two liberties by extending from a chain. (This is a nose play in the sense of 4.3). (Right) Black links two chains: other connecting plays, for example the bamboo joint, yield fewer liberties. Empty triangles are what-you-see-is-what-you-get, for counting liberties.",
+					"figures": [
+						{
+							"id": "c2s4-f11",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[jh][kh][lg][lh][li][mf][mj][nf][nj][of][og][oh][oi][oj]AW[gg][gh][gi][hf][hj][if][ij][jg][ji][jj][kf][kg][kj][lf][lj][mg][mh][mi];B[ih]LB[ih:1])"
+						},
+						{
+							"id": "c2s4-f12",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[ih][ii][kh][lg][lh][li][mf][mj][nf][nj][of][og][oh][oi][oj]AW[gg][gh][gi][hf][hi][hj][if][ij][jg][jj][kf][kg][kj][lf][lj][mg][mh][mi];B[jh]LB[jh:1])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "In this case Black is behind on a count of liberties. What about Black 1? Can Black gain enough liberties along the edge after 5?",
+					"figures": [
+						{
+							"id": "c2s4-f13",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cb][cc][cd][db][fd][fe][gb][gc]AW[dc][ec][fb][fc][gd][hd][id][jd][kc];B[ib]LB[ib:1])"
+						},
+						{
+							"id": "c2s4-f14",
+							"caption": "",
+							"moves": 4,
+							"steps": 5,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cb][cc][cd][db][fd][fe][gb][gc][ib]AW[dc][ec][fb][fc][gd][hd][id][jd][kc];W[ga]LB[ga:2];B[ha]LB[ha:3];W[fa]LB[fa:4];B[jb]LB[jb:5];LB[fa:4][ga:2][ha:3][jb:5])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "After the throw-in 6 it becomes clear that Black is behind in the race (9 connects at 6). In fact Black should concentrate on reducing White’s liberties (right). There Black wins because White must connect. Black 1 or 3 is the key point in this capturing race.\n\nSummary on fighting shape\n\nThe study of shape isn’t about how to avoid fights, but how to enter them only on your own, well-positioned terms.\n\nThe key factors in close fighting are liberties, eye shape, and connections. The quickest way to lose a local fight is to reduce your own liberties by clumsy play. The common patterns of liberty shortage are fairly easy to pick up. On the other hand detailed discussion of connections takes up much time in an introduction to shape.\n\nSome principles on liberties in close fighting:\n\n- adding a stone to a chain normally adds one or two liberties, of which your opponent can fill one next turn;\n- it may hard to recover from losing a liberty; so avoid all unmotivated pushing into the opponent;\n- false eyes and hanging connections can cause loss of apparent liberties, as in the last example; the same is true of bamboo joints.\n\nAt various times in games you will have to worry about:\n\n- whether you can connect (many difficult aspects);\n- whether you should connect, and how then to do it;\n- whether you can cut, and how best to cut;\n- cuts leading to weak groups and running fights;\n- peeps, i.e. threats to cut, and how to answer them.\n\nThese all may involve shape reasoning. Ambition always stretches out, for extra efficiency; the usual reason for holding back is that you may be cut. (There is also fear of invasion.)\n\nShape that is capable of making eyes attracts the attention of all experienced players. Some reserve eye shape in groups increases the range of possibilities for fighting in a given part of the board; while taking care of a group that is only just alive may be quite constraining on your other projects.\n\nThe subject of eye shape is complicated. There are good reasons why whole books are devoted to life-and-death, especially on the sides and in the corners – and in the centre context becomes crucial.\n\nAlways pay close attention to context in fights (neighbouring stones, influence, the side of the board); theoretical good shape is a big help, but isn’t enough on its own.",
+					"figures": [
+						{
+							"id": "c2s4-f15",
+							"caption": "9: connects",
+							"moves": 0,
+							"steps": 6,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[cb][cc][cd][db][fd][fe][gb][gc][ha][ib][jb]AW[dc][ec][fa][fb][fc][ga][gd][hd][id][jd][kc]C[9: connects];AW[hb]LB[hb:6];AE[hb]AB[hc]LB[hc:7];AW[ic]LB[ic:8];AB[hb]LB[hb:9];AW[kb]LB[kb:10];AW[hb]LB[hb:6][hc:7][ic:8][kb:10])"
+						},
+						{
+							"id": "c2s4-f16",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[cb][cc][cd][db][fd][fe][gb][gc]AW[dc][ec][fb][fc][gd][hd][id][jd][kc];B[fa]LB[fa:1];W[ea]LB[ea:2];B[ga]LB[ga:3];LB[ea:2][fa:1][ga:3])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": [
+		{
+			"fromChapter": 2,
+			"fromSection": "2.4",
+			"fromAnchor": "c2s4",
+			"fromLessonAnchor": "c2s4",
+			"label": "1.3",
+			"href": "ch1.xhtml#c1s3",
+			"toChapter": 1,
+			"toSection": "1.3",
+			"toAnchor": "c1s3",
+			"toLesson": "1 - Table Shapes/lesson-16.json",
+			"context": "It would be better to jump at 1. If White plays the one of the key points, 2 in the left-hand diagram, Black’s table shape with 3 becomes very good, leaving a choice of A or B next. (Right) Black 3 is still usually good, but Black will have to watch for the possible weakness at C as the game continues, because White 2 has caused a shortage of liberties. In this case Black might sometimes instead wish to play 3 at C, a bamboo joint. (Cf. 1.3)."
+		},
+		{
+			"fromChapter": 2,
+			"fromSection": "2.4",
+			"fromAnchor": "c2s4",
+			"fromLessonAnchor": "c2s4",
+			"label": "4.3",
+			"href": "ch4.xhtml#c4s3",
+			"toChapter": 4,
+			"toSection": "4.3",
+			"toAnchor": "c4s3",
+			"toLesson": "4 - Starting from Hane/lesson-32.json",
+			"context": "The plays shown here are the unique ways for Black to win the capturing races. On the left Black gains two liberties by extending from a chain. (This is a nose play in the sense of 4.3). (Right) Black links two chains: other connecting plays, for example the bamboo joint, yield fewer liberties. Empty triangles are what-you-see-is-what-you-get, for counting liberties."
+		}
+	]
+}

@@ -1,0 +1,183 @@
+{
+	"schemaVersion": 2,
+	"id": "lesson-47",
+	"title": "6.3 Half-blocking plays",
+	"rank": "5k",
+	"level": null,
+	"description": "Threats to block off are an important class of practical plays. They often count as almost sente: having a major follow-up. In the position shown on the left, White 1 aims firstly at A, and then when Black responds at 2, leaves some residual possibilities at B. (Right) This Black 1 is a mistake. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+	"lessonNumber": 47,
+	"readonly": false,
+	"sections": [
+		{
+			"id": "7ffd14c9-1f7e-55b8-955a-1240cd11f9b6",
+			"type": "lesson",
+			"title": "Guided lesson: 6.3 Half-blocking plays",
+			"file": "/api/lessonbuilder/lesson-47/sgf/7ffd14c9-1f7e-55b8-955a-1240cd11f9b6",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[co][do][dq]AW[cn][dn][en]C[Shape Up! Chapter 6: Blocking Off\n\n6.3 Half-blocking plays];C[Figure 1];W[eo]LB[eo:1];B[fq]LB[fq:2];LB[cq:B][eo:1][eq:A][fq:2];AE[fq]C[Figure 2];AB[fp]LB[fp:1];AW[ep]LB[ep:2];AB[eq]LB[eq:3];AW[dp]LB[dp:4];AB[cp]LB[cp:5];AW[cq]LB[cq:6];AB[bq]LB[bq:7];AW[fq]LB[fq:8];AB[gq]LB[gq:9];AW[fr]LB[fr:10];AE[cq]AB[cr]LB[cr:11];AW[gr]LB[gr:12];AB[hq]LB[hq:13];AW[gp]LB[gp:14];AB[fo]LB[fo:15];AW[hp]LB[hp:16];AW[cq]LB[bq:7][cp:5][cq:6][cr:11][dp:4][ep:2][eq:3][fo:15][fp:1][fq:8][fr:10][gp:14][gq:9][gr:12][hp:16][hq:13];C[Threats to block off are an important class of practical plays. They often count as almost sente: having a major follow-up. In the position shown on the left, White 1 aims firstly at A, and then when Black responds at 2, leaves some residual possibilities at B. (Right) This Black 1 is a mistake.];AE[bq][cp][cq][cr][dp][eo][ep][eq][fo][fp][fq][fr][gp][gq][gr][hp][hq]C[Figure 3];W[fo]LB[fo:1];B[fq]LB[fq:2];LB[cq:A][fo:1][fq:2];C[Figure 4];W[gq]LB[gq:1][jo:x][jp:x][jq:x];C[Sometimes the diagonal White 1 (left) gains more influence than the simple bend, one point to the left. But in this case White gives up most of the chances of a later play at A. The follow-up at 1 (right) would have to combine with other stones near the ‘x’ points, to justify this choice.];AE[fo][fq][gq]C[Figure 5];W[fp]LB[fp:1];B[fr]LB[fr:2];W[gn]LB[gn:3];LB[fp:1][fr:2][gn:3];AE[fr][gn]C[Figure 6];B[eo]LB[eo:1];W[fo]LB[fo:2];B[fn]LB[fn:3];W[eq]LB[eq:4];B[dr]LB[dr:5];W[bo]LB[bo:6];B[bp]LB[bp:7];W[bn]LB[bn:8];LB[bn:8][bo:6][bp:7][dr:5][eo:1][eq:4][fn:3][fo:2];C[The knight’s move White 1 here can be thought of as a central strategy. Black probably slides to 2 (left). Cutting (right) should turn out to be an overplay, since after 4, 6 and 8 Black has to take good care of the corner.])"
+		},
+		{
+			"id": "b0c7a67c-e248-5ecf-a867-ffb09b45ebbf",
+			"type": "puzzle",
+			"showInPuzzleMenu": false,
+			"title": "Checkpoint: 6.3 Half-blocking plays",
+			"file": "/api/lessonbuilder/lesson-47/sgf/b0c7a67c-e248-5ecf-a867-ffb09b45ebbf",
+			"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[co][do][dq]AW[cn][dn][en]C[Threats to block off are an important class of practical plays. They often count as almost sente: having a major follow-up. In the position shown on the left, White 1 aims firstly at A, and then when Black responds at 2, leaves some residual possibilities at B. (Right) This Black 1 is a mistake.\n\nWhite to play. Find the next move.];W[eo]TE[1]LB[eo:1]C[Threats to block off are an important class of practical plays. They often count as almost sente: having a major follow-up. In the position shown on the left, White 1 aims firstly at A, and then when Black responds at 2, leaves some residual possibilities at B. (Right) This Black 1 is a mistake.];B[fq]LB[fq:2])",
+			"tags": [
+				"shape-up",
+				"book",
+				"chapter-6",
+				"cut",
+				"influence"
+			],
+			"conceptReferences": [
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/crawl"
+				},
+				{
+					"type": "shape",
+					"id": "proverbs/Shapes/knights_move_slide"
+				},
+				{
+					"type": "concept",
+					"id": "terms/cut"
+				},
+				{
+					"type": "concept",
+					"id": "terms/influence"
+				}
+			]
+		}
+	],
+	"catalogueEntry": {
+		"title": "6.3 Half-blocking plays",
+		"rank": "5k",
+		"lessonNumber": 47,
+		"content": "Threats to block off are an important class of practical plays. They often count as almost sente: having a major follow-up. In the position shown on the left, White 1 aims firstly at A, and then when Black responds at 2, leaves some residual possibilities at B. (Right) This Black 1 is a mistake. Adapted from Shape Up! by Charles Matthews and Seong-June Kim (CC BY-SA 4.0).",
+		"contentFormat": "text",
+		"structuredLesson": {
+			"lessonId": "lesson-47",
+			"lessonNumber": 47,
+			"lessonTitle": "6.3 Half-blocking plays",
+			"introSgf": "/api/lessonbuilder/lesson-47/sgf/7ffd14c9-1f7e-55b8-955a-1240cd11f9b6",
+			"puzzleFiles": [
+				"/api/lessonbuilder/lesson-47/sgf/b0c7a67c-e248-5ecf-a867-ffb09b45ebbf"
+			],
+			"rewardAmount": 5,
+			"rewardStorageKey": "tutorial-lesson-47"
+		}
+	},
+	"tags": [
+		"shape-up",
+		"book",
+		"chapter-6",
+		"cut",
+		"influence"
+	],
+	"conceptReferences": [
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/crawl"
+		},
+		{
+			"type": "shape",
+			"id": "proverbs/Shapes/knights_move_slide"
+		},
+		{
+			"type": "concept",
+			"id": "terms/cut"
+		},
+		{
+			"type": "concept",
+			"id": "terms/influence"
+		}
+	],
+	"source": {
+		"book": "Shape Up!",
+		"authors": [
+			"Charles Matthews",
+			"Seong-June Kim"
+		],
+		"license": "CC BY-SA 4.0",
+		"chapter": 6,
+		"chapterTitle": "Blocking Off",
+		"section": "6.3",
+		"sectionTitle": "6.3 Half-blocking plays",
+		"anchor": "c6s3",
+		"figures": [
+			"c6s3-f1",
+			"c6s3-f2",
+			"c6s3-f3",
+			"c6s3-f4",
+			"c6s3-f5",
+			"c6s3-f6"
+		],
+		"boxes": [],
+		"guide": {
+			"intro": "",
+			"groups": [
+				{
+					"heading": "",
+					"text": "Threats to block off are an important class of practical plays. They often count as almost sente: having a major follow-up. In the position shown on the left, White 1 aims firstly at A, and then when Black responds at 2, leaves some residual possibilities at B. (Right) This Black 1 is a mistake.",
+					"figures": [
+						{
+							"id": "c6s3-f1",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[co][do][dq]AW[cn][dn][en];W[eo]LB[eo:1];B[fq]LB[fq:2];LB[cq:B][eo:1][eq:A][fq:2])"
+						},
+						{
+							"id": "c6s3-f2",
+							"caption": "",
+							"moves": 0,
+							"steps": 17,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[co][do][dq]AW[cn][dn][en][eo];AB[fp]LB[fp:1];AW[ep]LB[ep:2];AB[eq]LB[eq:3];AW[dp]LB[dp:4];AB[cp]LB[cp:5];AW[cq]LB[cq:6];AB[bq]LB[bq:7];AW[fq]LB[fq:8];AB[gq]LB[gq:9];AW[fr]LB[fr:10];AE[cq]AB[cr]LB[cr:11];AW[gr]LB[gr:12];AB[hq]LB[hq:13];AW[gp]LB[gp:14];AB[fo]LB[fo:15];AW[hp]LB[hp:16];AW[cq]LB[bq:7][cp:5][cq:6][cr:11][dp:4][ep:2][eq:3][fo:15][fp:1][fq:8][fr:10][gp:14][gq:9][gr:12][hp:16][hq:13])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "Sometimes the diagonal White 1 (left) gains more influence than the simple bend, one point to the left. But in this case White gives up most of the chances of a later play at A. The follow-up at 1 (right) would have to combine with other stones near the ‘x’ points, to justify this choice.",
+					"figures": [
+						{
+							"id": "c6s3-f3",
+							"caption": "",
+							"moves": 2,
+							"steps": 3,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[co][do][dq]AW[cn][dn][en];W[fo]LB[fo:1];B[fq]LB[fq:2];LB[cq:A][fo:1][fq:2])"
+						},
+						{
+							"id": "c6s3-f4",
+							"caption": "",
+							"moves": 1,
+							"steps": 1,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[co][do][dq][fq]AW[cn][dn][en][fo];W[gq]LB[gq:1][jo:x][jp:x][jq:x])"
+						}
+					]
+				},
+				{
+					"heading": "",
+					"text": "The knight’s move White 1 here can be thought of as a central strategy. Black probably slides to 2 (left). Cutting (right) should turn out to be an overplay, since after 4, 6 and 8 Black has to take good care of the corner.",
+					"figures": [
+						{
+							"id": "c6s3-f5",
+							"caption": "",
+							"moves": 3,
+							"steps": 4,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[W]AB[co][do][dq]AW[cn][dn][en];W[fp]LB[fp:1];B[fr]LB[fr:2];W[gn]LB[gn:3];LB[fp:1][fr:2][gn:3])"
+						},
+						{
+							"id": "c6s3-f6",
+							"caption": "",
+							"moves": 8,
+							"steps": 9,
+							"sgf": "(;GM[1]FF[4]CA[UTF-8]AP[Sabaki:0.52.2]KM[6.5]SZ[19]DT[2026-11-27]PL[B]AB[co][do][dq]AW[cn][dn][en][fp];B[eo]LB[eo:1];W[fo]LB[fo:2];B[fn]LB[fn:3];W[eq]LB[eq:4];B[dr]LB[dr:5];W[bo]LB[bo:6];B[bp]LB[bp:7];W[bn]LB[bn:8];LB[bn:8][bo:6][bp:7][dr:5][eo:1][eq:4][fn:3][fo:2])"
+						}
+					]
+				}
+			]
+		}
+	},
+	"crossReferences": []
+}
